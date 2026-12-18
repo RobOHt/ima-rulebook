@@ -16,7 +16,7 @@
  "rules": [
   {
    "docId": "WA-01",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX",
    "accountScope": null,
    "title": "Single issuer concentration",
    "spec": {

@@ -48,7 +48,7 @@
   },
   {
    "docId": "TP-08",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX",
    "accountScope": null,
    "title": "Single issuer limit",
    "spec": {

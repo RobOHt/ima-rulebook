@@ -68,7 +68,7 @@
   },
   {
    "docId": "WA-02",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX",
    "accountScope": null,
    "title": "Single issuer limit 7.5%",
    "spec": {
@@ -104,7 +104,7 @@
   },
   {
    "docId": "WA-02",
-   "key": "ELIGIBILITY/PROHIBIT/STRUCTURED_SECURITIES",
+   "key": "ELIGIBILITY/PROHIBIT/STRUCTURED_SECURITIES#2",
    "accountScope": null,
    "title": "Residential mortgage-related securities require consent",
    "spec": {
@@ -123,7 +123,9 @@
     "exact": "The HPS Investment Account may not be invested in residential mortgage-related securities without the prior consent of the Company for each such proposed investment."
    },
    "thresholdSpan": null,
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "WA-02",

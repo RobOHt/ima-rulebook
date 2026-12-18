@@ -48,7 +48,7 @@
   },
   {
    "docId": "SJ-03",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX",
    "accountScope": null,
    "title": "Single issuer concentration",
    "spec": {
@@ -130,7 +130,7 @@
   },
   {
    "docId": "SJ-03",
-   "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/FIXED_INCOME",
+   "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/MAX",
    "accountScope": null,
    "title": "Average duration of fixed coupon bonds and fixed dividend preferred",
    "spec": {

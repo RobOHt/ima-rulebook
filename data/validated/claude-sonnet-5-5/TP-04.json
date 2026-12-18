@@ -48,7 +48,7 @@
   },
   {
    "docId": "TP-04",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX",
    "accountScope": null,
    "title": "Concentration of Investments - single issuer",
    "spec": {

@@ -16,7 +16,7 @@
  "rules": [
   {
    "docId": "AT-02",
-   "key": "ELIGIBILITY/ALLOW_ONLY/FIXED_INCOME@aem-accounts",
+   "key": "ELIGIBILITY/ALLOW_ONLY@aem-accounts",
    "accountScope": "AEM Accounts",
    "title": "Eligible assets: debt of approved issuers",
    "spec": {
@@ -71,7 +71,7 @@
   },
   {
    "docId": "AT-02",
-   "key": "CONCENTRATION/REGION/ALL_INVESTMENTS/MAX@aem-accounts",
+   "key": "CONCENTRATION/REGION/MAX@aem-accounts",
    "accountScope": "AEM Accounts",
    "title": "Region limit",
    "spec": {
@@ -105,7 +105,7 @@
   },
   {
    "docId": "AT-02",
-   "key": "CONCENTRATION/COUNTRY/ALL_INVESTMENTS/MAX@aem-accounts",
+   "key": "CONCENTRATION/COUNTRY/MAX@aem-accounts",
    "accountScope": "AEM Accounts",
    "title": "Single country limit",
    "spec": {
@@ -171,7 +171,7 @@
   },
   {
    "docId": "AT-02",
-   "key": "CONCENTRATION/SECTOR/ALL_INVESTMENTS/MAX@aem-accounts",
+   "key": "CONCENTRATION/SECTOR/MAX@aem-accounts",
    "accountScope": "AEM Accounts",
    "title": "Single sector limit",
    "spec": {
@@ -237,7 +237,7 @@
   },
   {
    "docId": "AT-02",
-   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem-accounts",
+   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem-accounts#2",
    "accountScope": "AEM Accounts",
    "title": "Banking subsector limit",
    "spec": {
@@ -265,11 +265,13 @@
     "end": 8359,
     "exact": "No more than 30%"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "AT-02",
-   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem-accounts",
+   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem-accounts#3",
    "accountScope": "AEM Accounts",
    "title": "Other financial subsectors limit",
    "spec": {
@@ -297,7 +299,9 @@
     "end": 8464,
     "exact": "No more than 12.5%"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "AT-02",
@@ -333,7 +337,7 @@
   },
   {
    "docId": "AT-02",
-   "key": "CONCENTRATION/ISSUER/INVESTMENT_GRADE/MAX@aem-accounts",
+   "key": "CONCENTRATION/ISSUER/MAX@aem-accounts",
    "accountScope": "AEM Accounts",
    "title": "Investment Grade single issuer limit",
    "spec": {
@@ -367,7 +371,7 @@
   },
   {
    "docId": "AT-02",
-   "key": "CONCENTRATION/ISSUER/BELOW_INVESTMENT_GRADE/MAX@aem-accounts",
+   "key": "CONCENTRATION/ISSUER/MAX@aem-accounts#2",
    "accountScope": "AEM Accounts",
    "title": "HY single issuer limit",
    "spec": {
@@ -397,7 +401,9 @@
     "end": 8945,
     "exact": "No more than 3%"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "AT-02",

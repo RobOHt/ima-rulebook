@@ -242,7 +242,7 @@
   },
   {
    "docId": "FG-02",
-   "key": "CONCENTRATION/ISSUER/PREFERRED_EQUITY/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX",
    "accountScope": null,
    "title": "Preferred stock single issuer",
    "spec": {
@@ -276,7 +276,7 @@
   },
   {
    "docId": "FG-02",
-   "key": "CONCENTRATION/ISSUER/COMMON_EQUITY/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX#2",
    "accountScope": null,
    "title": "Common stock single issuer",
    "spec": {
@@ -306,11 +306,13 @@
     "end": 47453,
     "exact": "0.5%"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-02",
-   "key": "BUCKET/COMMON_EQUITY/MAX",
+   "key": "BUCKET/COMMON_EQUITY/MAX#2",
    "accountScope": null,
    "title": "Unlisted common stock",
    "spec": {
@@ -338,7 +340,9 @@
     "end": 47561,
     "exact": "4%"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-02",
@@ -406,7 +410,7 @@
   },
   {
    "docId": "FG-02",
-   "key": "CONCENTRATION/COUNTRY/FOREIGN_ISSUERS/MAX",
+   "key": "CONCENTRATION/COUNTRY/MAX",
    "accountScope": null,
    "title": "Single foreign jurisdiction AAA",
    "spec": {
@@ -440,7 +444,7 @@
   },
   {
    "docId": "FG-02",
-   "key": "CONCENTRATION/COUNTRY/FOREIGN_ISSUERS/MAX",
+   "key": "CONCENTRATION/COUNTRY/MAX#2",
    "accountScope": null,
    "title": "Single foreign jurisdiction non-AAA",
    "spec": {
@@ -470,11 +474,13 @@
     "end": 48237,
     "exact": "2%"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-02",
-   "key": "CONCENTRATION/COUNTRY/FOREIGN_ISSUERS/MAX",
+   "key": "CONCENTRATION/COUNTRY/MAX#3",
    "accountScope": null,
    "title": "United Kingdom limit",
    "spec": {
@@ -504,7 +510,9 @@
     "end": 48310,
     "exact": "4%"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-02",
@@ -540,7 +548,7 @@
   },
   {
    "docId": "FG-02",
-   "key": "CONCENTRATION/CURRENCY/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/CURRENCY/MAX",
    "accountScope": null,
    "title": "Single currency rated below NAIC 1",
    "spec": {
@@ -574,7 +582,7 @@
   },
   {
    "docId": "FG-02",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX#3",
    "accountScope": null,
    "title": "Single issuer limit",
    "spec": {
@@ -604,11 +612,13 @@
     "end": 49292,
     "exact": "3% of admitted assets"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-02",
-   "key": "CONCENTRATION/ISSUE/STRUCTURED_SECURITIES/MAX",
+   "key": "CONCENTRATION/ISSUE/MAX",
    "accountScope": null,
    "title": "RMBS/CMBS pool limit",
    "spec": {
@@ -642,7 +652,7 @@
   },
   {
    "docId": "FG-02",
-   "key": "CONCENTRATION/SINGLE_INVESTMENT/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX",
    "accountScope": null,
    "title": "Mortgage loans single parcel",
    "spec": {
@@ -676,7 +686,7 @@
   },
   {
    "docId": "FG-02",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX#4",
    "accountScope": null,
    "title": "Miscellaneous bucket single issuer",
    "spec": {
@@ -706,11 +716,13 @@
     "end": 49577,
     "exact": "3% per single issuer"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-02",
-   "key": "CONCENTRATION/ISSUER/NAIC_3_TO_6/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX#5",
    "accountScope": null,
    "title": "Single issuer NAIC 3",
    "spec": {
@@ -741,12 +753,13 @@
     "exact": "1% of admitted assets"
    },
    "flags": [
-    "AMBIGUITY_NOTED"
+    "AMBIGUITY_NOTED",
+    "DUPLICATE_KEY"
    ]
   },
   {
    "docId": "FG-02",
-   "key": "CONCENTRATION/ISSUER/NAIC_4_TO_6/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX#6",
    "accountScope": null,
    "title": "Single issuer NAIC 4-6",
    "spec": {
@@ -776,7 +789,9 @@
     "end": 49684,
     "exact": "0.5% of admitted assets"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-02",
@@ -882,7 +897,7 @@
   },
   {
    "docId": "FG-02",
-   "key": "BUCKET/DERIVATIVES/MAX",
+   "key": "BUCKET/DERIVATIVES/MAX#2",
    "accountScope": null,
    "title": "Written warrants, options, caps, floors",
    "spec": {
@@ -910,11 +925,13 @@
     "end": 50984,
     "exact": "3%"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-02",
-   "key": "BUCKET/DERIVATIVES/MAX",
+   "key": "BUCKET/DERIVATIVES/MAX#3",
    "accountScope": null,
    "title": "Collars, swaps, forwards, futures exposure",
    "spec": {
@@ -942,11 +959,13 @@
     "end": 51098,
     "exact": "6.5%"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-02",
-   "key": "ELIGIBILITY/ALLOW_ONLY/DERIVATIVES",
+   "key": "ELIGIBILITY/ALLOW_ONLY",
    "accountScope": null,
    "title": "Derivatives for hedging only",
    "spec": {
@@ -969,7 +988,7 @@
   },
   {
    "docId": "FG-02",
-   "key": "BUCKET/REAL_ESTATE/MAX",
+   "key": "BUCKET/REAL_ESTATE/MAX#2",
    "accountScope": null,
    "title": "Real estate mezzanine CM3",
    "spec": {
@@ -997,11 +1016,13 @@
     "end": 51318,
     "exact": "2% of legal reserve"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-02",
-   "key": "BUCKET/REAL_ESTATE/MAX",
+   "key": "BUCKET/REAL_ESTATE/MAX#3",
    "accountScope": null,
    "title": "Real estate mezzanine CM4",
    "spec": {
@@ -1029,7 +1050,9 @@
     "end": 51414,
     "exact": "1% of legal reserve"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-02",
@@ -1065,7 +1088,7 @@
   },
   {
    "docId": "FG-02",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX#7",
    "accountScope": null,
    "title": "Equipment trust single corporation",
    "spec": {
@@ -1095,7 +1118,9 @@
     "end": 51693,
     "exact": "maximum 2% of legal reserve in any single corporation"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-02",

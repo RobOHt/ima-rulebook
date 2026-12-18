@@ -87,21 +87,31 @@ export function validateExtraction(docId: string, text: string, raw: unknown): V
       }
     }
     if (candidate.ambiguity !== null) ruleFlags.push("AMBIGUITY_NOTED");
-    const key = ruleKey(built.spec, candidate.accountScope, candidate.title);
-    const fingerprint = `${key}|${JSON.stringify(built.spec)}`;
-    if (seen.has(fingerprint)) continue; // the same restriction stated twice in one document
-    seen.add(fingerprint);
-    rules.push({
-      docId,
-      key,
-      accountScope: candidate.accountScope,
-      title: candidate.title,
-      spec: built.spec,
-      timing: candidate.timing as Timing,
-      span,
-      thresholdSpan,
-      flags: ruleFlags,
-    });
+    for (const spec of splitProhibitions(built.spec)) {
+      let key = ruleKey(spec, candidate.accountScope, candidate.title);
+      const fingerprint = `${key}|${JSON.stringify(spec)}|${candidate.timing}`;
+      if (seen.has(fingerprint)) continue; // the same restriction stated twice in one document
+      seen.add(fingerprint);
+      // Two different restrictions on one key in one document must both survive, visibly.
+      const flagsForRule = [...ruleFlags];
+      if (rules.some((r) => r.key === key)) {
+        let n = 2;
+        while (rules.some((r) => r.key === `${key}#${n}`)) n++;
+        key = `${key}#${n}`;
+        flagsForRule.push("DUPLICATE_KEY");
+      }
+      rules.push({
+        docId,
+        key,
+        accountScope: candidate.accountScope,
+        title: candidate.title,
+        spec,
+        timing: candidate.timing as Timing,
+        span,
+        thresholdSpan,
+        flags: flagsForRule,
+      });
+    }
   }
 
   const provisions: Provision[] = [];
@@ -151,6 +161,12 @@ function toSpan(docId: string, text: string, quote: string, folded: ReturnType<t
   const hit = ground(text, quote, near, folded);
   if (hit === null) return null;
   return { docId, start: hit.start, end: hit.end, exact: text.slice(hit.start, hit.end) };
+}
+
+/** "No preferred or common equity" becomes one prohibition per category, sharing its quote. */
+function splitProhibitions(spec: RuleSpec): RuleSpec[] {
+  if (spec.kind !== "ELIGIBILITY" || spec.mode !== "PROHIBIT" || spec.subjects.length < 2) return [spec];
+  return spec.subjects.map((subject) => ({ ...spec, subjects: [subject], subjectDetail: subject === "OTHER" ? spec.subjectDetail : null }));
 }
 
 // ---------- canonical specification ----------

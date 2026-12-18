@@ -16,17 +16,39 @@
  "rules": [
   {
    "docId": "OB-01",
-   "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES+SHORT_POSITIONS",
+   "key": "ELIGIBILITY/PROHIBIT/SHORT_POSITIONS",
    "accountScope": null,
    "title": "No margin, short sales or derivatives without consent",
    "spec": {
     "kind": "ELIGIBILITY",
     "mode": "PROHIBIT",
     "subjects": [
-     "SHORT_POSITIONS",
+     "SHORT_POSITIONS"
+    ],
+    "subjectDetail": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "OB-01",
+    "start": 19153,
+    "end": 19342,
+    "exact": "The Adviser may not purchase securities on margin, sell short, or enter into derivative transactions in the Investment Account without the written consent of OneBeacon Insurance Group, Ltd."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "OB-01",
+   "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES",
+   "accountScope": null,
+   "title": "No margin, short sales or derivatives without consent",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
      "DERIVATIVES"
     ],
-    "subjectDetail": "Purchasing securities on margin, selling short, or entering derivative transactions without written consent of OneBeacon"
+    "subjectDetail": null
    },
    "timing": "UNSTATED",
    "span": {
@@ -136,7 +158,7 @@
   },
   {
    "docId": "OB-01",
-   "key": "CONCENTRATION/SINGLE_INVESTMENT/EQUITY/MAX",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX",
    "accountScope": null,
    "title": "Single equity maximum 10% at purchase",
    "spec": {
@@ -170,7 +192,7 @@
   },
   {
    "docId": "OB-01",
-   "key": "CONCENTRATION/SINGLE_INVESTMENT/EQUITY/MAX",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX#2",
    "accountScope": null,
    "title": "Single equity maximum 25% of market value",
    "spec": {
@@ -201,7 +223,8 @@
     "exact": "25% of the market value of the Investment Account"
    },
    "flags": [
-    "AMBIGUITY_NOTED"
+    "AMBIGUITY_NOTED",
+    "DUPLICATE_KEY"
    ]
   },
   {
@@ -229,7 +252,7 @@
   },
   {
    "docId": "OB-01",
-   "key": "ELIGIBILITY/ALLOW_ONLY/CONVERTIBLES+EQUITY",
+   "key": "ELIGIBILITY/ALLOW_ONLY",
    "accountScope": null,
    "title": "Permitted security types",
    "spec": {

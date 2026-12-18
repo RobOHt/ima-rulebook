@@ -80,7 +80,7 @@
   },
   {
    "docId": "GL-05",
-   "key": "CONCENTRATION/SINGLE_INVESTMENT/ALL_INVESTMENTS/MAX@greenlight-re",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@greenlight-re",
    "accountScope": "Greenlight Re",
    "title": "Greenlight Re: single investment concentration",
    "spec": {
@@ -253,7 +253,7 @@
   },
   {
    "docId": "GL-05",
-   "key": "CONCENTRATION/SINGLE_INVESTMENT/ALL_INVESTMENTS/MAX@gril",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@gril",
    "accountScope": "GRIL",
    "title": "GRIL: single investment concentration",
    "spec": {

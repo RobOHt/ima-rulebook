@@ -282,7 +282,7 @@
   },
   {
    "docId": "FG-03",
-   "key": "CONCENTRATION/ISSUER/PREFERRED_EQUITY/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX",
    "accountScope": null,
    "title": "Preferred stock single issuer",
    "spec": {
@@ -316,7 +316,7 @@
   },
   {
    "docId": "FG-03",
-   "key": "CONCENTRATION/ISSUER/COMMON_EQUITY/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX#2",
    "accountScope": null,
    "title": "Common stock single issuer",
    "spec": {
@@ -346,11 +346,13 @@
     "end": 46866,
     "exact": "0.5%"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-03",
-   "key": "BUCKET/COMMON_EQUITY/MAX",
+   "key": "BUCKET/COMMON_EQUITY/MAX#2",
    "accountScope": null,
    "title": "Unlisted common stock",
    "spec": {
@@ -378,7 +380,9 @@
     "end": 46972,
     "exact": "4%"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-03",
@@ -448,7 +452,7 @@
   },
   {
    "docId": "FG-03",
-   "key": "CONCENTRATION/COUNTRY/FOREIGN_ISSUERS/MAX",
+   "key": "CONCENTRATION/COUNTRY/MAX",
    "accountScope": null,
    "title": "Single foreign jurisdiction AAA",
    "spec": {
@@ -482,7 +486,7 @@
   },
   {
    "docId": "FG-03",
-   "key": "CONCENTRATION/COUNTRY/FOREIGN_ISSUERS/MAX",
+   "key": "CONCENTRATION/COUNTRY/MAX#2",
    "accountScope": null,
    "title": "Single foreign jurisdiction not AAA",
    "spec": {
@@ -512,11 +516,13 @@
     "end": 47640,
     "exact": "2%"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-03",
-   "key": "CONCENTRATION/COUNTRY/FOREIGN_ISSUERS/MAX",
+   "key": "CONCENTRATION/COUNTRY/MAX#3",
    "accountScope": null,
    "title": "United Kingdom limit",
    "spec": {
@@ -546,7 +552,9 @@
     "end": 47713,
     "exact": "4%"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-03",
@@ -584,7 +592,7 @@
   },
   {
    "docId": "FG-03",
-   "key": "CONCENTRATION/CURRENCY/NON_BASE_CURRENCY/MAX",
+   "key": "CONCENTRATION/CURRENCY/MAX",
    "accountScope": null,
    "title": "Single foreign currency below NAIC 1",
    "spec": {
@@ -620,7 +628,7 @@
   },
   {
    "docId": "FG-03",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX#3",
    "accountScope": null,
    "title": "Single issuer limit",
    "spec": {
@@ -650,11 +658,13 @@
     "end": 48690,
     "exact": "3% of admitted assets"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-03",
-   "key": "CONCENTRATION/ISSUE/STRUCTURED_SECURITIES/MAX",
+   "key": "CONCENTRATION/ISSUE/MAX",
    "accountScope": null,
    "title": "RMBS/CMBS pool limit",
    "spec": {
@@ -688,7 +698,7 @@
   },
   {
    "docId": "FG-03",
-   "key": "CONCENTRATION/SINGLE_INVESTMENT/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX",
    "accountScope": null,
    "title": "Mortgage loan single parcel",
    "spec": {
@@ -722,7 +732,7 @@
   },
   {
    "docId": "FG-03",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX#4",
    "accountScope": null,
    "title": "Miscellaneous investment bucket single issuer",
    "spec": {
@@ -753,12 +763,13 @@
     "exact": "3%"
    },
    "flags": [
-    "AMBIGUITY_NOTED"
+    "AMBIGUITY_NOTED",
+    "DUPLICATE_KEY"
    ]
   },
   {
    "docId": "FG-03",
-   "key": "CONCENTRATION/ISSUER/NAIC_3_TO_6/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX#5",
    "accountScope": null,
    "title": "Single issuer NAIC 3",
    "spec": {
@@ -788,11 +799,13 @@
     "end": 49041,
     "exact": "1% of admitted assets"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-03",
-   "key": "CONCENTRATION/ISSUER/NAIC_4_TO_6/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX#6",
    "accountScope": null,
    "title": "Single issuer NAIC 4-6",
    "spec": {
@@ -822,7 +835,9 @@
     "end": 49081,
     "exact": "0.5% of admitted assets"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-03",
@@ -949,7 +964,7 @@
   },
   {
    "docId": "FG-03",
-   "key": "BUCKET/DERIVATIVES/MAX",
+   "key": "BUCKET/DERIVATIVES/MAX#2",
    "accountScope": null,
    "title": "Written warrants, options, caps, floors",
    "spec": {
@@ -978,12 +993,13 @@
     "exact": "3%"
    },
    "flags": [
-    "AMBIGUITY_NOTED"
+    "AMBIGUITY_NOTED",
+    "DUPLICATE_KEY"
    ]
   },
   {
    "docId": "FG-03",
-   "key": "BUCKET/DERIVATIVES/MAX",
+   "key": "BUCKET/DERIVATIVES/MAX#3",
    "accountScope": null,
    "title": "Collars, swaps, forwards, futures exposure",
    "spec": {
@@ -1012,12 +1028,13 @@
     "exact": "6.5%"
    },
    "flags": [
-    "AMBIGUITY_NOTED"
+    "AMBIGUITY_NOTED",
+    "DUPLICATE_KEY"
    ]
   },
   {
    "docId": "FG-03",
-   "key": "BUCKET/REAL_ESTATE/MAX",
+   "key": "BUCKET/REAL_ESTATE/MAX#2",
    "accountScope": null,
    "title": "Real estate mezzanine loans NAIC CM3",
    "spec": {
@@ -1045,11 +1062,13 @@
     "end": 50707,
     "exact": "2% of legal reserve"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-03",
-   "key": "BUCKET/REAL_ESTATE/MAX",
+   "key": "BUCKET/REAL_ESTATE/MAX#3",
    "accountScope": null,
    "title": "Real estate mezzanine loans NAIC CM4",
    "spec": {
@@ -1077,7 +1096,9 @@
     "end": 50801,
     "exact": "1% of legal reserve"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-03",
@@ -1132,7 +1153,7 @@
   },
   {
    "docId": "FG-03",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX#7",
    "accountScope": null,
    "title": "Equipment trust obligations single corporation",
    "spec": {
@@ -1162,7 +1183,9 @@
     "end": 51050,
     "exact": "maximum 2% of legal reserve"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   }
  ],
  "provisions": [

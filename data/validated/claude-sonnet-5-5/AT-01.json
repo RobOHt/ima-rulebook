@@ -16,7 +16,7 @@
  "rules": [
   {
    "docId": "AT-01",
-   "key": "CONCENTRATION/REGION/ALL_INVESTMENTS/MAX@aem",
+   "key": "CONCENTRATION/REGION/MAX@aem",
    "accountScope": "AEM",
    "title": "Regional concentration",
    "spec": {
@@ -50,7 +50,7 @@
   },
   {
    "docId": "AT-01",
-   "key": "CONCENTRATION/COUNTRY/ALL_INVESTMENTS/MAX@aem",
+   "key": "CONCENTRATION/COUNTRY/MAX@aem",
    "accountScope": "AEM",
    "title": "Country concentration",
    "spec": {
@@ -118,7 +118,7 @@
   },
   {
    "docId": "AT-01",
-   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem",
+   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem#2",
    "accountScope": "AEM",
    "title": "Financials - banks",
    "spec": {
@@ -147,12 +147,13 @@
     "exact": "banks: 30% of NAV"
    },
    "flags": [
-    "AMBIGUITY_NOTED"
+    "AMBIGUITY_NOTED",
+    "DUPLICATE_KEY"
    ]
   },
   {
    "docId": "AT-01",
-   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem",
+   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem#3",
    "accountScope": "AEM",
    "title": "Financials - other subsectors",
    "spec": {
@@ -181,12 +182,13 @@
     "exact": "other subsectors: 12.5% of NAV"
    },
    "flags": [
-    "AMBIGUITY_NOTED"
+    "AMBIGUITY_NOTED",
+    "DUPLICATE_KEY"
    ]
   },
   {
    "docId": "AT-01",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX@aem",
+   "key": "CONCENTRATION/ISSUER/MAX@aem",
    "accountScope": "AEM",
    "title": "Issuer concentration",
    "spec": {

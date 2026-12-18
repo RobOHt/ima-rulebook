@@ -38,8 +38,10 @@ export function ruleKey(spec: RuleSpec, accountScope: string | null, title: stri
 
 function baseKey(spec: RuleSpec, title: string): string {
   switch (spec.kind) {
+    // Identity is what is limited and in which direction; the universe and exemptions are terms of
+    // the rule that an amendment may change, so they stay out of the key.
     case "CONCENTRATION":
-      return `CONCENTRATION/${spec.groupBy}/${spec.universe}/${side(spec.limit.cmp)}`;
+      return `CONCENTRATION/${spec.groupBy}/${side(spec.limit.cmp)}`;
     case "BUCKET": {
       const detail = spec.subject === "OTHER" && spec.subjectDetail !== null ? `:${slug(spec.subjectDetail)}` : "";
       return `BUCKET/${spec.subject}${detail}/${side(spec.limit.cmp)}`;
@@ -48,17 +50,21 @@ function baseKey(spec: RuleSpec, title: string): string {
       return `TOP_N/${spec.groupBy}/${spec.n}`;
     case "MIN_DISTINCT":
       return `MIN_DISTINCT/${spec.groupBy}`;
+    // A prohibition is one rule per prohibited category (validation splits "no preferred or common
+    // equity" into two), so lifting one category reads as that rule ending. An allow only list is one
+    // rule per account scope whose terms are the list.
     case "ELIGIBILITY": {
+      if (spec.mode === "ALLOW_ONLY") return "ELIGIBILITY/ALLOW_ONLY";
       const subjects = [...spec.subjects].sort().join("+");
       const detail = spec.subjects.includes("OTHER") && spec.subjectDetail !== null ? `:${slug(spec.subjectDetail)}` : "";
-      return `ELIGIBILITY/${spec.mode}/${subjects}${detail}`;
+      return `ELIGIBILITY/PROHIBIT/${subjects}${detail}`;
     }
     case "RATING_FLOOR":
       return `RATING_FLOOR/${spec.appliesTo}`;
     case "AVERAGE_QUALITY":
       return "AVERAGE_QUALITY";
     case "PORTFOLIO_METRIC":
-      return `PORTFOLIO_METRIC/${spec.metric}/${spec.universe}`;
+      return `PORTFOLIO_METRIC/${spec.metric}/${side(spec.limit.cmp)}`;
     case "LEVERAGE":
       return `LEVERAGE/${spec.measure}${spec.window === null ? "" : `/WITHIN_${spec.window.maxDays}`}/${side(spec.limit.cmp)}`;
     case "ABSOLUTE_AMOUNT":

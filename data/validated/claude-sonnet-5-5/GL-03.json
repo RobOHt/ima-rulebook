@@ -80,7 +80,7 @@
   },
   {
    "docId": "GL-03",
-   "key": "CONCENTRATION/SINGLE_INVESTMENT/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX",
    "accountScope": null,
    "title": "Single investment concentration",
    "spec": {

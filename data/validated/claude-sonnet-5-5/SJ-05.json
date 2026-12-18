@@ -80,7 +80,7 @@
   },
   {
    "docId": "SJ-05",
-   "key": "ELIGIBILITY/ALLOW_ONLY/COMMON_EQUITY",
+   "key": "ELIGIBILITY/ALLOW_ONLY",
    "accountScope": null,
    "title": "Common stock exchange-traded only",
    "spec": {
@@ -162,7 +162,7 @@
   },
   {
    "docId": "SJ-05",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX",
    "accountScope": null,
    "title": "Single issuer concentration",
    "spec": {
@@ -198,7 +198,7 @@
   },
   {
    "docId": "SJ-05",
-   "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/FIXED_INCOME",
+   "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/MAX",
    "accountScope": null,
    "title": "Average duration of fixed coupon bonds",
    "spec": {
@@ -251,7 +251,7 @@
   },
   {
    "docId": "SJ-05",
-   "key": "ELIGIBILITY/ALLOW_ONLY/CASH_AND_EQUIVALENTS+US_TREASURIES@st-joe-corporate-services-llc",
+   "key": "ELIGIBILITY/ALLOW_ONLY@st-joe-corporate-services-llc",
    "accountScope": "St. Joe Corporate Services, LLC",
    "title": "Corporate Services account limited to T-Bills and money market funds",
    "spec": {

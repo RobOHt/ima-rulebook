@@ -16,7 +16,7 @@
  "rules": [
   {
    "docId": "SJ-07",
-   "key": "ELIGIBILITY/ALLOW_ONLY/CASH_AND_EQUIVALENTS+US_TREASURIES",
+   "key": "ELIGIBILITY/ALLOW_ONLY",
    "accountScope": null,
    "title": "Only U.S. Treasury issues or Treasury money market funds may be purchased",
    "spec": {

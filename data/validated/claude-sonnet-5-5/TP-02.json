@@ -48,17 +48,39 @@
   },
   {
    "docId": "TP-02",
-   "key": "ELIGIBILITY/PROHIBIT/ILLIQUID_INVESTMENTS+PRIVATE_OR_RESTRICTED",
+   "key": "ELIGIBILITY/PROHIBIT/PRIVATE_OR_RESTRICTED",
    "accountScope": null,
    "title": "No venture capital or private equity without consent",
    "spec": {
     "kind": "ELIGIBILITY",
     "mode": "PROHIBIT",
     "subjects": [
-     "PRIVATE_OR_RESTRICTED",
+     "PRIVATE_OR_RESTRICTED"
+    ],
+    "subjectDetail": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-02",
+    "start": 140321,
+    "end": 140545,
+    "exact": "Except with the prior written consent of the Investment Committee, none of the assets in the investment portfolio will be held in illiquid investments traditionally considered “venture capital” or private equity investments."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-02",
+   "key": "ELIGIBILITY/PROHIBIT/ILLIQUID_INVESTMENTS",
+   "accountScope": null,
+   "title": "No venture capital or private equity without consent",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
      "ILLIQUID_INVESTMENTS"
     ],
-    "subjectDetail": "Illiquid investments traditionally considered venture capital or private equity, absent prior written consent of the Investment Committee"
+    "subjectDetail": null
    },
    "timing": "UNSTATED",
    "span": {
@@ -95,7 +117,7 @@
   },
   {
    "docId": "TP-02",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX",
    "accountScope": null,
    "title": "Single issuer concentration 15%",
    "spec": {

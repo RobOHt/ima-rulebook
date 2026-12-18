@@ -16,7 +16,7 @@
  "rules": [
   {
    "docId": "FG-05",
-   "key": "CONCENTRATION/SECTOR/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/SECTOR/MAX",
    "accountScope": null,
    "title": "Sector Class 2 limit",
    "spec": {
@@ -50,7 +50,7 @@
   },
   {
    "docId": "FG-05",
-   "key": "CONCENTRATION/SECTOR/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/SECTOR/MAX#2",
    "accountScope": null,
    "title": "Sector Class 3 limit",
    "spec": {
@@ -80,7 +80,9 @@
     "end": 42663,
     "exact": "limited to 15% of net admitted assets"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "FG-05",

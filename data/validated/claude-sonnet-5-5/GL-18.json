@@ -80,7 +80,7 @@
   },
   {
    "docId": "GL-18",
-   "key": "CONCENTRATION/SINGLE_INVESTMENT/ALL_INVESTMENTS/MAX@greenlight-re",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@greenlight-re",
    "accountScope": "Greenlight Re",
    "title": "Greenlight Re single investment 10% of Surplus",
    "spec": {
@@ -253,7 +253,7 @@
   },
   {
    "docId": "GL-18",
-   "key": "CONCENTRATION/SINGLE_INVESTMENT/ALL_INVESTMENTS/MAX@gril",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@gril",
    "accountScope": "GRIL",
    "title": "GRIL single investment 10% of Surplus",
    "spec": {
@@ -463,7 +463,7 @@
   },
   {
    "docId": "GL-18",
-   "key": "CONCENTRATION/SINGLE_INVESTMENT/ALL_INVESTMENTS/MAX@greenlight-re",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@greenlight-re#2",
    "accountScope": "Greenlight Re",
    "title": "Greenlight Re Investment Portfolio cap 110% of Surplus x Investment Cap",
    "spec": {
@@ -494,7 +494,8 @@
     "exact": "110% of the product"
    },
    "flags": [
-    "AMBIGUITY_NOTED"
+    "AMBIGUITY_NOTED",
+    "DUPLICATE_KEY"
    ]
   }
  ],

@@ -16,17 +16,39 @@
  "rules": [
   {
    "docId": "OB-03",
-   "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES+SHORT_POSITIONS",
+   "key": "ELIGIBILITY/PROHIBIT/SHORT_POSITIONS",
    "accountScope": null,
    "title": "No margin, short sales or derivatives without consent",
    "spec": {
     "kind": "ELIGIBILITY",
     "mode": "PROHIBIT",
     "subjects": [
-     "SHORT_POSITIONS",
+     "SHORT_POSITIONS"
+    ],
+    "subjectDetail": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "OB-03",
+    "start": 22910,
+    "end": 23099,
+    "exact": "The Adviser may not purchase securities on margin, sell short, or enter into derivative transactions in the Investment Account without the written consent of OneBeacon Insurance Group, Ltd."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "OB-03",
+   "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES",
+   "accountScope": null,
+   "title": "No margin, short sales or derivatives without consent",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
      "DERIVATIVES"
     ],
-    "subjectDetail": "Purchasing securities on margin, selling short, or derivative transactions, absent written consent of OneBeacon Insurance Group, Ltd."
+    "subjectDetail": null
    },
    "timing": "UNSTATED",
    "span": {
@@ -128,7 +150,7 @@
   },
   {
    "docId": "OB-03",
-   "key": "CONCENTRATION/ISSUE/EQUITY/MAX",
+   "key": "CONCENTRATION/ISSUE/MAX",
    "accountScope": null,
    "title": "Single equity limit",
    "spec": {
@@ -164,7 +186,7 @@
   },
   {
    "docId": "OB-03",
-   "key": "CONCENTRATION/ISSUE/EQUITY/MAX",
+   "key": "CONCENTRATION/ISSUE/MAX#2",
    "accountScope": null,
    "title": "Single equity limit at purchase",
    "spec": {
@@ -194,7 +216,9 @@
     "end": 24305,
     "exact": "10% of the Investment Account at the time of purchase"
    },
-   "flags": []
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "OB-03",

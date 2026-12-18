@@ -48,7 +48,7 @@
   },
   {
    "docId": "TP-07",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX",
    "accountScope": null,
    "title": "Concentration to any one issuer",
    "spec": {

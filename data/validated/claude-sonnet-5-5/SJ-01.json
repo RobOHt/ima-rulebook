@@ -80,7 +80,7 @@
   },
   {
    "docId": "SJ-01",
-   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "key": "CONCENTRATION/ISSUER/MAX",
    "accountScope": null,
    "title": "Single issuer limit",
    "spec": {
@@ -116,14 +116,36 @@
   },
   {
    "docId": "SJ-01",
-   "key": "ELIGIBILITY/PROHIBIT/COMMON_EQUITY+PREFERRED_EQUITY",
+   "key": "ELIGIBILITY/PROHIBIT/PREFERRED_EQUITY",
    "accountScope": null,
    "title": "No preferred or common equity",
    "spec": {
     "kind": "ELIGIBILITY",
     "mode": "PROHIBIT",
     "subjects": [
-     "PREFERRED_EQUITY",
+     "PREFERRED_EQUITY"
+    ],
+    "subjectDetail": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-01",
+    "start": 11372,
+    "end": 11416,
+    "exact": "No investments in preferred or common equity"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "SJ-01",
+   "key": "ELIGIBILITY/PROHIBIT/COMMON_EQUITY",
+   "accountScope": null,
+   "title": "No preferred or common equity",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
      "COMMON_EQUITY"
     ],
     "subjectDetail": null
@@ -182,7 +204,7 @@
   },
   {
    "docId": "SJ-01",
-   "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/FIXED_INCOME_EXCLUDING_CASH",
+   "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/MAX",
    "accountScope": null,
    "title": "Average duration of fixed income",
    "spec": {
