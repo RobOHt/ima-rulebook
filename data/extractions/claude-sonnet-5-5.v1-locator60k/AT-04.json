@@ -1,0 +1,121 @@
+{
+ "docId": "AT-04",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v1",
+ "cacheKey": "43895cec89b4f84d0ba15a4260916ee6e7a5871d96f84591da9a8e4f0959ad41",
+ "cached": true,
+ "costUsd": 0.0634578,
+ "durationMs": 8321,
+ "inputTokens": 16993,
+ "outputTokens": 1514,
+ "excerptChars": 17656,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   17656
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Master Sub-Advisory Agreement Addendum Three",
+   "datedAsOf": "2018-06-29",
+   "effectiveFrom": "2018-06-29",
+   "effectiveQuote": "This Master Sub-Advisory Agreement Addendum Three is made this 29th day of June, 2018",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "AMENDS_LISTED",
+   "guidelineEffectQuote": "Schedule 3 of the Master Sub-Advisory Agreement is hereby amended to include as Schedule 3-1, the form of Exhibit C hereto.",
+   "priorInstruments": "Amended and Restated Master Sub-Advisory Agreement, effective as of April 1, 2014 (as amended)"
+  },
+  "rules": [
+   {
+    "title": "Hybrid Value Managed Account guidelines consistent with AA Direct governing documents",
+    "kind": "QUALITATIVE",
+    "accountScope": "Hybrid Value Managed Account",
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "Investment guidelines for the Hybrid Value Managed Account must be consistent with those in the governing documents of AA Direct.",
+    "timing": "UNSTATED",
+    "quote": "The Investment Guidelines related to the Hybrid Value Managed Account shall be consistent with those contained in the governing documents of AA Direct.",
+    "thresholdQuote": null,
+    "ambiguity": null
+   },
+   {
+    "title": "Pro rata investment alongside HV Fund",
+    "kind": "QUALITATIVE",
+    "accountScope": "Hybrid Value Managed Account",
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "Each investment made by the Accounts in respect of the HV Fund must also be made in the Hybrid Value Managed Account pro rata based on capital in each.",
+    "timing": "UNSTATED",
+    "quote": "each investment made by the Accounts in respect of the HV Fund, shall also be made by the Accounts with respect to the Hybrid Value Managed Account on pro rata based on the amount of capital in the HV Fund and the Hybrid Value Managed Account by clients of the Investment Manager",
+    "thresholdQuote": null,
+    "ambiguity": null
+   }
+  ],
+  "provisions": [
+   {
+    "kind": "EXCEPTION_PROCESS",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "The Investment Manager may revoke the sub-advisor's investment discretion at any time on notice to ACM.",
+    "quote": "the Investment Manager may revoke such investment discretion at any time upon notice to ACM."
+   },
+   {
+    "kind": "APPROVAL",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "Schedule 3-1 and Schedule 4 may be amended in writing solely by the Investment Manager and ACM without a formal amendment.",
+    "quote": "This Schedule 3-1 and the Schedule 4 attached to the Agreement may otherwise be amended, supplemented or modified from time to time as agreed to in writing solely by the Investment Manager and ACM without a formal amendment to the Agreement."
+   }
+  ]
+ }
+}

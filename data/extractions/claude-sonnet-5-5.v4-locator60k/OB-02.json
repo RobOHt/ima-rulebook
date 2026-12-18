@@ -1,0 +1,35 @@
+{
+ "docId": "OB-02",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "367a81494fdea2581e6c3393da7e02f4b3033f8c1c18fdda0106023ff11a83cd",
+ "cached": true,
+ "costUsd": 0.0199357,
+ "durationMs": 2536,
+ "inputTokens": 15368,
+ "outputTokens": 308,
+ "excerptChars": 7593,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   7593
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Form of Amendment Number One to Investment Management Agreement",
+   "datedAsOf": null,
+   "effectiveFrom": null,
+   "effectiveQuote": null,
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": "The Agreement shall otherwise be unaffected by this Amendment and its terms shall continue as set forth therein.",
+   "priorInstruments": "Investment Management Agreement dated as of November 14, 2006 (as amended October 22, 2007)"
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

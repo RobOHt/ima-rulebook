@@ -1,0 +1,234 @@
+{
+ "docId": "WA-01",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v1",
+ "cacheKey": "ff3181e3c6975eed7e38b73aa1aef4e548613e1d5362cac3bfef353cb146fcc4",
+ "cached": true,
+ "costUsd": 0.0685525,
+ "durationMs": 11444,
+ "inputTokens": 20389,
+ "outputTokens": 2240,
+ "excerptChars": 30574,
+ "whole": false,
+ "ranges": [
+  [
+   0,
+   6141
+  ],
+  [
+   8828,
+   11456
+  ],
+  [
+   12628,
+   16389
+  ],
+  [
+   25894,
+   29742
+  ],
+  [
+   30579,
+   32390
+  ],
+  [
+   35253,
+   36021
+  ],
+  [
+   36275,
+   36305
+  ],
+  [
+   36307,
+   37127
+  ],
+  [
+   37129,
+   37255
+  ],
+  [
+   39407,
+   39583
+  ],
+  [
+   39585,
+   40266
+  ],
+  [
+   41038,
+   41188
+  ],
+  [
+   41190,
+   41751
+  ],
+  [
+   42972,
+   43033
+  ],
+  [
+   43035,
+   43321
+  ],
+  [
+   43323,
+   44261
+  ],
+  [
+   46755,
+   47020
+  ],
+  [
+   49088,
+   49242
+  ],
+  [
+   51668,
+   51747
+  ],
+  [
+   51782,
+   54043
+  ],
+  [
+   59271,
+   62729
+  ],
+  [
+   66997,
+   68150
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDED_AND_RESTATED",
+   "title": "SECOND AMENDED AND RESTATED INVESTMENT MANAGEMENT AGREEMENT",
+   "datedAsOf": "2018-04-30",
+   "effectiveFrom": "2018-01-01",
+   "effectiveQuote": "dated as of April 30, 2018 and effective as of January 1, 2018",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "the Company, the Parent, the Investment Manager and AUL wish to amend and restate the Amended Agreement in its entirety as set forth herein",
+   "priorInstruments": "Investment Management Agreement of March 18, 2014, as amended and restated as of March 24, 2014"
+  },
+  "rules": [
+   {
+    "title": "Single issuer concentration",
+    "kind": "CONCENTRATION",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS"
+    ],
+    "n": null,
+    "denominator": "LONG_EXPOSURE",
+    "denominatorDetail": "aggregate value of the long investments of the Company (Long Market Value)",
+    "cmp": "LTE",
+    "value": "7.5",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "AT_PURCHASE",
+    "quote": "Other than cash and cash equivalents, investment positions with a single issuer will comprise no more than 7.5% of the aggregate value of the long investments of the Company (valued using the methodologies set forth in Section 11(a) of the Investment Management Agreement, the “Long Market Value”).",
+    "thresholdQuote": "no more than 7.5%",
+    "ambiguity": "Hedging positions (including index positions) are excluded from this limit."
+   },
+   {
+    "title": "Largest four issuers",
+    "kind": "TOP_N_CONCENTRATION",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "n": 4,
+    "denominator": "LONG_EXPOSURE",
+    "denominatorDetail": "Long Market Value",
+    "cmp": "LTE",
+    "value": "30",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "AT_PURCHASE",
+    "quote": "For the avoidance of doubt, the largest four investment positions with single issuers will not aggregate to more than 30% of Long Market Value.",
+    "thresholdQuote": "not aggregate to more than 30%",
+    "ambiguity": null
+   }
+  ],
+  "provisions": [
+   {
+    "kind": "CURE",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 90,
+    "dayType": "UNSTATED",
+    "anchor": "DISCOVERY",
+    "statement": "Material intentional breaches of the guidelines not cured within 90 days of the earlier of the manager becoming aware or receiving notice remove the liability protection.",
+    "quote": "material intentional breaches of the HPS Investment Guidelines by the Investment Manager, which breaches are not cured within 90 days of the earlier of (A) the date on which the Investment Manager becomes aware of such breach, and (B) the date on which the Investment Manager receives a notice of such breach from the Company"
+   },
+   {
+    "kind": "APPROVAL",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "Guidelines may be amended only by written agreement of the Investment Manager, AUL and the Company (Board approved).",
+    "quote": "The HPS Investment Guidelines may only be amended upon the written agreement of the Investment Manager, AUL and the Company (as approved by the Board of Directors)."
+   },
+   {
+    "kind": "EXCEPTION_PROCESS",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "No guideline breach is deemed to occur if actions were agreed by amendment, approved in writing by the CEO or CRO, or taken on Company instructions.",
+    "quote": "no breach of the HPS Investment Guidelines shall be deemed to have occurred if (i) the Company and AUL have agreed in writing to an amendment to such HPS Investment Guidelines such that the Investment Manager’s actions under the amended HPS Investment Guidelines would not constitute a breach of such guidelines or (ii) such actions were approved by the Company’s Chief Executive Officer or Chief Risk Officer in writing or (iii) such actions were taken pursuant to instructions provided by the Company."
+   },
+   {
+    "kind": "MEASUREMENT_BASIS",
+    "appliesTo": "Single issuer concentration",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "Concentration limits are determined at the time of the applicable investment.",
+    "quote": "Each such determination is made at the time of the applicable investment."
+   },
+   {
+    "kind": "NOTIFY",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 15,
+    "dayType": "BUSINESS",
+    "anchor": "UNSTATED",
+    "statement": "If leverage exceeds or is planned to exceed 80% of NAV for longer than fifteen Business Days, manager and Company notify the rating agency with a remediation plan.",
+    "quote": "If leverage exceeds, or is planned to exceed, 80% of Net Asset Value (i.e., $1.80 of Long Market Value for $1 of Net Asset Value) for any longer than fifteen Business Days, the Investment Manager, together with the Company, will timely notify the rating agency set forth on Exhibit C of such condition and of the Company’s remediation plan with respect thereto to update the agency on the then current investment strategy."
+   }
+  ]
+ }
+}

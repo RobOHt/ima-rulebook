@@ -1,0 +1,159 @@
+{
+ "docId": "TP-05",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Third Amended and Restated Exempted Limited Partnership Agreement of Third Point Enhanced LP",
+ "datedAsOf": "2020-08-06",
+ "effectiveFrom": null,
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "TP-05",
+  "start": 166584,
+  "end": 166866,
+  "exact": "Notwithstanding the date of execution of this Agreement, each of the parties agrees that their respective rights, duties and obligations pursuant to this Agreement shall have effect from the Effective Date (except for Section 4.1.3.6, which shall be effective on December 31, 2020)."
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Second Amended and Restated Agreement (amending the First Amended and Restated Agreement and the Original Agreement)",
+ "rules": [
+  {
+   "docId": "TP-05",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN",
+   "accountScope": null,
+   "title": "Composition of Investments minimum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income governments, asset-backed securities, cash, cash equivalents, gold and other precious metals",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the investment portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "60",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-05",
+    "start": 169620,
+    "end": 169993,
+    "exact": "Composition of Investments: At least 60% of the investment portfolio shall be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals."
+   },
+   "thresholdSpan": {
+    "docId": "TP-05",
+    "start": 169648,
+    "end": 169660,
+    "exact": "At least 60%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-05",
+   "key": "CONCENTRATION/ISSUER/MAX",
+   "accountScope": null,
+   "title": "Concentration of Investments - single issuer",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of the investment portfolio's Net Assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-05",
+    "start": 169995,
+    "end": 170275,
+    "exact": "Concentration of Investments: Other than cash, cash equivalents and United States government obligations, the Partnership’s total exposure to any one issuer or entity shall constitute no more than 15% (multiplied by the “leverage factor”) of the investment portfolio’s Net Assets."
+   },
+   "thresholdSpan": {
+    "docId": "TP-05",
+    "start": 170179,
+    "end": 170195,
+    "exact": "no more than 15%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "TP-05",
+   "key": "LEVERAGE/NET_EXPOSURE/WITHIN_10/MAX",
+   "accountScope": null,
+   "title": "Net Exposure Limits",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "NET_EXPOSURE",
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "net asset value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "2",
+     "unit": "MULTIPLE"
+    },
+    "window": {
+     "maxDays": 10,
+     "outOfDays": 30,
+     "dayType": "TRADING"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "TP-05",
+    "start": 170706,
+    "end": 170880,
+    "exact": "Net Exposure Limits: The net position (long positions less short positions) may not exceed 2 times net asset value for more than 10 trading days in any 30-trading day period."
+   },
+   "thresholdSpan": {
+    "docId": "TP-05",
+    "start": 170797,
+    "end": 170820,
+    "exact": "2 times net asset value"
+   },
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 7,
+   "dayType": "CALENDAR",
+   "anchor": "DISCOVERY",
+   "statement": "General Partner must use commercially reasonable efforts to bring investments into Guidelines compliance by the first month-end at least 7 days after becoming aware of non-compliance, and is not in breach meanwhile; longer if law or trading windows prevent.",
+   "span": {
+    "docId": "TP-05",
+    "start": 98828,
+    "end": 99307,
+    "exact": "Partner shall use commercially reasonable efforts to engage in such transactions as the General Partner deems necessary to ensure the Partnership’s investments become consistent with the Guidelines no later than the first month-end date of a calendar month falling at least 7 days after the date that the General Partner becomes aware that the Partnership is not compliant with the Guidelines (and during such period, the General Partner shall not be in breach of this Agreement)"
+   }
+  },
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "Concentration of Investments - single issuer",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "If the 15% limit is exceeded, the General Partner must promptly notify the Investment Committee, and use commercially reasonable efforts to lower concentration if requested.",
+   "span": {
+    "docId": "TP-05",
+    "start": 170276,
+    "end": 170654,
+    "exact": "To the extent that the Partnership exceeds such 15% limitation (as multiplied by the “leverage factor”), the General Partner shall promptly notify the Investment Committee in writing and if the Investment Committee requests that such concentration be lowered, the General Partner shall use commercially reasonable efforts to lower concentration at the earliest practicable time."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": [
+  "EFFECTIVE_FROM_MISSING"
+ ]
+}

@@ -1,0 +1,403 @@
+{
+ "docId": "AT-01",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v1",
+ "cacheKey": "345171001cf748e41cda4d36b7e222a640f36ef91b9664319f448df92b30d42d",
+ "cached": true,
+ "costUsd": 0.08948379999999999,
+ "durationMs": 17123,
+ "inputTokens": 18448,
+ "outputTokens": 3520,
+ "excerptChars": 23135,
+ "whole": false,
+ "ranges": [
+  [
+   0,
+   4000
+  ],
+  [
+   4787,
+   5774
+  ],
+  [
+   6774,
+   9627
+  ],
+  [
+   15409,
+   16663
+  ],
+  [
+   24753,
+   24767
+  ],
+  [
+   25952,
+   26391
+  ],
+  [
+   26393,
+   26972
+  ],
+  [
+   26974,
+   27139
+  ],
+  [
+   46485,
+   47025
+  ],
+  [
+   50450,
+   50500
+  ],
+  [
+   50604,
+   50884
+  ],
+  [
+   50886,
+   51134
+  ],
+  [
+   51136,
+   51374
+  ],
+  [
+   51401,
+   51451
+  ],
+  [
+   51492,
+   52149
+  ],
+  [
+   53742,
+   53910
+  ],
+  [
+   55387,
+   56076
+  ],
+  [
+   56743,
+   57620
+  ],
+  [
+   58048,
+   58793
+  ],
+  [
+   60330,
+   60760
+  ],
+  [
+   64953,
+   66030
+  ],
+  [
+   67224,
+   68101
+  ],
+  [
+   69899,
+   71554
+  ],
+  [
+   71682,
+   72532
+  ],
+  [
+   83980,
+   84863
+  ],
+  [
+   86586,
+   87606
+  ],
+  [
+   87835,
+   88268
+  ],
+  [
+   89670,
+   90215
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDED_AND_RESTATED",
+   "title": "Amended and Restated Master Sub-Advisory Agreement",
+   "datedAsOf": null,
+   "effectiveFrom": "2014-04-01",
+   "effectiveQuote": "effective as of April 1, 2014 (the “Effective Date”)",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "the Investment Manager and the Sub-Advisors desire to amend and restate the Original Master Sub-Advisory Agreement on the terms and conditions set forth herein.",
+   "priorInstruments": "Master Sub-Advisory Agreement dated as of October 2, 2013 (Original Master Sub-Advisory Agreement)"
+  },
+  "rules": [
+   {
+    "title": "Regional concentration",
+    "kind": "CONCENTRATION",
+    "accountScope": "AEM",
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": "REGION",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "n": null,
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "Net Asset Value of the assets being managed by AEM on behalf of the Investment Manager (“NAV”)",
+    "cmp": "LTE",
+    "value": "50",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "AT_PURCHASE",
+    "quote": "Regions: No more than 50% of Net Asset Value of the assets being managed by AEM on behalf of the Investment Manager (“NAV”) in any one region as defined by the JPMorgan Corporate Emerging Market Bond Indices.",
+    "thresholdQuote": "No more than 50%",
+    "ambiguity": null
+   },
+   {
+    "title": "Country concentration",
+    "kind": "CONCENTRATION",
+    "accountScope": "AEM",
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": "COUNTRY",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "n": null,
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of NAV",
+    "cmp": "LTE",
+    "value": "25",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "AT_PURCHASE",
+    "quote": "Countries: No more than 25% of NAV in any one country.",
+    "thresholdQuote": "No more than 25%",
+    "ambiguity": null
+   },
+   {
+    "title": "Financials sector overall",
+    "kind": "BUCKET",
+    "accountScope": "AEM",
+    "subject": "SECTOR_FINANCIALS",
+    "subjects": [],
+    "subjectDetail": "Financials sector overall",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of NAV",
+    "cmp": "LTE",
+    "value": "40",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "AT_PURCHASE",
+    "quote": "Sector for Financials: 40% of NAV overall, banks: 30% of NAV, and other subsectors: 12.5% of NAV",
+    "thresholdQuote": "40% of NAV overall",
+    "ambiguity": "Stated as a bare percentage; treated as a maximum."
+   },
+   {
+    "title": "Financials - banks",
+    "kind": "BUCKET",
+    "accountScope": "AEM",
+    "subject": "SECTOR_FINANCIALS",
+    "subjects": [],
+    "subjectDetail": "Banks subsector",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of NAV",
+    "cmp": "LTE",
+    "value": "30",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "AT_PURCHASE",
+    "quote": "Sector for Financials: 40% of NAV overall, banks: 30% of NAV, and other subsectors: 12.5% of NAV",
+    "thresholdQuote": "banks: 30% of NAV",
+    "ambiguity": "Stated as a bare percentage; treated as a maximum."
+   },
+   {
+    "title": "Financials - other subsectors",
+    "kind": "BUCKET",
+    "accountScope": "AEM",
+    "subject": "SECTOR_FINANCIALS",
+    "subjects": [],
+    "subjectDetail": "Other financial subsectors",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of NAV",
+    "cmp": "LTE",
+    "value": "12.5",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "AT_PURCHASE",
+    "quote": "Sector for Financials: 40% of NAV overall, banks: 30% of NAV, and other subsectors: 12.5% of NAV",
+    "thresholdQuote": "other subsectors: 12.5% of NAV",
+    "ambiguity": "Stated as a bare percentage; treated as a maximum."
+   },
+   {
+    "title": "Issuer concentration",
+    "kind": "CONCENTRATION",
+    "accountScope": "AEM",
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "n": null,
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of NAV",
+    "cmp": "LTE",
+    "value": "5",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "AT_PURCHASE",
+    "quote": "Issuer Concentration: No more than 5% of NAV in any one issuer.",
+    "thresholdQuote": "No more than 5%",
+    "ambiguity": null
+   },
+   {
+    "title": "Credit rating floor",
+    "kind": "RATING_FLOOR",
+    "accountScope": "AEM",
+    "subject": "FIXED_INCOME",
+    "subjects": [],
+    "subjectDetail": "debt securities",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": "BBB-",
+    "ratingCombine": "SECOND_LOWEST",
+    "ratingUnrated": "UNSTATED",
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "AT_PURCHASE",
+    "quote": "AEM will not invest in debt securities, measured at the time of acquisition, rated lower than Investment Grade.",
+    "thresholdQuote": null,
+    "ambiguity": "With one NRSRO use that rating, two the lower, three or more the second lowest; also requires NAIC SVO Class 1 or 2."
+   }
+  ],
+  "provisions": [
+   {
+    "kind": "MEASUREMENT_BASIS",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "Percentage limits are soft limits measured at time of acquisition only, on market value, and AEM may maintain or improve its position afterward.",
+    "quote": "All percentages set forth below are intended as “soft” limits and shall be measured at the time of acquisition of an asset only, based on market value, and therefore should be measured on an incurrence basis only."
+   },
+   {
+    "kind": "APPROVAL",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "Guidelines may be amended or waived only by agreement of AEM and the Investment Manager.",
+    "quote": "The Investment Guidelines set forth herein may be amended or waived only by the agreement of AEM and the Investment Manager"
+   },
+   {
+    "kind": "REPORT",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 25,
+    "dayType": "CALENDAR",
+    "anchor": "OCCURRENCE",
+    "statement": "Each Sub Advisor must deliver a monthly Exception Report within 25 days after month end on securities whose Index status changed through upgrade.",
+    "quote": "Within 25 days of the end of each calendar month, each Sub Advisor shall provide the Investment Manager with an exception report (“Exception Report”) detailing specific securities owned in the portfolio with relevant characteristics (e.g. par amount, ratings, etc.) that had their Index status affected during the month by upgrade (departing the Index)."
+   }
+  ]
+ }
+}

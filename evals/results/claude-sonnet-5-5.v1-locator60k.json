@@ -1,18 +1,18 @@
 {
- "model": "claude-sonnet-5-5",
- "scoredAt": "2026-12-18T03:57:14.725Z",
+ "model": "claude-sonnet-5-5.v1-locator60k",
+ "scoredAt": "2026-12-18T15:29:27.223Z",
  "documents": 51,
  "detection": {
-  "gold": 486,
+  "gold": 470,
   "found": 369,
-  "matched": 366,
-  "recall": 0.753,
-  "precision": 0.992,
-  "keyRecall": 0.844
+  "matched": 368,
+  "recall": 0.783,
+  "precision": 0.997,
+  "keyRecall": 0.871
  },
  "strict": {
-  "recall": 0.648,
-  "precision": 0.854
+  "recall": 0.677,
+  "precision": 0.862
  },
  "byKind": {
   "ABSOLUTE_AMOUNT": {
@@ -31,13 +31,13 @@
    "gold": 146,
    "recall": 0.938,
    "precision": 1,
-   "strictRecall": 0.808
+   "strictRecall": 0.822
   },
   "CONCENTRATION": {
-   "gold": 85,
-   "recall": 0.976,
+   "gold": 86,
+   "recall": 0.977,
    "precision": 1,
-   "strictRecall": 0.894
+   "strictRecall": 0.884
   },
   "ELIGIBILITY": {
    "gold": 63,
@@ -46,10 +46,10 @@
    "strictRecall": 0.508
   },
   "LEVERAGE": {
-   "gold": 44,
-   "recall": 0.795,
+   "gold": 36,
+   "recall": 0.972,
    "precision": 1,
-   "strictRecall": 0.568
+   "strictRecall": 0.694
   },
   "MIN_DISTINCT": {
    "gold": 7,
@@ -70,16 +70,16 @@
    "strictRecall": 0.667
   },
   "QUALITATIVE": {
-   "gold": 114,
-   "recall": 0.333,
-   "precision": 0.98,
-   "strictRecall": 0.325
+   "gold": 105,
+   "recall": 0.362,
+   "precision": 1,
+   "strictRecall": 0.352
   },
   "RATING_FLOOR": {
    "gold": 3,
-   "recall": 0.667,
-   "precision": 0.667,
-   "strictRecall": 0.667
+   "recall": 1,
+   "precision": 1,
+   "strictRecall": 1
   },
   "TOP_N_CONCENTRATION": {
    "gold": 8,
@@ -90,36 +90,40 @@
  },
  "slots": {
   "kind": {
-   "accuracy": 0.956,
-   "n": 366
+   "accuracy": 0.951,
+   "n": 368
   },
   "subject": {
-   "accuracy": 0.861,
-   "n": 366
+   "accuracy": 0.864,
+   "n": 368
   },
   "value": {
-   "accuracy": 0.965,
-   "n": 284
+   "accuracy": 0.968,
+   "n": 285
   },
   "cmp": {
    "accuracy": 0.968,
-   "n": 284
+   "n": 285
   },
   "unit": {
-   "accuracy": 0.965,
-   "n": 284
+   "accuracy": 0.968,
+   "n": 285
   },
   "denominator": {
    "accuracy": 0.883,
-   "n": 205
+   "n": 206
   },
   "timing": {
-   "accuracy": 0.795,
-   "n": 88
+   "accuracy": 0.787,
+   "n": 89
+  },
+  "scope": {
+   "accuracy": 0.959,
+   "n": 368
   },
   "key": {
-   "accuracy": 0.672,
-   "n": 366
+   "accuracy": 0.726,
+   "n": 368
   }
  },
  "documentFacts": {
@@ -132,8 +136,8 @@
   "disqualificationRate": 0.011
  },
  "locator": {
-  "goldQuotesInLongDocs": 224,
-  "insideExcerpt": 0.719
+  "goldQuotesInLongDocs": 208,
+  "insideExcerpt": 0.774
  },
  "cost": {
   "totalUsd": 4.032,
@@ -142,11 +146,11 @@
  },
  "asOf": {
   "probes": 232,
-  "exact": 0.211,
+  "exact": 0.276,
   "knownAtProbes": 88,
-  "knownAtExact": 0.25,
-  "ruleRecall": 0.758,
-  "rulePrecision": 0.855,
+  "knownAtExact": 0.295,
+  "ruleRecall": 0.77,
+  "rulePrecision": 0.859,
   "byAgreement": {
    "st-joe__fcm": {
     "probes": 30,
@@ -182,7 +186,7 @@
    },
    "third-point__partnership": {
     "probes": 24,
-    "exact": 0.083
+    "exact": 0.708
    },
    "third-point__tpoc": {
     "probes": 8,
@@ -202,19 +206,19 @@
    ],
    "documents": 39,
    "detection": {
-    "recall": 0.759,
-    "precision": 0.994
+    "recall": 0.792,
+    "precision": 0.997
    },
    "strict": {
-    "recall": 0.658,
-    "precision": 0.861
+    "recall": 0.69,
+    "precision": 0.868
    },
    "effectiveFrom": 0.923,
    "asOf": {
     "probes": 172,
-    "exact": 0.221,
-    "ruleRecall": 0.77,
-    "rulePrecision": 0.869
+    "exact": 0.308,
+    "ruleRecall": 0.785,
+    "rulePrecision": 0.874
    }
   },
   "holdout": {
@@ -226,12 +230,12 @@
    ],
    "documents": 12,
    "detection": {
-    "recall": 0.725,
-    "precision": 0.983
+    "recall": 0.738,
+    "precision": 1
    },
    "strict": {
-    "recall": 0.6,
-    "precision": 0.814
+    "recall": 0.613,
+    "precision": 0.831
    },
    "effectiveFrom": 0.917,
    "asOf": {
@@ -260,7 +264,7 @@
    "matched": [
     {
      "goldKey": "CONCENTRATION/REGION/MAX",
-     "foundKey": "CONCENTRATION/REGION/MAX@aem",
+     "foundKey": "CONCENTRATION/REGION/MAX",
      "strict": true,
      "slots": {
       "kind": true,
@@ -270,7 +274,8 @@
       "unit": true,
       "denominator": true,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       71140,
@@ -283,7 +288,7 @@
     },
     {
      "goldKey": "CONCENTRATION/COUNTRY/MAX",
-     "foundKey": "CONCENTRATION/COUNTRY/MAX@aem",
+     "foundKey": "CONCENTRATION/COUNTRY/MAX",
      "strict": true,
      "slots": {
       "kind": true,
@@ -293,7 +298,8 @@
       "unit": true,
       "denominator": true,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       71354,
@@ -306,7 +312,7 @@
     },
     {
      "goldKey": "BUCKET/SECTOR_FINANCIALS/MAX",
-     "foundKey": "BUCKET/SECTOR_FINANCIALS/MAX@aem",
+     "foundKey": "BUCKET/SECTOR_FINANCIALS/MAX",
      "strict": true,
      "slots": {
       "kind": true,
@@ -316,7 +322,8 @@
       "unit": true,
       "denominator": true,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       71687,
@@ -329,7 +336,7 @@
     },
     {
      "goldKey": "BUCKET/SECTOR_FINANCIALS/MAX#2",
-     "foundKey": "BUCKET/SECTOR_FINANCIALS/MAX@aem#2",
+     "foundKey": "BUCKET/SECTOR_FINANCIALS/MAX#2",
      "strict": true,
      "slots": {
       "kind": true,
@@ -339,7 +346,8 @@
       "unit": true,
       "denominator": true,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       71687,
@@ -352,7 +360,7 @@
     },
     {
      "goldKey": "BUCKET/SECTOR_FINANCIALS/MAX#3",
-     "foundKey": "BUCKET/SECTOR_FINANCIALS/MAX@aem#3",
+     "foundKey": "BUCKET/SECTOR_FINANCIALS/MAX#3",
      "strict": true,
      "slots": {
       "kind": true,
@@ -362,7 +370,8 @@
       "unit": true,
       "denominator": true,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       71687,
@@ -375,7 +384,7 @@
     },
     {
      "goldKey": "CONCENTRATION/ISSUER/MAX",
-     "foundKey": "CONCENTRATION/ISSUER/MAX@aem",
+     "foundKey": "CONCENTRATION/ISSUER/MAX",
      "strict": true,
      "slots": {
       "kind": true,
@@ -385,7 +394,8 @@
       "unit": true,
       "denominator": true,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       71789,
@@ -398,7 +408,7 @@
     },
     {
      "goldKey": "RATING_FLOOR/FIXED_INCOME",
-     "foundKey": "RATING_FLOOR/FIXED_INCOME@aem",
+     "foundKey": "RATING_FLOOR/FIXED_INCOME",
      "strict": true,
      "slots": {
       "kind": true,
@@ -408,7 +418,8 @@
       "unit": null,
       "denominator": null,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       71854,
@@ -494,7 +505,7 @@
    "matched": [
     {
      "goldKey": "ABSOLUTE_AMOUNT/ALL_INVESTMENTS",
-     "foundKey": "ABSOLUTE_AMOUNT/ALL_INVESTMENTS@aem-accounts",
+     "foundKey": "ABSOLUTE_AMOUNT/ALL_INVESTMENTS",
      "strict": true,
      "slots": {
       "kind": true,
@@ -504,7 +515,8 @@
       "unit": true,
       "denominator": null,
       "timing": null,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       6156,
@@ -517,7 +529,7 @@
     },
     {
      "goldKey": "BUCKET/EMERGING_MARKETS/MIN",
-     "foundKey": "BUCKET/EMERGING_MARKETS/MIN@aem-accounts",
+     "foundKey": "BUCKET/EMERGING_MARKETS/MIN",
      "strict": true,
      "slots": {
       "kind": true,
@@ -527,7 +539,8 @@
       "unit": true,
       "denominator": false,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       6812,
@@ -540,7 +553,7 @@
     },
     {
      "goldKey": "CONCENTRATION/REGION/MAX",
-     "foundKey": "CONCENTRATION/REGION/MAX@aem-accounts",
+     "foundKey": "CONCENTRATION/REGION/MAX",
      "strict": true,
      "slots": {
       "kind": true,
@@ -550,7 +563,8 @@
       "unit": true,
       "denominator": true,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       7528,
@@ -563,7 +577,7 @@
     },
     {
      "goldKey": "CONCENTRATION/COUNTRY/MAX",
-     "foundKey": "CONCENTRATION/COUNTRY/MAX@aem-accounts",
+     "foundKey": "CONCENTRATION/COUNTRY/MAX",
      "strict": true,
      "slots": {
       "kind": true,
@@ -573,7 +587,8 @@
       "unit": true,
       "denominator": true,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       7666,
@@ -582,34 +597,11 @@
      "foundSpan": [
       7666,
       7762
-     ]
-    },
-    {
-     "goldKey": "BUCKET/OTHER:issuers-organized-in-the-tax-jurisdictions/MAX",
-     "foundKey": "BUCKET/OTHER:issuers-organized-in-tax-jurisdictions-in-aggreg/MAX@aem-accounts",
-     "strict": true,
-     "slots": {
-      "kind": true,
-      "subject": true,
-      "value": true,
-      "cmp": true,
-      "unit": true,
-      "denominator": true,
-      "timing": true,
-      "key": false
-     },
-     "goldSpan": [
-      7768,
-      7891
-     ],
-     "foundSpan": [
-      7768,
-      7891
      ]
     },
     {
      "goldKey": "CONCENTRATION/SECTOR/MAX",
-     "foundKey": "CONCENTRATION/SECTOR/MAX@aem-accounts",
+     "foundKey": "CONCENTRATION/SECTOR/MAX",
      "strict": true,
      "slots": {
       "kind": true,
@@ -619,7 +611,8 @@
       "unit": true,
       "denominator": true,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       7897,
@@ -632,7 +625,7 @@
     },
     {
      "goldKey": "BUCKET/SECTOR_FINANCIALS/MAX",
-     "foundKey": "BUCKET/SECTOR_FINANCIALS/MAX@aem-accounts",
+     "foundKey": "BUCKET/SECTOR_FINANCIALS/MAX",
      "strict": true,
      "slots": {
       "kind": true,
@@ -642,7 +635,8 @@
       "unit": true,
       "denominator": true,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       8129,
@@ -655,7 +649,7 @@
     },
     {
      "goldKey": "BUCKET/SECTOR_FINANCIALS/MAX#2",
-     "foundKey": "BUCKET/SECTOR_FINANCIALS/MAX@aem-accounts#2",
+     "foundKey": "BUCKET/SECTOR_FINANCIALS/MAX#2",
      "strict": true,
      "slots": {
       "kind": true,
@@ -665,7 +659,8 @@
       "unit": true,
       "denominator": true,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       8242,
@@ -678,7 +673,7 @@
     },
     {
      "goldKey": "BUCKET/SECTOR_FINANCIALS/MAX#3",
-     "foundKey": "BUCKET/SECTOR_FINANCIALS/MAX@aem-accounts#3",
+     "foundKey": "BUCKET/SECTOR_FINANCIALS/MAX#3",
      "strict": true,
      "slots": {
       "kind": true,
@@ -688,7 +683,8 @@
       "unit": true,
       "denominator": true,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       8388,
@@ -701,7 +697,7 @@
     },
     {
      "goldKey": "BUCKET/BELOW_INVESTMENT_GRADE/MAX",
-     "foundKey": "BUCKET/BELOW_INVESTMENT_GRADE/MAX@aem-accounts",
+     "foundKey": "BUCKET/BELOW_INVESTMENT_GRADE/MAX",
      "strict": true,
      "slots": {
       "kind": true,
@@ -711,7 +707,8 @@
       "unit": true,
       "denominator": true,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       8700,
@@ -724,7 +721,7 @@
     },
     {
      "goldKey": "CONCENTRATION/ISSUER/MAX",
-     "foundKey": "CONCENTRATION/ISSUER/MAX@aem-accounts",
+     "foundKey": "CONCENTRATION/ISSUER/MAX",
      "strict": true,
      "slots": {
       "kind": true,
@@ -734,7 +731,8 @@
       "unit": true,
       "denominator": true,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       8820,
@@ -747,7 +745,7 @@
     },
     {
      "goldKey": "CONCENTRATION/ISSUER/MAX#2",
-     "foundKey": "CONCENTRATION/ISSUER/MAX@aem-accounts#2",
+     "foundKey": "CONCENTRATION/ISSUER/MAX#2",
      "strict": true,
      "slots": {
       "kind": true,
@@ -757,7 +755,8 @@
       "unit": true,
       "denominator": true,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       8930,
@@ -770,7 +769,7 @@
     },
     {
      "goldKey": "ELIGIBILITY/ALLOW_ONLY",
-     "foundKey": "ELIGIBILITY/ALLOW_ONLY@aem-accounts",
+     "foundKey": "ELIGIBILITY/ALLOW_ONLY",
      "strict": true,
      "slots": {
       "kind": true,
@@ -780,7 +779,8 @@
       "unit": null,
       "denominator": null,
       "timing": true,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       6651,
@@ -792,8 +792,32 @@
      ]
     },
     {
+     "goldKey": "BUCKET/OTHER:issuers-organized-in-the-tax-jurisdictions/MAX",
+     "foundKey": "BUCKET/OTHER:issuers-organized-in-tax-jurisdictions-in-aggreg/MAX",
+     "strict": true,
+     "slots": {
+      "kind": true,
+      "subject": true,
+      "value": true,
+      "cmp": true,
+      "unit": true,
+      "denominator": true,
+      "timing": true,
+      "scope": true,
+      "key": false
+     },
+     "goldSpan": [
+      7768,
+      7891
+     ],
+     "foundSpan": [
+      7768,
+      7891
+     ]
+    },
+    {
      "goldKey": "ELIGIBILITY/PROHIBIT/OTHER:securities-of-issuers-subject-to-interest-withho",
-     "foundKey": "QUALITATIVE/withholding-tax-requirement@aem-accounts",
+     "foundKey": "QUALITATIVE/withholding-tax-requirement",
      "strict": false,
      "slots": {
       "kind": false,
@@ -803,6 +827,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -813,31 +838,34 @@
       10337,
       10783
      ]
-    }
-   ],
-   "missed": [
+    },
     {
-     "key": "RATING_FLOOR/FIXED_INCOME",
-     "kind": "RATING_FLOOR",
-     "importance": "KEY",
-     "title": "Minimum rating BB-",
-     "span": [
+     "goldKey": "RATING_FLOOR/FIXED_INCOME",
+     "foundKey": "RATING_FLOOR/FIXED_INCOME",
+     "strict": true,
+     "slots": {
+      "kind": true,
+      "subject": true,
+      "value": null,
+      "cmp": null,
+      "unit": null,
+      "denominator": null,
+      "timing": false,
+      "scope": true,
+      "key": true
+     },
+     "goldSpan": [
       8493,
       8694
-     ]
-    }
-   ],
-   "extra": [
-    {
-     "key": "RATING_FLOOR/FIXED_INCOME@aem-accounts",
-     "kind": "RATING_FLOOR",
-     "title": "Rating floor BB-",
-     "span": [
+     ],
+     "foundSpan": [
       9600,
       9700
      ]
     }
    ],
+   "missed": [],
+   "extra": [],
    "costUsd": 0.1172458,
    "durationMs": 36243,
    "whole": true
@@ -890,6 +918,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -913,6 +942,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -990,6 +1020,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1013,6 +1044,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1036,6 +1068,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1059,6 +1092,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1082,6 +1116,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1105,6 +1140,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1128,6 +1164,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1151,6 +1188,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1174,6 +1212,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1197,6 +1236,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1220,6 +1260,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1243,6 +1284,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1266,6 +1308,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1289,6 +1332,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1312,6 +1356,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1335,6 +1380,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1358,6 +1404,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1381,6 +1428,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1404,6 +1452,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1427,6 +1476,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1450,6 +1500,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1473,6 +1524,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1496,6 +1548,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1519,6 +1572,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1542,6 +1596,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1565,6 +1620,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -1588,6 +1644,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -1611,6 +1668,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -1634,6 +1692,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -1657,6 +1716,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -1666,6 +1726,30 @@
      "foundSpan": [
       48012,
       48072
+     ]
+    },
+    {
+     "goldKey": "CONCENTRATION/SINGLE_INVESTMENT/MAX#2",
+     "foundKey": "BUCKET/AFFILIATED_FUNDS/MAX",
+     "strict": false,
+     "slots": {
+      "kind": false,
+      "subject": false,
+      "value": true,
+      "cmp": true,
+      "unit": true,
+      "denominator": true,
+      "timing": null,
+      "scope": true,
+      "key": false
+     },
+     "goldSpan": [
+      50828,
+      51076
+     ],
+     "foundSpan": [
+      50828,
+      51076
      ]
     },
     {
@@ -1680,6 +1764,7 @@
       "unit": false,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -1689,29 +1774,6 @@
      "foundSpan": [
       48537,
       48610
-     ]
-    },
-    {
-     "goldKey": "QUALITATIVE/affiliated-fund-investments-of-3-or-more-need-co",
-     "foundKey": "BUCKET/AFFILIATED_FUNDS/MAX",
-     "strict": false,
-     "slots": {
-      "kind": false,
-      "subject": false,
-      "value": null,
-      "cmp": null,
-      "unit": null,
-      "denominator": null,
-      "timing": null,
-      "key": false
-     },
-     "goldSpan": [
-      50828,
-      51076
-     ],
-     "foundSpan": [
-      50828,
-      51076
      ]
     }
    ],
@@ -1859,6 +1921,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1882,6 +1945,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1905,6 +1969,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1928,6 +1993,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1951,6 +2017,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1974,6 +2041,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1997,6 +2065,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2020,6 +2089,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2043,6 +2113,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2066,6 +2137,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2089,6 +2161,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2112,6 +2185,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2135,6 +2209,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2158,6 +2233,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2181,6 +2257,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2204,6 +2281,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2227,6 +2305,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2250,6 +2329,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2273,6 +2353,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2296,6 +2377,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2319,6 +2401,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2342,6 +2425,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2365,6 +2449,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2388,6 +2473,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2411,6 +2497,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2420,29 +2507,6 @@
      "foundSpan": [
       51610,
       51694
-     ]
-    },
-    {
-     "goldKey": "ELIGIBILITY/ALLOW_ONLY",
-     "foundKey": "ELIGIBILITY/ALLOW_ONLY",
-     "strict": false,
-     "slots": {
-      "kind": true,
-      "subject": false,
-      "value": null,
-      "cmp": null,
-      "unit": null,
-      "denominator": null,
-      "timing": null,
-      "key": true
-     },
-     "goldSpan": [
-      44358,
-      44577
-     ],
-     "foundSpan": [
-      50710,
-      50758
      ]
     },
     {
@@ -2457,6 +2521,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2480,6 +2545,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2503,6 +2569,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2526,6 +2593,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2549,6 +2617,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2572,6 +2641,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2595,6 +2665,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2618,6 +2689,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2641,6 +2713,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2664,6 +2737,7 @@
       "unit": false,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2673,6 +2747,30 @@
      "foundSpan": [
       49897,
       49970
+     ]
+    },
+    {
+     "goldKey": "QUALITATIVE/derivatives-for-hedging-only",
+     "foundKey": "ELIGIBILITY/ALLOW_ONLY",
+     "strict": false,
+     "slots": {
+      "kind": false,
+      "subject": false,
+      "value": null,
+      "cmp": null,
+      "unit": null,
+      "denominator": null,
+      "timing": null,
+      "scope": true,
+      "key": false
+     },
+     "goldSpan": [
+      50710,
+      50758
+     ],
+     "foundSpan": [
+      50710,
+      50758
      ]
     }
    ],
@@ -2685,6 +2783,16 @@
      "span": [
       26541,
       27136
+     ]
+    },
+    {
+     "key": "ELIGIBILITY/ALLOW_ONLY",
+     "kind": "ELIGIBILITY",
+     "importance": "KEY",
+     "title": "Eligible investments under Iowa Code Section 511.8",
+     "span": [
+      44358,
+      44577
      ]
     },
     {
@@ -2715,16 +2823,6 @@
      "span": [
       49765,
       49896
-     ]
-    },
-    {
-     "key": "QUALITATIVE/derivatives-for-hedging-only",
-     "kind": "QUALITATIVE",
-     "importance": "KEY",
-     "title": "Derivatives for hedging only",
-     "span": [
-      50710,
-      50758
      ]
     },
     {
@@ -2770,6 +2868,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2793,6 +2892,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2816,6 +2916,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2839,6 +2940,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2862,6 +2964,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2885,6 +2988,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2908,6 +3012,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2931,6 +3036,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2954,6 +3060,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2977,6 +3084,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3000,6 +3108,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3023,6 +3132,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3046,6 +3156,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3069,6 +3180,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3092,6 +3204,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3115,6 +3228,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3138,6 +3252,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3161,6 +3276,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3184,6 +3300,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3207,6 +3324,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3230,6 +3348,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3253,6 +3372,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3276,6 +3396,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3299,6 +3420,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3322,6 +3444,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3345,6 +3468,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3368,6 +3492,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3391,6 +3516,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3414,6 +3540,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3437,6 +3564,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3460,6 +3588,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3483,6 +3612,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3506,6 +3636,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3529,6 +3660,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3552,6 +3684,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3575,6 +3708,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3598,6 +3732,7 @@
       "unit": false,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3715,6 +3850,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3738,6 +3874,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3761,6 +3898,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3784,6 +3922,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3793,6 +3932,30 @@
      "foundSpan": [
       42585,
       42866
+     ]
+    },
+    {
+     "goldKey": "ELIGIBILITY/PROHIBIT/OTHER:securities-lending-repurchase-reverse-repurchase",
+     "foundKey": "QUALITATIVE/prior-written-approval-for-certain-investments",
+     "strict": false,
+     "slots": {
+      "kind": false,
+      "subject": false,
+      "value": null,
+      "cmp": null,
+      "unit": null,
+      "denominator": null,
+      "timing": null,
+      "scope": true,
+      "key": false
+     },
+     "goldSpan": [
+      43098,
+      43566
+     ],
+     "foundSpan": [
+      43074,
+      43245
      ]
     },
     {
@@ -3807,6 +3970,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3831,23 +3995,13 @@
      ]
     },
     {
-     "key": "ELIGIBILITY/PROHIBIT/OTHER:securities-lending-repurchase-reverse-repurchase",
-     "kind": "ELIGIBILITY",
-     "importance": "KEY",
-     "title": "Securities lending, repo and dollar rolls need prior Company approval",
-     "span": [
-      43249,
-      43374
-     ]
-    },
-    {
      "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES",
      "kind": "ELIGIBILITY",
      "importance": "KEY",
      "title": "Derivative transactions need prior Company approval",
      "span": [
-      43379,
-      43447
+      43098,
+      43566
      ]
     },
     {
@@ -3856,22 +4010,12 @@
      "importance": "KEY",
      "title": "Basket investments need prior Company approval",
      "span": [
-      43453,
+      43098,
       43566
      ]
     }
    ],
-   "extra": [
-    {
-     "key": "QUALITATIVE/prior-written-approval-for-certain-investments",
-     "kind": "QUALITATIVE",
-     "title": "Prior written approval for certain investments",
-     "span": [
-      43074,
-      43245
-     ]
-    }
-   ],
+   "extra": [],
    "costUsd": 0.1162436,
    "durationMs": 16404,
    "whole": true
@@ -3903,6 +4047,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3926,6 +4071,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3949,6 +4095,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3972,6 +4119,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3995,6 +4143,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4018,6 +4167,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4063,7 +4213,7 @@
    "gold": {
     "effectiveFrom": "2008-01-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 8
+    "rules": 7
    },
    "found": {
     "effectiveFrom": "2008-01-01",
@@ -4084,6 +4234,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4107,6 +4258,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4130,6 +4282,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4153,6 +4306,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4176,6 +4330,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4207,16 +4362,6 @@
      "span": [
       45176,
       45688
-     ]
-    },
-    {
-     "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "kind": "QUALITATIVE",
-     "importance": "MINOR",
-     "title": "No affiliated cross trades or principal transactions without Board consent",
-     "span": [
-      52374,
-      52681
      ]
     }
    ],
@@ -4252,7 +4397,7 @@
    "gold": {
     "effectiveFrom": "2010-08-31",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 16
+    "rules": 15
    },
    "found": {
     "effectiveFrom": "2010-08-31",
@@ -4273,6 +4418,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4296,6 +4442,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4319,6 +4466,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4342,6 +4490,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4365,6 +4514,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4388,6 +4538,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4411,6 +4562,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4434,6 +4586,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4457,6 +4610,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4480,6 +4634,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4503,6 +4658,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4526,6 +4682,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4549,6 +4706,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4580,16 +4738,6 @@
      "span": [
       50575,
       51095
-     ]
-    },
-    {
-     "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "kind": "QUALITATIVE",
-     "importance": "MINOR",
-     "title": "No affiliated cross trades or principal transactions without Board consent",
-     "span": [
-      59441,
-      59760
      ]
     }
    ],
@@ -4625,6 +4773,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -4648,6 +4797,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -4671,6 +4821,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -4694,6 +4845,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -4717,6 +4869,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -4740,6 +4893,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -4764,7 +4918,7 @@
    "gold": {
     "effectiveFrom": "2014-01-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 16
+    "rules": 15
    },
    "found": {
     "effectiveFrom": "2014-01-01",
@@ -4785,6 +4939,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4808,6 +4963,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4831,6 +4987,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4854,6 +5011,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4877,6 +5035,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4900,6 +5059,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4923,6 +5083,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4946,6 +5107,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4969,6 +5131,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4992,6 +5155,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5015,6 +5179,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5038,6 +5203,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5061,6 +5227,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5093,16 +5260,6 @@
       47689,
       48209
      ]
-    },
-    {
-     "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "kind": "QUALITATIVE",
-     "importance": "MINOR",
-     "title": "No affiliated cross trades or principal transactions without Board consent",
-     "span": [
-      53675,
-      53911
-     ]
     }
    ],
    "extra": [],
@@ -5116,7 +5273,7 @@
    "gold": {
     "effectiveFrom": "2017-01-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 18
+    "rules": 17
    },
    "found": {
     "effectiveFrom": "2017-01-01",
@@ -5137,6 +5294,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5160,6 +5318,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5183,6 +5342,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5206,6 +5366,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5229,6 +5390,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5252,6 +5414,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5275,6 +5438,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5298,6 +5462,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5321,6 +5486,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5344,6 +5510,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5367,6 +5534,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5390,6 +5558,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5413,6 +5582,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5436,6 +5606,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5478,16 +5649,6 @@
       51046,
       51566
      ]
-    },
-    {
-     "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "kind": "QUALITATIVE",
-     "importance": "MINOR",
-     "title": "No affiliated cross trades or principal transactions without Board consent",
-     "span": [
-      57464,
-      57911
-     ]
     }
    ],
    "extra": [],
@@ -5501,7 +5662,7 @@
    "gold": {
     "effectiveFrom": "2018-09-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 19
+    "rules": 18
    },
    "found": {
     "effectiveFrom": "2018-09-01",
@@ -5522,6 +5683,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5545,6 +5707,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5568,6 +5731,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5591,6 +5755,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5614,6 +5779,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5637,6 +5803,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5660,6 +5827,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5683,6 +5851,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5706,6 +5875,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5729,6 +5899,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5752,6 +5923,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5775,6 +5947,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5798,6 +5971,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5821,6 +5995,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5844,6 +6019,7 @@
       "unit": false,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5875,16 +6051,6 @@
      "span": [
       81840,
       82376
-     ]
-    },
-    {
-     "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "kind": "QUALITATIVE",
-     "importance": "MINOR",
-     "title": "No affiliated cross trades or principal transactions without Board consent",
-     "span": [
-      98817,
-      99262
      ]
     },
     {
@@ -5951,6 +6117,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -6007,6 +6174,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -6063,6 +6231,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6087,7 +6256,7 @@
    "gold": {
     "effectiveFrom": "2021-01-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 22
+    "rules": 21
    },
    "found": {
     "effectiveFrom": "2021-01-01",
@@ -6108,6 +6277,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6131,6 +6301,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6154,6 +6325,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6177,6 +6349,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6200,6 +6373,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6223,6 +6397,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6246,6 +6421,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6269,6 +6445,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6292,6 +6469,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6315,6 +6493,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6338,6 +6517,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6361,6 +6541,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -6384,6 +6565,7 @@
       "unit": false,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6438,7 +6620,7 @@
      ]
     },
     {
-     "key": "BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX",
+     "key": "BUCKET/ALL_INVESTMENTS/MAX",
      "kind": "BUCKET",
      "importance": "KEY",
      "title": "Investment Cap: combined Investment Portfolio at most Investment Cap times GLRE Surplus",
@@ -6465,16 +6647,6 @@
      "span": [
       83947,
       84483
-     ]
-    },
-    {
-     "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "kind": "QUALITATIVE",
-     "importance": "MINOR",
-     "title": "No affiliated cross trades or principal transactions without Board consent",
-     "span": [
-      101340,
-      101860
      ]
     },
     {
@@ -6509,18 +6681,19 @@
    },
    "matched": [
     {
-     "goldKey": "BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX",
+     "goldKey": "BUCKET/ALL_INVESTMENTS/MAX",
      "foundKey": "BUCKET/ALL_INVESTMENTS/MAX",
-     "strict": false,
+     "strict": true,
      "slots": {
       "kind": true,
-      "subject": false,
+      "subject": true,
       "value": true,
       "cmp": true,
       "unit": true,
       "denominator": true,
       "timing": null,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       1233,
@@ -6554,18 +6727,19 @@
    },
    "matched": [
     {
-     "goldKey": "BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX",
+     "goldKey": "BUCKET/ALL_INVESTMENTS/MAX",
      "foundKey": "BUCKET/ALL_INVESTMENTS/MAX",
-     "strict": false,
+     "strict": true,
      "slots": {
       "kind": true,
-      "subject": false,
-      "value": false,
+      "subject": true,
+      "value": true,
       "cmp": true,
-      "unit": false,
+      "unit": true,
       "denominator": true,
       "timing": null,
-      "key": false
+      "scope": true,
+      "key": true
      },
      "goldSpan": [
       1263,
@@ -6589,7 +6763,7 @@
    "gold": {
     "effectiveFrom": "2021-01-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 23
+    "rules": 22
    },
    "found": {
     "effectiveFrom": "2021-01-01",
@@ -6610,6 +6784,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6633,6 +6808,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6656,6 +6832,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6679,6 +6856,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6702,6 +6880,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6725,6 +6904,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6748,6 +6928,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6771,6 +6952,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6794,6 +6976,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6817,6 +7000,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6840,6 +7024,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6863,6 +7048,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6886,6 +7072,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6909,6 +7096,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6932,6 +7120,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -6955,6 +7144,7 @@
       "unit": false,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6989,7 +7179,7 @@
      ]
     },
     {
-     "key": "BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX",
+     "key": "BUCKET/ALL_INVESTMENTS/MAX",
      "kind": "BUCKET",
      "importance": "KEY",
      "title": "Investment Cap: combined Investment Portfolio at most Investment Cap times GLRE Surplus",
@@ -7019,16 +7209,6 @@
      ]
     },
     {
-     "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "kind": "QUALITATIVE",
-     "importance": "MINOR",
-     "title": "No affiliated cross trades or principal transactions without Board consent",
-     "span": [
-      100937,
-      101382
-     ]
-    },
-    {
      "key": "QUALITATIVE/cftc-rule-4-13-a-3-de-minimis-commodity-interest",
      "kind": "QUALITATIVE",
      "importance": "MINOR",
@@ -7050,7 +7230,7 @@
    "gold": {
     "effectiveFrom": "2026-05-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 23
+    "rules": 22
    },
    "found": {
     "effectiveFrom": "2026-05-01",
@@ -7071,6 +7251,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7094,6 +7275,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7117,6 +7299,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7140,6 +7323,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7163,6 +7347,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7186,6 +7371,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7209,6 +7395,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7232,6 +7419,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7255,6 +7443,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7278,6 +7467,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7301,6 +7491,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7324,6 +7515,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7347,6 +7539,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7370,6 +7563,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7382,7 +7576,7 @@
      ]
     },
     {
-     "goldKey": "BUCKET/OTHER:investment-portfolio-of-greenlight-re-investment/MAX@greenlight-re",
+     "goldKey": "BUCKET/ALL_INVESTMENTS/MAX@greenlight-re",
      "foundKey": "CONCENTRATION/SINGLE_INVESTMENT/MAX@greenlight-re#2",
      "strict": false,
      "slots": {
@@ -7393,6 +7587,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7416,6 +7611,7 @@
       "unit": false,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7439,6 +7635,7 @@
       "unit": false,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7463,7 +7660,7 @@
      ]
     },
     {
-     "key": "BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX",
+     "key": "BUCKET/ALL_INVESTMENTS/MAX",
      "kind": "BUCKET",
      "importance": "KEY",
      "title": "Investment Cap: combined Investment Portfolio at most Investment Cap times GLRE Surplus",
@@ -7490,16 +7687,6 @@
      "span": [
       83869,
       84405
-     ]
-    },
-    {
-     "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "kind": "QUALITATIVE",
-     "importance": "MINOR",
-     "title": "No affiliated cross trades or principal transactions without Board consent",
-     "span": [
-      101334,
-      101779
      ]
     },
     {
@@ -7545,6 +7732,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7568,6 +7756,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7591,6 +7780,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7614,6 +7804,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7637,6 +7828,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7660,6 +7852,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7683,6 +7876,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7706,6 +7900,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7729,6 +7924,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7806,6 +8002,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7829,6 +8026,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7852,6 +8050,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7875,6 +8074,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7898,6 +8098,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7921,6 +8122,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7944,6 +8146,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7967,6 +8170,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -7990,6 +8194,7 @@
       "unit": false,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -8087,6 +8292,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8110,6 +8316,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8133,6 +8340,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8156,6 +8364,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8179,6 +8388,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8202,6 +8412,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8225,6 +8436,7 @@
       "unit": true,
       "denominator": true,
       "timing": false,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -8248,6 +8460,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -8334,6 +8547,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8357,6 +8571,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8380,6 +8595,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8403,6 +8619,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8426,6 +8643,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8449,6 +8667,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8472,6 +8691,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8495,6 +8715,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -8551,6 +8772,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8574,6 +8796,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8597,6 +8820,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8620,6 +8844,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8643,6 +8868,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8666,6 +8892,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8711,6 +8938,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8734,6 +8962,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8757,6 +8986,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8780,6 +9010,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8803,6 +9034,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8826,6 +9058,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -8871,6 +9104,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8894,6 +9128,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8917,6 +9152,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8940,6 +9176,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8963,6 +9200,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8986,6 +9224,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9042,6 +9281,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9065,6 +9305,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9088,6 +9329,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9111,6 +9353,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9134,6 +9377,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9157,6 +9401,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9180,6 +9425,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9203,6 +9449,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9215,7 +9462,7 @@
      ]
     },
     {
-     "goldKey": "ELIGIBILITY/PROHIBIT/OTHER:common-stock-that-is-not-exchange-traded",
+     "goldKey": "ELIGIBILITY/PROHIBIT/PRIVATE_OR_RESTRICTED",
      "foundKey": "ELIGIBILITY/ALLOW_ONLY",
      "strict": false,
      "slots": {
@@ -9226,6 +9473,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -9271,6 +9519,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9294,6 +9543,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9317,6 +9567,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9340,6 +9591,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9363,6 +9615,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9386,6 +9639,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9409,6 +9663,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9432,6 +9687,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9444,7 +9700,7 @@
      ]
     },
     {
-     "goldKey": "ELIGIBILITY/PROHIBIT/OTHER:common-stock-that-is-not-exchange-traded",
+     "goldKey": "ELIGIBILITY/PROHIBIT/PRIVATE_OR_RESTRICTED",
      "foundKey": "QUALITATIVE/common-stock-limited-to-exchange-traded",
      "strict": false,
      "slots": {
@@ -9455,6 +9711,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -9500,6 +9757,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9566,6 +9824,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9589,6 +9848,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9612,6 +9872,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9635,6 +9896,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9658,6 +9920,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9681,6 +9944,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -9757,6 +10021,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9780,6 +10045,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9803,6 +10069,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9826,6 +10093,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9849,6 +10117,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9872,6 +10141,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -9937,7 +10207,7 @@
    "gold": {
     "effectiveFrom": "2018-08-31",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 9
+    "rules": 7
    },
    "found": {
     "effectiveFrom": "2018-08-31",
@@ -9958,6 +10228,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9981,6 +10252,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10004,6 +10276,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10027,6 +10300,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -10061,26 +10335,6 @@
      ]
     },
     {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for liquid securities",
-     "span": [
-      179426,
-      180210
-     ]
-    },
-    {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for illiquid securities and ABS",
-     "span": [
-      179426,
-      180210
-     ]
-    },
-    {
      "key": "QUALITATIVE/leverage-factor-not-below-third-point-ultra",
      "kind": "QUALITATIVE",
      "importance": "MINOR",
@@ -10102,7 +10356,7 @@
    "gold": {
     "effectiveFrom": "2019-01-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 9
+    "rules": 7
    },
    "found": {
     "effectiveFrom": "2019-01-01",
@@ -10123,6 +10377,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10146,6 +10401,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10169,6 +10425,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10192,6 +10449,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -10226,26 +10484,6 @@
      ]
     },
     {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for liquid securities",
-     "span": [
-      184701,
-      185477
-     ]
-    },
-    {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for illiquid securities and ABS",
-     "span": [
-      184701,
-      185477
-     ]
-    },
-    {
      "key": "QUALITATIVE/leverage-factor-not-below-third-point-ultra",
      "kind": "QUALITATIVE",
      "importance": "MINOR",
@@ -10267,7 +10505,7 @@
    "gold": {
     "effectiveFrom": "2021-02-26",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 8
+    "rules": 6
    },
    "found": {
     "effectiveFrom": null,
@@ -10288,6 +10526,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10311,6 +10550,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10334,6 +10574,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10365,26 +10606,6 @@
      "span": [
       167940,
       168183
-     ]
-    },
-    {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for liquid securities",
-     "span": [
-      168184,
-      169024
-     ]
-    },
-    {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for illiquid securities and ABS",
-     "span": [
-      168184,
-      169024
      ]
     },
     {
@@ -10430,7 +10651,7 @@
    "gold": {
     "effectiveFrom": "2022-02-23",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 8
+    "rules": 6
    },
    "found": {
     "effectiveFrom": "2022-02-23",
@@ -10451,6 +10672,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10474,6 +10696,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10497,6 +10720,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10528,26 +10752,6 @@
      "span": [
       170495,
       170738
-     ]
-    },
-    {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for liquid securities",
-     "span": [
-      170739,
-      172018
-     ]
-    },
-    {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for illiquid securities and ABS",
-     "span": [
-      170739,
-      172018
      ]
     },
     {
@@ -10593,6 +10797,7 @@
       "unit": true,
       "denominator": true,
       "timing": false,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -10616,6 +10821,7 @@
       "unit": true,
       "denominator": true,
       "timing": false,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -10639,6 +10845,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -10662,6 +10869,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -10738,6 +10946,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10761,6 +10970,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10857,6 +11067,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10880,6 +11091,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10903,6 +11115,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -10926,6 +11139,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -10949,6 +11163,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -10972,6 +11187,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -10995,6 +11211,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -11150,7 +11367,7 @@
    "goldCount": 9,
    "foundCount": 8,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": []
   },
@@ -11162,7 +11379,7 @@
    "goldCount": 9,
    "foundCount": 8,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": []
   },
@@ -11174,7 +11391,7 @@
    "goldCount": 9,
    "foundCount": 8,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": []
   },
@@ -11310,7 +11527,7 @@
    "goldCount": 9,
    "foundCount": 8,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": []
   },
@@ -11322,7 +11539,7 @@
    "goldCount": 9,
    "foundCount": 8,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": []
   },
@@ -11410,7 +11627,7 @@
    "goldCount": 9,
    "foundCount": 9,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": [
     "ELIGIBILITY|ALLOW_ONLY:COMMON_EQUITY|"
@@ -11424,7 +11641,7 @@
    "goldCount": 9,
    "foundCount": 9,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": [
     "ELIGIBILITY|ALLOW_ONLY:COMMON_EQUITY|"
@@ -11470,7 +11687,7 @@
    "goldCount": 9,
    "foundCount": 9,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": [
     "ELIGIBILITY|ALLOW_ONLY:COMMON_EQUITY|"
@@ -12398,13 +12615,14 @@
    "date": "2017-11-30",
    "knownAt": null,
    "exact": false,
-   "goldCount": 33,
+   "goldCount": 34,
    "foundCount": 31,
    "missing": [
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "CONCENTRATION|SINGLE_INVESTMENT|MAX:LT:3:PERCENT",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12418,13 +12636,14 @@
    "date": "2018-10-31",
    "knownAt": null,
    "exact": false,
-   "goldCount": 33,
+   "goldCount": 34,
    "foundCount": 31,
    "missing": [
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "CONCENTRATION|SINGLE_INVESTMENT|MAX:LT:3:PERCENT",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12438,13 +12657,14 @@
    "date": "2019-09-30",
    "knownAt": null,
    "exact": false,
-   "goldCount": 33,
+   "goldCount": 34,
    "foundCount": 31,
    "missing": [
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "CONCENTRATION|SINGLE_INVESTMENT|MAX:LT:3:PERCENT",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12466,7 +12686,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12491,7 +12711,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12516,7 +12736,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12541,7 +12761,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12565,7 +12785,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12589,7 +12809,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12613,7 +12833,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12637,7 +12857,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12661,7 +12881,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12723,13 +12943,14 @@
    "date": "2017-11-30",
    "knownAt": "2017-12-01",
    "exact": false,
-   "goldCount": 33,
+   "goldCount": 34,
    "foundCount": 31,
    "missing": [
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "CONCENTRATION|SINGLE_INVESTMENT|MAX:LT:3:PERCENT",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12743,13 +12964,14 @@
    "date": "2019-10-01",
    "knownAt": "2020-01-02",
    "exact": false,
-   "goldCount": 33,
+   "goldCount": 34,
    "foundCount": 31,
    "missing": [
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "CONCENTRATION|SINGLE_INVESTMENT|MAX:LT:3:PERCENT",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12771,7 +12993,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12796,7 +13018,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12821,7 +13043,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12845,7 +13067,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -13396,7 +13618,7 @@
    "goldCount": 14,
    "foundCount": 11,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13415,7 +13637,7 @@
    "goldCount": 14,
    "foundCount": 11,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13434,7 +13656,7 @@
    "goldCount": 14,
    "foundCount": 11,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13453,14 +13675,12 @@
    "goldCount": 14,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.6:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
    ],
    "extra": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.6:MULTIPLE",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -13473,14 +13693,12 @@
    "goldCount": 14,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.6:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
    ],
    "extra": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.6:MULTIPLE",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -13493,14 +13711,12 @@
    "goldCount": 14,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.6:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
    ],
    "extra": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.6:MULTIPLE",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -13513,14 +13729,12 @@
    "goldCount": 14,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
    ],
    "extra": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -13533,14 +13747,12 @@
    "goldCount": 14,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
    ],
    "extra": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -13553,14 +13765,12 @@
    "goldCount": 14,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
    ],
    "extra": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -13573,10 +13783,10 @@
    "goldCount": 15,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:110:PERCENT",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
-    "BUCKET|OTHER|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
    ],
@@ -13594,10 +13804,10 @@
    "goldCount": 15,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:110:PERCENT",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
-    "BUCKET|OTHER|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
    ],
@@ -14000,7 +14210,7 @@
    "goldCount": 13,
    "foundCount": 11,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
@@ -14018,13 +14228,11 @@
    "goldCount": 13,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.6:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
    ],
    "extra": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.6:MULTIPLE",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -14037,13 +14245,11 @@
    "goldCount": 13,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
    ],
    "extra": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -14056,7 +14262,7 @@
    "goldCount": 13,
    "foundCount": 11,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
@@ -14074,7 +14280,7 @@
    "goldCount": 14,
    "foundCount": 11,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -14093,14 +14299,12 @@
    "goldCount": 14,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
    ],
    "extra": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -14113,10 +14317,10 @@
    "goldCount": 15,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:110:PERCENT",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
-    "BUCKET|OTHER|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
    ],
@@ -14218,143 +14422,110 @@
    "agreementId": "third-point__partnership",
    "date": "2018-08-31",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2018-10-31",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2018-12-31",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2019-01-01",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2020-01-29",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2021-02-25",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2021-02-26",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2021-08-26",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2022-02-22",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2022-02-23",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2026-12-17",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
@@ -14383,52 +14554,40 @@
    "agreementId": "third-point__partnership",
    "date": "2019-01-01",
    "knownAt": "2019-02-27",
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2019-01-01",
    "knownAt": "2019-02-28",
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2022-02-23",
    "knownAt": "2022-02-28",
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2022-02-23",
    "knownAt": "2022-03-01",
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {

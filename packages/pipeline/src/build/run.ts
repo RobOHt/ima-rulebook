@@ -1,6 +1,6 @@
-// Build: validated extractions of one model compiled into a bitemporal rulebook.
+// Build: validated extractions of one run compiled into a bitemporal rulebook.
 //
-// Usage: npx tsx packages/pipeline/src/build/run.ts --run claude-sonnet-5-5.v2
+// Usage: npx tsx packages/pipeline/src/build/run.ts [--run claude-sonnet-5-5.v4]
 // Writes data/build/<run>/rulebook.json. Account scopes resolve against corpus/agreements.json first.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";

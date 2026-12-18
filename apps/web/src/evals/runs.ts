@@ -75,3 +75,21 @@ export function parseRunName(run: string): RunName {
   if (match === null) return { model: run, prompt: null, sample: null };
   return { model: match[1] ?? run, prompt: match[2] ?? null, sample: match[3] === undefined ? null : Number(match[3]) };
 }
+
+/** Where a run sits in the story: the excerpt baseline, the prompt versions, the final run and its samples, the ablation, other models. */
+export function runRank(run: string): number {
+  const name = parseRunName(run);
+  const version = Number(/^v(\d+)/.exec(name.prompt ?? "")?.[1] ?? 99);
+  const locator = (name.prompt ?? "").includes("locator");
+  if (!name.model.includes("sonnet")) return 1000 + version;
+  if (locator) return version * 10 + (version <= 1 ? -1 : 9);
+  return version * 10 + (name.sample ?? 0);
+}
+
+/** A short note for runs that are not a plain prompt version. */
+export function runNote(run: string): string | null {
+  const name = parseRunName(run);
+  if (!name.model.includes("sonnet")) return "Model comparison";
+  if ((name.prompt ?? "").includes("locator")) return name.prompt?.startsWith("v1") === true ? "Baseline, 60K excerpt" : "Ablation, 60K excerpt";
+  return null;
+}

@@ -25,11 +25,11 @@ export function Layout() {
         Skip to content
       </button>
       <header className="sticky top-0 z-30 border-b border-stone-200 bg-white">
-        <Page className="flex h-14 items-center gap-8">
-          <Link to="/" className="shrink-0 text-[15px] font-semibold tracking-tight text-stone-900 hover:text-teal-800">
+        <Page className="flex min-h-14 flex-wrap items-center gap-x-8">
+          <Link to="/" className="flex h-14 shrink-0 items-center text-[15px] font-semibold tracking-tight text-stone-900 hover:text-teal-800">
             IMA Rulebook
           </Link>
-          <nav aria-label="Main" className="flex h-full items-stretch gap-1 overflow-x-auto [scrollbar-width:none]">
+          <nav aria-label="Main" className="order-3 -mx-2.5 flex h-11 w-full items-stretch gap-1 overflow-x-auto [scrollbar-width:none] sm:order-none sm:mx-0 sm:h-14 sm:w-auto">
             {NAV.map((item) => {
               const active = item.match.some((m) => pathname === m || pathname.startsWith(m));
               return (
@@ -47,7 +47,7 @@ export function Layout() {
               );
             })}
           </nav>
-          <div className="ml-auto shrink-0 text-sm">
+          <div className="ml-auto flex h-14 shrink-0 items-center text-sm">
             <ExternalLink href={REPOSITORY}>GitHub</ExternalLink>
           </div>
         </Page>

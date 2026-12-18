@@ -1,5 +1,5 @@
 import clsx from "clsx";
-import { CircleDashed, CircleHelp, Copy, Flag, Scale, Split, TextSearch, type LucideIcon } from "lucide-react";
+import { BadgeCheck, CircleDashed, CircleHelp, Copy, Flag, Scale, Split, TextSearch, type LucideIcon } from "lucide-react";
 
 interface FlagInfo {
   readonly label: string;
@@ -9,6 +9,10 @@ interface FlagInfo {
 
 /** What each rule flag set by validation and scope resolution means. Unknown flags show their name. */
 export function flagInfo(flag: string): FlagInfo {
+  if (flag.startsWith("REVIEWED:")) {
+    const id = flag.slice("REVIEWED:".length);
+    return { label: `Reviewed (${id})`, description: "A reviewer corrected this rule; the review note gives the reason and the words of the filing.", icon: BadgeCheck };
+  }
   switch (flag) {
     case "AMBIGUITY_NOTED":
       return { label: "Ambiguity noted", description: "The extractor noted that the clause can be read more than one way.", icon: CircleHelp };

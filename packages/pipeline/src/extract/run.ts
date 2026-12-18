@@ -1,8 +1,10 @@
 // Extraction runner.
 //
-// Usage: npx tsx packages/pipeline/src/extract/run.ts --model claude-sonnet-5-5 [--docs SJ-01,SJ-02] [--concurrency 4]
-// Writes data/extractions/<model>/<docId>.json with the raw model output and the run's cost,
-// latency and excerpt ranges. Validation and compilation read these files.
+// Usage: npx tsx packages/pipeline/src/extract/run.ts [--model claude-sonnet-5-5] [--prompt v4] [--sample 1]
+//          [--budget 60000] [--docs SJ-01,SJ-02] [--concurrency 4]
+// Writes data/extractions/<run>/<docId>.json, where <run> is <model>.<prompt>, plus .s<n> for a repeat
+// sample and -locator<n>k when a budget sends an excerpt instead of the whole document, with the raw
+// model output and the run's cost, latency and excerpt ranges. Validation and compilation read these files.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -39,6 +41,7 @@ async function main(): Promise<void> {
       concurrency: { type: "string", default: "4" },
       prompt: { type: "string", default: "v4" },
       sample: { type: "string", default: "1" },
+      budget: { type: "string" }, // locator budget in characters; whole documents up to 250,000 by default
     },
   });
   const model = values.model;
@@ -47,7 +50,8 @@ async function main(): Promise<void> {
   if (system === undefined) throw new Error(`unknown prompt version ${values.prompt}`);
   const sample = Number(values.sample);
   if (!Number.isInteger(sample) || sample < 1) throw new Error(`bad --sample ${values.sample}`);
-  const runId = `${model}.${promptVersion}${sample > 1 ? `.s${sample}` : ""}`;
+  const budget = values.budget === undefined ? undefined : Number(values.budget);
+  const runId = `${model}.${promptVersion}${sample > 1 ? `.s${sample}` : ""}${budget === undefined ? "" : `-locator${Math.round(budget / 1000)}k`}`;
   const documents = JSON.parse(readFileSync(join(ROOT, "data/documents.json"), "utf8")) as IngestedDocument[];
   const wanted = values.docs === undefined ? null : new Set(values.docs.split(",").map((s) => s.trim()));
   const selected = documents.filter((d) => wanted === null || wanted.has(d.docId));
@@ -59,7 +63,7 @@ async function main(): Promise<void> {
   const started = Date.now();
   const results = await pool(selected, Number(values.concurrency), async (doc) => {
     const text = readFileSync(join(ROOT, doc.textPath), "utf8");
-    const excerpt = locate(text);
+    const excerpt = budget === undefined ? locate(text) : locate(text, budget);
     const prompt = userPrompt({ docId: doc.docId, title: doc.title, filedOn: doc.filedOn, manager: doc.manager, client: doc.client, excerpt: excerpt.text, whole: excerpt.whole });
     const result = await cli.call({ model, system, prompt, jsonSchema: schema, label: `${doc.docId}/${runId}`, sample });
     const record: ExtractionRecord = {

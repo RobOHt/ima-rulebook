@@ -1,59 +1,47 @@
 # Method
 
-IMA Rulebook turns the investment guidelines in public investment management agreements into dated rules. Each rule cites the clause it came from, carries the date it took effect and the date the public record learned of it, and can be tested against a portfolio. This page describes how a filing becomes a rule and how the answers are checked.
+## The question
+
+Casper Studios' posting for an Investment Compliance Technical Lead describes a trillion dollar asset manager whose teams search a large corpus of investment management agreements by hand and copy critical terms into spreadsheets and trading systems, so that the same rule can live in an agreement, an amendment, an email and an order management system at once, and staff can apply an outdated term or miss an amendment without anyone noticing. The posting asks for rules that understand effective dates, preserve amendment history, trace back to source clauses and can be tested like code, and it names the question any such system has to answer, which is what the rule on a portfolio was six months ago. IMA Rulebook is a working answer to that question on public agreements.
 
 ## The corpus
 
-The corpus is 51 exhibits from SEC filings, covering seven relationships between a client, mostly an insurer or reinsurer, and the manager that invests its assets, with effective dates from 2006 to 2026. The instruments are grouped into ten agreements, each the chain of documents that governs one account. A chain runs from a base agreement through its amendments, amended and restated agreements, guideline schedules and side letters. The grouping and the reason for it are recorded with each agreement and shown on its page.
+The agreements are 51 exhibits that public companies filed with the SEC between 2007 and 2026, covering seven manager and client relationships, namely St. Joe and Fairholme, OneBeacon and Prospector Partners, Watford Re and HPS, Athene and Apollo's emerging markets sub advisor, Fidelity & Guaranty Life and Blackstone ISG-I, Greenlight Re and DME Advisors, and Third Point Re and Third Point. They include base agreements, amendments, amended and restated agreements, side letters with dated cash floors, a standalone guidelines exhibit and partnership agreements of almost 200,000 characters whose guidelines sit in a short exhibit near the end. Every file is kept byte for byte with its SHA-256, and its HTML is converted once into plain text whose character offsets are the coordinates of every quote in the system.
 
-Each exhibit is converted from SEC HTML to normalized text. The SHA-256 of the original file and of the normalized text are kept, so every highlighted clause can be traced to the exact bytes it came from.
+Some relationships hold more than one account. St. Joe had one agreement with Fairholme Capital Management and another with Fairholme Trust Company, and Watford and Third Point each ran a second account under its own agreement, so the seven relationships compile into ten account rulebooks. Which instrument governs which account, and the names each account goes by, are inputs in `corpus/agreements.json`, the way an order management system's account master would supply them in production.
 
-## From text to rules
+## From a filing to rules
 
-Claude Sonnet 5.5 reads each whole document, up to 250,000 characters, and returns its restrictions in a fixed JSON schema. It runs with no tools, and each answer is cached by a hash of the model, the instructions and the document. For each restriction it gives a kind, the terms that decide its outcome, the account it applies to, when it is tested, and the verbatim words it came from.
+1. **Extraction.** Claude Sonnet 5.5 reads each document whole, through the Claude Code CLI with a JSON schema, and returns the document's own facts (its kind, its effective date with the words that state it, and how it changes the guidelines before it) together with every restriction in a canonical form, each with a verbatim quote. Every model answer is cached under the hash of the model, the prompt and the schema and committed to the repository, so every number on these pages can be recomputed without calling a model.
+2. **Validation.** Model output becomes trusted input at a single boundary. A rule survives only when its quote is found in the filing's text, the number it carries appears in the words it quotes, and it converts into a complete canonical specification; anything else is kept with the reason it was disqualified, which happened to one of 455 candidates in the final run.
+3. **Accounts.** Each rule's account scope is resolved against the agreement's account list, so that "Greenlight Reinsurance, Ltd." in one filing and "Greenlight Re" in the next land on the same account, a defined term for the whole portfolio means the whole mandate, a clause stated for each of two accounts becomes one rule per account, and anything that does not resolve is kept as written and flagged.
+4. **Review.** A reviewer can correct what the model proposed, and every correction in `corpus/reviews.json` cites the words of the filing that justify it, so the export refuses a review whose quote is not in the document or whose target rule no longer exists. Four corrections are applied to the published rulebook and marked on the rules and instruments they changed, while the evals score the extraction before review.
+5. **Compilation.** Each account's instruments are replayed into rule versions with two time axes. A base agreement or a restatement ends every earlier rule and starts its own, an amendment replaces only the rules it states, and a side letter overlays the standing rule for its stated period, after which the standing rule governs again. A rule keeps its identity across documents through a canonical key derived from its specification by code, never by the model.
+6. **Checking.** A pure engine evaluates every rule in force against a portfolio snapshot in integer cents, so that a position of exactly 5% passes "no more than 5%" and fails "less than 5%". When a rule needs something the snapshot does not hold, such as the client's surplus, a rating convention the clause leaves open, or a limit measured over 30 trading days, the engine reports the rule as not evaluable instead of filling the gap, and every assumption it does make is shown next to the result. The portfolios on these pages are synthetic, with invented issuers.
 
-Nothing the model returns is trusted until it passes validation.
+## Two clocks
 
-1. **Quote grounding.** The quote must be found in the normalized text, first exactly and then after folding typography such as curly quotes and dashes. A rule whose quote matches nothing is disqualified.
-2. **Number grounding.** A rule with a limit must carry that number in the words it quotes.
-3. **Complete terms.** The terms must form a complete rule under the schema in `packages/core`. A slot the text leaves open is recorded as not stated rather than filled with a default.
+Every rule version carries a valid period, from the effective date its instrument states to the day a later instrument ends it, and a record period, from the day the instrument was filed with the SEC to the day a later filing changed what the record says. The two differ whenever an agreement is signed or filed after it takes effect. Fidelity & Guaranty Life's amended and restated agreement was signed on 31 December 2019, took effect on 1 October 2019 and was filed on 3 January 2020, so for 15 November 2019 the rulebook gives one answer as the record stood on 1 December 2019 and another as it stands today. Both answers are kept, nothing is overwritten, and periods are closed at the start and open at the end, so an amendment effective on 1 April governs 1 April and its predecessor governs 31 March. The compile engine is tested against a scenario that was checked independently in SQLite with append only triggers.
 
-Disqualified candidates are kept with their reason and shown on each document page. The rate of disqualification is reported as an upper bound on how often the extractor makes something up.
+## The canonical rule
 
-Each rule's identity, its canonical key, is computed by code from its terms and its account, never taken from the model. That is how an amendment's new limit is recognized as a new version of the rule it replaces. Account names in the text are resolved against the agreement's list of accounts before keys are computed, and a name that matches no account is flagged.
+A guideline sentence becomes a rule only when every slot that decides its outcome is explicit, which means what it is about, what a percentage is a percentage of, the direction and inclusivity of the bound, when it is tested, how split ratings combine and which account it governs. Where the clause is silent the slot says so, and nothing is filled in by default, because the same words resolve differently across agreements. The rule kinds are concentration by issuer, issue, single investment, sector, industry, country, region or currency; buckets with a minimum or a maximum; the largest groups combined; a minimum number of names; prohibitions and allow only lists; rating floors and average quality; portfolio metrics such as average duration; leverage and exposure with their time windows; dollar caps; ownership caps; and qualitative terms that call for an attestation instead of a calculation.
 
-## Two kinds of time
+## How it is measured
 
-Every rule version has two periods.
+The answer key was written from the filings by separate passes that never saw the extractor's output, with every quote checked against the text by script. Before any tuning it was audited on the development agreements in the way Ode describes for answer keys it did not create, sorting every disagreement into a key error, a matcher error or an extractor error, with each change to the key logged with the quote that justifies it. The agreements were split before tuning into development agreements (St. Joe, Greenlight, Fidelity & Guaranty and Third Point) and holdout agreements (Athene, OneBeacon and Watford). Prompts were changed only in response to development failures, four versions were tried, version four was frozen, and the holdout was scored after every version and never inspected until the freeze. Three samples of the final prompt show how much a single run moves. The Evals page has every run, every rule and every probe.
 
-- **Valid time** is when the rule governs the account, from the effective date the instrument states until a later instrument replaces it or its own stated period ends.
-- **Record time** is when the record knew of the rule. For this public corpus it is the SEC filing date. A manager's own system would use the date compliance received the document.
+With the final prompt, detection recall on development agreements is 96.7% at 97.7% precision, and every slot is right for 94.6% of rules. On the holdout, detection recall is 82.5% at 97.1% precision and strict recall is 65.0%. Rules in force at probe dates are right at 90.8% recall and 96.0% precision on development agreements and at 71.1% recall and 63.4% precision on the holdout. Reading each document whole matters, because with the final prompt a locator that sends only the 60,000 most relevant characters of each filing lowers detection recall across the corpus from 94.3% to 86.2% while raising precision from 97.6% to 100%, and Claude Haiku 5.5 with the same prompt reaches 75.7% recall at 84.8% precision for about a ninth of the cost.
 
-The two answer different questions. "What governed this account on 15 November 2019" uses valid time under today's record. "What did the record say on 1 December 2019 about 15 November 2019" fixes record time as well. They differ whenever an instrument was filed after the date it took effect, as with the Fidelity & Guaranty Life restatement that was signed on 31 December 2019, took effect on 1 October 2019 and was filed on 3 January 2020.
+## What still breaks
 
-## Compiling the rulebook
+- Holdout precision on rules in force fell from 88.2% with the first prompt to 63.4% with the final one while development agreements improved, so the prompt learned conventions that do not carry over. Reading the holdout after the freeze shows that most of the drop comes from one instrument, the November 2015 Athene addendum, which deletes and replaces its whole guidelines schedule but was read as amending listed terms, so the 2014 limits stayed in force at every later probe date. The rest comes from encoding choices the development audit never had to settle, such as whether a cap on banks within financials is a financials bucket and whether "any one equity security" groups by issue or by position.
+- Decisions about a whole document move between samples of the same prompt. The second Greenlight side letter was read as replacing every guideline in two of the three samples and as a temporary rule in the third, which changes a year of history, and this is why the published rulebook carries a reviewer layer and why the as of numbers vary by several points across samples while rule level numbers vary by about one.
+- Qualitative restrictions are the weakest kind, because what counts as a restriction is itself a convention, and the key and the prompt had to agree on one before the numbers meant anything.
+- Some rules cannot be checked on a snapshot at all, such as limits measured on statutory book value, limits over a window of trading days, and terms that need the client's own figures.
 
-The compiler replays filings in the order the record learned of them. After each filing it rebuilds the valid time history from every instrument known so far, closes the record period of any version the new history no longer contains, and opens the versions it adds. Earlier beliefs are never overwritten, so each one can still be queried.
+## Built with
 
-How an instrument changes what came before depends on its stated effect.
+TypeScript throughout, with Zod at every boundary, React 19, React Router 7, Vite and Tailwind for this site, fast-check for property tests of the engine, and the Model Context Protocol SDK for the connector. The work was done with Claude Code and its subagents. The code follows the house rules published in the codebase architecture and stack patterns plugins of Casper Studios' public Claude Code marketplace, which the repository enables at project scope, so it keeps a pure core with I/O at the edges, validates at the first boundary, makes every decision exhaustive, fabricates no defaults, and admits only tests that protect a named invariant against a realistic defect.
 
-- **Replaces all.** A base agreement, a restatement, or an amendment that replaces the guidelines in full ends every rule in force and puts its own in their place.
-- **Amends listed.** An amendment changes only the rules it states; every other rule carries on.
-- **Adds for a period.** A side letter adds rules for its stated period, and the rules it overlays resume when it ends.
-- **No guideline change.** An amendment about fees, parties or liability leaves the rulebook as it was.
-
-## Checking a portfolio
-
-The engine evaluates one rule against one portfolio snapshot. Money is held in integer cents and every other measure as an exact fraction, so a holding at exactly 5% passes "no more than 5%" and fails "less than 5%". Each result is pass, fail, approval needed or not evaluable. When the rule needs an input the snapshot lacks, such as the client's surplus or a holding's country, the result is not evaluable with the reason, never a guess. Where the engine does settle something the text leaves open, the result lists it as an assumption.
-
-The portfolios on this site are synthetic. They exist to show the engine at work and describe no real account.
-
-## Measuring the extraction
-
-An answer key was written from the filings in separate passes, then audited on the dev agreements before any tuning. The scorer is deterministic and asks three questions. Was each restriction found? Were its kind, subject, number, comparator and unit right? Does the compiled rulebook give the same rules as the key's rulebook on probe dates? The prompts were tuned on the dev agreements only. The holdout agreements were scored and never inspected, and their figures are reported separately on the Evals page.
-
-## Limits
-
-- The record dates are SEC filing dates, which are often months after the instruments were signed.
-- Extraction is measured, not perfect. The Evals page shows every miss and every wrong slot, and each rule links to its clause so it can be checked by eye.
-- Nothing here is legal or investment advice.
+The agreements are public SEC filings. The portfolios are synthetic. This is an independent demo by Robin Zhong and is not affiliated with Casper Studios, Ode or any party to these agreements.

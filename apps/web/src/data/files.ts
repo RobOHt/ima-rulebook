@@ -52,9 +52,12 @@ const documentShape = {
   goldEffect: nullable(fromZod(GuidelineEffect)),
   costUsd: num,
   durationMs: num,
+  extracted: obj({ guidelineEffect: fromZod(GuidelineEffect), effectiveFrom: nullable(isoDate), effectiveTo: nullable(isoDate) }),
+  reviews: arr(obj({ id: str, reviewer: str, reviewedOn: isoDate, reason: str, change: unknownValue, span: fromZod(Span) })),
 };
 export const DocumentMeta = obj(documentShape);
 export type DocumentMeta = Decoded<typeof documentShape>;
+export type ReviewNote = DocumentMeta["reviews"][number];
 
 // ---------- Eval runs ----------
 

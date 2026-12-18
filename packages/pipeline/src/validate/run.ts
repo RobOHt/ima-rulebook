@@ -1,6 +1,6 @@
-// Validate every extraction of one model.
+// Validate every extraction of one run.
 //
-// Usage: npx tsx packages/pipeline/src/validate/run.ts --model claude-sonnet-5-5
+// Usage: npx tsx packages/pipeline/src/validate/run.ts [--run claude-sonnet-5-5.v4]
 
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";

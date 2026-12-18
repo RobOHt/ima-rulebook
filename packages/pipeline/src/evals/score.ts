@@ -1,7 +1,7 @@
-// Score one model's extraction against the answer key.
+// Score one run's extraction against the answer key.
 //
-// Usage: npx tsx packages/pipeline/src/evals/score.ts --model claude-sonnet-5-5 [--docs SJ-01,...]
-// Writes evals/results/<model>.json and prints a summary.
+// Usage: npx tsx packages/pipeline/src/evals/score.ts [--run claude-sonnet-5-5.v4] [--docs SJ-01,...]
+// Writes evals/results/<run>.json and prints a summary.
 //
 // Three questions, following Ode's extraction evals: did it find each restriction (detection), did it
 // get every slot right (strict), and does the compiled rulebook give the right answer on a given date

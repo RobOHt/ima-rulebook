@@ -2,7 +2,7 @@ import clsx from "clsx";
 import type { RunHeadline } from "../data/files.ts";
 import { NOT_REPORTED, pct, seconds, usd } from "../lib/format.ts";
 import { Badge } from "../ui/primitives.tsx";
-import { parseRunName, runRow, type RunRow, type RunScope } from "./runs.ts";
+import { parseRunName, runRow, type RunRow, type RunScope, runRank, runNote } from "./runs.ts";
 
 interface Column {
   readonly key: keyof RunRow;
@@ -53,7 +53,7 @@ const GROUPS: ReadonlyArray<{ label: string; columns: readonly Column[] }> = [
 ];
 
 export function RunsTable({ runs, finalRun, scope }: { runs: readonly RunHeadline[]; finalRun: string; scope: RunScope }) {
-  const rows = runs.map((run) => runRow(run, scope));
+  const rows = [...runs].sort((a, b) => runRank(a.run) - runRank(b.run)).map((run) => runRow(run, scope));
   return (
     <div className="overflow-x-auto rounded-lg border border-stone-200 bg-white">
       <table className="w-full min-w-[1080px] text-[13px] tabular-nums">
@@ -92,6 +92,7 @@ export function RunsTable({ runs, finalRun, scope }: { runs: readonly RunHeadlin
                     <span className="font-mono text-[12px] text-stone-900">{row.run}</span>
                     {final && <Badge tone="accent">Final</Badge>}
                     {name.sample !== null && <Badge tone="outline">Sample {name.sample}</Badge>}
+                    {runNote(row.run) !== null && <Badge tone="outline">{runNote(row.run)}</Badge>}
                   </div>
                 </th>
                 <td className="px-2 py-2.5 text-right text-stone-600">{row.documents ?? <Missing />}</td>

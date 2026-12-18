@@ -22,7 +22,7 @@ const limitOf = (v: { spec: RuleSpec }): string | null => ("limit" in v.spec ? v
 const doc = (id: string, effectiveFrom: string, filedOn: string, effect: CompileDocument["effect"], effectiveTo: string | null = null): CompileDocument =>
   ({ id, agreementId: "A", effectiveFrom, effectiveTo, filedOn, effect });
 
-describe("bitemporal compile, against the SQLite scenario in research/domain-notes.md section 5.5", () => {
+describe("bitemporal compile, against a scenario checked independently in SQLite with append only triggers", () => {
   // IMA effective 1 Jan 2024 (recorded 2 Jan 2024) with a 5% issuer limit and a 5% below investment
   // grade bucket; Amendment No. 1 raises the issuer limit to 7% from 1 Apr 2025 (recorded 12 Mar 2025);
   // an A&R effective as of 1 Oct 2025, recorded 5 Jan 2026, sets 6% and does not restate the bucket.

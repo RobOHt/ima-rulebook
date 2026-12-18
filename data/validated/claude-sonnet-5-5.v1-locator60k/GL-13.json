@@ -1,0 +1,84 @@
+{
+ "docId": "GL-13",
+ "kind": "SIDE_LETTER",
+ "title": "Letter agreement dated August 5, 2020",
+ "datedAsOf": "2020-08-05",
+ "effectiveFrom": "2020-07-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "GL-13",
+  "start": 1148,
+  "end": 1261,
+  "exact": "from July 1, 2020 until such date on which neither Greenlight Re nor GRIL is a limited partner in the Partnership"
+ },
+ "guidelineEffect": "AMENDS_LISTED",
+ "priorInstruments": "Amended and restated exempted limited partnership agreement of Solasglas Investments, LP dated August 30, 2018, as amended",
+ "rules": [
+  {
+   "docId": "GL-13",
+   "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
+   "accountScope": null,
+   "title": "Deployed GLRE Investment Portfolio cap",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "GROSS_EXPOSURE",
+    "denominator": "OTHER",
+    "denominatorDetail": "GLRE Surplus, the shareholders' equity of Greenlight Capital Re",
+    "limit": {
+     "cmp": "LTE",
+     "value": "50",
+     "unit": "PERCENT"
+    },
+    "window": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-13",
+    "start": 1316,
+    "end": 1456,
+    "exact": "(a)the Deployed GLRE Investment Portfolio (as defined below) shall not exceed an amount equal to 50% of the GLRE Surplus (as defined below);"
+   },
+   "thresholdSpan": {
+    "docId": "GL-13",
+    "start": 1413,
+    "end": 1436,
+    "exact": "50% of the GLRE Surplus"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "CURE",
+   "appliesTo": "Deployed GLRE Investment Portfolio cap",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "If the portfolio exceeds 50% of GLRE Surplus, the General Partner and Investment Advisor must use commercially reasonable efforts to promptly liquidate Excess Assets into Non-Risk Assets.",
+   "span": {
+    "docId": "GL-13",
+    "start": 1458,
+    "end": 1829,
+    "exact": "(b) in the event that the Deployed GLRE Investment Portfolio exceeds 50% of the GLRE Surplus (“Excess Assets”), the General Partner and the Investment Advisor will use their respective commercially reasonable efforts to promptly liquidate positions in Excess Assets to Non-Risk Assets (as defined below) as may be necessary to comply with the preceding paragraph (a); and"
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "Deployed GLRE Investment Portfolio cap",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "GLRE Surplus is the shareholders' equity per the most recent quarterly U.S. GAAP statements, adjusted monthly for Net Profits and Net Losses.",
+   "span": {
+    "docId": "GL-13",
+    "start": 2152,
+    "end": 2430,
+    "exact": "“GLRE Surplus” means the shareholders’ equity of Greenlight Capital Re, as reported in Greenlight Capital Re’s then most recent quarterly U.S. GAAP financial statements adjusted monthly for Net Profits and Net Losses as reported by the Partnership during any intervening period."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

@@ -1,0 +1,189 @@
+{
+ "docId": "TP-08",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Amended and Restated Investment Management Agreement",
+ "datedAsOf": "2022-02-23",
+ "effectiveFrom": "2022-02-23",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "TP-08",
+  "start": 235,
+  "end": 264,
+  "exact": "dated as of February 23, 2022"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Investment Management Agreement dated as of August 6, 2020 between Third Point LLC and Third Point Reinsurance Ltd.; Term Sheet dated December 31, 2021",
+ "rules": [
+  {
+   "docId": "TP-08",
+   "key": "BUCKET/BELOW_INVESTMENT_GRADE_OR_UNRATED/MAX",
+   "accountScope": null,
+   "title": "Below investment-grade or unrated bonds cap",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "BELOW_INVESTMENT_GRADE_OR_UNRATED",
+    "subjectDetail": "below investment-grade or unrated bonds (excluding whole loans)",
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of the NAV of the TPOC Portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "30",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-08",
+    "start": 103653,
+    "end": 103788,
+    "exact": "No more than 30% of the NAV of the TPOC Portfolio shall be invested in below investment-grade or unrated bonds (excluding whole loans)."
+   },
+   "thresholdSpan": {
+    "docId": "TP-08",
+    "start": 103653,
+    "end": 103669,
+    "exact": "No more than 30%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-08",
+   "key": "CONCENTRATION/ISSUER/MAX",
+   "accountScope": null,
+   "title": "Single issuer limit",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of the NAV of the TPOC Portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-08",
+    "start": 103791,
+    "end": 103898,
+    "exact": "No more than 10% of the NAV of the TPOC Portfolio shall be invested in the securities of any single issuer."
+   },
+   "thresholdSpan": {
+    "docId": "TP-08",
+    "start": 103791,
+    "end": 103807,
+    "exact": "No more than 10%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-08",
+   "key": "QUALITATIVE/capital-charge-target",
+   "accountScope": null,
+   "title": "Capital charge target",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Manager will seek investments so the portfolio's credit and duration produce an S&P Model capital charge of 10-15%, including credit and market risk."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-08",
+    "start": 103342,
+    "end": 103650,
+    "exact": "The Investment Manager will seek to make investments for the TPOC Portfolio such that on an overall TPOC Portfolio basis, the credit and duration of the investments in the TPOC Portfolio produce a capital charge of 10-15% based on the S&P Model, inclusive of credit and market risk (assuming non-life bonds)."
+   },
+   "thresholdSpan": {
+    "docId": "TP-08",
+    "start": 103557,
+    "end": 103563,
+    "exact": "10-15%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-08",
+   "key": "QUALITATIVE/company-industry-and-single-issuer-limits",
+   "accountScope": null,
+   "title": "Company industry and single issuer limits",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Manager must manage the portfolio subject to the Company's overall industry and single issuer limitations to the extent communicated by the CIO."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-08",
+    "start": 103901,
+    "end": 104142,
+    "exact": "The Investment Manager will manage the TPOC Portfolio subject to the Company’s overall portfolio industry limitations and single issuer limitations, solely to the extent such limitations are communicated to the Investment Manager by the CIO."
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 3,
+   "dayType": "BUSINESS",
+   "anchor": "UNSTATED",
+   "statement": "On learning of non-compliance, Manager consults the CIO and implements agreed remedial actions promptly, within 3 Business Days.",
+   "span": {
+    "docId": "TP-08",
+    "start": 21603,
+    "end": 21778,
+    "exact": "Following any such consultation, the Investment Manager shall implement any such remedial actions agreed upon with the CIO promptly (and, in any case, within 3 Business Days)."
+   }
+  },
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": "DISCOVERY",
+   "statement": "Upon actual knowledge of non-compliance (e.g., from market movements), Manager promptly consults the CIO on remedial actions.",
+   "span": {
+    "docId": "TP-08",
+    "start": 21312,
+    "end": 21602,
+    "exact": "Upon having actual knowledge that the TPOC Portfolio is not in compliance with the Investment Guidelines (e.g., as a result of market movements), the Investment Manager will promptly consult with the Chief Investment Officer of Holdco (the “CIO”) regarding any remedial actions to be taken."
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Until capital contributions reach $475 million, NAV is deemed to equal $475 million for percentage limits.",
+   "span": {
+    "docId": "TP-08",
+    "start": 21779,
+    "end": 22154,
+    "exact": "Notwithstanding anything herein to the contrary, prior to the date on which the Company has made Capital Contributions to the TPOC Portfolio equal to at least $475 million, the NAV of the TPOC Portfolio for purposes of determining the Investment Manager’s compliance with any percentage limitations set forth in the Investment Guidelines will be deemed to equal $475 million."
+   }
+  },
+  {
+   "kind": "REPORT",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 30,
+   "dayType": "CALENDAR",
+   "anchor": "OCCURRENCE",
+   "statement": "Within 30 days after each calendar quarter-end, Manager certifies by e-mail whether the portfolio complied with the guidelines.",
+   "span": {
+    "docId": "TP-08",
+    "start": 22160,
+    "end": 22380,
+    "exact": "Within 30 days following the end of each calendar quarter, the Investment Manager shall certify to the Company by e-mail whether the TPOC Portfolio was in compliance with the Investment Guidelines as of such quarter-end."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

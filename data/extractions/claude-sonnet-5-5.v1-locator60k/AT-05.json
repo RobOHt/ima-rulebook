@@ -1,0 +1,133 @@
+{
+ "docId": "AT-05",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v1",
+ "cacheKey": "56855171e2ef01b114fe3e6fd4437a191700dc858aaf9ab25f349d5054f1bf21",
+ "cached": true,
+ "costUsd": 0.0521708,
+ "durationMs": 4259,
+ "inputTokens": 16508,
+ "outputTokens": 584,
+ "excerptChars": 17174,
+ "whole": false,
+ "ranges": [
+  [
+   0,
+   4000
+  ],
+  [
+   6039,
+   6554
+  ],
+  [
+   16880,
+   17796
+  ],
+  [
+   19807,
+   20664
+  ],
+  [
+   27642,
+   27656
+  ],
+  [
+   28841,
+   29280
+  ],
+  [
+   29282,
+   29867
+  ],
+  [
+   29869,
+   30034
+  ],
+  [
+   49723,
+   50442
+  ],
+  [
+   53790,
+   54055
+  ],
+  [
+   54057,
+   54290
+  ],
+  [
+   54292,
+   54515
+  ],
+  [
+   54517,
+   54743
+  ],
+  [
+   56143,
+   57183
+  ],
+  [
+   57226,
+   57764
+  ],
+  [
+   57766,
+   58459
+  ],
+  [
+   58461,
+   59375
+  ],
+  [
+   59377,
+   59759
+  ],
+  [
+   59914,
+   61045
+  ],
+  [
+   61437,
+   62319
+  ],
+  [
+   64433,
+   65455
+  ],
+  [
+   65684,
+   66117
+  ],
+  [
+   67507,
+   68052
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDED_AND_RESTATED",
+   "title": "Second Amended and Restated Master Sub-Advisory Agreement",
+   "datedAsOf": null,
+   "effectiveFrom": "2019-10-01",
+   "effectiveQuote": "effective as of October 1, 2019 (the “Effective Date”)",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": "the Mandates may be modified from time to time by the Investment Manager without consent of the Sub-Advisors",
+   "priorInstruments": "Amended and Restated Master Sub-Advisory Agreement dated as of April 1, 2014 (Prior Agreement)"
+  },
+  "rules": [],
+  "provisions": [
+   {
+    "kind": "REPORT",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 25,
+    "dayType": "CALENDAR",
+    "anchor": "OCCURRENCE",
+    "statement": "Each Sub Advisor must give the Investment Manager a monthly exception report on securities whose Index status changed by upgrade, within 25 days of month end.",
+    "quote": "Within 25 days of the end of each calendar month, each Sub Advisor shall provide the Investment Manager with an exception report (“Exception Report”) detailing specific securities owned in the portfolio with relevant characteristics (e.g. paramount, ratings, etc.) that had their Index status affected during the month by upgrade (departing the Index)."
+   }
+  ]
+ }
+}

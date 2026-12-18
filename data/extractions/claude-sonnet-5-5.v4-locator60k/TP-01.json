@@ -1,0 +1,343 @@
+{
+ "docId": "TP-01",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "6d9516ba2d19e50f275b0367da607e61fe8184a0f8f242b8351074a62ce8f66f",
+ "cached": false,
+ "costUsd": 0.06503350000000001,
+ "durationMs": 14794,
+ "inputTokens": 20224,
+ "outputTokens": 2827,
+ "excerptChars": 21920,
+ "whole": false,
+ "ranges": [
+  [
+   0,
+   4000
+  ],
+  [
+   9755,
+   9796
+  ],
+  [
+   19984,
+   20456
+  ],
+  [
+   20458,
+   20598
+  ],
+  [
+   27523,
+   28261
+  ],
+  [
+   28294,
+   28783
+  ],
+  [
+   29642,
+   30068
+  ],
+  [
+   31163,
+   31519
+  ],
+  [
+   65082,
+   66915
+  ],
+  [
+   75634,
+   76296
+  ],
+  [
+   79055,
+   82066
+  ],
+  [
+   83085,
+   84331
+  ],
+  [
+   84664,
+   87475
+  ],
+  [
+   88527,
+   88777
+  ],
+  [
+   89131,
+   89414
+  ],
+  [
+   90443,
+   90470
+  ],
+  [
+   90472,
+   90513
+  ],
+  [
+   90515,
+   90651
+  ],
+  [
+   91144,
+   91616
+  ],
+  [
+   91658,
+   92008
+  ],
+  [
+   93210,
+   94081
+  ],
+  [
+   114964,
+   115430
+  ],
+  [
+   117665,
+   118722
+  ],
+  [
+   118727,
+   119137
+  ],
+  [
+   119313,
+   120170
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "BASE",
+   "title": "JOINT VENTURE AND INVESTMENT MANAGEMENT AGREEMENT",
+   "datedAsOf": "2011-12-22",
+   "effectiveFrom": "2011-12-22",
+   "effectiveQuote": "“Effective Date” means December 22, 2011.",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "each of the Parties hereto agrees that each and every such prior agreement is terminated and replaced in its entirety by the rights created by this Agreement and the Transaction Documents.",
+   "priorInstruments": "Supersedes all prior agreements and understandings between the Parties relating to the subject matter"
+  },
+  "rules": [
+   {
+    "title": "Minimum 60% in publicly traded securities, OECD governments, ABS, cash and gold",
+    "kind": "BUCKET",
+    "accountScope": null,
+    "subject": "OTHER",
+    "subjects": [],
+    "subjectDetail": "debt or equity securities (including swaps) of publicly traded companies and governments of OECD high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "OTHER",
+    "denominatorDetail": "the investment portfolio",
+    "cmp": "GTE",
+    "value": "60",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "UNSTATED",
+    "quote": "At least 60% of the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals.",
+    "thresholdQuote": "At least 60%",
+    "ambiguity": null
+   },
+   {
+    "title": "No venture capital or private equity without Investment Committee consent",
+    "kind": "ELIGIBILITY",
+    "accountScope": null,
+    "subject": "PRIVATE_OR_RESTRICTED",
+    "subjects": [],
+    "subjectDetail": "illiquid investments traditionally considered venture capital or private equity",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": "PROHIBIT",
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "UNSTATED",
+    "quote": "Except with the prior written consent of the Investment Committee, none of the assets in the investment portfolio will be held in illiquid investments traditionally considered “venture capital” or private equity investments.",
+    "thresholdQuote": null,
+    "ambiguity": null
+   },
+   {
+    "title": "No third party managed funds without consent",
+    "kind": "ELIGIBILITY",
+    "accountScope": null,
+    "subject": "INVESTMENT_FUNDS",
+    "subjects": [],
+    "subjectDetail": "third party managed funds or other investment vehicles",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": "PROHIBIT",
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "UNSTATED",
+    "quote": "In addition, no investments in third party managed funds or other investment vehicles will be made without the consent of the Investment Committee.",
+    "thresholdQuote": null,
+    "ambiguity": null
+   },
+   {
+    "title": "Single investment max 15%",
+    "kind": "CONCENTRATION",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": "SINGLE_INVESTMENT",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "n": null,
+    "denominator": "OTHER",
+    "denominatorDetail": "the portfolio",
+    "cmp": "LTE",
+    "value": "15",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "UNSTATED",
+    "quote": "Other than cash, cash equivalents and United States government obligations, no single investment in the investment portfolio will constitute more than 15% of the portfolio.",
+    "thresholdQuote": "more than 15%",
+    "ambiguity": null
+   },
+   {
+    "title": "Liquidity to meet liabilities",
+    "kind": "QUALITATIVE",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "Assets must be invested so that TP Re has a reasonable expectation it can meet its liabilities as they become due.",
+    "timing": "UNSTATED",
+    "quote": "Assets will be invested in such fashion that TP Re has a reasonable expectation that it can meet any of its liabilities as they become due.",
+    "thresholdQuote": null,
+    "ambiguity": null
+   },
+   {
+    "title": "Net exposure limit 1.5x",
+    "kind": "LEVERAGE",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": "LTE",
+    "value": "1.5",
+    "unit": "MULTIPLE",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": "NET_EXPOSURE",
+    "windowMaxDays": 10,
+    "windowOutOfDays": 30,
+    "windowDayType": "TRADING",
+    "statement": null,
+    "timing": "CONTINUOUS",
+    "quote": "The investment portfolio may not employ greater than 1.5 times net exposure for more than 10 trading days in any 30-trading day period.",
+    "thresholdQuote": "1.5 times net exposure",
+    "ambiguity": null
+   }
+  ],
+  "provisions": [
+   {
+    "kind": "CURE",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 15,
+    "dayType": "UNSTATED",
+    "anchor": "NOTICE",
+    "statement": "Third Point indemnifies for guideline breaches not cured within 15 days of receiving notice of the breach from a Participant.",
+    "quote": "breaches of the Guidelines by Third Point in connection with its duties under this Agreement which breaches are not cured within 15 days of the date on which Third Point receives a notice of such breach from a Participant"
+   }
+  ]
+ }
+}

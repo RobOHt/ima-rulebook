@@ -10,6 +10,7 @@ import { docRequest, indexRequest, useResource } from "../data/load.ts";
 import { longDate } from "../lib/dates.ts";
 import { plural, seconds, usd } from "../lib/format.ts";
 import { disqualificationLabel, documentKindLabel, effectLabel, provisionClock, provisionKindLabel } from "../lib/labels.ts";
+import { ReviewNotes } from "../ui/reviews.tsx";
 import { RuleFlags } from "../ui/flags.tsx";
 import { useTitle } from "../ui/hooks.ts";
 import { Badge, Disclosure, DocChip, ExternalLink, KindBadge, Label, Loaded, NotStated, Page, Segmented, SplitBadge } from "../ui/primitives.tsx";
@@ -123,8 +124,11 @@ function DocumentView({ doc, index }: { doc: DocFile; index: IndexFile | null })
     return () => cancelAnimationFrame(frame);
   }, [focusKey, flash]);
 
-  const goldEffectiveRight = doc.gold === null ? null : doc.gold.effectiveFrom === doc.effectiveFrom;
-  const goldEffectRight = doc.gold === null ? null : doc.gold.guidelineEffect === doc.effect;
+  // The answer key scores the extraction, so it is compared with the extracted reading, before review.
+  const goldEffectiveRight = doc.gold === null ? null : doc.gold.effectiveFrom === doc.extracted.effectiveFrom;
+  const goldEffectRight = doc.gold === null ? null : doc.gold.guidelineEffect === doc.extracted.guidelineEffect;
+  const reviewedFacts =
+    doc.extracted.guidelineEffect !== doc.effect || doc.extracted.effectiveFrom !== doc.effectiveFrom || doc.extracted.effectiveTo !== doc.effectiveTo;
   const focusId = (span: Span | null): boolean => span !== null && focus !== null && span.start === focus.start && span.end === focus.end;
 
   return (
@@ -137,6 +141,7 @@ function DocumentView({ doc, index }: { doc: DocFile; index: IndexFile | null })
         </div>
         <h1 className="mt-2 text-xl leading-snug font-semibold tracking-tight text-stone-900">{doc.title}</h1>
 
+        <ReviewNotes reviews={doc.reviews} onQuote={goTo} ruleTitles={new Map(doc.rules.map((r) => [r.key, r.title]))} />
         <dl className="mt-4 divide-y divide-stone-100 border-y border-stone-100">
           <MetaRow label="Effective">
             {doc.effectiveFrom === null ? <NotStated /> : longDate(doc.effectiveFrom)}
@@ -150,6 +155,14 @@ function DocumentView({ doc, index }: { doc: DocFile; index: IndexFile | null })
           <MetaRow label="Dated as of">{doc.datedAsOf === null ? <NotStated /> : longDate(doc.datedAsOf)}</MetaRow>
           <MetaRow label="Filed">{longDate(doc.filedOn)}</MetaRow>
           <MetaRow label="Effect">{effectLabel(doc.effect)}</MetaRow>
+          {reviewedFacts && (
+            <MetaRow label="Extracted">
+              <span className="text-stone-600">
+                {effectLabel(doc.extracted.guidelineEffect)}, effective {doc.extracted.effectiveFrom === null ? "not stated" : longDate(doc.extracted.effectiveFrom)}
+                {doc.extracted.effectiveTo === null ? ", no end stated" : `, ends ${longDate(doc.extracted.effectiveTo)}`}. A reviewer corrected this reading.
+              </span>
+            </MetaRow>
+          )}
           <MetaRow label="Prior instruments">{doc.priorInstruments === null ? <NotStated /> : doc.priorInstruments}</MetaRow>
           {doc.gold !== null && (
             <MetaRow label="Answer key">

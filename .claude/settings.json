@@ -1,0 +1,11 @@
+{
+  "extraKnownMarketplaces": {
+    "casper-studios": {
+      "source": { "source": "github", "repo": "Casper-Studios/casper-marketplace" }
+    }
+  },
+  "enabledPlugins": {
+    "codebase-architecture@casper-studios": true,
+    "stack-patterns@casper-studios": true
+  }
+}

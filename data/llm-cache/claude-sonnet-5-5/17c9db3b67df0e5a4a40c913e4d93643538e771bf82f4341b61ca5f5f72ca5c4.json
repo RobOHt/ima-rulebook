@@ -1,0 +1,39 @@
+{
+ "cacheKey": "17c9db3b67df0e5a4a40c913e4d93643538e771bf82f4341b61ca5f5f72ca5c4",
+ "model": "claude-sonnet-5-5",
+ "label": "AT-05/claude-sonnet-5-5.v4-locator60k",
+ "systemSha256": "f242c936451d30f847688b906793609067d650b26964b544998c48e18727b081",
+ "promptSha256": "90444bf2dae29282ffbae193aebf12d6de93850fb58b0136faabbad641691458",
+ "schemaSha256": "3c83be9121f5615935e34e5b234f141e7554850f0ec255683f47f07183983b1d",
+ "createdAt": "2026-12-18T15:29:49.556Z",
+ "output": {
+  "document": {
+   "kind": "AMENDED_AND_RESTATED",
+   "title": "Second Amended and Restated Master Sub-Advisory Agreement",
+   "datedAsOf": null,
+   "effectiveFrom": "2019-10-01",
+   "effectiveQuote": "effective as of October 1, 2019 (the “Effective Date”)",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "the Investment Manager and the Sub-Advisors desire to amend and restate the Prior Agreement",
+   "priorInstruments": "Amended and Restated Master Sub-Advisory Agreement dated as of April 1, 2014 (the Prior Agreement)"
+  },
+  "rules": [],
+  "provisions": [
+   {
+    "kind": "REPORT",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 25,
+    "dayType": "CALENDAR",
+    "anchor": "OCCURRENCE",
+    "statement": "Within 25 days after each calendar month end, each Sub-Advisor must give the Investment Manager an exception report on securities whose Index status changed by upgrade during the month.",
+    "quote": "Within 25 days of the end of each calendar month, each Sub Advisor shall provide the Investment Manager with an exception report"
+   }
+  ]
+ },
+ "costUsd": 0.0854898,
+ "durationMs": 7083,
+ "inputTokens": 18684,
+ "outputTokens": 1000
+}

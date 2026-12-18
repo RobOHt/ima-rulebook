@@ -1,0 +1,227 @@
+{
+ "docId": "SJ-02",
+ "kind": "AMENDMENT",
+ "title": "First Amendment to Investment Management Agreement",
+ "datedAsOf": null,
+ "effectiveFrom": "2014-02-21",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "SJ-02",
+  "start": 190,
+  "end": 244,
+  "exact": "is made effective as of the 21st day of February, 2014"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Investment Management Agreement dated April 8, 2013 (Schedule B replaced)",
+ "rules": [
+  {
+   "docId": "SJ-02",
+   "key": "BUCKET/CASH_AND_EQUIVALENTS/MIN",
+   "accountScope": null,
+   "title": "Cash & Cash Equivalents minimum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "CASH_AND_EQUIVALENTS",
+    "subjectDetail": "Cash & Cash Equivalents (Investment Grade): commercial paper, deposit accounts, U.S. Treasury Bills and money-market funds",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "% of Investment Account; amount of St. Joe funds in the Prime Brokerage Account at the time of the investment",
+    "limit": {
+     "cmp": "GTE",
+     "value": "50",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-02",
+    "start": 2487,
+    "end": 2545,
+    "exact": "Cash & Cash Equivalents ** (Investment Grade) | 50% | 100%"
+   },
+   "thresholdSpan": {
+    "docId": "SJ-02",
+    "start": 2535,
+    "end": 2538,
+    "exact": "50%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "SJ-02",
+   "key": "CONCENTRATION/ISSUER/MAX",
+   "accountScope": null,
+   "title": "Single issuer concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "% of Investment Account; amount of St. Joe funds in the Prime Brokerage Account at the time of the investment",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-02",
+    "start": 2547,
+    "end": 2639,
+    "exact": "Investment in any one issuer, on a consolidated basis (excluding U.S. Government) | 0% | 10%"
+   },
+   "thresholdSpan": {
+    "docId": "SJ-02",
+    "start": 2636,
+    "end": 2639,
+    "exact": "10%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "SJ-02",
+   "key": "ELIGIBILITY/PROHIBIT/COMMON_EQUITY",
+   "accountScope": null,
+   "title": "No common equity",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "COMMON_EQUITY"
+    ],
+    "subjectDetail": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-02",
+    "start": 2965,
+    "end": 2996,
+    "exact": "No investments in common equity"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "SJ-02",
+   "key": "QUALITATIVE/cash-only-account-custody",
+   "accountScope": null,
+   "title": "Cash-only account custody",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "All securities must be custodied in a cash-only account, ruling out margin."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "SJ-02",
+    "start": 3002,
+    "end": 3053,
+    "exact": "All securities to be custodied in cash-only account"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "SJ-02",
+   "key": "ELIGIBILITY/PROHIBIT/AFFILIATED_FUNDS",
+   "accountScope": null,
+   "title": "No shares of Manager-advised funds",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "AFFILIATED_FUNDS"
+    ],
+    "subjectDetail": "Shares of any fund advised by Manager; securities held by such funds may still be bought"
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-02",
+    "start": 3059,
+    "end": 3268,
+    "exact": "No investments in shares of any fund advised by Manager (provided that, except as otherwise required by law, there shall be no restriction on investing in securities or other instruments held by any such fund)"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "SJ-02",
+   "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/MAX",
+   "accountScope": null,
+   "title": "Average duration of fixed-rate bonds and preferred",
+   "spec": {
+    "kind": "PORTFOLIO_METRIC",
+    "metric": "AVERAGE_DURATION",
+    "universe": "FIXED_INCOME",
+    "limit": {
+     "cmp": "LT",
+     "value": "10",
+     "unit": "YEARS"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-02",
+    "start": 3274,
+    "end": 3380,
+    "exact": "The average duration for fixed coupon bonds or fixed dividend preferred stock must be less than ten years."
+   },
+   "thresholdSpan": {
+    "docId": "SJ-02",
+    "start": 3360,
+    "end": 3379,
+    "exact": "less than ten years"
+   },
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Exceptions or policy changes require written approval of the St. Joe Investment Committee.",
+   "span": {
+    "docId": "SJ-02",
+    "start": 3477,
+    "end": 3605,
+    "exact": "No Guideline or Restriction exception or policy change may be made without written approval of the St. Joe Investment Committee."
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Compliance is determined on the trade date using transaction price and characteristics compared to Investment Account value at the most recent valuation date.",
+   "span": {
+    "docId": "SJ-02",
+    "start": 3609,
+    "end": 3923,
+    "exact": "An investment’s compliance with the investment guidelines and restrictions set forth in this Schedule B will be determined on the trade date, based on the transaction price and characteristics of the investment on the trade date compared to the value of the Investment Account as of the most recent valuation date."
+   }
+  },
+  {
+   "kind": "PASSIVE_BREACH_EXCLUSION",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "No breach from changes in value or characteristics after purchase.",
+   "span": {
+    "docId": "SJ-02",
+    "start": 3924,
+    "end": 4089,
+    "exact": "Investment restrictions set forth in this Schedule B will not be deemed breached as a result of changes in value or characteristics of a security following purchase."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

@@ -1,0 +1,327 @@
+{
+ "docId": "TP-07",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v1",
+ "cacheKey": "70ed9055709d975b7c67d5dfe9bf0f9aba45dc8b8966f40e91a0d397b5e348cd",
+ "cached": true,
+ "costUsd": 0.0705656,
+ "durationMs": 12460,
+ "inputTokens": 20391,
+ "outputTokens": 2440,
+ "excerptChars": 28308,
+ "whole": false,
+ "ranges": [
+  [
+   0,
+   4343
+  ],
+  [
+   4795,
+   4971
+  ],
+  [
+   4973,
+   5172
+  ],
+  [
+   5174,
+   5372
+  ],
+  [
+   5709,
+   5902
+  ],
+  [
+   5904,
+   6094
+  ],
+  [
+   7821,
+   8054
+  ],
+  [
+   8615,
+   8881
+  ],
+  [
+   16568,
+   16671
+  ],
+  [
+   18983,
+   19077
+  ],
+  [
+   19999,
+   20143
+  ],
+  [
+   21974,
+   22083
+  ],
+  [
+   22358,
+   22599
+  ],
+  [
+   22808,
+   23011
+  ],
+  [
+   30794,
+   30926
+  ],
+  [
+   30928,
+   31205
+  ],
+  [
+   32336,
+   32431
+  ],
+  [
+   35835,
+   35913
+  ],
+  [
+   35915,
+   36010
+  ],
+  [
+   36798,
+   37128
+  ],
+  [
+   37907,
+   38488
+  ],
+  [
+   38577,
+   38831
+  ],
+  [
+   45366,
+   45536
+  ],
+  [
+   46864,
+   50158
+  ],
+  [
+   52417,
+   53791
+  ],
+  [
+   74628,
+   75542
+  ],
+  [
+   92794,
+   94294
+  ],
+  [
+   98843,
+   102488
+  ],
+  [
+   110651,
+   110875
+  ],
+  [
+   119219,
+   120091
+  ],
+  [
+   138651,
+   140068
+  ],
+  [
+   140070,
+   141570
+  ],
+  [
+   146498,
+   146876
+  ],
+  [
+   162141,
+   163499
+  ],
+  [
+   163501,
+   163932
+  ],
+  [
+   169084,
+   169499
+  ],
+  [
+   169812,
+   169897
+  ],
+  [
+   170323,
+   170408
+  ],
+  [
+   172825,
+   174196
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDED_AND_RESTATED",
+   "title": "Fourth Amended and Restated Exempted Limited Partnership Agreement of Third Point Enhanced LP",
+   "datedAsOf": "2022-02-23",
+   "effectiveFrom": "2022-02-23",
+   "effectiveQuote": "is executed and delivered as a deed on February 23, 2022",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "the parties hereto hereby agree to amend and restate the Third Amended and Restated Agreement, which is replaced and superseded in its entirety by this Agreement",
+   "priorInstruments": "Third Amended and Restated Agreement (and earlier original, first and second amended and restated agreements)"
+  },
+  "rules": [
+   {
+    "title": "Composition of Investments minimum",
+    "kind": "BUCKET",
+    "accountScope": null,
+    "subject": "OTHER",
+    "subjects": [],
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income country governments, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the investment portfolio",
+    "cmp": "GTE",
+    "value": "60",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "UNSTATED",
+    "quote": "Composition of Investments: At least 60% of the investment portfolio shall be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals.",
+    "thresholdQuote": "At least 60%",
+    "ambiguity": null
+   },
+   {
+    "title": "Concentration to any one issuer",
+    "kind": "CONCENTRATION",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "n": null,
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of the investment portfolio’s Net Assets",
+    "cmp": "LTE",
+    "value": "15",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "UNSTATED",
+    "quote": "Other than cash, cash equivalents and United States government obligations, the Partnership’s total exposure to any one issuer or entity shall constitute no more than 15% (multiplied by the “leverage factor”) of the investment portfolio’s Net Assets.",
+    "thresholdQuote": "no more than 15%",
+    "ambiguity": "Limit is 15% multiplied by a 'leverage factor' not defined in the excerpt."
+   },
+   {
+    "title": "Net Exposure Limit",
+    "kind": "LEVERAGE",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "net asset value",
+    "cmp": "LTE",
+    "value": "2",
+    "unit": "MULTIPLE",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": "NET_EXPOSURE",
+    "windowMaxDays": 10,
+    "windowOutOfDays": 30,
+    "windowDayType": "TRADING",
+    "statement": null,
+    "timing": "UNSTATED",
+    "quote": "Net Exposure Limits: The net position (long positions less short positions) may not exceed 2 times net asset value for more than 10 trading days in any 30-trading day period.",
+    "thresholdQuote": "2 times net asset value",
+    "ambiguity": null
+   }
+  ],
+  "provisions": [
+   {
+    "kind": "NOTIFY",
+    "appliesTo": "Concentration to any one issuer",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "If the issuer limit is exceeded, the General Partner must promptly notify the CIO in writing and use commercially reasonable efforts to lower concentration if the CIO requests.",
+    "quote": "To the extent that the Partnership exceeds such 15% limitation (as multiplied by the “leverage factor”), the General Partner shall promptly notify the Chief Investment Officer in writing and if the Chief Investment Officer requests that such concentration be lowered, the General Partner shall use commercially reasonable efforts to lower concentration at the earliest practicable time."
+   },
+   {
+    "kind": "APPROVAL",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "The Chief Investment Officer may, in exigent circumstances, permit variation from the Guidelines upon written request of the Investment Manager.",
+    "quote": "provided that, upon written request of the Investment Manager, the Chief Investment Officer may, in exigent circumstances, permit any variation from the Guidelines."
+   },
+   {
+    "kind": "CURE",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 5,
+    "dayType": "BUSINESS",
+    "anchor": "DISCOVERY",
+    "statement": "On a violation, the General Partner must cure within five Business Days if only highly-liquid securities need disposition, otherwise by the first month-end at least 3 Business Days after awareness.",
+    "quote": "five Business Days after the date that the General Partner becomes aware that the Partnership is not compliant with the Guidelines"
+   },
+   {
+    "kind": "NOTIFY",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": "DISCOVERY",
+    "statement": "The General Partner must notify the Company when it has actual knowledge of a violation or reasonable likelihood of violation, except for violations based on anticipated performance of Securities.",
+    "quote": "The General Partner shall notify the Company when it has actual knowledge of a violation or a reasonable likelihood of a violation of the Guidelines; provided that such notification shall not be required in connection with potential violations of the Guidelines based on anticipated performance of Securities."
+   }
+  ]
+ }
+}

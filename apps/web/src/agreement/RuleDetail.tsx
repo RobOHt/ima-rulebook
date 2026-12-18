@@ -9,6 +9,7 @@ import { longDate, periodLabel, shortDate } from "../lib/dates.ts";
 import { plural } from "../lib/format.ts";
 import { changeReasonLabel, documentKindLabel, provisionClock, provisionKindLabel } from "../lib/labels.ts";
 import { RuleFlags } from "../ui/flags.tsx";
+import { ReviewNotes } from "../ui/reviews.tsx";
 import { useElementWidth } from "../ui/hooks.ts";
 import { Disclosure, DocChip, ExternalLink, KindBadge, Label } from "../ui/primitives.tsx";
 import { isCurrentKnowledge } from "./answer.ts";
@@ -68,6 +69,7 @@ export function RuleDetail({ agreementId, ruleKey, selected, versions, asOf, kno
         {capitalize(timingLabel(shown.timing))}. {selected !== null ? `In force ${periodLabel(shown.validFrom, shown.validTo)}.` : ""}
       </p>
       {shown.flags.length > 0 && <RuleFlags flags={shown.flags} withLabels className="mt-3" />}
+      <ReviewNotes reviews={(doc?.reviews ?? []).filter((r) => shown.flags.includes(`REVIEWED:${r.id}`) || (r.change as { type?: string } | null)?.type === "DOCUMENT")} />
 
       <section className="mt-5" aria-label="Clause">
         <Label>Clause</Label>

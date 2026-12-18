@@ -191,7 +191,7 @@ function stJoe(): HoldingsFile {
         account: null,
         title: "Inside the August 2019 schedule",
         story:
-          "Under the 2019 agreement (SJ-06): cash and equivalents $167.0 million of $422.0 million (at least 25%), equity $102.0 million (at most 25%), common stock $90.0 million (at most $100 million), no issuer above 10%, and no common stock above 5% of its issuer. The rule for the St. Joe Corporate Services, LLC account governs one of the portfolio's accounts; this snapshot covers the whole portfolio, so that rule is not tested.",
+          "Under the 2019 agreement (SJ-06) the portfolio of $422.0 million holds $167.0 million in cash and equivalents against a floor of 25%, $102.0 million in equity against a cap of 25% and $90.0 million in common stock against a cap of $100 million, with no issuer above 10% and no common stock above 5% of its issuer. The rule for the St. Joe Corporate Services, LLC account governs one of the portfolio's accounts, and since this snapshot covers the whole portfolio, that rule is not tested.",
       },
       spec: {
         asOf: "2020-06-30",
@@ -440,7 +440,7 @@ function athene(): HoldingsFile {
         account: null,
         title: "A downgrade below the BB- floor",
         story:
-          "Karoostone Platinum Holdings was cut to B+ by S&P and Fitch and to Ba3 by Moody's, and its notes fell to $24 million. By the Addendum's rule, the second lowest of three ratings, it rates B+, below the BB- minimum for HY Securities. A downgrade after purchase is not a volitional breach: the Addendum's compliance clause gives AEM 45 business days from knowing of it to dispose of or transfer the security.",
+          "Karoostone Platinum Holdings was cut to B+ by S&P and Fitch and to Ba3 by Moody's, and its notes fell to $24 million. By the Addendum's rule, the second lowest of three ratings, it rates B+, below the BB- minimum for HY Securities. A downgrade after purchase is not a volitional breach, because the Addendum's compliance clause gives AEM 45 business days from knowing of it to dispose of or transfer the security.",
       },
       spec: {
         asOf: "2016-12-30",
@@ -505,7 +505,7 @@ function greenlight(): HoldingsFile {
         account: "Greenlight Re",
         title: "Cash below the temporary 50% floor",
         story:
-          "Greenlight Re's investment portfolio in the Solasglas partnership: $300 million, long and short equities, gold and one private equity stake, with $135 million (45.0%) in cash and a Treasury money market fund. The June 2019 letter agreement (GL-11) requires at least 50% in cash and cash equivalents from June 1 to December 31, 2019, so the floor is breached. Borrowings of $12 million are 4% of the portfolio. Rules for GRIL govern the other limited partner's portfolio and are not tested.",
+          "Greenlight Re's investment portfolio in the Solasglas partnership is worth $300 million across long and short equities, gold and one private equity stake, with $135 million (45.0%) in cash and a Treasury money market fund. The June 2019 letter agreement (GL-11) requires at least 50% in cash and cash equivalents from June 1 to December 31, 2019, so the floor is breached. Borrowings of $12 million are 4% of the portfolio. Rules for GRIL govern the other limited partner's portfolio and are not tested.",
       },
       spec: {
         asOf: "2019-09-30",

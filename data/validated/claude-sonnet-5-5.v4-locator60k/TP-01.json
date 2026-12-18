@@ -1,0 +1,206 @@
+{
+ "docId": "TP-01",
+ "kind": "BASE",
+ "title": "JOINT VENTURE AND INVESTMENT MANAGEMENT AGREEMENT",
+ "datedAsOf": "2011-12-22",
+ "effectiveFrom": "2011-12-22",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "TP-01",
+  "start": 9755,
+  "end": 9796,
+  "exact": "“Effective Date” means December 22, 2011."
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Supersedes all prior agreements and understandings between the Parties relating to the subject matter",
+ "rules": [
+  {
+   "docId": "TP-01",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN",
+   "accountScope": null,
+   "title": "Minimum 60% in publicly traded securities, OECD governments, ABS, cash and gold",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "debt or equity securities (including swaps) of publicly traded companies and governments of OECD high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+    "denominator": "OTHER",
+    "denominatorDetail": "the investment portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "60",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 117796,
+    "end": 118140,
+    "exact": "At least 60% of the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals."
+   },
+   "thresholdSpan": {
+    "docId": "TP-01",
+    "start": 117796,
+    "end": 117808,
+    "exact": "At least 60%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-01",
+   "key": "ELIGIBILITY/PROHIBIT/PRIVATE_OR_RESTRICTED",
+   "accountScope": null,
+   "title": "No venture capital or private equity without Investment Committee consent",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "PRIVATE_OR_RESTRICTED"
+    ],
+    "subjectDetail": "illiquid investments traditionally considered venture capital or private equity"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 118141,
+    "end": 118365,
+    "exact": "Except with the prior written consent of the Investment Committee, none of the assets in the investment portfolio will be held in illiquid investments traditionally considered “venture capital” or private equity investments."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-01",
+   "key": "ELIGIBILITY/PROHIBIT/INVESTMENT_FUNDS",
+   "accountScope": null,
+   "title": "No third party managed funds without consent",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "INVESTMENT_FUNDS"
+    ],
+    "subjectDetail": "third party managed funds or other investment vehicles"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 118366,
+    "end": 118513,
+    "exact": "In addition, no investments in third party managed funds or other investment vehicles will be made without the consent of the Investment Committee."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-01",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX",
+   "accountScope": null,
+   "title": "Single investment max 15%",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SINGLE_INVESTMENT",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "OTHER",
+    "denominatorDetail": "the portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 118549,
+    "end": 118721,
+    "exact": "Other than cash, cash equivalents and United States government obligations, no single investment in the investment portfolio will constitute more than 15% of the portfolio."
+   },
+   "thresholdSpan": {
+    "docId": "TP-01",
+    "start": 118690,
+    "end": 118703,
+    "exact": "more than 15%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-01",
+   "key": "QUALITATIVE/liquidity-to-meet-liabilities",
+   "accountScope": null,
+   "title": "Liquidity to meet liabilities",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Assets must be invested so that TP Re has a reasonable expectation it can meet its liabilities as they become due."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 118743,
+    "end": 118882,
+    "exact": "Assets will be invested in such fashion that TP Re has a reasonable expectation that it can meet any of its liabilities as they become due."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-01",
+   "key": "LEVERAGE/NET_EXPOSURE/WITHIN_10/MAX",
+   "accountScope": null,
+   "title": "Net exposure limit 1.5x",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "NET_EXPOSURE",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "1.5",
+     "unit": "MULTIPLE"
+    },
+    "window": {
+     "maxDays": 10,
+     "outOfDays": 30,
+     "dayType": "TRADING"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "TP-01",
+    "start": 118996,
+    "end": 119131,
+    "exact": "The investment portfolio may not employ greater than 1.5 times net exposure for more than 10 trading days in any 30-trading day period."
+   },
+   "thresholdSpan": {
+    "docId": "TP-01",
+    "start": 119049,
+    "end": 119071,
+    "exact": "1.5 times net exposure"
+   },
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 15,
+   "dayType": "UNSTATED",
+   "anchor": "NOTICE",
+   "statement": "Third Point indemnifies for guideline breaches not cured within 15 days of receiving notice of the breach from a Participant.",
+   "span": {
+    "docId": "TP-01",
+    "start": 80525,
+    "end": 80746,
+    "exact": "breaches of the Guidelines by Third Point in connection with its duties under this Agreement which breaches are not cured within 15 days of the date on which Third Point receives a notice of such breach from a Participant"
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

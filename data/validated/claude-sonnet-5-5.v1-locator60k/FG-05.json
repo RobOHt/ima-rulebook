@@ -1,0 +1,196 @@
+{
+ "docId": "FG-05",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "THIRD AMENDED AND RESTATED INVESTMENT MANAGEMENT AGREEMENT",
+ "datedAsOf": "2024-10-01",
+ "effectiveFrom": "2024-10-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "FG-05",
+  "start": 223,
+  "end": 286,
+  "exact": "dated as of October 1, 2024 and effective as of October 1, 2024"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Second Amended and Restated Investment Management Agreement dated June 1, 2020, and earlier agreements it restated (A&R IMA of Dec 31, 2019; IMA of Nov 30, 2017)",
+ "rules": [
+  {
+   "docId": "FG-05",
+   "key": "CONCENTRATION/SECTOR/MAX",
+   "accountScope": null,
+   "title": "Sector Class 2 limit",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SECTOR",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "OTHER",
+    "denominatorDetail": "net admitted assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "50",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 42436,
+    "end": 42584,
+    "exact": "i. Barclays Sector Class 2 or Level 2 – limited to 50% of net admitted assets (i.e. Sovereign, Financial, Industrial, Utility, Agencies, CMBS, ABS)."
+   },
+   "thresholdSpan": {
+    "docId": "FG-05",
+    "start": 42476,
+    "end": 42513,
+    "exact": "limited to 50% of net admitted assets"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-05",
+   "key": "CONCENTRATION/SECTOR/MAX#2",
+   "accountScope": null,
+   "title": "Sector Class 3 limit",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SECTOR",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "OTHER",
+    "denominatorDetail": "net admitted assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 42585,
+    "end": 42866,
+    "exact": "ii. Barclays Sector Class 3 or Level 3 – limited to 15% of net admitted assets (i.e. Banking, Basic Industry, Insurance, Electric, Treasuries, Agency CMBS), with the exception of CLOs, which are separated from other ABS for purposes of reporting Barclays Sector Class 3 or Level 3."
+   },
+   "thresholdSpan": {
+    "docId": "FG-05",
+    "start": 42626,
+    "end": 42663,
+    "exact": "limited to 15% of net admitted assets"
+   },
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "FG-05",
+   "key": "AVERAGE_QUALITY",
+   "accountScope": null,
+   "title": "Portfolio quality",
+   "spec": {
+    "kind": "AVERAGE_QUALITY",
+    "minimum": "A-",
+    "method": "UNSTATED",
+    "policy": {
+     "combine": "UNSTATED",
+     "unrated": "UNSTATED"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 42867,
+    "end": 43054,
+    "exact": "iii. Quality: The quality of the consolidated portfolio within each legal entity should be at or above A3 or A-, based on rating agency ratings or an equivalent SVO rating if appropriate."
+   },
+   "thresholdSpan": {
+    "docId": "FG-05",
+    "start": 42958,
+    "end": 42978,
+    "exact": "at or above A3 or A-"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "FG-05",
+   "key": "QUALITATIVE/no-purchases-above-market-value",
+   "accountScope": null,
+   "title": "No purchases above market value",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Investments may not be purchased at prices above market value."
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "FG-05",
+    "start": 42252,
+    "end": 42344,
+    "exact": "B. Purchased at market value: Investments may not be purchased at prices above market value."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-05",
+   "key": "QUALITATIVE/iowa-code-511-8-compliance",
+   "accountScope": null,
+   "title": "Iowa Code 511.8 compliance",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "All investments must comply with Section 511.8 of the Iowa Code."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 41569,
+    "end": 41699,
+    "exact": "The Investment Manager shall ensure that all investments made on behalf of the Company comply with Section 511.8 of the Iowa Code."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-05",
+   "key": "QUALITATIVE/prior-written-approval-for-certain-investments",
+   "accountScope": null,
+   "title": "Prior written approval for certain investments",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Securities lending, repo/reverse repo/dollar roll transactions, derivative transactions and investments not explicitly authorized under the Iowa Code require prior written approval from the Company."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 43074,
+    "end": 43245,
+    "exact": "D. Certain Investments: Notwithstanding anything to the contrary in the Iowa Code, the following types of investment shall require prior written approval from the Company:"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Manager must promptly give written notice if it identifies a matter that is or is likely to result in a breach of the Agreement.",
+   "span": {
+    "docId": "FG-05",
+    "start": 18939,
+    "end": 19134,
+    "exact": "The Investment Manager will provide written notice to the Company promptly if the Investment Manager identifies any matter that is or is reasonably likely to result in a breach of this Agreement."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": [
+  "PROVISION_QUOTE_NOT_FOUND:PASSIVE_BREACH_EXCLUSION"
+ ]
+}
