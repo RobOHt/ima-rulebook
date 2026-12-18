@@ -20,6 +20,7 @@ export interface CallRequest {
   prompt: string;
   jsonSchema: string;
   label: string; // for logs only
+  sample?: number; // 1 by default; a repeat sample of the same prompt gets its own cache entry
 }
 
 export interface CallResult {
@@ -51,7 +52,10 @@ interface CacheEntry {
 const sha = (s: string): string => createHash("sha256").update(s, "utf8").digest("hex");
 
 export function cacheKeyOf(request: CallRequest): string {
-  return sha([request.model, sha(request.system), sha(request.prompt), sha(request.jsonSchema)].join("\n"));
+  const parts = [request.model, sha(request.system), sha(request.prompt), sha(request.jsonSchema)];
+  // Sample 1 keeps the original key so existing cache entries stay valid; repeat samples get their own.
+  if ((request.sample ?? 1) > 1) parts.push(`sample ${String(request.sample)}`);
+  return sha(parts.join("\n"));
 }
 
 export class ClaudeCli {
