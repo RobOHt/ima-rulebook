@@ -12,8 +12,8 @@ import { validateExtraction } from "./validate.ts";
 const ROOT = join(import.meta.dirname, "../../../..");
 
 function main(): void {
-  const { values } = parseArgs({ options: { model: { type: "string", default: "claude-sonnet-5-5" } } });
-  const model = values.model;
+  const { values } = parseArgs({ options: { run: { type: "string", default: "claude-sonnet-5-5.v2" } } });
+  const model = values.run; // a run id: <model>.<prompt version>
   const documents = JSON.parse(readFileSync(join(ROOT, "data/documents.json"), "utf8")) as IngestedDocument[];
   const byId = new Map(documents.map((d) => [d.docId, d]));
   const inDir = join(ROOT, "data/extractions", model);

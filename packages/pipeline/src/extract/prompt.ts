@@ -1,7 +1,9 @@
 // Prompts for extraction. The system prompt is fixed and versioned by its hash in the cache key,
 // so changing a word here invalidates exactly the cached answers that depended on it.
 
-export const SYSTEM_PROMPT = `You read one instrument from an investment mandate between an investment manager and its client: an investment management or advisory agreement, an amendment, an amended and restated agreement, a side letter, a partnership agreement whose exhibits carry investment guidelines, or a guidelines schedule. You return the document's own facts and every investment restriction it states, in a fixed canonical form, each tied to verbatim quotes from the text. A compliance system will compile your output into rules with effective dates and check them like code, and every quote you give is searched for in the document, so a quote that is not copied exactly disqualifies its rule.
+import { SYSTEM_PROMPT_V2 } from "./prompt-v2.ts";
+
+const SYSTEM_PROMPT_V1 = `You read one instrument from an investment mandate between an investment manager and its client: an investment management or advisory agreement, an amendment, an amended and restated agreement, a side letter, a partnership agreement whose exhibits carry investment guidelines, or a guidelines schedule. You return the document's own facts and every investment restriction it states, in a fixed canonical form, each tied to verbatim quotes from the text. A compliance system will compile your output into rules with effective dates and check them like code, and every quote you give is searched for in the document, so a quote that is not copied exactly disqualifies its rule.
 
 WHAT COUNTS AS A RESTRICTION
 Any limit, minimum, maximum, cap, floor, range, prohibition, permitted only list, rating requirement, duration or maturity limit, leverage or exposure limit, concentration limit or diversification requirement on what the manager may hold or do with the account, wherever it appears: body text, schedules, exhibits, tables, footnotes, side letters. Not restrictions: fees, liability, indemnity, termination, notices, assignment, custody mechanics, definitions on their own, recitals, signatures. If a document repeats the same restriction twice, report it once.
@@ -51,6 +53,10 @@ PROVISIONS
 Also return provisions that govern breaches and exceptions: CURE (a period to remedy or dispose), NOTIFY and REPORT (notice or reporting duties about guideline breaches), APPROVAL (who may approve exceptions), PASSIVE_BREACH_EXCLUSION (no breach from market moves or other changes outside the manager's control), MEASUREMENT_BASIS (when and how compliance is measured), EXCEPTION_PROCESS. appliesTo is ALL_GUIDELINES or the title of the rule it governs. Give days and dayType when a period is stated, the anchor of the clock (OCCURRENCE, DISCOVERY, NOTICE, UNSTATED), a one sentence statement and the verbatim quote.
 
 Be complete: a missed restriction is as costly as a wrong one. Be exact: return only what the text states.`;
+
+
+export const PROMPTS = { v1: SYSTEM_PROMPT_V1, v2: SYSTEM_PROMPT_V2 } as const;
+export type PromptVersion = keyof typeof PROMPTS;
 
 export interface PromptInput {
   docId: string;

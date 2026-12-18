@@ -1,0 +1,85 @@
+{
+ "docId": "GL-11",
+ "kind": "SIDE_LETTER",
+ "title": "Letter agreement dated June 18, 2019",
+ "datedAsOf": "2019-06-18",
+ "effectiveFrom": "2019-06-01",
+ "effectiveTo": "2019-12-31",
+ "effectSpan": {
+  "docId": "GL-11",
+  "start": 1044,
+  "end": 1103,
+  "exact": "during the period from June 1, 2019 until December 31, 2019"
+ },
+ "guidelineEffect": "ADDS_TEMPORARY",
+ "priorInstruments": "Amended and restated exempted limited partnership agreement of Solasglas Investments, LP dated August 30, 2018, as amended February 26, 2019",
+ "rules": [
+  {
+   "docId": "GL-11",
+   "key": "BUCKET/CASH_AND_EQUIVALENTS/MIN@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "Minimum cash and equivalents - Greenlight Re",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "CASH_AND_EQUIVALENTS",
+    "subjectDetail": null,
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "Investment Portfolio of Greenlight Re",
+    "limit": {
+     "cmp": "GTE",
+     "value": "50",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "GL-11",
+    "start": 1109,
+    "end": 1231,
+    "exact": "not less than 50% of the Investment Portfolio of each of Greenlight Re and GRIL shall be held in cash and cash equivalents"
+   },
+   "thresholdSpan": {
+    "docId": "GL-11",
+    "start": 1109,
+    "end": 1126,
+    "exact": "not less than 50%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-11",
+   "key": "BUCKET/CASH_AND_EQUIVALENTS/MIN@gril",
+   "accountScope": "GRIL",
+   "title": "Minimum cash and equivalents - GRIL",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "CASH_AND_EQUIVALENTS",
+    "subjectDetail": null,
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "Investment Portfolio of GRIL",
+    "limit": {
+     "cmp": "GTE",
+     "value": "50",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "GL-11",
+    "start": 1109,
+    "end": 1231,
+    "exact": "not less than 50% of the Investment Portfolio of each of Greenlight Re and GRIL shall be held in cash and cash equivalents"
+   },
+   "thresholdSpan": {
+    "docId": "GL-11",
+    "start": 1109,
+    "end": 1126,
+    "exact": "not less than 50%"
+   },
+   "flags": []
+  }
+ ],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

@@ -1,8 +1,9 @@
 {
  "docId": "GL-14",
  "model": "claude-sonnet-5-5",
+ "promptVersion": "v1",
  "cacheKey": "9fefb7e7819b63fe1d647a62e1c83a3bb7223a72939a53612eec9530eb4998af",
- "cached": false,
+ "cached": true,
  "costUsd": 0.28435279999999996,
  "durationMs": 16499,
  "inputTokens": 71577,

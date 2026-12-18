@@ -1,6 +1,6 @@
 {
- "model": "claude-sonnet-5-5",
- "scoredAt": "2026-12-18T05:06:25.498Z",
+ "model": "claude-sonnet-5-5.v1",
+ "scoredAt": "2026-12-18T05:12:12.988Z",
  "documents": 51,
  "detection": {
   "gold": 470,

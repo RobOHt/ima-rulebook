@@ -1,0 +1,243 @@
+{
+ "docId": "SJ-04",
+ "kind": "BASE",
+ "title": "Fairholme Trust Company, LLC Investment Management Agreement",
+ "datedAsOf": "2015-10-09",
+ "effectiveFrom": "2015-10-09",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "SJ-04",
+  "start": 187,
+  "end": 238,
+  "exact": "made and entered into this 9th day of October, 2015"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Supersedes prior written or oral agreements between the parties",
+ "rules": [
+  {
+   "docId": "SJ-04",
+   "key": "BUCKET/CASH_AND_EQUIVALENTS/MIN",
+   "accountScope": null,
+   "title": "Minimum investment grade cash and equivalents",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "CASH_AND_EQUIVALENTS",
+    "subjectDetail": "Investment grade cash equivalents: commercial paper, deposit accounts, U.S. Treasury Bills and money-market funds",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "% of Investment Account, based on the amount of St. Joe funds in the Prime Brokerage Account",
+    "limit": {
+     "cmp": "GTE",
+     "value": "50",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-04",
+    "start": 53467,
+    "end": 53524,
+    "exact": "Cash & Cash Equivalents** (Investment Grade) | 50% | 100%"
+   },
+   "thresholdSpan": {
+    "docId": "SJ-04",
+    "start": 53514,
+    "end": 53517,
+    "exact": "50%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "SJ-04",
+   "key": "CONCENTRATION/ISSUER/MAX",
+   "accountScope": null,
+   "title": "Maximum per issuer concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "% of Investment Account, based on the amount of St. Joe funds in the Prime Brokerage Account",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": "10"
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-04",
+    "start": 53526,
+    "end": 53579,
+    "exact": "Investment in any one issuer, on a consolidated basis"
+   },
+   "thresholdSpan": {
+    "docId": "SJ-04",
+    "start": 53616,
+    "end": 53622,
+    "exact": "15%***"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "SJ-04",
+   "key": "ELIGIBILITY/PROHIBIT/COMMON_EQUITY",
+   "accountScope": null,
+   "title": "No common equity",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "COMMON_EQUITY"
+    ],
+    "subjectDetail": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "SJ-04",
+    "start": 54078,
+    "end": 54109,
+    "exact": "No investments in common equity"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "SJ-04",
+   "key": "QUALITATIVE/cash-only-account-custody",
+   "accountScope": null,
+   "title": "Cash-only account custody",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "All securities must be custodied in a cash-only account, ruling out margin."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "SJ-04",
+    "start": 54115,
+    "end": 54166,
+    "exact": "All securities to be custodied in cash-only account"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "SJ-04",
+   "key": "ELIGIBILITY/PROHIBIT/AFFILIATED_FUNDS",
+   "accountScope": null,
+   "title": "No investment in Fairholme-advised funds",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "AFFILIATED_FUNDS"
+    ],
+    "subjectDetail": "Shares of any fund advised by FTC or FCM; no restriction on investing in securities held by such funds"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "SJ-04",
+    "start": 54172,
+    "end": 54384,
+    "exact": "No investments in shares of any fund advised by ITC or FCM (provided that, except as otherwise required by law, there shall be no restriction on investing in securities or other instruments held by any such fund)"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "SJ-04",
+   "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/MAX",
+   "accountScope": null,
+   "title": "Average duration under ten years",
+   "spec": {
+    "kind": "PORTFOLIO_METRIC",
+    "metric": "AVERAGE_DURATION",
+    "universe": "FIXED_INCOME",
+    "limit": {
+     "cmp": "LT",
+     "value": "10",
+     "unit": "YEARS"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "SJ-04",
+    "start": 54390,
+    "end": 54496,
+    "exact": "The average duration for fixed coupon bonds or fixed dividend preferred stock must be less than ten years."
+   },
+   "thresholdSpan": {
+    "docId": "SJ-04",
+    "start": 54476,
+    "end": 54495,
+    "exact": "less than ten years"
+   },
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Compliance is determined on the trade date based on transaction price and characteristics versus Investment Account value at the most recent valuation date.",
+   "span": {
+    "docId": "SJ-04",
+    "start": 54730,
+    "end": 55044,
+    "exact": "An investment's compliance with the investment guidelines and restrictions set forth in this Schedule B will be determined on the trade date, based on the transaction price and characteristics of the investment on the trade date compared to the value of the Investment Account as of the most recent valuation date."
+   }
+  },
+  {
+   "kind": "PASSIVE_BREACH_EXCLUSION",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "No breach from changes in value or characteristics of a security.",
+   "span": {
+    "docId": "SJ-04",
+    "start": 55045,
+    "end": 55191,
+    "exact": "Investment restrictions set forth in this Schedule B will not be deemed breached as a result of changes in value or characteristics of a security."
+   }
+  },
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Exceptions or policy changes require written approval of the St. Joe Board Investment Committee.",
+   "span": {
+    "docId": "SJ-04",
+    "start": 54592,
+    "end": 54726,
+    "exact": "No Guideline or Restriction exception or policy change may be made without written approval of the St. Joe Board Investment Committee."
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Maximum per issuer concentration",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Single-issuer investment above 10% needs approval of at least two Board Investment Committee members.",
+   "span": {
+    "docId": "SJ-04",
+    "start": 53912,
+    "end": 54037,
+    "exact": "Investment in any one issuer in excess of 10% must be approved by at least two members of St. Joe Board Investment Committee."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

@@ -1,0 +1,243 @@
+{
+ "docId": "WA-01",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Second Amended and Restated Investment Management Agreement",
+ "datedAsOf": "2018-04-30",
+ "effectiveFrom": "2018-01-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "WA-01",
+  "start": 247,
+  "end": 278,
+  "exact": "effective as of January 1, 2018"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Original Investment Management Agreement of March 18, 2014, as amended and restated as of March 24, 2014",
+ "rules": [
+  {
+   "docId": "WA-01",
+   "key": "CONCENTRATION/ISSUER/MAX@hps-investment-account",
+   "accountScope": "HPS Investment Account",
+   "title": "Single issuer limit 7.5% of Long Market Value",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS"
+    ],
+    "denominator": "LONG_EXPOSURE",
+    "denominatorDetail": "the aggregate value of the long investments of the Company (Long Market Value)",
+    "limit": {
+     "cmp": "LTE",
+     "value": "7.5",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "WA-01",
+    "start": 52554,
+    "end": 52689,
+    "exact": "investment positions with a single issuer will comprise no more than 7.5% of the aggregate value of the long investments of the Company"
+   },
+   "thresholdSpan": {
+    "docId": "WA-01",
+    "start": 52610,
+    "end": 52627,
+    "exact": "no more than 7.5%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "WA-01",
+   "key": "TOP_N/ISSUER/4@hps-investment-account",
+   "accountScope": "HPS Investment Account",
+   "title": "Largest four issuers limit 30% of Long Market Value",
+   "spec": {
+    "kind": "TOP_N_CONCENTRATION",
+    "groupBy": "ISSUER",
+    "n": 4,
+    "denominator": "LONG_EXPOSURE",
+    "denominatorDetail": "Long Market Value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "30",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "WA-01",
+    "start": 52843,
+    "end": 52957,
+    "exact": "the largest four investment positions with single issuers will not aggregate to more than 30% of Long Market Value"
+   },
+   "thresholdSpan": {
+    "docId": "WA-01",
+    "start": 52923,
+    "end": 52957,
+    "exact": "more than 30% of Long Market Value"
+   },
+   "flags": []
+  },
+  {
+   "docId": "WA-01",
+   "key": "OWNERSHIP/EQUITY@hps-investment-account",
+   "accountScope": "HPS Investment Account",
+   "title": "Equity ownership above 18.5% of issuer requires approval",
+   "spec": {
+    "kind": "OWNERSHIP",
+    "subject": "EQUITY",
+    "limit": {
+     "cmp": "LTE",
+     "value": "18.5",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "WA-01",
+    "start": 54417,
+    "end": 54607,
+    "exact": "Equity investments resulting in ownership exceeding 18.5% of the outstanding equity securities of an issuer, measured at the time of investment, will require prior approval from the Company."
+   },
+   "thresholdSpan": {
+    "docId": "WA-01",
+    "start": 54459,
+    "end": 54474,
+    "exact": "exceeding 18.5%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "WA-01",
+   "key": "QUALITATIVE/no-us-trade-or-business-adverse-tax-consequences@hps-investment-account",
+   "accountScope": "HPS Investment Account",
+   "title": "No US trade or business / adverse tax consequences",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "The Investment Manager shall not intentionally or with reckless disregard take action causing the Company to be engaged in a US trade or business, be subject to net income tax, or suffer material adverse tax consequences, unless it follows agreed tax guidelines or has counsel advice."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "WA-01",
+    "start": 54991,
+    "end": 55271,
+    "exact": "The Investment Manager shall not intentionally or with reckless disregard take any action with respect to the Investable Assets which would cause the Company to be engaged, or deemed to be engaged, in a United States trade or business for United States federal income tax purposes"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "WA-01",
+   "key": "QUALITATIVE/trust-assets-must-follow-trust-agreement-guideli@trust-assets",
+   "accountScope": "Trust Assets",
+   "title": "Trust Assets must follow trust agreement guidelines",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Trust Assets must be managed in accordance with the terms of the trust agreement, including its eligibility and investment guidelines."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "WA-01",
+    "start": 50183,
+    "end": 50495,
+    "exact": "the Trust Assets shall be managed by the Investment Manager in accordance with the terms and conditions set forth in any trust agreement pursuant to which such Trust Assets are held, including, without limitation, the terms and conditions relating to the eligibility and investment guidelines of the Trust Assets"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "Single issuer limit 7.5% of Long Market Value",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Concentration limits are determined at the time of the applicable investment.",
+   "span": {
+    "docId": "WA-01",
+    "start": 52959,
+    "end": 53032,
+    "exact": "Each such determination is made at the time of the applicable investment."
+   }
+  },
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 15,
+   "dayType": "BUSINESS",
+   "anchor": "OCCURRENCE",
+   "statement": "If leverage exceeds or is planned to exceed 80% of NAV for longer than fifteen Business Days, the rating agency must be notified with a remediation plan.",
+   "span": {
+    "docId": "WA-01",
+    "start": 53620,
+    "end": 53791,
+    "exact": "If leverage exceeds, or is planned to exceed, 80% of Net Asset Value (i.e., $1.80 of Long Market Value for $1 of Net Asset Value) for any longer than fifteen Business Days"
+   }
+  },
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 90,
+   "dayType": "CALENDAR",
+   "anchor": "DISCOVERY",
+   "statement": "Liability for material intentional guideline breaches arises only if not cured within 90 days of awareness or notice.",
+   "span": {
+    "docId": "WA-01",
+    "start": 13419,
+    "end": 13744,
+    "exact": "material intentional breaches of the HPS Investment Guidelines by the Investment Manager, which breaches are not cured within 90 days of the earlier of (A) the date on which the Investment Manager becomes aware of such breach, and (B) the date on which the Investment Manager receives a notice of such breach from the Company"
+   }
+  },
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 30,
+   "dayType": "BUSINESS",
+   "anchor": "DISCOVERY",
+   "statement": "An intentional guideline breach is a Company Termination Event if not cured within 30 Business Days of awareness or notice.",
+   "span": {
+    "docId": "WA-01",
+    "start": 38103,
+    "end": 38398,
+    "exact": "the Investment Manager shall have failed to cure such breach within 30 Business Days of the earlier of (x) the date on which the management of the Investment Manager becomes aware of any such breach and (y) the date on which the Investment Manager receives notice of such breach from the Company"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "No breach is deemed to occur if actions were approved in writing by the Company's CEO or Chief Risk Officer, agreed by amendment, or taken on Company instructions.",
+   "span": {
+    "docId": "WA-01",
+    "start": 14146,
+    "end": 14333,
+    "exact": "(ii) such actions were approved by the Company’s Chief Executive Officer or Chief Risk Officer in writing or (iii) such actions were taken pursuant to instructions provided by the Company"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Guidelines may be amended only by written agreement of the Investment Manager, AUL and the Company.",
+   "span": {
+    "docId": "WA-01",
+    "start": 8893,
+    "end": 9057,
+    "exact": "The HPS Investment Guidelines may only be amended upon the written agreement of the Investment Manager, AUL and the Company (as approved by the Board of Directors)."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

@@ -10,7 +10,7 @@ import { parseArgs } from "node:util";
 import { ClaudeCli, pool } from "./claude-cli.ts";
 import { extractionJsonSchema } from "./llm-schema.ts";
 import { locate } from "./locate.ts";
-import { SYSTEM_PROMPT, userPrompt } from "./prompt.ts";
+import { PROMPTS, userPrompt, type PromptVersion } from "./prompt.ts";
 import type { IngestedDocument } from "../ingest/run.ts";
 
 const ROOT = join(import.meta.dirname, "../../../..");
@@ -18,6 +18,7 @@ const ROOT = join(import.meta.dirname, "../../../..");
 export interface ExtractionRecord {
   docId: string;
   model: string;
+  promptVersion: string;
   cacheKey: string;
   cached: boolean;
   costUsd: number;
@@ -36,15 +37,20 @@ async function main(): Promise<void> {
       model: { type: "string", default: "claude-sonnet-5-5" },
       docs: { type: "string" },
       concurrency: { type: "string", default: "4" },
+      prompt: { type: "string", default: "v2" },
     },
   });
   const model = values.model;
+  const promptVersion = values.prompt as PromptVersion;
+  const system = PROMPTS[promptVersion];
+  if (system === undefined) throw new Error(`unknown prompt version ${values.prompt}`);
+  const runId = `${model}.${promptVersion}`;
   const documents = JSON.parse(readFileSync(join(ROOT, "data/documents.json"), "utf8")) as IngestedDocument[];
   const wanted = values.docs === undefined ? null : new Set(values.docs.split(",").map((s) => s.trim()));
   const selected = documents.filter((d) => wanted === null || wanted.has(d.docId));
   const cli = new ClaudeCli(join(ROOT, "data/llm-cache"));
   const schema = extractionJsonSchema();
-  const outDir = join(ROOT, "data/extractions", model);
+  const outDir = join(ROOT, "data/extractions", runId);
   mkdirSync(outDir, { recursive: true });
 
   const started = Date.now();
@@ -52,10 +58,11 @@ async function main(): Promise<void> {
     const text = readFileSync(join(ROOT, doc.textPath), "utf8");
     const excerpt = locate(text);
     const prompt = userPrompt({ docId: doc.docId, title: doc.title, filedOn: doc.filedOn, manager: doc.manager, client: doc.client, excerpt: excerpt.text, whole: excerpt.whole });
-    const result = await cli.call({ model, system: SYSTEM_PROMPT, prompt, jsonSchema: schema, label: `${doc.docId}/${model}` });
+    const result = await cli.call({ model, system, prompt, jsonSchema: schema, label: `${doc.docId}/${runId}` });
     const record: ExtractionRecord = {
       docId: doc.docId,
       model,
+      promptVersion,
       cacheKey: result.cacheKey,
       cached: result.cached,
       costUsd: result.costUsd,

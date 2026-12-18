@@ -1,0 +1,35 @@
+{
+ "docId": "GL-10",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v2",
+ "cacheKey": "4ef08a64567e698f5dbe0313249d3289e60315c3ab2d678a4260a448954d1ab9",
+ "cached": false,
+ "costUsd": 0.0203593,
+ "durationMs": 3373,
+ "inputTokens": 14865,
+ "outputTokens": 409,
+ "excerptChars": 7203,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   7203
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Amendment No. 1 to the Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP",
+   "datedAsOf": "2019-02-26",
+   "effectiveFrom": "2018-09-01",
+   "effectiveQuote": "is entered into on this 26th day of February 2019 and effective as of September 1, 2018",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": "to revise the mechanics for calculating the Carryforward Account and Performance Allocation to take into account withdrawals from and subsequent recontributions of capital to the Partnership",
+   "priorInstruments": "Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP dated August 30, 2018, effective September 1, 2018"
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

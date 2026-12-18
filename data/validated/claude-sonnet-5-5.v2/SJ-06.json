@@ -1,0 +1,322 @@
+{
+ "docId": "SJ-06",
+ "kind": "BASE",
+ "title": "Fairholme Capital Management, L.L.C. Investment Management Agreement (St. Joe)",
+ "datedAsOf": "2019-08-23",
+ "effectiveFrom": "2019-08-23",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "SJ-06",
+  "start": 190,
+  "end": 239,
+  "exact": "made and entered into this 23 day of August, 2019"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Prior written or oral agreements between the parties (earlier Fairholme/FTC agreements)",
+ "rules": [
+  {
+   "docId": "SJ-06",
+   "key": "BUCKET/CASH_AND_EQUIVALENTS/MIN",
+   "accountScope": null,
+   "title": "Minimum cash and equivalents",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "CASH_AND_EQUIVALENTS",
+    "subjectDetail": "Cash, Commercial Paper, Deposit accounts, US Treasury Bills, SEC registered Money Market Funds",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "St. Joe Investment Portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "25",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-06",
+    "start": 46327,
+    "end": 46418,
+    "exact": "Cash & Cash Equivalents must comprise no less than 25% of the St. Joe Investment Portfolio."
+   },
+   "thresholdSpan": {
+    "docId": "SJ-06",
+    "start": 46365,
+    "end": 46381,
+    "exact": "no less than 25%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "SJ-06",
+   "key": "BUCKET/EQUITY/MAX",
+   "accountScope": null,
+   "title": "Maximum aggregate equity",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "EQUITY",
+    "subjectDetail": "common stock, preferred stock or other equity investments",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "St. Joe Investment Portfolio market value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "25",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-06",
+    "start": 46550,
+    "end": 46744,
+    "exact": "The aggregate market value of investments in common stock, preferred stock or other equity investments cannot exceed 25% of the St. Joe Investment Portfolio market value at the time of purchase."
+   },
+   "thresholdSpan": {
+    "docId": "SJ-06",
+    "start": 46653,
+    "end": 46670,
+    "exact": "cannot exceed 25%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "SJ-06",
+   "key": "ELIGIBILITY/PROHIBIT/PRIVATE_OR_RESTRICTED",
+   "accountScope": null,
+   "title": "Common stock limited to exchange-traded",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "PRIVATE_OR_RESTRICTED"
+    ],
+    "subjectDetail": "non exchange-traded common equities"
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-06",
+    "start": 46758,
+    "end": 46834,
+    "exact": "common stock investments shall be limited to exchange-traded common equities"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "SJ-06",
+   "key": "OWNERSHIP/COMMON_EQUITY",
+   "accountScope": null,
+   "title": "Maximum ownership of a single issuer",
+   "spec": {
+    "kind": "OWNERSHIP",
+    "subject": "COMMON_EQUITY",
+    "limit": {
+     "cmp": "LTE",
+     "value": "5",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-06",
+    "start": 46836,
+    "end": 46884,
+    "exact": "shall not exceed 5% ownership of a single issuer"
+   },
+   "thresholdSpan": {
+    "docId": "SJ-06",
+    "start": 46853,
+    "end": 46865,
+    "exact": "5% ownership"
+   },
+   "flags": []
+  },
+  {
+   "docId": "SJ-06",
+   "key": "ABSOLUTE_AMOUNT/COMMON_EQUITY",
+   "accountScope": null,
+   "title": "Cumulative common stock dollar cap",
+   "spec": {
+    "kind": "ABSOLUTE_AMOUNT",
+    "subject": "COMMON_EQUITY",
+    "subjectDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "100000000",
+     "unit": "USD"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-06",
+    "start": 46889,
+    "end": 47003,
+    "exact": "cumulatively, the common stock held in the St. Joe Investment Portfolio shall not exceed $100,000,000 market value"
+   },
+   "thresholdSpan": {
+    "docId": "SJ-06",
+    "start": 46978,
+    "end": 47003,
+    "exact": "$100,000,000 market value"
+   },
+   "flags": []
+  },
+  {
+   "docId": "SJ-06",
+   "key": "CONCENTRATION/ISSUER/MAX",
+   "accountScope": null,
+   "title": "Single issuer concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "St. Joe Investment Portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": "10"
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-06",
+    "start": 47008,
+    "end": 47401,
+    "exact": "With the exception of the U.S. Government, the cumulative investment in any one issuer (including investments in the issuer’s bonds, preferred stock, common of other equity) may not exceed 10% of the St. Joe Investment Portfolio. This amount can be increased to 15% of the St. Joe Investment Portfolio if at least two St. Joe Board Investment Committee members vote in favor of the investment."
+   },
+   "thresholdSpan": {
+    "docId": "SJ-06",
+    "start": 47257,
+    "end": 47273,
+    "exact": "increased to 15%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "SJ-06",
+   "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/MAX",
+   "accountScope": null,
+   "title": "Average duration of fixed coupon bonds",
+   "spec": {
+    "kind": "PORTFOLIO_METRIC",
+    "metric": "AVERAGE_DURATION",
+    "universe": "FIXED_INCOME",
+    "limit": {
+     "cmp": "LT",
+     "value": "10",
+     "unit": "YEARS"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-06",
+    "start": 47405,
+    "end": 47486,
+    "exact": "The average aggregate duration of fixed coupon bonds must be less than ten years."
+   },
+   "thresholdSpan": {
+    "docId": "SJ-06",
+    "start": 47466,
+    "end": 47485,
+    "exact": "less than ten years"
+   },
+   "flags": []
+  },
+  {
+   "docId": "SJ-06",
+   "key": "ELIGIBILITY/PROHIBIT/AFFILIATED_FUNDS",
+   "accountScope": null,
+   "title": "No investment in funds advised by FTC or FCM",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "AFFILIATED_FUNDS"
+    ],
+    "subjectDetail": "shares of any fund advised by FTC or FCM"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "SJ-06",
+    "start": 47602,
+    "end": 47675,
+    "exact": "There shall be no investments in shares of any fund advised by FTC or FCM"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "SJ-06",
+   "key": "ELIGIBILITY/ALLOW_ONLY@st-joe-corporate-services-llc",
+   "accountScope": "St. Joe Corporate Services, LLC",
+   "title": "St. Joe Corporate Services account eligible investments",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "ALLOW_ONLY",
+    "subjects": [
+     "OTHER"
+    ],
+    "subjectDetail": "U.S. Treasury Bills and SEC registered Money Market Funds only"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "SJ-06",
+    "start": 48014,
+    "end": 48161,
+    "exact": "The account maintained in the name of St. Joe Corporate Services, LLC can only invest in U.S. Treasury Bills and SEC registered Money Market Funds."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Compliance is determined at the time of purchase, based on transaction price, relative to cumulative market value of the St. Joe Investment Portfolio.",
+   "span": {
+    "docId": "SJ-06",
+    "start": 45737,
+    "end": 45891,
+    "exact": "Compliance with these investment guidelines will be determined, assuming a transaction has occurred, at the time of purchase for each potential investment"
+   }
+  },
+  {
+   "kind": "PASSIVE_BREACH_EXCLUSION",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Restrictions are not breached by changes in value or status after purchase.",
+   "span": {
+    "docId": "SJ-06",
+    "start": 5894,
+    "end": 6051,
+    "exact": "the investment restrictions set forth in Schedule B will not be deemed breached as a result of changes in value or status of an investment following purchase"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Single issuer concentration",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Issuer limit can rise from 10% to 15% if at least two Board Investment Committee members vote in favor.",
+   "span": {
+    "docId": "SJ-06",
+    "start": 47238,
+    "end": 47401,
+    "exact": "This amount can be increased to 15% of the St. Joe Investment Portfolio if at least two St. Joe Board Investment Committee members vote in favor of the investment."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

@@ -1,0 +1,68 @@
+{
+ "docId": "GL-13",
+ "kind": "SIDE_LETTER",
+ "title": "Letter agreement dated August 5, 2020",
+ "datedAsOf": "2020-08-05",
+ "effectiveFrom": "2020-07-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "GL-13",
+  "start": 1148,
+  "end": 1261,
+  "exact": "from July 1, 2020 until such date on which neither Greenlight Re nor GRIL is a limited partner in the Partnership"
+ },
+ "guidelineEffect": "AMENDS_LISTED",
+ "priorInstruments": "Amended and restated exempted limited partnership agreement of Solasglas Investments, LP dated August 30, 2018, as amended",
+ "rules": [
+  {
+   "docId": "GL-13",
+   "key": "BUCKET/ALL_INVESTMENTS/MAX",
+   "accountScope": null,
+   "title": "Deployed GLRE Investment Portfolio cap at 50% of GLRE Surplus",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "ALL_INVESTMENTS",
+    "subjectDetail": "Deployed GLRE Investment Portfolio: gross long exposure (delta adjusted for derivatives) held in the Partnership for Greenlight Re and GRIL",
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "GLRE Surplus: shareholders' equity of Greenlight Capital Re, per most recent quarterly U.S. GAAP financial statements adjusted monthly for Net Profits and Net Losses",
+    "limit": {
+     "cmp": "LTE",
+     "value": "50",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "GL-13",
+    "start": 1319,
+    "end": 1455,
+    "exact": "the Deployed GLRE Investment Portfolio (as defined below) shall not exceed an amount equal to 50% of the GLRE Surplus (as defined below)"
+   },
+   "thresholdSpan": {
+    "docId": "GL-13",
+    "start": 1413,
+    "end": 1436,
+    "exact": "50% of the GLRE Surplus"
+   },
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "CURE",
+   "appliesTo": "Deployed GLRE Investment Portfolio cap at 50% of GLRE Surplus",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "If the cap is exceeded, the General Partner and Investment Advisor will use commercially reasonable efforts to promptly liquidate Excess Assets into Non-Risk Assets as needed to comply.",
+   "span": {
+    "docId": "GL-13",
+    "start": 1570,
+    "end": 1824,
+    "exact": "the General Partner and the Investment Advisor will use their respective commercially reasonable efforts to promptly liquidate positions in Excess Assets to Non-Risk Assets (as defined below) as may be necessary to comply with the preceding paragraph (a)"
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

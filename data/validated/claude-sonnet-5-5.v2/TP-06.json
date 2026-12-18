@@ -1,0 +1,35 @@
+{
+ "docId": "TP-06",
+ "kind": "BASE",
+ "title": "INVESTMENT MANAGEMENT AGREEMENT",
+ "datedAsOf": "2020-08-06",
+ "effectiveFrom": "2020-08-06",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "TP-06",
+  "start": 183,
+  "end": 309,
+  "exact": "dated as of August 6, 2020 and effective as of the Effective Date (as defined in the Partnership Agreement (as defined below))"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": null,
+ "rules": [],
+ "provisions": [
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 15,
+   "dayType": "BUSINESS",
+   "anchor": "NOTICE",
+   "statement": "After the Company revises the Investment Guidelines to conform to a change in Applicable Investment Law, the Investment Manager must bring the Non-Sub-Advisory Portfolio into compliance within 15 Business Days of receiving the revised guidelines.",
+   "span": {
+    "docId": "TP-06",
+    "start": 9105,
+    "end": 9374,
+    "exact": "the Investment Manager shall take any actions necessary to bring the Non-Sub-Advisory Portfolio in compliance with the revised Investment Guidelines as soon as practicable but in any event no later than 15 Business Days after receiving the revised Investment Guidelines"
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}
