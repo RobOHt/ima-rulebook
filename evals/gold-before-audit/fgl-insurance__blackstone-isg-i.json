@@ -1,0 +1,2951 @@
+{
+  "relationship": "fgl-insurance__blackstone-isg-i",
+  "documents": [
+    {
+      "docId": "FG-01",
+      "kind": "BASE",
+      "effectiveFrom": "2017-11-30",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This Investment Management Agreement (the “Agreement”), dated as of November 30, 2017",
+      "rules": [
+        {
+          "key": "QUALITATIVE/derivatives-only-under-the-company-s-derivative-",
+          "title": "Derivatives only under the Company's derivative use plan",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Derivative and asset hedging transactions must be permitted by the Investment Guidelines and follow the derivative use plan adopted by the Company's Board of Directors."
+          },
+          "timing": "UNSTATED",
+          "quote": "The Company hereby authorizes the Investment Manager to enter into, in the name, and on behalf, of the Company, such over-the-counter, exchange traded and other asset hedging and derivative transactions with respect to the Account (including executing any and all contracts or agreements related thereto) as are permitted pursuant to the Investment Guidelines and in accordance with the Company’s derivative use plan as adopted by the Company’s Board of Directors (each such transaction, a “Derivative Transaction”) and any such Derivative Transaction shall be the responsibility of the Company.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Body Section 9 (Asset Hedging Activities): a conditioned authorization that binds derivative activity to the Guidelines and the Board-adopted derivative use plan."
+        },
+        {
+          "key": "ELIGIBILITY/ALLOW_ONLY",
+          "title": "Eligible investments under Iowa Code Section 511.8",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "ALLOW_ONLY",
+            "subjects": [
+              "US_GOVERNMENT_AND_AGENCY",
+              "CASH_AND_EQUIVALENTS",
+              "FIXED_INCOME",
+              "PREFERRED_EQUITY",
+              "COMMON_EQUITY",
+              "CONVERTIBLES",
+              "STRUCTURED_SECURITIES",
+              "REAL_ESTATE",
+              "DERIVATIVES",
+              "OTHER"
+            ],
+            "subjectDetail": "Investments permitted by Section 511.8 of the Iowa Insurance Code and related regulations, including items (i)-(xiv): U.S. Treasury and agency securities, cash equivalents, money-market securities and commercial paper; government and corporate debt and loans; preferred and common stock; convertibles; MBS, ABS and resecuritizations; REIT securities and real estate; derivatives for hedging purposes; OTHER = mezzanine real estate loans, repurchase and reverse repurchase agreements, partnership interests, commercial mortgage whole loans and equipment loans"
+          },
+          "timing": "UNSTATED",
+          "quote": "The Investment Manager shall have full authority to buy and sell the investments for the Company to the extent permitted by Section 511.8 of the Iowa Insurance Code and related regulations, including as described below:",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Eligible Investments: the list (i)-(xiv) is introduced by 'including' and the binding bound is Iowa Code Section 511.8; item (xiv) admits derivatives only 'for hedging purposes'."
+        },
+        {
+          "key": "BUCKET/NAIC_3_TO_6/MAX",
+          "title": "NAIC 3-6 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "NAIC_3_TO_6",
+            "subjectDetail": null,
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "The portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "20",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 3-6 | 0% - 20%",
+          "thresholdQuote": "0% - 20%",
+          "importance": "KEY",
+          "notes": "Credit Quality Limits table ('The portfolio is managed within the following rating guidelines.'); range 0%-20%, only the maximum binds. The NAIC 1 and 2 row (0%-100%) does not bind. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/NAIC_4_TO_6/MAX",
+          "title": "NAIC 4-6 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "NAIC_4_TO_6",
+            "subjectDetail": null,
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "The portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 4-6 | 0% - 10%",
+          "thresholdQuote": "0% - 10%",
+          "importance": "KEY",
+          "notes": "Range 0%-10%, only the maximum binds. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/NAIC_5_TO_6/MAX",
+          "title": "NAIC 5-6 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "NAIC_5_TO_6",
+            "subjectDetail": null,
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "The portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 5-6 | 0% - 3%",
+          "thresholdQuote": "0% - 3%",
+          "importance": "KEY",
+          "notes": "Range 0%-3%, only the maximum binds. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/NAIC_6/MAX",
+          "title": "NAIC 6 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "NAIC_6",
+            "subjectDetail": null,
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "The portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 6 | 0% - 1%",
+          "thresholdQuote": "0% - 1%",
+          "importance": "KEY",
+          "notes": "Range 0%-1%, only the maximum binds. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/OTHER:commercial-mortgage-whole-loans/MAX",
+          "title": "Commercial mortgage whole loans maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "commercial mortgage whole loans",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "45",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Commercial Mortgage Whole Loans 45%",
+          "thresholdQuote": "45%",
+          "importance": "KEY",
+          "notes": "Asset Class Requirements item; the text attaches no 'maximum' or 'minimum' word to 45% and states no base. Read as a cap on the asset class. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "QUALITATIVE/first-lien-ltv-no-greater-than-90",
+          "title": "First lien LTV no greater than 90",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "First lien commercial mortgage whole loans must have a loan-to-value ratio no greater than 90."
+          },
+          "timing": "UNSTATED",
+          "quote": "First lien LTV must be no greater than 90",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Per-loan characteristic of commercial mortgage whole loans; the text omits the % sign."
+        },
+        {
+          "key": "QUALITATIVE/second-lien-at-most-70-of-equity-above-first-mor",
+          "title": "Second lien at most 70% of equity above first mortgage",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "A second lien may not exceed 70% of the amount by which the property's fair market value exceeds the amount outstanding under the first mortgage."
+          },
+          "timing": "UNSTATED",
+          "quote": "Second lien cannot exceed 70% of the amount by which the FMV of the property exceeds the amount outstanding under the first mortgage.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Per-loan characteristic of commercial mortgage whole loans."
+        },
+        {
+          "key": "BUCKET/REAL_ESTATE/MAX",
+          "title": "Owned real estate maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "REAL_ESTATE",
+            "subjectDetail": "owned real estate",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 10% in owned real estate.",
+          "thresholdQuote": "No more than 10%",
+          "importance": "MINOR",
+          "notes": "Sub-bullet under commercial mortgage whole loans; base unstated. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/COMMON_EQUITY/MAX",
+          "title": "Unaffiliated common stock maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "COMMON_EQUITY",
+            "subjectDetail": "unaffiliated common stock",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 10% of the portfolio may be invested in unaffiliated common stock.",
+          "thresholdQuote": "No more than 10%",
+          "importance": "KEY",
+          "notes": "All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "QUALITATIVE/preferred-stock-and-hybrid-eligibility",
+          "title": "Preferred stock and hybrid eligibility",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Preferred shares and hybrid securities may be bought only from solvent U.S. and Canadian institutions and only if rated NAIC 1-2, or the issuer's earnings covered fixed charges and preferred dividends at least 1.5 times in each of the five fiscal years before acquisition, or the preferred stock is investment grade as defined by the Commissioner at acquisition."
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The Company may invest in preferred shares and hybrid securities of solvent institutions in the U.S. and Canada that are either rated NAIC 1-2 or the net earnings available for fixed charges and preferred dividends of the issuing corporation has been for each of the five fiscal years immediately preceding the date of acquisition, not less than 1.5 times the sum of the annual fixed charges and the contingent interest, if any, and the annual preferred dividend requirements as of the date of acquisition; or at the date of acquisition the preferred stock is investment grade as defined by the Commissioner by rule.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Tested as of the date of acquisition."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Preferred stock single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "PREFERRED_EQUITY",
+            "exempt": [],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 2% of the portfolio may be invested in the preferred stock of an unaffiliated single issuer.",
+          "thresholdQuote": "No more than 2%",
+          "importance": "MINOR",
+          "notes": "Preferred stock of any one unaffiliated issuer. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#2",
+          "title": "Common stock single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "COMMON_EQUITY",
+            "exempt": [],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "0.5",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 0.5% of the portfolio may be invested in the common stock of an unaffiliated single issuer.",
+          "thresholdQuote": "No more than 0.5%",
+          "importance": "MINOR",
+          "notes": "Common stock of any one unaffiliated issuer. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX",
+          "title": "Unlisted common stock maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "PRIVATE_OR_RESTRICTED",
+            "subjectDetail": "common stock not listed on a foreign or U.S. securities exchange",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "4",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 4% of the portfolio may be invested in common stock that is not listed on a foreign or U.S. securities exchange.",
+          "thresholdQuote": "No more than 4%",
+          "importance": "MINOR",
+          "notes": "Unlisted common stock; PRIVATE_OR_RESTRICTED chosen over COMMON_EQUITY because listing is what defines the bucket (COMMON_EQUITY would collide with the 10% unaffiliated common stock rule). All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/OTHER:partnership-interests/MAX",
+          "title": "Partnership interests maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "partnership interests",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 10% of the portfolio may be invested in partnership interests.",
+          "thresholdQuote": "No more than 10%",
+          "importance": "KEY",
+          "notes": "Item 4 Partnership Limit. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/FOREIGN_ISSUERS/MAX",
+          "title": "Foreign issuers aggregate maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "FOREIGN_ISSUERS",
+            "subjectDetail": "securities issued by foreign issuers (sovereign, quasi-sovereign or corporate), excluding Canada",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "25",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Investments in securities issued by foreign issuers (whether sovereign, quasi-sovereign or corporate) may not in aggregate exceed 25%.",
+          "thresholdQuote": "may not in aggregate exceed 25%",
+          "importance": "KEY",
+          "notes": "Canada is excluded ('Foreign Issuers (Note: Excludes Canada)'); CLOs with a U.S. co-issuer that must hold at least 80% U.S. obligors are not foreign investments and sit outside Item 5. Foreign investments also count within the asset class limits. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "CONCENTRATION/COUNTRY/MAX",
+          "title": "Single AAA foreign jurisdiction maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "COUNTRY",
+            "universe": "FOREIGN_ISSUERS",
+            "exempt": [],
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "5",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Investments in securities issued from a single foreign jurisdiction (other than the United Kingdom), which are rated AAA, may not exceed 5%.",
+          "thresholdQuote": "may not exceed 5%",
+          "importance": "MINOR",
+          "notes": "Tier: each foreign jurisdiction rated AAA other than the United Kingdom (which has its own 4% cap). Canada is excluded ('Foreign Issuers (Note: Excludes Canada)'); CLOs with a U.S. co-issuer that must hold at least 80% U.S. obligors are not foreign investments and sit outside Item 5."
+        },
+        {
+          "key": "CONCENTRATION/COUNTRY/MAX#2",
+          "title": "Single non-AAA foreign jurisdiction maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "COUNTRY",
+            "universe": "FOREIGN_ISSUERS",
+            "exempt": [],
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Investments in securities issued from a single foreign jurisdiction, which are not rated AAA, may not exceed 2%.",
+          "thresholdQuote": "may not exceed 2%",
+          "importance": "MINOR",
+          "notes": "Tier: each foreign jurisdiction not rated AAA. Canada is excluded ('Foreign Issuers (Note: Excludes Canada)'); CLOs with a U.S. co-issuer that must hold at least 80% U.S. obligors are not foreign investments and sit outside Item 5."
+        },
+        {
+          "key": "BUCKET/OTHER:united-kingdom/MAX",
+          "title": "United Kingdom maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "United Kingdom",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "4",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Note: Investments in securities of the United Kingdom may not exceed 4%.",
+          "thresholdQuote": "may not exceed 4%",
+          "importance": "MINOR",
+          "notes": "Country-specific cap; the United Kingdom is carved out of the 5% AAA-jurisdiction cap. Caps differ by country, so the named country is a BUCKET with the country in subjectDetail."
+        },
+        {
+          "key": "BUCKET/NON_BASE_CURRENCY/MAX",
+          "title": "Foreign currency denominated maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "NON_BASE_CURRENCY",
+            "subjectDetail": "investments denominated in foreign currencies (unhedged)",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Investments denominated in foreign currencies may not exceed 10%.",
+          "thresholdQuote": "may not exceed 10%",
+          "importance": "KEY",
+          "notes": "An investment whose foreign currency risk is hedged is not considered foreign currency denominated."
+        },
+        {
+          "key": "CONCENTRATION/CURRENCY/MAX",
+          "title": "Currency of a sub-NAIC 1 sovereign maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "CURRENCY",
+            "universe": "NON_BASE_CURRENCY",
+            "exempt": [],
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 3% can be denominated in the currency of any foreign jurisdiction that has a sovereign debt rating of less than NAIC 1.",
+          "thresholdQuote": "No more than 3%",
+          "importance": "MINOR",
+          "notes": "Tier: currencies of foreign jurisdictions whose sovereign debt rating is below NAIC 1. Read as a per-currency cap ('the currency of any foreign jurisdiction'); an aggregate reading across all such currencies is possible."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#3",
+          "title": "Single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [],
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Limit: | 3% of admitted assets per single issuer (or pool of assets, in the case of ABS), except for RMBS/CMBS.",
+          "thresholdQuote": "3% of admitted assets",
+          "importance": "KEY",
+          "notes": "General single issuer limit; an ABS pool counts as an issuer. RMBS/CMBS are excluded here and limited per pool (#4); the vocabulary has no RMBS/CMBS subject, so exempt stays empty."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#4",
+          "title": "RMBS/CMBS per pool maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "STRUCTURED_SECURITIES",
+            "exempt": [],
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "5",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "RMBS/CBMS Limit: | 5% of admitted assets per pool of assets.",
+          "thresholdQuote": "5% of admitted assets",
+          "importance": "MINOR",
+          "notes": "RMBS/CMBS (the text writes 'RMBS/CBMS'), per pool of assets."
+        },
+        {
+          "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX",
+          "title": "Mortgage loans per parcel maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "SINGLE_INVESTMENT",
+            "universe": "OTHER",
+            "exempt": [],
+            "denominator": "OTHER",
+            "denominatorDetail": "of legal reserve",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Mortgage Loans: | 2% of legal reserve in any single parcel of property.",
+          "thresholdQuote": "2% of legal reserve",
+          "importance": "MINOR",
+          "notes": "Universe: mortgage loans; group: a single parcel of property; base: the legal reserve."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#5",
+          "title": "Miscellaneous investment bucket single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "OTHER",
+            "exempt": [],
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Investment Bucket: | 3% per single issuer.",
+          "thresholdQuote": "3% per single issuer",
+          "importance": "MINOR",
+          "notes": "Miscellaneous ('basket') investment bucket, per issuer; base unstated. The row label 'Miscellaneous' sits on the preceding line in this filing."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#6",
+          "title": "NAIC 3 single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "NAIC_3_TO_6",
+            "exempt": [],
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 3: | 1% of admitted assets",
+          "thresholdQuote": "1% of admitted assets",
+          "importance": "KEY",
+          "notes": "Single Issuer Limit by Rating, tier NAIC 3. NAIC_3_TO_6 is the nearest universe; NAIC 4-6 issuers carry the stricter 0.5% tier (#7)."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#7",
+          "title": "NAIC 4-6 single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "NAIC_4_TO_6",
+            "exempt": [],
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "0.5",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 4-6: | 0.5% of admitted assets",
+          "thresholdQuote": "0.5% of admitted assets",
+          "importance": "KEY",
+          "notes": "Single Issuer Limit by Rating, tier NAIC 4-6."
+        },
+        {
+          "key": "QUALITATIVE/repo-securities-lending-and-dollar-rolls-only-to",
+          "title": "Repo, securities lending and dollar rolls only to bridge funding gaps",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Reverse repurchase, securities lending and dollar roll transactions may be used only to bridge short-term funding gaps."
+          },
+          "timing": "UNSTATED",
+          "quote": "Reverse repurchase, securities lending and dollar transactions may be utilized for the purpose of bridging short term funding gaps.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Item 7 purpose restriction."
+        },
+        {
+          "key": "PORTFOLIO_METRIC/MAXIMUM_MATURITY/MAX",
+          "title": "Repo, securities lending and dollar roll term at most one year",
+          "accountScope": null,
+          "spec": {
+            "kind": "PORTFOLIO_METRIC",
+            "metric": "MAXIMUM_MATURITY",
+            "universe": "OTHER",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "YEARS"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Any transaction must terminate no later than one year from its inception.",
+          "thresholdQuote": "no later than one year from its inception",
+          "importance": "MINOR",
+          "notes": "Universe: reverse repurchase, securities lending and dollar roll transactions; the term runs from inception."
+        },
+        {
+          "key": "BUCKET/OTHER:securities-lending-repurchase-or-reverse-repurch/MAX",
+          "title": "Securities lending and repo maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "securities lending, repurchase or reverse repurchase agreements",
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 10% of admitted assets may be subject to securities lending, repurchase or reverse repurchase agreements.",
+          "thresholdQuote": "No more than 10% of admitted assets",
+          "importance": "KEY",
+          "notes": "Excludes collateral posted to the FHLB."
+        },
+        {
+          "key": "QUALITATIVE/dollar-roll-cash-at-least-100-of-market-value",
+          "title": "Dollar roll cash at least 100% of market value",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "In a dollar roll transaction, the cash received by the Company must equal at least 100% of the market value of the securities transferred to the counterparty."
+          },
+          "timing": "UNSTATED",
+          "quote": "In a dollar roll transaction (the sale of securities issued, assumed, or guaranteed by the federal housing agencies with the obligation to purchase no more than 96 days later substantially similar securities), cash received by the Company must equal at least 100% of the market value of the securities transferred to the counterparty.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Per-transaction collateral requirement; a dollar roll is defined as a sale of agency securities with an obligation to repurchase no more than 96 days later."
+        },
+        {
+          "key": "QUALITATIVE/derivatives-for-hedging-only",
+          "title": "Derivatives for hedging only",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Derivatives may be used only in hedging transactions."
+          },
+          "timing": "UNSTATED",
+          "quote": "Derivatives may be used in hedging transactions.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Item 9; Eligible Investments item (xiv) admits derivatives only 'for hedging purposes'."
+        },
+        {
+          "key": "BUCKET/DERIVATIVES/MAX",
+          "title": "Purchased options, caps, floors and warrants maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "DERIVATIVES",
+            "subjectDetail": "options, caps, floors and warrants purchased and used in hedging (not attached to another instrument)",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "7.5",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Options, caps, floors and warrants not attached to another financial instrument purchased and used in hedging are limited to 7.5%.",
+          "thresholdQuote": "limited to 7.5%",
+          "importance": "MINOR",
+          "notes": "Base unstated."
+        },
+        {
+          "key": "BUCKET/DERIVATIVES/MAX#2",
+          "title": "Written options, caps, floors and warrants maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "DERIVATIVES",
+            "subjectDetail": "warrants, options, caps and floors written in hedging transactions",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Warrants, options, caps and floors written in hedging transactions are limited to 3%.",
+          "thresholdQuote": "limited to 3%",
+          "importance": "MINOR",
+          "notes": "Base unstated."
+        },
+        {
+          "key": "BUCKET/DERIVATIVES/MAX#3",
+          "title": "Collars, swaps, forwards and futures potential exposure maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "DERIVATIVES",
+            "subjectDetail": "potential exposure of collars, swaps, forwards and futures used in hedging",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "6.5",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Potential exposure of collars, swaps, forwards and futures used in hedging transactions are limited to 6.5%.",
+          "thresholdQuote": "limited to 6.5%",
+          "importance": "MINOR",
+          "notes": "Measured as potential exposure; base unstated."
+        },
+        {
+          "key": "QUALITATIVE/counterparty-exposure-per-iowa-chapter-49",
+          "title": "Counterparty exposure per Iowa Chapter 49",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Counterparty exposure limits in hedging transactions apply as calculated under Chapter 49 of the Iowa Insurance Regulations."
+          },
+          "timing": "UNSTATED",
+          "quote": "Counterparty exposure limits in hedging transactions are to be calculated in accordance with Chapter 49 of the Iowa Insurance Regulations.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Limit incorporated by reference to Iowa regulation."
+        },
+        {
+          "key": "BUCKET/OTHER:real-estate-mezzanine-loans-naic-cm3/MAX",
+          "title": "Real estate mezzanine loans NAIC CM3 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "real estate mezzanine loans NAIC CM3",
+            "denominator": "OTHER",
+            "denominatorDetail": "of legal reserve",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Maximum of 2% of legal reserve for all real estate mezzanine loans classified as NAIC CM3.",
+          "thresholdQuote": "Maximum of 2% of legal reserve",
+          "importance": "MINOR",
+          "notes": "Item 10."
+        },
+        {
+          "key": "BUCKET/OTHER:real-estate-mezzanine-loans-naic-cm4/MAX",
+          "title": "Real estate mezzanine loans NAIC CM4 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "real estate mezzanine loans NAIC CM4",
+            "denominator": "OTHER",
+            "denominatorDetail": "of legal reserve",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Maximum of 1% of legal reserve for all real estate mezzanine loans classified as NAIC CM4.",
+          "thresholdQuote": "Maximum of 1% of legal reserve",
+          "importance": "MINOR",
+          "notes": "Item 10."
+        },
+        {
+          "key": "QUALITATIVE/equipment-trust-obligations-secured-by-transport",
+          "title": "Equipment trust obligations secured by transportation equipment",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Equipment trust obligations must be secured by transportation equipment used in whole or in part in the U.S. or Canada."
+          },
+          "timing": "UNSTATED",
+          "quote": "Must be secured by transportation equipment used in whole or in part in the U.S. or Canada.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Item 11."
+        },
+        {
+          "key": "BUCKET/OTHER:equipment-trust-obligations/MAX",
+          "title": "Equipment trust obligations maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "equipment trust obligations",
+            "denominator": "OTHER",
+            "denominatorDetail": "of legal reserve",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Maximum 10% of legal reserve; maximum 2% of legal reserve in any single corporation.",
+          "thresholdQuote": "Maximum 10% of legal reserve",
+          "importance": "MINOR",
+          "notes": "Item 11."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#8",
+          "title": "Equipment trust obligations single corporation maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "OTHER",
+            "exempt": [],
+            "denominator": "OTHER",
+            "denominatorDetail": "of legal reserve",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Maximum 10% of legal reserve; maximum 2% of legal reserve in any single corporation.",
+          "thresholdQuote": "maximum 2% of legal reserve in any single corporation",
+          "importance": "MINOR",
+          "notes": "Item 11; universe: equipment trust obligations."
+        },
+        {
+          "key": "QUALITATIVE/affiliated-fund-investments-of-3-or-more-need-co",
+          "title": "Affiliated Fund investments of 3% or more need Commissioner non-disapproval",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "An investment in an Affiliated Fund equal to or above 3% of the Company's admitted assets requires written notice to the Iowa Insurance Commissioner at least 30 days in advance and the Commissioner's non-disapproval."
+          },
+          "timing": "UNSTATED",
+          "quote": "Any investment in an Affiliated Fund equal to or in excess of three percent of the Company’s admitted assets shall require written notice to the Commissioner at least thirty days prior to such investment and the non-disapproval of the Commissioner.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Item 12; Affiliated Funds are vehicles controlled and managed by affiliates of the Investment Manager. No hard cap, so not a CONCENTRATION with approvalAbove. Deleted in FG-02."
+        }
+      ],
+      "notes": "Original agreement; it states only a 'dated as of' date (November 30, 2017), used as effectiveFrom. Schedule I limits are measured at statutory book value, and Section 6(b)(iii) relieves the manager of liability for passive breaches (market value changes, flows, rebalancing). Not encoded as restrictions: the Iowa-law amendment undertakings (Schedule I preamble, Section 2(b)), Board Oversight, Item 8 FX Exposures (a Company undertaking), Form B reporting, and the cross-trade and agency cross permissions of Section 20(d)-(e)."
+    },
+    {
+      "docId": "FG-02",
+      "kind": "AMENDED_AND_RESTATED",
+      "effectiveFrom": "2019-10-01",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "dated as of December 31, 2019 (the “Amendment Date”) and effective as of October 1, 2019 (the “Effective Date”)",
+      "rules": [
+        {
+          "key": "QUALITATIVE/derivatives-only-under-the-company-s-derivative-",
+          "title": "Derivatives only under the Company's derivative use plan",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Derivative and asset hedging transactions must be permitted by the Investment Guidelines and follow the derivative use plan adopted by the Company's Board of Directors."
+          },
+          "timing": "UNSTATED",
+          "quote": "The Company hereby authorizes the Investment Manager to enter into, in the name, and on behalf, of the Company, such over-the-counter, exchange traded and other asset hedging and derivative transactions with respect to the Account (including executing any and all contracts or agreements related thereto) as are permitted pursuant to the Investment Guidelines and in accordance with the Company’s derivative use plan as adopted by the Company’s Board of Directors (each such transaction, a “Derivative Transaction”) and any such Derivative Transaction shall be the responsibility of the Company.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Body Section 9 (Asset Hedging Activities): a conditioned authorization that binds derivative activity to the Guidelines and the Board-adopted derivative use plan."
+        },
+        {
+          "key": "ELIGIBILITY/ALLOW_ONLY",
+          "title": "Eligible investments under Iowa Code Section 511.8",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "ALLOW_ONLY",
+            "subjects": [
+              "US_GOVERNMENT_AND_AGENCY",
+              "CASH_AND_EQUIVALENTS",
+              "FIXED_INCOME",
+              "PREFERRED_EQUITY",
+              "COMMON_EQUITY",
+              "CONVERTIBLES",
+              "STRUCTURED_SECURITIES",
+              "REAL_ESTATE",
+              "DERIVATIVES",
+              "OTHER"
+            ],
+            "subjectDetail": "Investments permitted by Section 511.8 of the Iowa Insurance Code and related regulations, including items (i)-(xiv): U.S. Treasury and agency securities, cash equivalents, money-market securities and commercial paper; government and corporate debt and loans; preferred and common stock; convertibles; MBS, ABS and resecuritizations; REIT securities and real estate; derivatives for hedging purposes; OTHER = mezzanine real estate loans, repurchase and reverse repurchase agreements, partnership interests, commercial mortgage whole loans and equipment loans"
+          },
+          "timing": "UNSTATED",
+          "quote": "The Investment Manager shall have full authority to buy and sell the investments for the Company to the extent permitted by Section 511.8 of the Iowa Insurance Code and related regulations, including as described below:",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Eligible Investments: the list (i)-(xiv) is introduced by 'including' and the binding bound is Iowa Code Section 511.8; item (xiv) admits derivatives only 'for hedging purposes'."
+        },
+        {
+          "key": "BUCKET/NAIC_3_TO_6/MAX",
+          "title": "NAIC 3-6 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "NAIC_3_TO_6",
+            "subjectDetail": null,
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "The portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "20",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 3-6 | 0% - 20%",
+          "thresholdQuote": "0% - 20%",
+          "importance": "KEY",
+          "notes": "Credit Quality Limits table ('The portfolio is managed within the following rating guidelines.'); range 0%-20%, only the maximum binds. The NAIC 1 and 2 row (0%-100%) does not bind. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/NAIC_4_TO_6/MAX",
+          "title": "NAIC 4-6 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "NAIC_4_TO_6",
+            "subjectDetail": null,
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "The portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 4-6 | 0% - 10%",
+          "thresholdQuote": "0% - 10%",
+          "importance": "KEY",
+          "notes": "Range 0%-10%, only the maximum binds. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/NAIC_5_TO_6/MAX",
+          "title": "NAIC 5-6 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "NAIC_5_TO_6",
+            "subjectDetail": null,
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "The portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 5-6 | 0% - 3%",
+          "thresholdQuote": "0% - 3%",
+          "importance": "KEY",
+          "notes": "Range 0%-3%, only the maximum binds. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/NAIC_6/MAX",
+          "title": "NAIC 6 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "NAIC_6",
+            "subjectDetail": null,
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "The portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 6 | 0% - 1%",
+          "thresholdQuote": "0% - 1%",
+          "importance": "KEY",
+          "notes": "Range 0%-1%, only the maximum binds. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/OTHER:commercial-mortgage-whole-loans/MAX",
+          "title": "Commercial mortgage whole loans maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "commercial mortgage whole loans",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "45",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Commercial Mortgage Whole Loans 45%",
+          "thresholdQuote": "45%",
+          "importance": "KEY",
+          "notes": "Asset Class Requirements item; the text attaches no 'maximum' or 'minimum' word to 45% and states no base. Read as a cap on the asset class. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "QUALITATIVE/first-lien-ltv-no-greater-than-90",
+          "title": "First lien LTV no greater than 90",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "First lien commercial mortgage whole loans must have a loan-to-value ratio no greater than 90."
+          },
+          "timing": "UNSTATED",
+          "quote": "First lien LTV must be no greater than 90",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Per-loan characteristic of commercial mortgage whole loans; the text omits the % sign."
+        },
+        {
+          "key": "QUALITATIVE/second-lien-at-most-70-of-equity-above-first-mor",
+          "title": "Second lien at most 70% of equity above first mortgage",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "A second lien may not exceed 70% of the amount by which the property's fair market value exceeds the amount outstanding under the first mortgage."
+          },
+          "timing": "UNSTATED",
+          "quote": "Second lien cannot exceed 70% of the amount by which the FMV of the property exceeds the amount outstanding under the first mortgage.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Per-loan characteristic of commercial mortgage whole loans."
+        },
+        {
+          "key": "BUCKET/REAL_ESTATE/MAX",
+          "title": "Owned real estate maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "REAL_ESTATE",
+            "subjectDetail": "owned real estate",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 10% in owned real estate.",
+          "thresholdQuote": "No more than 10%",
+          "importance": "MINOR",
+          "notes": "Sub-bullet under commercial mortgage whole loans; base unstated. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/COMMON_EQUITY/MAX",
+          "title": "Unaffiliated common stock maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "COMMON_EQUITY",
+            "subjectDetail": "unaffiliated common stock",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 10% of the portfolio may be invested in unaffiliated common stock.",
+          "thresholdQuote": "No more than 10%",
+          "importance": "KEY",
+          "notes": "All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "QUALITATIVE/preferred-stock-and-hybrid-eligibility",
+          "title": "Preferred stock and hybrid eligibility",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Preferred shares and hybrid securities may be bought only from solvent U.S. and Canadian institutions and only if rated NAIC 1-2, or the issuer's earnings covered fixed charges and preferred dividends at least 1.5 times in each of the five fiscal years before acquisition, or the preferred stock is investment grade as defined by the Commissioner at acquisition."
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The Company may invest in preferred shares and hybrid securities of solvent institutions in the U.S. and Canada that are either rated NAIC 1-2 or the net earnings available for fixed charges and preferred dividends of the issuing corporation has been for each of the five fiscal years immediately preceding the date of acquisition, not less than 1.5 times the sum of the annual fixed charges and the contingent interest, if any, and the annual preferred dividend requirements as of the date of acquisition; or at the date of acquisition the preferred stock is investment grade as defined by the Commissioner by rule.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Tested as of the date of acquisition."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Preferred stock single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "PREFERRED_EQUITY",
+            "exempt": [],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 2% of the portfolio may be invested in the preferred stock of an unaffiliated single issuer.",
+          "thresholdQuote": "No more than 2%",
+          "importance": "MINOR",
+          "notes": "Preferred stock of any one unaffiliated issuer. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#2",
+          "title": "Common stock single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "COMMON_EQUITY",
+            "exempt": [],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "0.5",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 0.5% of the portfolio may be invested in the common stock of an unaffiliated single issuer.",
+          "thresholdQuote": "No more than 0.5%",
+          "importance": "MINOR",
+          "notes": "Common stock of any one unaffiliated issuer. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX",
+          "title": "Unlisted common stock maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "PRIVATE_OR_RESTRICTED",
+            "subjectDetail": "common stock not listed on a foreign or U.S. securities exchange",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "4",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 4% of the portfolio may be invested in common stock that is not listed on a foreign or U.S. securities exchange.",
+          "thresholdQuote": "No more than 4%",
+          "importance": "MINOR",
+          "notes": "Unlisted common stock; PRIVATE_OR_RESTRICTED chosen over COMMON_EQUITY because listing is what defines the bucket (COMMON_EQUITY would collide with the 10% unaffiliated common stock rule). All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/OTHER:partnership-interests/MAX",
+          "title": "Partnership interests maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "partnership interests",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 10% of the portfolio may be invested in partnership interests.",
+          "thresholdQuote": "No more than 10%",
+          "importance": "KEY",
+          "notes": "Item 4 Partnership Limit. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/FOREIGN_ISSUERS/MAX",
+          "title": "Foreign issuers aggregate maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "FOREIGN_ISSUERS",
+            "subjectDetail": "securities issued by foreign issuers (sovereign, quasi-sovereign or corporate), excluding Canada",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "25",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Investments in securities issued by foreign issuers (whether sovereign, quasi-sovereign or corporate) may not in aggregate exceed 25%.",
+          "thresholdQuote": "may not in aggregate exceed 25%",
+          "importance": "KEY",
+          "notes": "Canada is excluded ('Foreign Issuers (Note: Excludes Canada)'); CLOs with a U.S. co-issuer that must hold at least 80% U.S. obligors are not foreign investments and sit outside Item 5. Foreign investments also count within the asset class limits. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "CONCENTRATION/COUNTRY/MAX",
+          "title": "Single AAA foreign jurisdiction maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "COUNTRY",
+            "universe": "FOREIGN_ISSUERS",
+            "exempt": [],
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "5",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Investments in securities issued from a single foreign jurisdiction (other than the United Kingdom), which are rated AAA, may not exceed 5%.",
+          "thresholdQuote": "may not exceed 5%",
+          "importance": "MINOR",
+          "notes": "Tier: each foreign jurisdiction rated AAA other than the United Kingdom (which has its own 4% cap). Canada is excluded ('Foreign Issuers (Note: Excludes Canada)'); CLOs with a U.S. co-issuer that must hold at least 80% U.S. obligors are not foreign investments and sit outside Item 5."
+        },
+        {
+          "key": "CONCENTRATION/COUNTRY/MAX#2",
+          "title": "Single non-AAA foreign jurisdiction maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "COUNTRY",
+            "universe": "FOREIGN_ISSUERS",
+            "exempt": [],
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Investments in securities issued from a single foreign jurisdiction, which are not rated AAA, may not exceed 2%.",
+          "thresholdQuote": "may not exceed 2%",
+          "importance": "MINOR",
+          "notes": "Tier: each foreign jurisdiction not rated AAA. Canada is excluded ('Foreign Issuers (Note: Excludes Canada)'); CLOs with a U.S. co-issuer that must hold at least 80% U.S. obligors are not foreign investments and sit outside Item 5."
+        },
+        {
+          "key": "BUCKET/OTHER:united-kingdom/MAX",
+          "title": "United Kingdom maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "United Kingdom",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "4",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Note: Investments in securities of the United Kingdom may not exceed 4%.",
+          "thresholdQuote": "may not exceed 4%",
+          "importance": "MINOR",
+          "notes": "Country-specific cap; the United Kingdom is carved out of the 5% AAA-jurisdiction cap. Caps differ by country, so the named country is a BUCKET with the country in subjectDetail."
+        },
+        {
+          "key": "BUCKET/NON_BASE_CURRENCY/MAX",
+          "title": "Foreign currency denominated maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "NON_BASE_CURRENCY",
+            "subjectDetail": "investments denominated in foreign currencies (unhedged)",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Investments denominated in foreign currencies may not exceed 10%.",
+          "thresholdQuote": "may not exceed 10%",
+          "importance": "KEY",
+          "notes": "An investment whose foreign currency risk is hedged is not considered foreign currency denominated."
+        },
+        {
+          "key": "CONCENTRATION/CURRENCY/MAX",
+          "title": "Currency of a sub-NAIC 1 sovereign maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "CURRENCY",
+            "universe": "NON_BASE_CURRENCY",
+            "exempt": [],
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 3% can be denominated in the currency of any foreign jurisdiction that has a sovereign debt rating of less than NAIC 1.",
+          "thresholdQuote": "No more than 3%",
+          "importance": "MINOR",
+          "notes": "Tier: currencies of foreign jurisdictions whose sovereign debt rating is below NAIC 1. Read as a per-currency cap ('the currency of any foreign jurisdiction'); an aggregate reading across all such currencies is possible."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#3",
+          "title": "Single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [],
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Limit: | 3% of admitted assets per single issuer (or pool of assets, in the case of ABS), except for RMBS/CMBS.",
+          "thresholdQuote": "3% of admitted assets",
+          "importance": "KEY",
+          "notes": "General single issuer limit; an ABS pool counts as an issuer. RMBS/CMBS are excluded here and limited per pool (#4); the vocabulary has no RMBS/CMBS subject, so exempt stays empty."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#4",
+          "title": "RMBS/CMBS per pool maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "STRUCTURED_SECURITIES",
+            "exempt": [],
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "5",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "RMBS/CBMS Limit: | 5% of admitted assets per pool of assets.",
+          "thresholdQuote": "5% of admitted assets",
+          "importance": "MINOR",
+          "notes": "RMBS/CMBS (the text writes 'RMBS/CBMS'), per pool of assets."
+        },
+        {
+          "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX",
+          "title": "Mortgage loans per parcel maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "SINGLE_INVESTMENT",
+            "universe": "OTHER",
+            "exempt": [],
+            "denominator": "OTHER",
+            "denominatorDetail": "of legal reserve",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Mortgage Loans: | 2% of legal reserve in any single parcel of property.",
+          "thresholdQuote": "2% of legal reserve",
+          "importance": "MINOR",
+          "notes": "Universe: mortgage loans; group: a single parcel of property; base: the legal reserve."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#5",
+          "title": "Miscellaneous investment bucket single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "OTHER",
+            "exempt": [],
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Miscellaneous Investment Bucket: | 3% per single issuer.",
+          "thresholdQuote": "3% per single issuer",
+          "importance": "MINOR",
+          "notes": "Miscellaneous ('basket') investment bucket, per issuer; base unstated."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#6",
+          "title": "NAIC 3 single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "NAIC_3_TO_6",
+            "exempt": [],
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 3: 1% of admitted assets",
+          "thresholdQuote": "1% of admitted assets",
+          "importance": "KEY",
+          "notes": "Single Issuer Limit by Rating, tier NAIC 3. NAIC_3_TO_6 is the nearest universe; NAIC 4-6 issuers carry the stricter 0.5% tier (#7)."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#7",
+          "title": "NAIC 4-6 single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "NAIC_4_TO_6",
+            "exempt": [],
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "0.5",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 4-6: 0.5% of admitted assets",
+          "thresholdQuote": "0.5% of admitted assets",
+          "importance": "KEY",
+          "notes": "Single Issuer Limit by Rating, tier NAIC 4-6."
+        },
+        {
+          "key": "QUALITATIVE/repo-securities-lending-and-dollar-rolls-only-to",
+          "title": "Repo, securities lending and dollar rolls only to bridge funding gaps",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Reverse repurchase, securities lending and dollar roll transactions may be used only to bridge short-term funding gaps."
+          },
+          "timing": "UNSTATED",
+          "quote": "Reverse repurchase, securities lending and dollar transactions may be utilized for the purpose of bridging short term funding gaps.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Item 7 purpose restriction."
+        },
+        {
+          "key": "PORTFOLIO_METRIC/MAXIMUM_MATURITY/MAX",
+          "title": "Repo, securities lending and dollar roll term at most one year",
+          "accountScope": null,
+          "spec": {
+            "kind": "PORTFOLIO_METRIC",
+            "metric": "MAXIMUM_MATURITY",
+            "universe": "OTHER",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "YEARS"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Any transaction must terminate no later than one year from its inception.",
+          "thresholdQuote": "no later than one year from its inception",
+          "importance": "MINOR",
+          "notes": "Universe: reverse repurchase, securities lending and dollar roll transactions; the term runs from inception."
+        },
+        {
+          "key": "BUCKET/OTHER:securities-lending-repurchase-or-reverse-repurch/MAX",
+          "title": "Securities lending and repo maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "securities lending, repurchase or reverse repurchase agreements",
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 10% of admitted assets may be subject to securities lending, repurchase or reverse repurchase agreements.",
+          "thresholdQuote": "No more than 10% of admitted assets",
+          "importance": "KEY",
+          "notes": "Excludes collateral posted to the FHLB."
+        },
+        {
+          "key": "QUALITATIVE/dollar-roll-cash-at-least-100-of-market-value",
+          "title": "Dollar roll cash at least 100% of market value",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "In a dollar roll transaction, the cash received by the Company must equal at least 100% of the market value of the securities transferred to the counterparty."
+          },
+          "timing": "UNSTATED",
+          "quote": "In a dollar roll transaction (the sale of securities issued, assumed, or guaranteed by the federal housing agencies with the obligation to purchase no more than 96 days later substantially similar securities), cash received by the Company must equal at least 100% of the market value of the securities transferred to the counterparty.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Per-transaction collateral requirement; a dollar roll is defined as a sale of agency securities with an obligation to repurchase no more than 96 days later."
+        },
+        {
+          "key": "QUALITATIVE/derivatives-for-hedging-only",
+          "title": "Derivatives for hedging only",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Derivatives may be used only in hedging transactions."
+          },
+          "timing": "UNSTATED",
+          "quote": "Derivatives may be used in hedging transactions.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Item 9; Eligible Investments item (xiv) admits derivatives only 'for hedging purposes'."
+        },
+        {
+          "key": "BUCKET/DERIVATIVES/MAX",
+          "title": "Purchased options, caps, floors and warrants maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "DERIVATIVES",
+            "subjectDetail": "options, caps, floors and warrants purchased and used in hedging (not attached to another instrument)",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "7.5",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Options, caps, floors and warrants not attached to another financial instrument purchased and used in hedging are limited to 7.5%.",
+          "thresholdQuote": "limited to 7.5%",
+          "importance": "MINOR",
+          "notes": "Base unstated."
+        },
+        {
+          "key": "BUCKET/DERIVATIVES/MAX#2",
+          "title": "Written options, caps, floors and warrants maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "DERIVATIVES",
+            "subjectDetail": "warrants, options, caps and floors written in hedging transactions",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Warrants, options, caps and floors written in hedging transactions are limited to 3%.",
+          "thresholdQuote": "limited to 3%",
+          "importance": "MINOR",
+          "notes": "Base unstated."
+        },
+        {
+          "key": "BUCKET/DERIVATIVES/MAX#3",
+          "title": "Collars, swaps, forwards and futures potential exposure maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "DERIVATIVES",
+            "subjectDetail": "potential exposure of collars, swaps, forwards and futures used in hedging",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "6.5",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Potential exposure of collars, swaps, forwards and futures used in hedging transactions are limited to 6.5%.",
+          "thresholdQuote": "limited to 6.5%",
+          "importance": "MINOR",
+          "notes": "Measured as potential exposure; base unstated."
+        },
+        {
+          "key": "QUALITATIVE/counterparty-exposure-per-iowa-chapter-49",
+          "title": "Counterparty exposure per Iowa Chapter 49",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Counterparty exposure limits in hedging transactions apply as calculated under Chapter 49 of the Iowa Insurance Regulations."
+          },
+          "timing": "UNSTATED",
+          "quote": "Counterparty exposure limits in hedging transactions are to be calculated in accordance with Chapter 49 of the Iowa Insurance Regulations.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Limit incorporated by reference to Iowa regulation."
+        },
+        {
+          "key": "BUCKET/OTHER:real-estate-mezzanine-loans-naic-cm3/MAX",
+          "title": "Real estate mezzanine loans NAIC CM3 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "real estate mezzanine loans NAIC CM3",
+            "denominator": "OTHER",
+            "denominatorDetail": "of legal reserve",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Maximum of 2% of legal reserve for all real estate mezzanine loans classified as NAIC CM3.",
+          "thresholdQuote": "Maximum of 2% of legal reserve",
+          "importance": "MINOR",
+          "notes": "Item 10."
+        },
+        {
+          "key": "BUCKET/OTHER:real-estate-mezzanine-loans-naic-cm4/MAX",
+          "title": "Real estate mezzanine loans NAIC CM4 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "real estate mezzanine loans NAIC CM4",
+            "denominator": "OTHER",
+            "denominatorDetail": "of legal reserve",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Maximum of 1% of legal reserve for all real estate mezzanine loans classified as NAIC CM4.",
+          "thresholdQuote": "Maximum of 1% of legal reserve",
+          "importance": "MINOR",
+          "notes": "Item 10."
+        },
+        {
+          "key": "QUALITATIVE/equipment-trust-obligations-secured-by-transport",
+          "title": "Equipment trust obligations secured by transportation equipment",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Equipment trust obligations must be secured by transportation equipment used in whole or in part in the U.S. or Canada."
+          },
+          "timing": "UNSTATED",
+          "quote": "Must be secured by transportation equipment used in whole or in part in the U.S. or Canada.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Item 11."
+        },
+        {
+          "key": "BUCKET/OTHER:equipment-trust-obligations/MAX",
+          "title": "Equipment trust obligations maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "equipment trust obligations",
+            "denominator": "OTHER",
+            "denominatorDetail": "of legal reserve",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Maximum 10% of legal reserve; maximum 2% of legal reserve in any single corporation.",
+          "thresholdQuote": "Maximum 10% of legal reserve",
+          "importance": "MINOR",
+          "notes": "Item 11."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#8",
+          "title": "Equipment trust obligations single corporation maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "OTHER",
+            "exempt": [],
+            "denominator": "OTHER",
+            "denominatorDetail": "of legal reserve",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Maximum 10% of legal reserve; maximum 2% of legal reserve in any single corporation.",
+          "thresholdQuote": "maximum 2% of legal reserve in any single corporation",
+          "importance": "MINOR",
+          "notes": "Item 11; universe: equipment trust obligations."
+        }
+      ],
+      "notes": "Dated as of December 31, 2019 (the Amendment Date) and effective as of October 1, 2019; effectiveFrom is the stated effective date, so the restatement applies retroactively. Schedule I restates FG-01 word for word except that Item 12 drops the Affiliated Fund 3%/30-day Commissioner notice bullet and keeps only Form B reporting. Body changes are fees (sub-manager fee cap of 0.30%) and fiduciary wording."
+    },
+    {
+      "docId": "FG-03",
+      "kind": "AMENDED_AND_RESTATED",
+      "effectiveFrom": "2020-06-01",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "dated as of June 1, 2020 and effective as of June 1, 2020 (the “Second A&R Effective Date”)",
+      "rules": [
+        {
+          "key": "QUALITATIVE/derivatives-only-under-the-company-s-derivative-",
+          "title": "Derivatives only under the Company's derivative use plan",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Derivative and asset hedging transactions must be permitted by the Investment Guidelines and follow the derivative use plan adopted by the Company's Board of Directors."
+          },
+          "timing": "UNSTATED",
+          "quote": "The Company hereby authorizes the Investment Manager to enter into, in the name, and on behalf, of the Company, such over-the-counter, exchange traded and other asset hedging and derivative transactions with respect to the Account (including executing any and all contracts or agreements related thereto) as are permitted pursuant to the Investment Guidelines and in accordance with the Company’s derivative use plan as adopted by the Company’s Board of Directors (each such transaction, a “Derivative Transaction”) and any such Derivative Transaction shall be the responsibility of the Company.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Body Section 9 (Asset Hedging Activities): a conditioned authorization that binds derivative activity to the Guidelines and the Board-adopted derivative use plan."
+        },
+        {
+          "key": "ELIGIBILITY/ALLOW_ONLY",
+          "title": "Eligible investments under Iowa Code Section 511.8",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "ALLOW_ONLY",
+            "subjects": [
+              "US_GOVERNMENT_AND_AGENCY",
+              "CASH_AND_EQUIVALENTS",
+              "FIXED_INCOME",
+              "PREFERRED_EQUITY",
+              "COMMON_EQUITY",
+              "CONVERTIBLES",
+              "STRUCTURED_SECURITIES",
+              "REAL_ESTATE",
+              "DERIVATIVES",
+              "OTHER"
+            ],
+            "subjectDetail": "Investments permitted by Section 511.8 of the Iowa Insurance Code and related regulations, including items (i)-(xiv): U.S. Treasury and agency securities, cash equivalents, money-market securities and commercial paper; government and corporate debt and loans; preferred and common stock; convertibles; MBS, ABS and resecuritizations; REIT securities and real estate; derivatives for hedging purposes; OTHER = mezzanine real estate loans, repurchase and reverse repurchase agreements, partnership interests, commercial mortgage whole loans and equipment loans"
+          },
+          "timing": "UNSTATED",
+          "quote": "The Investment Manager shall have full authority to buy and sell the investments for the Company to the extent permitted by Section 511.8 of the Iowa Insurance Code and related regulations, including as described below:",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Eligible Investments: the list (i)-(xiv) is introduced by 'including' and the binding bound is Iowa Code Section 511.8; item (xiv) admits derivatives only 'for hedging purposes'."
+        },
+        {
+          "key": "BUCKET/NAIC_3_TO_6/MAX",
+          "title": "NAIC 3-6 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "NAIC_3_TO_6",
+            "subjectDetail": null,
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "The portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "20",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 3-6 | 0% - 20%",
+          "thresholdQuote": "0% - 20%",
+          "importance": "KEY",
+          "notes": "Credit Quality Limits table ('The portfolio is managed within the following rating guidelines.'); range 0%-20%, only the maximum binds. The NAIC 1 and 2 row (0%-100%) does not bind. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/NAIC_4_TO_6/MAX",
+          "title": "NAIC 4-6 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "NAIC_4_TO_6",
+            "subjectDetail": null,
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "The portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 4-6 | 0% - 10%",
+          "thresholdQuote": "0% - 10%",
+          "importance": "KEY",
+          "notes": "Range 0%-10%, only the maximum binds. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/NAIC_5_TO_6/MAX",
+          "title": "NAIC 5-6 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "NAIC_5_TO_6",
+            "subjectDetail": null,
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "The portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 5-6 | 0% - 3%",
+          "thresholdQuote": "0% - 3%",
+          "importance": "KEY",
+          "notes": "Range 0%-3%, only the maximum binds. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/NAIC_6/MAX",
+          "title": "NAIC 6 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "NAIC_6",
+            "subjectDetail": null,
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "The portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 6 | 0% - 1%",
+          "thresholdQuote": "0% - 1%",
+          "importance": "KEY",
+          "notes": "Range 0%-1%, only the maximum binds. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/OTHER:commercial-mortgage-whole-loans/MAX",
+          "title": "Commercial mortgage whole loans maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "commercial mortgage whole loans",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "45",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Commercial Mortgage Whole Loans 45%",
+          "thresholdQuote": "45%",
+          "importance": "KEY",
+          "notes": "Asset Class Requirements item; the text attaches no 'maximum' or 'minimum' word to 45% and states no base. Read as a cap on the asset class. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "QUALITATIVE/first-lien-ltv-no-greater-than-90",
+          "title": "First lien LTV no greater than 90",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "First lien commercial mortgage whole loans must have a loan-to-value ratio no greater than 90."
+          },
+          "timing": "UNSTATED",
+          "quote": "First lien LTV must be no greater than 90",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Per-loan characteristic of commercial mortgage whole loans; the text omits the % sign."
+        },
+        {
+          "key": "QUALITATIVE/second-lien-at-most-70-of-equity-above-first-mor",
+          "title": "Second lien at most 70% of equity above first mortgage",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "A second lien may not exceed 70% of the amount by which the property's fair market value exceeds the amount outstanding under the first mortgage."
+          },
+          "timing": "UNSTATED",
+          "quote": "Second lien cannot exceed 70% of the amount by which the FMV of the property exceeds the amount outstanding under the first mortgage.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Per-loan characteristic of commercial mortgage whole loans."
+        },
+        {
+          "key": "BUCKET/REAL_ESTATE/MAX",
+          "title": "Owned real estate maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "REAL_ESTATE",
+            "subjectDetail": "owned real estate",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 10% in owned real estate.",
+          "thresholdQuote": "No more than 10%",
+          "importance": "MINOR",
+          "notes": "Sub-bullet under commercial mortgage whole loans; base unstated. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/COMMON_EQUITY/MAX",
+          "title": "Unaffiliated common stock maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "COMMON_EQUITY",
+            "subjectDetail": "unaffiliated common stock",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 10% of the portfolio may be invested in unaffiliated common stock.",
+          "thresholdQuote": "No more than 10%",
+          "importance": "KEY",
+          "notes": "All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "QUALITATIVE/preferred-stock-and-hybrid-eligibility",
+          "title": "Preferred stock and hybrid eligibility",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Preferred shares and hybrid securities may be bought only from solvent U.S. and Canadian institutions and only if rated NAIC 1-2, or the issuer's earnings covered fixed charges and preferred dividends at least 1.5 times in each of the five fiscal years before acquisition, or the preferred stock is investment grade as defined by the Commissioner at acquisition."
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The Company may invest in preferred shares and hybrid securities of solvent institutions in the U.S. and Canada that are either rated NAIC 1-2 or the net",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Tested as of the date of acquisition. The sentence is split by a page break in this filing (IG-2), so the quote is its first part."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Preferred stock single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "PREFERRED_EQUITY",
+            "exempt": [],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 2% of the portfolio may be invested in the preferred stock of an unaffiliated single issuer.",
+          "thresholdQuote": "No more than 2%",
+          "importance": "MINOR",
+          "notes": "Preferred stock of any one unaffiliated issuer. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#2",
+          "title": "Common stock single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "COMMON_EQUITY",
+            "exempt": [],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "0.5",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 0.5% of the portfolio may be invested in the common stock of an unaffiliated single issuer.",
+          "thresholdQuote": "No more than 0.5%",
+          "importance": "MINOR",
+          "notes": "Common stock of any one unaffiliated issuer. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX",
+          "title": "Unlisted common stock maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "PRIVATE_OR_RESTRICTED",
+            "subjectDetail": "common stock not listed on a foreign or U.S. securities exchange",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "4",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 4% of the portfolio may be invested in common stock that is not listed on a foreign or U.S. securities exchange.",
+          "thresholdQuote": "No more than 4%",
+          "importance": "MINOR",
+          "notes": "Unlisted common stock; PRIVATE_OR_RESTRICTED chosen over COMMON_EQUITY because listing is what defines the bucket (COMMON_EQUITY would collide with the 10% unaffiliated common stock rule). All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/OTHER:partnership-interests/MAX",
+          "title": "Partnership interests maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "partnership interests",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 10% of the portfolio may be invested in partnership interests.",
+          "thresholdQuote": "No more than 10%",
+          "importance": "KEY",
+          "notes": "Item 4 Partnership Limit. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "BUCKET/FOREIGN_ISSUERS/MAX",
+          "title": "Foreign issuers aggregate maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "FOREIGN_ISSUERS",
+            "subjectDetail": "securities issued by foreign issuers (sovereign, quasi-sovereign or corporate), excluding Canada",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "25",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Investments in securities issued by foreign issuers (whether sovereign, quasi-sovereign or corporate) may not in aggregate exceed 25%.",
+          "thresholdQuote": "may not in aggregate exceed 25%",
+          "importance": "KEY",
+          "notes": "Canada is excluded ('Foreign Issuers (Note: Excludes Canada)'); CLOs with a U.S. co-issuer that must hold at least 80% U.S. obligors are not foreign investments and sit outside Item 5. Foreign investments also count within the asset class limits. All Schedule I limits are measured at statutory book value."
+        },
+        {
+          "key": "CONCENTRATION/COUNTRY/MAX",
+          "title": "Single AAA foreign jurisdiction maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "COUNTRY",
+            "universe": "FOREIGN_ISSUERS",
+            "exempt": [],
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "5",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Investments in securities issued from a single foreign jurisdiction (other than the United Kingdom), which are rated AAA, may not exceed 5%.",
+          "thresholdQuote": "may not exceed 5%",
+          "importance": "MINOR",
+          "notes": "Tier: each foreign jurisdiction rated AAA other than the United Kingdom (which has its own 4% cap). Canada is excluded ('Foreign Issuers (Note: Excludes Canada)'); CLOs with a U.S. co-issuer that must hold at least 80% U.S. obligors are not foreign investments and sit outside Item 5."
+        },
+        {
+          "key": "CONCENTRATION/COUNTRY/MAX#2",
+          "title": "Single non-AAA foreign jurisdiction maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "COUNTRY",
+            "universe": "FOREIGN_ISSUERS",
+            "exempt": [],
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Investments in securities issued from a single foreign jurisdiction, which are not rated AAA, may not exceed 2%.",
+          "thresholdQuote": "may not exceed 2%",
+          "importance": "MINOR",
+          "notes": "Tier: each foreign jurisdiction not rated AAA. Canada is excluded ('Foreign Issuers (Note: Excludes Canada)'); CLOs with a U.S. co-issuer that must hold at least 80% U.S. obligors are not foreign investments and sit outside Item 5."
+        },
+        {
+          "key": "BUCKET/OTHER:united-kingdom/MAX",
+          "title": "United Kingdom maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "United Kingdom",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "4",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Note: Investments in securities of the United Kingdom may not exceed 4%.",
+          "thresholdQuote": "may not exceed 4%",
+          "importance": "MINOR",
+          "notes": "Country-specific cap; the United Kingdom is carved out of the 5% AAA-jurisdiction cap. Caps differ by country, so the named country is a BUCKET with the country in subjectDetail."
+        },
+        {
+          "key": "BUCKET/NON_BASE_CURRENCY/MAX",
+          "title": "Foreign currency denominated maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "NON_BASE_CURRENCY",
+            "subjectDetail": "investments denominated in foreign currencies (unhedged)",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Investments denominated in foreign currencies may not exceed 10%.",
+          "thresholdQuote": "may not exceed 10%",
+          "importance": "KEY",
+          "notes": "An investment whose foreign currency risk is hedged is not considered foreign currency denominated."
+        },
+        {
+          "key": "CONCENTRATION/CURRENCY/MAX",
+          "title": "Currency of a sub-NAIC 1 sovereign maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "CURRENCY",
+            "universe": "NON_BASE_CURRENCY",
+            "exempt": [],
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 3% can be denominated in the currency of any foreign jurisdiction that has a sovereign debt rating of less than NAIC 1.",
+          "thresholdQuote": "No more than 3%",
+          "importance": "MINOR",
+          "notes": "Tier: currencies of foreign jurisdictions whose sovereign debt rating is below NAIC 1. Read as a per-currency cap ('the currency of any foreign jurisdiction'); an aggregate reading across all such currencies is possible."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#3",
+          "title": "Single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [],
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Limit: | 3% of admitted assets per single issuer (or pool of assets, in the case of ABS), except for RMBS/CMBS.",
+          "thresholdQuote": "3% of admitted assets",
+          "importance": "KEY",
+          "notes": "General single issuer limit; an ABS pool counts as an issuer. RMBS/CMBS are excluded here and limited per pool (#4); the vocabulary has no RMBS/CMBS subject, so exempt stays empty."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#4",
+          "title": "RMBS/CMBS per pool maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "STRUCTURED_SECURITIES",
+            "exempt": [],
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "5",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "RMBS/CBMS Limit: | 5% of admitted assets per pool of assets.",
+          "thresholdQuote": "5% of admitted assets",
+          "importance": "MINOR",
+          "notes": "RMBS/CMBS (the text writes 'RMBS/CBMS'), per pool of assets."
+        },
+        {
+          "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX",
+          "title": "Mortgage loans per parcel maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "SINGLE_INVESTMENT",
+            "universe": "OTHER",
+            "exempt": [],
+            "denominator": "OTHER",
+            "denominatorDetail": "of legal reserve",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Mortgage Loans: | 2% of legal reserve in any single parcel of property.",
+          "thresholdQuote": "2% of legal reserve",
+          "importance": "MINOR",
+          "notes": "Universe: mortgage loans; group: a single parcel of property; base: the legal reserve."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#5",
+          "title": "Miscellaneous investment bucket single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "OTHER",
+            "exempt": [],
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Miscellaneous Investment Bucket: | 3% per single issuer.",
+          "thresholdQuote": "3% per single issuer",
+          "importance": "MINOR",
+          "notes": "Miscellaneous ('basket') investment bucket, per issuer; base unstated."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#6",
+          "title": "NAIC 3 single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "NAIC_3_TO_6",
+            "exempt": [],
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 3: | 1% of admitted assets",
+          "thresholdQuote": "1% of admitted assets",
+          "importance": "KEY",
+          "notes": "Single Issuer Limit by Rating, tier NAIC 3. NAIC_3_TO_6 is the nearest universe; NAIC 4-6 issuers carry the stricter 0.5% tier (#7)."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#7",
+          "title": "NAIC 4-6 single issuer maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "NAIC_4_TO_6",
+            "exempt": [],
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "0.5",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "NAIC 4-6: | 0.5% of admitted assets",
+          "thresholdQuote": "0.5% of admitted assets",
+          "importance": "KEY",
+          "notes": "Single Issuer Limit by Rating, tier NAIC 4-6."
+        },
+        {
+          "key": "QUALITATIVE/repo-securities-lending-and-dollar-rolls-only-to",
+          "title": "Repo, securities lending and dollar rolls only to bridge funding gaps",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Reverse repurchase, securities lending and dollar roll transactions may be used only to bridge short-term funding gaps."
+          },
+          "timing": "UNSTATED",
+          "quote": "Reverse repurchase, securities lending and dollar transactions may be utilized for the purpose of bridging short term funding gaps.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Item 7 purpose restriction."
+        },
+        {
+          "key": "PORTFOLIO_METRIC/MAXIMUM_MATURITY/MAX",
+          "title": "Repo, securities lending and dollar roll term at most one year",
+          "accountScope": null,
+          "spec": {
+            "kind": "PORTFOLIO_METRIC",
+            "metric": "MAXIMUM_MATURITY",
+            "universe": "OTHER",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "YEARS"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Any transaction must terminate no later than one year from its inception.",
+          "thresholdQuote": "no later than one year from its inception",
+          "importance": "MINOR",
+          "notes": "Universe: reverse repurchase, securities lending and dollar roll transactions; the term runs from inception."
+        },
+        {
+          "key": "BUCKET/OTHER:securities-lending-repurchase-or-reverse-repurch/MAX",
+          "title": "Securities lending and repo maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "securities lending, repurchase or reverse repurchase agreements",
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "No more than 10% of admitted assets may be subject to securities lending, repurchase or reverse repurchase agreements.",
+          "thresholdQuote": "No more than 10% of admitted assets",
+          "importance": "KEY",
+          "notes": "Excludes collateral posted to the FHLB."
+        },
+        {
+          "key": "QUALITATIVE/dollar-roll-cash-at-least-100-of-market-value",
+          "title": "Dollar roll cash at least 100% of market value",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "In a dollar roll transaction, the cash received by the Company must equal at least 100% of the market value of the securities transferred to the counterparty."
+          },
+          "timing": "UNSTATED",
+          "quote": "In a dollar roll transaction (the sale of securities issued, assumed, or guaranteed by the federal housing agencies with the obligation to purchase no more than 96 days later substantially similar securities), cash received by the Company must equal at least 100% of the market value of the securities transferred to the counterparty.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Per-transaction collateral requirement; a dollar roll is defined as a sale of agency securities with an obligation to repurchase no more than 96 days later."
+        },
+        {
+          "key": "QUALITATIVE/derivatives-for-hedging-only",
+          "title": "Derivatives for hedging only",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Derivatives may be used only in hedging transactions."
+          },
+          "timing": "UNSTATED",
+          "quote": "Derivatives may be used in hedging transactions.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Item 9; Eligible Investments item (xiv) admits derivatives only 'for hedging purposes'."
+        },
+        {
+          "key": "BUCKET/DERIVATIVES/MAX",
+          "title": "Purchased options, caps, floors and warrants maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "DERIVATIVES",
+            "subjectDetail": "options, caps, floors and warrants purchased and used in hedging (not attached to another instrument)",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "7.5",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Options, caps, floors and warrants not attached to another financial instrument purchased and used in hedging are limited to 7.5%.",
+          "thresholdQuote": "limited to 7.5%",
+          "importance": "MINOR",
+          "notes": "Base unstated."
+        },
+        {
+          "key": "BUCKET/DERIVATIVES/MAX#2",
+          "title": "Written options, caps, floors and warrants maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "DERIVATIVES",
+            "subjectDetail": "warrants, options, caps and floors written in hedging transactions",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Warrants, options, caps and floors written in hedging transactions are limited to 3%.",
+          "thresholdQuote": "limited to 3%",
+          "importance": "MINOR",
+          "notes": "Base unstated."
+        },
+        {
+          "key": "BUCKET/DERIVATIVES/MAX#3",
+          "title": "Collars, swaps, forwards and futures potential exposure maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "DERIVATIVES",
+            "subjectDetail": "potential exposure of collars, swaps, forwards and futures used in hedging",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "6.5",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Potential exposure of collars, swaps, forwards and futures used in hedging transactions are limited to 6.5%.",
+          "thresholdQuote": "limited to 6.5%",
+          "importance": "MINOR",
+          "notes": "Measured as potential exposure; base unstated."
+        },
+        {
+          "key": "QUALITATIVE/counterparty-exposure-per-iowa-chapter-49",
+          "title": "Counterparty exposure per Iowa Chapter 49",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Counterparty exposure limits in hedging transactions apply as calculated under Chapter 49 of the Iowa Insurance Regulations."
+          },
+          "timing": "UNSTATED",
+          "quote": "Counterparty exposure limits in hedging transactions are to be calculated in accordance with Chapter 49 of the Iowa Insurance Regulations.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Limit incorporated by reference to Iowa regulation."
+        },
+        {
+          "key": "BUCKET/OTHER:real-estate-mezzanine-loans-naic-cm3/MAX",
+          "title": "Real estate mezzanine loans NAIC CM3 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "real estate mezzanine loans NAIC CM3",
+            "denominator": "OTHER",
+            "denominatorDetail": "of legal reserve",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Maximum of 2% of legal reserve for all real estate mezzanine loans classified as NAIC CM3.",
+          "thresholdQuote": "Maximum of 2% of legal reserve",
+          "importance": "MINOR",
+          "notes": "Item 10."
+        },
+        {
+          "key": "BUCKET/OTHER:real-estate-mezzanine-loans-naic-cm4/MAX",
+          "title": "Real estate mezzanine loans NAIC CM4 maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "real estate mezzanine loans NAIC CM4",
+            "denominator": "OTHER",
+            "denominatorDetail": "of legal reserve",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Maximum of 1% of legal reserve for all real estate mezzanine loans classified as NAIC CM4.",
+          "thresholdQuote": "Maximum of 1% of legal reserve",
+          "importance": "MINOR",
+          "notes": "Item 10."
+        },
+        {
+          "key": "QUALITATIVE/equipment-trust-obligations-secured-by-transport",
+          "title": "Equipment trust obligations secured by transportation equipment",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Equipment trust obligations must be secured by transportation equipment used in whole or in part in the U.S. or Canada."
+          },
+          "timing": "UNSTATED",
+          "quote": "Must be secured by transportation equipment used in whole or in part in the U.S. or Canada.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Item 11."
+        },
+        {
+          "key": "BUCKET/OTHER:equipment-trust-obligations/MAX",
+          "title": "Equipment trust obligations maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "equipment trust obligations",
+            "denominator": "OTHER",
+            "denominatorDetail": "of legal reserve",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Maximum 10% of legal reserve; maximum 2% of legal reserve in any single corporation.",
+          "thresholdQuote": "Maximum 10% of legal reserve",
+          "importance": "MINOR",
+          "notes": "Item 11."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#8",
+          "title": "Equipment trust obligations single corporation maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "OTHER",
+            "exempt": [],
+            "denominator": "OTHER",
+            "denominatorDetail": "of legal reserve",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Maximum 10% of legal reserve; maximum 2% of legal reserve in any single corporation.",
+          "thresholdQuote": "maximum 2% of legal reserve in any single corporation",
+          "importance": "MINOR",
+          "notes": "Item 11; universe: equipment trust obligations."
+        }
+      ],
+      "notes": "Dated and effective June 1, 2020; filed in 2022. Schedule 1 is the same in substance as FG-02 (formatting differs); the management fee tiers change (0.26% on the first $25 billion). The filed signature page names FGL US Holdings Inc. rather than the Company."
+    },
+    {
+      "docId": "FG-04",
+      "kind": "AMENDMENT",
+      "effectiveFrom": "2023-03-31",
+      "effectiveTo": null,
+      "guidelineEffect": "NO_GUIDELINE_CHANGE",
+      "effectiveQuote": "effective as of 12:01 a.m. (Central Time) on March 31, 2023 (the “Fourth Amendment Effective Date”)",
+      "rules": [],
+      "notes": "Omnibus letter amendment dated March 10, 2023 to every Investment Management Agreement on its Exhibit A (including the FG-03 agreement with the Company). It extends the term, rewrites termination for adverse performance (with a cure period), the MFN right, the management fee (runoff profile AUM) and sub-management fees; the fee schedules take effect at 12:01 a.m. Central Time on March 31, 2023 (the Fourth Amendment Effective Date), used as effectiveFrom. It changes no investment restriction."
+    },
+    {
+      "docId": "FG-05",
+      "kind": "AMENDED_AND_RESTATED",
+      "effectiveFrom": "2024-10-01",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "dated as of October 1, 2024 and effective as of October 1, 2024 (the “Third A&R Effective Date”)",
+      "rules": [
+        {
+          "key": "QUALITATIVE/derivatives-only-under-the-company-s-derivative-",
+          "title": "Derivatives only under the Company's derivative use plan",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Derivative and asset hedging transactions must be permitted by the Investment Guidelines and follow the derivative use plan adopted by the Company's Board of Directors."
+          },
+          "timing": "UNSTATED",
+          "quote": "The Company hereby authorizes the Investment Manager to enter into, in the name, and on behalf, of the Company, such over-the-counter, exchange traded and other asset hedging and derivative transactions with respect to the Account (including executing any and all contracts or agreements related thereto) as are permitted pursuant to the Investment Guidelines and in accordance with the Company’s derivative use plan as adopted by the Company’s Board of Directors (each such transaction, a “Derivative Transaction”) and any such Derivative Transaction shall be the responsibility of the Company.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Body Section 9 (Asset Hedging Activities): a conditioned authorization that binds derivative activity to the Guidelines and the Board-adopted derivative use plan."
+        },
+        {
+          "key": "ELIGIBILITY/ALLOW_ONLY",
+          "title": "Eligible investments under Iowa Code Section 511.8",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "ALLOW_ONLY",
+            "subjects": [
+              "OTHER"
+            ],
+            "subjectDetail": "investments that comply with Section 511.8 of the Iowa Code (attached for reference as Schedule 1-A)"
+          },
+          "timing": "UNSTATED",
+          "quote": "The Investment Manager shall ensure that all investments made on behalf of the Company comply with Section 511.8 of the Iowa Code.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Same statutory bound as the FG-01 to FG-03 Eligible Investments clause, now without the illustrative list."
+        },
+        {
+          "key": "QUALITATIVE/no-purchases-above-market-value",
+          "title": "No purchases above market value",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Investments may not be purchased at prices above market value."
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Investments may not be purchased at prices above market value.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Item I.B; a trade-time pricing restriction."
+        },
+        {
+          "key": "CONCENTRATION/SECTOR/MAX",
+          "title": "Barclays Level 2 sector maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "SECTOR",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [],
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of net admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "50",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Barclays Sector Class 2 or Level 2 – limited to 50% of net admitted assets (i.e. Sovereign, Financial, Industrial, Utility, Agencies, CMBS, ABS).",
+          "thresholdQuote": "limited to 50% of net admitted assets",
+          "importance": "KEY",
+          "notes": "Sector Diversification, applied to the consolidated portfolio within each legal entity; sectors are Barclays Class 2 / Level 2 (e.g. Sovereign, Financial, Industrial, Utility, Agencies, CMBS, ABS)."
+        },
+        {
+          "key": "CONCENTRATION/INDUSTRY/MAX",
+          "title": "Barclays Level 3 sector maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "INDUSTRY",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [],
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of net admitted assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "15",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Barclays Sector Class 3 or Level 3 – limited to 15% of net admitted assets (i.e. Banking, Basic Industry, Insurance, Electric, Treasuries, Agency CMBS), with the exception of CLOs, which are separated from other ABS for purposes of reporting Barclays Sector Class 3 or Level 3.",
+          "thresholdQuote": "limited to 15% of net admitted assets",
+          "importance": "KEY",
+          "notes": "Applied per legal entity. Barclays Class 3 / Level 3 groups (e.g. Banking, Basic Industry, Insurance, Electric, Treasuries, Agency CMBS) are the industry level of the Barclays taxonomy, so groupBy INDUSTRY separates this rule from the Level 2 cap; CLOs are reported separately from other ABS. Treasuries are listed, so they are not exempt."
+        },
+        {
+          "key": "AVERAGE_QUALITY",
+          "title": "Average quality at or above A3/A-",
+          "accountScope": null,
+          "spec": {
+            "kind": "AVERAGE_QUALITY",
+            "minimum": "A-",
+            "method": "UNSTATED",
+            "policy": {
+              "combine": "UNSTATED",
+              "unrated": "UNSTATED"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "The quality of the consolidated portfolio within each legal entity should be at or above A3 or A-, based on rating agency ratings or an equivalent SVO rating if appropriate.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Worded as 'should be'; measured per legal entity on rating agency ratings, or an equivalent SVO rating where appropriate. Averaging method and split-rating treatment are not stated."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:securities-lending-repurchase-reverse-repurchase",
+          "title": "Securities lending, repo and dollar rolls need prior Company approval",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "OTHER"
+            ],
+            "subjectDetail": "securities lending, repurchase, reverse repurchase and dollar roll transactions (Iowa Code §511.8 Sec 14)"
+          },
+          "timing": "UNSTATED",
+          "quote": "Securities lending, repurchase, reverse repurchase, and dollar roll transactions (as contemplated by Iowa Code §511.8 Sec 14)",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Item I.D(i): prohibited unless the Company gives prior written approval, notwithstanding the Iowa Code."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES",
+          "title": "Derivative transactions need prior Company approval",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "DERIVATIVES"
+            ],
+            "subjectDetail": "derivative transactions (Iowa Code §511.8 Sec 16)"
+          },
+          "timing": "UNSTATED",
+          "quote": "Derivative transactions (as contemplated by Iowa Code §511.8 Sec 16)",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Item I.D(ii): prohibited unless the Company gives prior written approval."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:investments-not-explicitly-authorized-under-the-",
+          "title": "Basket investments need prior Company approval",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "OTHER"
+            ],
+            "subjectDetail": "investments not explicitly authorized under the Iowa Code (Iowa Code §511.8 Sec 20)"
+          },
+          "timing": "UNSTATED",
+          "quote": "Additional investments not explicitly authorized under the Iowa Code (as contemplated by Iowa Code §511.8 Sec 20)",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Item I.D(iii): prohibited unless the Company gives prior written approval."
+        }
+      ],
+      "notes": "Dated and effective October 1, 2024. Schedule 1 replaces the old Schedule I entirely: compliance with Iowa Code Section 511.8 (Schedule 1-A is only a placeholder in the filed copy), no purchases above market value, sector caps by Barclays Level 2 and Level 3 on net admitted assets per legal entity, an average quality of A3/A-, and prior Company approval for securities lending/repo/dollar rolls, derivatives and basket investments. Every Schedule I numeric limit (NAIC buckets, stock, foreign, currency, single issuer, derivative and lending limits) ends here. The Investment Grade definition (Baa3/BBB-/NAIC 2) is a definition only."
+    }
+  ],
+  "auditLog": [
+    {
+      "docId": "FG-01",
+      "change": "Effective date: the draft gives only a dated-as-of date (2017-11-30) and no effective_date; the key uses it as effectiveFrom because the agreement states no other date."
+    },
+    {
+      "docId": "FG-01",
+      "change": "Split grouped draft entries into one rule per limit: credit quality (4 NAIC buckets; the NAIC 1-2 0%-100% row does not bind), asset class requirements (CML 45%, first lien LTV, second lien, owned real estate 10%), stock limits, country limits (AAA jurisdiction 5% and non-AAA 2% as CONCENTRATION/COUNTRY tiers, United Kingdom 4% as BUCKET OTHER), currency (10% bucket and a 3% per-currency tier), single issuer limits (general 3%, RMBS/CMBS 5% per pool, mortgage loans 2% per parcel, miscellaneous bucket 3%, NAIC 3 1%, NAIC 4-6 0.5%), repo/lending (purpose, one-year term, 10% of admitted assets, dollar roll 100% cash), derivatives (hedging only plus three sub-limits), mezzanine loans (CM3 2%, CM4 1%) and equipment trusts (security, 10%, 2% per corporation)."
+    },
+    {
+      "docId": "FG-01",
+      "change": "Draft 'permitted_instruments' entry encoded as one ELIGIBILITY ALLOW_ONLY rule covering items (i)-(xiv) under the Section 511.8 bound."
+    },
+    {
+      "docId": "FG-01",
+      "change": "Dropped draft entries that are not restrictions: both guidelines_amendment_mechanics entries (Schedule I preamble and Section 2(b)), measurement_basis (statutory book value, kept in rule notes) and the CLO carve_out (kept in the notes of the foreign rules)."
+    },
+    {
+      "docId": "FG-01",
+      "change": "Added restrictions the draft missed: preferred stock and hybrid eligibility criteria (AT_PURCHASE), counterparty exposure per Iowa Chapter 49, the repo/lending purpose restriction, and the body Section 9 requirement to follow the Company's derivative use plan."
+    },
+    {
+      "docId": "FG-01",
+      "change": "Draft affiliate_investment_notice (3% of admitted assets, 30 days' notice, Commissioner non-disapproval) kept as a QUALITATIVE rule: there is no hard cap to encode as a CONCENTRATION limit."
+    },
+    {
+      "docId": "FG-02",
+      "change": "Same rule split as FG-01 for the restated Schedule I; the Affiliated Fund notice rule is absent, confirming the draft's 'removed' note."
+    },
+    {
+      "docId": "FG-02",
+      "change": "Dropped the draft's replacement entry for Item 12 ('All investments in Affiliated Funds and Affiliated Strategies shall be reported in any Form B'): it is a regulatory reporting duty, not an investment restriction."
+    },
+    {
+      "docId": "FG-02",
+      "change": "Dropped the draft's guidelines_amendment_mechanics and measurement_basis entries (not restrictions)."
+    },
+    {
+      "docId": "FG-03",
+      "change": "Same rule split as FG-02; the preferred stock criteria sentence is split by a page break in this filing, so its quote is the first part only."
+    },
+    {
+      "docId": "FG-03",
+      "change": "Dropped the draft's guidelines_amendment_mechanics and measurement_basis entries (not restrictions)."
+    },
+    {
+      "docId": "FG-04",
+      "change": "No change from the draft: no restrictions. The key records kind AMENDMENT, guidelineEffect NO_GUIDELINE_CHANGE and effectiveFrom 2023-03-31 (the letter is dated 2023-03-10)."
+    },
+    {
+      "docId": "FG-05",
+      "change": "Draft 'schedule_replacement' entry is not a rule; the replacement is captured by guidelineEffect REPLACES_ALL."
+    },
+    {
+      "docId": "FG-05",
+      "change": "Draft 'rating_definition' (Investment Grade = Baa3/BBB-/NAIC 2) dropped: a definition that no FG-05 limit uses."
+    },
+    {
+      "docId": "FG-05",
+      "change": "Draft 'prior_approval' entry split into three ELIGIBILITY PROHIBIT rules (securities lending/repo/dollar rolls, derivatives, basket investments), each prohibited without the Company's prior written approval."
+    },
+    {
+      "docId": "FG-05",
+      "change": "Sector limits: Level 2 encoded as CONCENTRATION/SECTOR and Level 3 as CONCENTRATION/INDUSTRY (the Level 3 examples are industries), each on net admitted assets (ADMITTED_ASSETS)."
+    },
+    {
+      "docId": "FG-05",
+      "change": "Draft 'statutory_compliance' entry encoded as ELIGIBILITY ALLOW_ONLY (investments complying with Iowa Code 511.8), the same key as the earlier Eligible Investments rule."
+    },
+    {
+      "docId": "FG-05",
+      "change": "Added the body Section 9 derivative use plan rule; dropped the draft's Section 2(b) guidelines_amendment_mechanics entry (not a restriction)."
+    }
+  ]
+}

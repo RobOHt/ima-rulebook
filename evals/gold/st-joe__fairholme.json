@@ -499,15 +499,15 @@
           "notes": "New: equity was prohibited (common) before this schedule."
         },
         {
-          "key": "ELIGIBILITY/PROHIBIT/OTHER:common-stock-that-is-not-exchange-traded",
+          "key": "ELIGIBILITY/PROHIBIT/PRIVATE_OR_RESTRICTED",
           "title": "Common stock limited to exchange-traded equities",
           "accountScope": null,
-          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["OTHER"], "subjectDetail": "common stock that is not exchange-traded" },
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["PRIVATE_OR_RESTRICTED"], "subjectDetail": "common stock that is not exchange-traded" },
           "timing": "AT_PURCHASE",
           "quote": "In addition, common stock investments shall be limited to exchange-traded common equities, shall not exceed 5% ownership of a single issuer and cumulatively, the common stock held in the St. Joe Investment Portfolio shall not exceed $100,000,000 market value.",
           "thresholdQuote": null,
           "importance": "KEY",
-          "notes": "\"limited to exchange-traded common equities\" prohibits common stock that is not exchange traded. A QUALITATIVE rule stating the same thing is an acceptable alternative form."
+          "notes": "\"limited to exchange-traded common equities\" prohibits common stock that is not exchange traded. Audit: subject PRIVATE_OR_RESTRICTED (was OTHER), the subject the key uses for common stock not listed on an exchange; a prohibition is ELIGIBILITY PROHIBIT, not QUALITATIVE or ALLOW_ONLY (conventions C4, C5, C6)."
         },
         {
           "key": "OWNERSHIP/COMMON_EQUITY",
@@ -647,15 +647,15 @@
           "notes": null
         },
         {
-          "key": "ELIGIBILITY/PROHIBIT/OTHER:common-stock-that-is-not-exchange-traded",
+          "key": "ELIGIBILITY/PROHIBIT/PRIVATE_OR_RESTRICTED",
           "title": "Common stock limited to exchange-traded equities",
           "accountScope": null,
-          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["OTHER"], "subjectDetail": "common stock that is not exchange-traded" },
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["PRIVATE_OR_RESTRICTED"], "subjectDetail": "common stock that is not exchange-traded" },
           "timing": "AT_PURCHASE",
           "quote": "In addition, common stock investments shall be limited to exchange-traded common equities, shall not exceed 5% ownership of a single issuer and cumulatively, the common stock held in the St. Joe Investment Portfolio shall not exceed $100,000,000 market value.",
           "thresholdQuote": null,
           "importance": "KEY",
-          "notes": "As in SJ-05; a QUALITATIVE rule stating the same thing is an acceptable alternative form."
+          "notes": "As in SJ-05. Audit: subject PRIVATE_OR_RESTRICTED (was OTHER); ELIGIBILITY PROHIBIT is the canonical form (conventions C4, C5, C6)."
         },
         {
           "key": "OWNERSHIP/COMMON_EQUITY",
@@ -815,6 +815,8 @@
     { "docId": "SJ-06", "change": "Draft's amendment_mechanics item (Section 13) dropped: not an investment restriction." },
     { "docId": "SJ-07", "change": "Draft's pre_trade_check item dropped as a rule (measurement provision); it supports timing AT_PURCHASE. Draft's schedule_replacement item expressed as REPLACES_ALL." },
     { "docId": "SJ-07", "change": "Permitted instruments recorded as ELIGIBILITY ALLOW_ONLY [US_TREASURIES, CASH_AND_EQUIVALENTS]." },
-    { "docId": "SJ-08", "change": "effectiveFrom set to 2025-07-14 from \"Dated as of: July 14, 2025\" (the draft gave the date only as dated); guidelineEffect NO_GUIDELINE_CHANGE." }
+    { "docId": "SJ-08", "change": "effectiveFrom set to 2025-07-14 from \"Dated as of: July 14, 2025\" (the draft gave the date only as dated); guidelineEffect NO_GUIDELINE_CHANGE." },
+    { "docId": "SJ-05", "change": "audit: exchange-traded common stock rule subject OTHER -> PRIVATE_OR_RESTRICTED (key ELIGIBILITY/PROHIBIT/OTHER:common-stock-that-is-not-exchange-traded -> ELIGIBILITY/PROHIBIT/PRIVATE_OR_RESTRICTED), subjectDetail kept. Text: \"common stock investments shall be limited to exchange-traded common equities\", which prohibits common stock that is not exchange-traded. The FGL key encodes the same category (\"common stock that is not listed on a foreign or U.S. securities exchange\") as PRIVATE_OR_RESTRICTED, so equivalent limits now share one subject (conventions C4, C6); the kind stays ELIGIBILITY PROHIBIT (C5)." },
+    { "docId": "SJ-06", "change": "audit: exchange-traded common stock rule subject OTHER -> PRIVATE_OR_RESTRICTED (key ELIGIBILITY/PROHIBIT/OTHER:common-stock-that-is-not-exchange-traded -> ELIGIBILITY/PROHIBIT/PRIVATE_OR_RESTRICTED), subjectDetail kept. Text: \"common stock investments shall be limited to exchange-traded common equities\", which prohibits common stock that is not exchange-traded. The FGL key encodes the same category (\"common stock that is not listed on a foreign or U.S. securities exchange\") as PRIVATE_OR_RESTRICTED, so equivalent limits now share one subject (conventions C4, C6); the kind stays ELIGIBILITY PROHIBIT (C5)." }
   ]
 }

@@ -31,24 +31,15 @@
             "kind": "ELIGIBILITY",
             "mode": "ALLOW_ONLY",
             "subjects": [
-              "US_GOVERNMENT_AND_AGENCY",
-              "CASH_AND_EQUIVALENTS",
-              "FIXED_INCOME",
-              "PREFERRED_EQUITY",
-              "COMMON_EQUITY",
-              "CONVERTIBLES",
-              "STRUCTURED_SECURITIES",
-              "REAL_ESTATE",
-              "DERIVATIVES",
               "OTHER"
             ],
-            "subjectDetail": "Investments permitted by Section 511.8 of the Iowa Insurance Code and related regulations, including items (i)-(xiv): U.S. Treasury and agency securities, cash equivalents, money-market securities and commercial paper; government and corporate debt and loans; preferred and common stock; convertibles; MBS, ABS and resecuritizations; REIT securities and real estate; derivatives for hedging purposes; OTHER = mezzanine real estate loans, repurchase and reverse repurchase agreements, partnership interests, commercial mortgage whole loans and equipment loans"
+            "subjectDetail": "investments permitted by Section 511.8 of the Iowa Insurance Code and related regulations; the list (i)-(xiv) introduced by \"including\" is illustrative: U.S. Treasury and agency securities, cash equivalents, money-market securities and commercial paper; government and corporate debt and loans; preferred and common stock; convertibles; MBS, ABS and resecuritizations; mezzanine real estate loans; REIT securities; real estate; reverse repurchase and repurchase agreements; partnership interests; commercial mortgage whole loans; equipment loans; other securities, futures and derivatives for hedging purposes"
           },
           "timing": "UNSTATED",
           "quote": "The Investment Manager shall have full authority to buy and sell the investments for the Company to the extent permitted by Section 511.8 of the Iowa Insurance Code and related regulations, including as described below:",
           "thresholdQuote": null,
           "importance": "KEY",
-          "notes": "Eligible Investments: the list (i)-(xiv) is introduced by 'including' and the binding bound is Iowa Code Section 511.8; item (xiv) admits derivatives only 'for hedging purposes'."
+          "notes": "Eligible Investments: the list (i)-(xiv) is introduced by 'including' and the binding bound is Iowa Code Section 511.8; item (xiv) admits derivatives only 'for hedging purposes'. Audit: subjects [OTHER] with the statute in subjectDetail, the same encoding as FG-05's Section 511.8 rule (conventions C4, C10); the illustrative list is kept in subjectDetail."
         },
         {
           "key": "BUCKET/NAIC_3_TO_6/MAX",
@@ -889,18 +880,28 @@
           "notes": "Item 11; universe: equipment trust obligations."
         },
         {
-          "key": "QUALITATIVE/affiliated-fund-investments-of-3-or-more-need-co",
-          "title": "Affiliated Fund investments of 3% or more need Commissioner non-disapproval",
+          "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX#2",
+          "title": "Investment in any one Affiliated Fund below 3% of admitted assets without Commissioner non-disapproval",
           "accountScope": null,
           "spec": {
-            "kind": "QUALITATIVE",
-            "statement": "An investment in an Affiliated Fund equal to or above 3% of the Company's admitted assets requires written notice to the Iowa Insurance Commissioner at least 30 days in advance and the Commissioner's non-disapproval."
+            "kind": "CONCENTRATION",
+            "groupBy": "SINGLE_INVESTMENT",
+            "universe": "AFFILIATED_FUNDS",
+            "exempt": [],
+            "denominator": "ADMITTED_ASSETS",
+            "denominatorDetail": "of the Company’s admitted assets",
+            "limit": {
+              "cmp": "LT",
+              "value": "3",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
           },
           "timing": "UNSTATED",
           "quote": "Any investment in an Affiliated Fund equal to or in excess of three percent of the Company’s admitted assets shall require written notice to the Commissioner at least thirty days prior to such investment and the non-disapproval of the Commissioner.",
-          "thresholdQuote": null,
+          "thresholdQuote": "three percent of the Company’s admitted assets",
           "importance": "KEY",
-          "notes": "Item 12; Affiliated Funds are vehicles controlled and managed by affiliates of the Investment Manager. No hard cap, so not a CONCENTRATION with approvalAbove. Deleted in FG-02."
+          "notes": "Item 12; Affiliated Funds are vehicles controlled and managed by affiliates of the Investment Manager. An investment of 3% of admitted assets or more needs written notice to the Commissioner at least 30 days before and the Commissioner's non-disapproval, so the limit without that route is below 3% (LT), per Affiliated Fund investment. Audit: encoded as the limit, with the approval route here (convention C9); it was QUALITATIVE. Deleted in FG-02."
         }
       ],
       "notes": "Original agreement; it states only a 'dated as of' date (November 30, 2017), used as effectiveFrom. Schedule I limits are measured at statutory book value, and Section 6(b)(iii) relieves the manager of liability for passive breaches (market value changes, flows, rebalancing). Not encoded as restrictions: the Iowa-law amendment undertakings (Schedule I preamble, Section 2(b)), Board Oversight, Item 8 FX Exposures (a Company undertaking), Form B reporting, and the cross-trade and agency cross permissions of Section 20(d)-(e)."
@@ -935,24 +936,15 @@
             "kind": "ELIGIBILITY",
             "mode": "ALLOW_ONLY",
             "subjects": [
-              "US_GOVERNMENT_AND_AGENCY",
-              "CASH_AND_EQUIVALENTS",
-              "FIXED_INCOME",
-              "PREFERRED_EQUITY",
-              "COMMON_EQUITY",
-              "CONVERTIBLES",
-              "STRUCTURED_SECURITIES",
-              "REAL_ESTATE",
-              "DERIVATIVES",
               "OTHER"
             ],
-            "subjectDetail": "Investments permitted by Section 511.8 of the Iowa Insurance Code and related regulations, including items (i)-(xiv): U.S. Treasury and agency securities, cash equivalents, money-market securities and commercial paper; government and corporate debt and loans; preferred and common stock; convertibles; MBS, ABS and resecuritizations; REIT securities and real estate; derivatives for hedging purposes; OTHER = mezzanine real estate loans, repurchase and reverse repurchase agreements, partnership interests, commercial mortgage whole loans and equipment loans"
+            "subjectDetail": "investments permitted by Section 511.8 of the Iowa Insurance Code and related regulations; the list (i)-(xiv) introduced by \"including\" is illustrative: U.S. Treasury and agency securities, cash equivalents, money-market securities and commercial paper; government and corporate debt and loans; preferred and common stock; convertibles; MBS, ABS and resecuritizations; mezzanine real estate loans; REIT securities; real estate; reverse repurchase and repurchase agreements; partnership interests; commercial mortgage whole loans; equipment loans; other securities, futures and derivatives for hedging purposes"
           },
           "timing": "UNSTATED",
           "quote": "The Investment Manager shall have full authority to buy and sell the investments for the Company to the extent permitted by Section 511.8 of the Iowa Insurance Code and related regulations, including as described below:",
           "thresholdQuote": null,
           "importance": "KEY",
-          "notes": "Eligible Investments: the list (i)-(xiv) is introduced by 'including' and the binding bound is Iowa Code Section 511.8; item (xiv) admits derivatives only 'for hedging purposes'."
+          "notes": "Eligible Investments: the list (i)-(xiv) is introduced by 'including' and the binding bound is Iowa Code Section 511.8; item (xiv) admits derivatives only 'for hedging purposes'. Audit: subjects [OTHER] with the statute in subjectDetail, the same encoding as FG-05's Section 511.8 rule (conventions C4, C10); the illustrative list is kept in subjectDetail."
         },
         {
           "key": "BUCKET/NAIC_3_TO_6/MAX",
@@ -1825,24 +1817,15 @@
             "kind": "ELIGIBILITY",
             "mode": "ALLOW_ONLY",
             "subjects": [
-              "US_GOVERNMENT_AND_AGENCY",
-              "CASH_AND_EQUIVALENTS",
-              "FIXED_INCOME",
-              "PREFERRED_EQUITY",
-              "COMMON_EQUITY",
-              "CONVERTIBLES",
-              "STRUCTURED_SECURITIES",
-              "REAL_ESTATE",
-              "DERIVATIVES",
               "OTHER"
             ],
-            "subjectDetail": "Investments permitted by Section 511.8 of the Iowa Insurance Code and related regulations, including items (i)-(xiv): U.S. Treasury and agency securities, cash equivalents, money-market securities and commercial paper; government and corporate debt and loans; preferred and common stock; convertibles; MBS, ABS and resecuritizations; REIT securities and real estate; derivatives for hedging purposes; OTHER = mezzanine real estate loans, repurchase and reverse repurchase agreements, partnership interests, commercial mortgage whole loans and equipment loans"
+            "subjectDetail": "investments permitted by Section 511.8 of the Iowa Insurance Code and related regulations; the list (i)-(xiv) introduced by \"including\" is illustrative: U.S. Treasury and agency securities, cash equivalents, money-market securities and commercial paper; government and corporate debt and loans; preferred and common stock; convertibles; MBS, ABS and resecuritizations; mezzanine real estate loans; REIT securities; real estate; reverse repurchase and repurchase agreements; partnership interests; commercial mortgage whole loans; equipment loans; other securities, futures and derivatives for hedging purposes"
           },
           "timing": "UNSTATED",
           "quote": "The Investment Manager shall have full authority to buy and sell the investments for the Company to the extent permitted by Section 511.8 of the Iowa Insurance Code and related regulations, including as described below:",
           "thresholdQuote": null,
           "importance": "KEY",
-          "notes": "Eligible Investments: the list (i)-(xiv) is introduced by 'including' and the binding bound is Iowa Code Section 511.8; item (xiv) admits derivatives only 'for hedging purposes'."
+          "notes": "Eligible Investments: the list (i)-(xiv) is introduced by 'including' and the binding bound is Iowa Code Section 511.8; item (xiv) admits derivatives only 'for hedging purposes'. Audit: subjects [OTHER] with the statute in subjectDetail, the same encoding as FG-05's Section 511.8 rule (conventions C4, C10); the illustrative list is kept in subjectDetail."
         },
         {
           "key": "BUCKET/NAIC_3_TO_6/MAX",
@@ -2829,10 +2812,10 @@
             "subjectDetail": "securities lending, repurchase, reverse repurchase and dollar roll transactions (Iowa Code §511.8 Sec 14)"
           },
           "timing": "UNSTATED",
-          "quote": "Securities lending, repurchase, reverse repurchase, and dollar roll transactions (as contemplated by Iowa Code §511.8 Sec 14)",
+          "quote": "Notwithstanding anything to the contrary in the Iowa Code, the following types of investment shall require prior written approval from the Company: i. Securities lending, repurchase, reverse repurchase, and dollar roll transactions (as contemplated by Iowa Code §511.8 Sec 14) ii. Derivative transactions (as contemplated by Iowa Code §511.8 Sec 16) iii. Additional investments not explicitly authorized under the Iowa Code (as contemplated by Iowa Code §511.8 Sec 20)",
           "thresholdQuote": null,
           "importance": "KEY",
-          "notes": "Item I.D(i): prohibited unless the Company gives prior written approval, notwithstanding the Iowa Code."
+          "notes": "Item I.D(i): prohibited unless the Company gives prior written approval, notwithstanding the Iowa Code. Audit: the quote is the whole item I.D provision, whose lead-in carries the restriction; it was the list item alone."
         },
         {
           "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES",
@@ -2847,10 +2830,10 @@
             "subjectDetail": "derivative transactions (Iowa Code §511.8 Sec 16)"
           },
           "timing": "UNSTATED",
-          "quote": "Derivative transactions (as contemplated by Iowa Code §511.8 Sec 16)",
+          "quote": "Notwithstanding anything to the contrary in the Iowa Code, the following types of investment shall require prior written approval from the Company: i. Securities lending, repurchase, reverse repurchase, and dollar roll transactions (as contemplated by Iowa Code §511.8 Sec 14) ii. Derivative transactions (as contemplated by Iowa Code §511.8 Sec 16) iii. Additional investments not explicitly authorized under the Iowa Code (as contemplated by Iowa Code §511.8 Sec 20)",
           "thresholdQuote": null,
           "importance": "KEY",
-          "notes": "Item I.D(ii): prohibited unless the Company gives prior written approval."
+          "notes": "Item I.D(ii): prohibited unless the Company gives prior written approval. Audit: the quote is the whole item I.D provision, whose lead-in carries the restriction; it was the list item alone."
         },
         {
           "key": "ELIGIBILITY/PROHIBIT/OTHER:investments-not-explicitly-authorized-under-the-",
@@ -2865,10 +2848,10 @@
             "subjectDetail": "investments not explicitly authorized under the Iowa Code (Iowa Code §511.8 Sec 20)"
           },
           "timing": "UNSTATED",
-          "quote": "Additional investments not explicitly authorized under the Iowa Code (as contemplated by Iowa Code §511.8 Sec 20)",
+          "quote": "Notwithstanding anything to the contrary in the Iowa Code, the following types of investment shall require prior written approval from the Company: i. Securities lending, repurchase, reverse repurchase, and dollar roll transactions (as contemplated by Iowa Code §511.8 Sec 14) ii. Derivative transactions (as contemplated by Iowa Code §511.8 Sec 16) iii. Additional investments not explicitly authorized under the Iowa Code (as contemplated by Iowa Code §511.8 Sec 20)",
           "thresholdQuote": null,
           "importance": "KEY",
-          "notes": "Item I.D(iii): prohibited unless the Company gives prior written approval."
+          "notes": "Item I.D(iii): prohibited unless the Company gives prior written approval. Audit: the quote is the whole item I.D provision, whose lead-in carries the restriction; it was the list item alone."
         }
       ],
       "notes": "Dated and effective October 1, 2024. Schedule 1 replaces the old Schedule I entirely: compliance with Iowa Code Section 511.8 (Schedule 1-A is only a placeholder in the filed copy), no purchases above market value, sector caps by Barclays Level 2 and Level 3 on net admitted assets per legal entity, an average quality of A3/A-, and prior Company approval for securities lending/repo/dollar rolls, derivatives and basket investments. Every Schedule I numeric limit (NAIC buckets, stock, foreign, currency, single issuer, derivative and lending limits) ends here. The Investment Grade definition (Baa3/BBB-/NAIC 2) is a definition only."
@@ -2946,6 +2929,34 @@
     {
       "docId": "FG-05",
       "change": "Added the body Section 9 derivative use plan rule; dropped the draft's Section 2(b) guidelines_amendment_mechanics entry (not a restriction)."
+    },
+    {
+      "docId": "FG-01",
+      "change": "audit: Eligible Investments subjects [US_GOVERNMENT_AND_AGENCY, CASH_AND_EQUIVALENTS, FIXED_INCOME, PREFERRED_EQUITY, COMMON_EQUITY, CONVERTIBLES, STRUCTURED_SECURITIES, REAL_ESTATE, DERIVATIVES, OTHER] -> [OTHER], subjectDetail rewritten; key ELIGIBILITY/ALLOW_ONLY unchanged. The binding bound is the statute and the list is only illustrative: \"full authority to buy and sell the investments for the Company to the extent permitted by Section 511.8 of the Iowa Insurance Code and related regulations, including as described below:\". FG-05 states the same bound (\"The Investment Manager shall ensure that all investments made on behalf of the Company comply with Section 511.8 of the Iowa Code.\") and is encoded ALLOW_ONLY [OTHER]; equivalent limits now share one encoding (conventions C4, C10)."
+    },
+    {
+      "docId": "FG-02",
+      "change": "audit: Eligible Investments subjects [US_GOVERNMENT_AND_AGENCY, CASH_AND_EQUIVALENTS, FIXED_INCOME, PREFERRED_EQUITY, COMMON_EQUITY, CONVERTIBLES, STRUCTURED_SECURITIES, REAL_ESTATE, DERIVATIVES, OTHER] -> [OTHER], subjectDetail rewritten; key ELIGIBILITY/ALLOW_ONLY unchanged. The binding bound is the statute and the list is only illustrative: \"full authority to buy and sell the investments for the Company to the extent permitted by Section 511.8 of the Iowa Insurance Code and related regulations, including as described below:\". FG-05 states the same bound (\"The Investment Manager shall ensure that all investments made on behalf of the Company comply with Section 511.8 of the Iowa Code.\") and is encoded ALLOW_ONLY [OTHER]; equivalent limits now share one encoding (conventions C4, C10)."
+    },
+    {
+      "docId": "FG-03",
+      "change": "audit: Eligible Investments subjects [US_GOVERNMENT_AND_AGENCY, CASH_AND_EQUIVALENTS, FIXED_INCOME, PREFERRED_EQUITY, COMMON_EQUITY, CONVERTIBLES, STRUCTURED_SECURITIES, REAL_ESTATE, DERIVATIVES, OTHER] -> [OTHER], subjectDetail rewritten; key ELIGIBILITY/ALLOW_ONLY unchanged. The binding bound is the statute and the list is only illustrative: \"full authority to buy and sell the investments for the Company to the extent permitted by Section 511.8 of the Iowa Insurance Code and related regulations, including as described below:\". FG-05 states the same bound (\"The Investment Manager shall ensure that all investments made on behalf of the Company comply with Section 511.8 of the Iowa Code.\") and is encoded ALLOW_ONLY [OTHER]; equivalent limits now share one encoding (conventions C4, C10)."
+    },
+    {
+      "docId": "FG-01",
+      "change": "audit: QUALITATIVE/affiliated-fund-investments-of-3-or-more-need-co re-encoded as CONCENTRATION/SINGLE_INVESTMENT/MAX#2: CONCENTRATION per single investment, universe AFFILIATED_FUNDS, LT 3 PERCENT of ADMITTED_ASSETS, approval route in notes. Text: \"Any investment in an Affiliated Fund equal to or in excess of three percent of the Company’s admitted assets shall require written notice to the Commissioner at least thirty days prior to such investment and the non-disapproval of the Commissioner.\" An investment at or above three percent needs the Commissioner's non-disapproval, so without it each Affiliated Fund investment stays below 3%. The key encodes other approval-gated restrictions as the restriction itself (TP-01 consent prohibitions, TP-08 Investment Principles, FG-05 prior-approval items); this one now follows the same convention (C9)."
+    },
+    {
+      "docId": "FG-05",
+      "change": "audit: ELIGIBILITY/PROHIBIT/OTHER:securities-lending-repurchase-reverse-repurchase quote widened from the list item \"Securities lending, repurchase, reverse repurchase, and dollar roll transactions (as contemplated by Iowa Code §511.8 Sec 14)\" to the whole item I.D provision. The item names a category but does not state the restriction; the operative words are in the lead-in: \"the following types of investment shall require prior written approval from the Company\". Spec unchanged."
+    },
+    {
+      "docId": "FG-05",
+      "change": "audit: ELIGIBILITY/PROHIBIT/DERIVATIVES quote widened from the list item \"Derivative transactions (as contemplated by Iowa Code §511.8 Sec 16)\" to the whole item I.D provision. The item names a category but does not state the restriction; the operative words are in the lead-in: \"the following types of investment shall require prior written approval from the Company\". Spec unchanged."
+    },
+    {
+      "docId": "FG-05",
+      "change": "audit: ELIGIBILITY/PROHIBIT/OTHER:investments-not-explicitly-authorized-under-the- quote widened from the list item \"Additional investments not explicitly authorized under the Iowa Code (as contemplated by Iowa Code §511.8 Sec 20)\" to the whole item I.D provision. The item names a category but does not state the restriction; the operative words are in the lead-in: \"the following types of investment shall require prior written approval from the Company\". Spec unchanged."
     }
   ]
 }

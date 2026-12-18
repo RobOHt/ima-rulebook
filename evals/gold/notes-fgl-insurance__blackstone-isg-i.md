@@ -41,3 +41,10 @@ Written from `data/text/FG-0*.txt` and the corpus manifest draft only.
   - Both are measured on net admitted assets (ADMITTED_ASSETS).
 - FG-05 "shall require prior written approval" items are three PROHIBIT rules, each with one subject: securities lending/repo/dollar rolls (OTHER), derivatives (DERIVATIVES) and basket investments (OTHER).
 - FG-05 quality "should be at or above A3 or A-" is AVERAGE_QUALITY A- with method and policy UNSTATED.
+
+## Key audit, 2026-12-17 (supersedes the calls above where they differ)
+See `evals/key-audit.md`; the pre-audit file is `evals/gold-before-audit/fgl-insurance__blackstone-isg-i.json`.
+- FG-01 to FG-03 Eligible Investments: subjects are now [OTHER] with Iowa Code 511.8 and the illustrative list in subjectDetail, the same encoding as FG-05 (conventions C4, C10).
+- FG-01 Affiliated Fund clause: re-encoded from QUALITATIVE to `CONCENTRATION/SINGLE_INVESTMENT/MAX#2`, LT 3% of admitted assets per Affiliated Fund investment, with the notice and non-disapproval route in notes (convention C9).
+- FG-05 prior-approval items: the three PROHIBIT rules now quote the whole item I.D provision, whose lead-in carries the restriction.
+- Confirmed and kept: the derivative use plan rule, the Chapter 49 counterparty rule, preferred stock eligibility, unlisted common stock as PRIVATE_OR_RESTRICTED, mezzanine loans and the United Kingdom cap as BUCKET OTHER, RMBS/CMBS per pool as ISSUER, and the Level 3 cap as INDUSTRY.

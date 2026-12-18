@@ -1,0 +1,820 @@
+{
+  "relationship": "st-joe__fairholme",
+  "documents": [
+    {
+      "docId": "SJ-01",
+      "kind": "BASE",
+      "effectiveFrom": "2013-04-08",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This Agreement shall become effective on the date first written above.",
+      "rules": [
+        {
+          "key": "BUCKET/CASH_AND_EQUIVALENTS/MIN",
+          "title": "Cash and cash equivalents minimum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "CASH_AND_EQUIVALENTS",
+            "subjectDetail": "Cash & Cash Equivalents (Investment Grade)",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of Investment Account",
+            "limit": { "cmp": "GTE", "value": "50", "unit": "PERCENT" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Cash & Cash Equivalents (Investment Grade) | 50 | % | 100 | %",
+          "thresholdQuote": "(Investment Grade) | 50 | %",
+          "importance": "KEY",
+          "notes": "Row has Minimum 50% and Maximum 100%; only the minimum binds. Footnote + (compliance determined on the trade date) covers the whole Schedule B, so every rule in it is AT_PURCHASE."
+        },
+        {
+          "key": "BUCKET/FIXED_INCOME_EXCLUDING_CASH/MAX",
+          "title": "Fixed income other than cash maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "FIXED_INCOME_EXCLUDING_CASH",
+            "subjectDetail": null,
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of Investment Account",
+            "limit": { "cmp": "LTE", "value": "50", "unit": "PERCENT" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Fixed-Income Securities, other than Cash and Cash Equivalents | 0 | % | 50 | %",
+          "thresholdQuote": "% | 50 | %",
+          "importance": "KEY",
+          "notes": "Row has Minimum 0% and Maximum 50%; only the maximum binds."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Single issuer limit",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": ["US_GOVERNMENT_AND_AGENCY"],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of Investment Account",
+            "limit": { "cmp": "LTE", "value": "10", "unit": "PERCENT" },
+            "approvalAbove": null
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Investment in any one issuer, on a consolidated basis (excluding U.S. Government) | 0 | % | 10 | %",
+          "thresholdQuote": "10 | %",
+          "importance": "KEY",
+          "notes": "Carve-out reads \"excluding U.S. Government\"; mapped to US_GOVERNMENT_AND_AGENCY as the closest vocabulary value (agencies are not named; US_TREASURIES is a defensible narrower reading)."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/PREFERRED_EQUITY",
+          "title": "No preferred equity",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["PREFERRED_EQUITY"], "subjectDetail": null },
+          "timing": "AT_PURCHASE",
+          "quote": "No investments in preferred or common equity",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "One bullet prohibits two categories; split into one PROHIBIT rule per category with the same quote."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/COMMON_EQUITY",
+          "title": "No common equity",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["COMMON_EQUITY"], "subjectDetail": null },
+          "timing": "AT_PURCHASE",
+          "quote": "No investments in preferred or common equity",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "QUALITATIVE/securities-custodied-in-cash-only-account",
+          "title": "Securities custodied in cash-only account",
+          "accountScope": null,
+          "spec": { "kind": "QUALITATIVE", "statement": "All securities must be held in a cash-only account, so the account may not be a margin account." },
+          "timing": "AT_PURCHASE",
+          "quote": "All securities to be custodied in cash-only account",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Borderline: worded as custody, but it is listed under Investment/Account Restrictions and its effect is no margin trading for the account. Kept as a MINOR qualitative rule."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/AFFILIATED_FUNDS",
+          "title": "No funds advised by the Manager",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["AFFILIATED_FUNDS"], "subjectDetail": "shares of any fund advised by Manager" },
+          "timing": "AT_PURCHASE",
+          "quote": "No investments in shares of any fund advised by Manager (provided that, except as otherwise required by law, there shall be no restriction on investing in securities or other instruments held by any such fund)",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "The proviso allows buying the same securities the fund holds; only fund shares are prohibited."
+        },
+        {
+          "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/MAX",
+          "title": "Average duration of fixed income",
+          "accountScope": null,
+          "spec": {
+            "kind": "PORTFOLIO_METRIC",
+            "metric": "AVERAGE_DURATION",
+            "universe": "FIXED_INCOME_EXCLUDING_CASH",
+            "limit": { "cmp": "LTE", "value": "10", "unit": "YEARS" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The average duration of Fixed Income Securities, other than Cash and Cash Equivalents, shall not exceed 10 years.",
+          "thresholdQuote": "shall not exceed 10 years",
+          "importance": "KEY",
+          "notes": "\"shall not exceed\" is inclusive (LTE); later schedules change this to \"less than ten years\" (LT)."
+        },
+        {
+          "key": "ELIGIBILITY/ALLOW_ONLY",
+          "title": "Instruments within the Manager's discretionary authority",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "ALLOW_ONLY",
+            "subjects": ["FIXED_INCOME", "CASH_AND_EQUIVALENTS", "INVESTMENT_FUNDS"],
+            "subjectDetail": "any bond, other fixed-income securities or cash equivalent securities or shares of mutual funds (other than a fund advised by Manager)"
+          },
+          "timing": "UNSTATED",
+          "quote": "to buy, sell, exchange, convert, liquidate or otherwise trade in any bond, other fixed-income securities or cash equivalent securities or shares of mutual funds (other than a fund advised by Manager) in respect of the Investment Account",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Section 3(a)(b) body text. The grant of trading authority names only these instruments, so it works as a permitted list; it is not worded with \"only\", hence MINOR. It sits outside Schedule B, so the trade-date footnote does not set its timing."
+        }
+      ],
+      "notes": "Effective on the date first written above, the \"dated as of April 8, 2013\" in the preamble; Schedule B is headed (As of April 8, 2013). Not rules: the footnote requiring St. Joe Investment Committee approval for exceptions (an approval provision), the trade-date measurement and passive-breach sentences (provisions; they set timing), and the no-fee, termination and custody body sections."
+    },
+    {
+      "docId": "SJ-02",
+      "kind": "AMENDMENT",
+      "effectiveFrom": "2014-02-21",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This First Amendment to Investment Management Agreement (“First Amendment”) is made effective as of the 21st day of February, 2014",
+      "rules": [
+        {
+          "key": "BUCKET/CASH_AND_EQUIVALENTS/MIN",
+          "title": "Cash and cash equivalents minimum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "CASH_AND_EQUIVALENTS",
+            "subjectDetail": "Cash & Cash Equivalents (Investment Grade); Cash Equivalents are commercial paper, deposit accounts, U.S. Treasury Bills and money-market funds",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of Investment Account",
+            "limit": { "cmp": "GTE", "value": "50", "unit": "PERCENT" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Cash & Cash Equivalents ** (Investment Grade) | 50% | 100%",
+          "thresholdQuote": "50%",
+          "importance": "KEY",
+          "notes": "Only the 50% minimum binds; the ** footnote now defines Cash Equivalents."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Single issuer limit",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": ["US_GOVERNMENT_AND_AGENCY"],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of Investment Account",
+            "limit": { "cmp": "LTE", "value": "10", "unit": "PERCENT" },
+            "approvalAbove": null
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Investment in any one issuer, on a consolidated basis (excluding U.S. Government) | 0% | 10%",
+          "thresholdQuote": "10%",
+          "importance": "KEY",
+          "notes": "Unchanged at 10%."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/COMMON_EQUITY",
+          "title": "No common equity",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["COMMON_EQUITY"], "subjectDetail": null },
+          "timing": "AT_PURCHASE",
+          "quote": "No investments in common equity",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Preferred equity is no longer prohibited."
+        },
+        {
+          "key": "QUALITATIVE/securities-custodied-in-cash-only-account",
+          "title": "Securities custodied in cash-only account",
+          "accountScope": null,
+          "spec": { "kind": "QUALITATIVE", "statement": "All securities must be held in a cash-only account, so the account may not be a margin account." },
+          "timing": "AT_PURCHASE",
+          "quote": "All securities to be custodied in cash-only account",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Borderline custody wording kept as MINOR, as in SJ-01."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/AFFILIATED_FUNDS",
+          "title": "No funds advised by the Manager",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["AFFILIATED_FUNDS"], "subjectDetail": "shares of any fund advised by Manager" },
+          "timing": "AT_PURCHASE",
+          "quote": "No investments in shares of any fund advised by Manager (provided that, except as otherwise required by law, there shall be no restriction on investing in securities or other instruments held by any such fund)",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/MAX",
+          "title": "Average duration of fixed income",
+          "accountScope": null,
+          "spec": {
+            "kind": "PORTFOLIO_METRIC",
+            "metric": "AVERAGE_DURATION",
+            "universe": "FIXED_INCOME",
+            "limit": { "cmp": "LT", "value": "10", "unit": "YEARS" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The average duration for fixed coupon bonds or fixed dividend preferred stock must be less than ten years. This restriction excludes variable interest rate bonds and variable dividend rate preferred.",
+          "thresholdQuote": "must be less than ten years",
+          "importance": "KEY",
+          "notes": "Universe narrows to fixed coupon bonds and fixed dividend preferred stock (floating rate excluded); FIXED_INCOME is the closest value. Bound becomes strict (LT)."
+        }
+      ],
+      "notes": "Section 3 deletes the original Schedule B in its entirety and replaces it \"as of the date hereof\", so REPLACES_ALL; the new schedule is headed (As of February 21, 2014). The Fixed-Income 0-50% row and the preferred equity prohibition are gone. Section 3 of the base agreement (discretionary authority) is not restated here."
+    },
+    {
+      "docId": "SJ-03",
+      "kind": "AMENDMENT",
+      "effectiveFrom": "2014-04-21",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This Second Amendment to Investment Management Agreement (“Second Amendment”) is made effective as of the 21st day of April, 2014",
+      "rules": [
+        {
+          "key": "BUCKET/CASH_AND_EQUIVALENTS/MIN",
+          "title": "Cash and cash equivalents minimum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "CASH_AND_EQUIVALENTS",
+            "subjectDetail": "Cash & Cash Equivalents (Investment Grade); Cash Equivalents are commercial paper, deposit accounts, U.S. Treasury Bills and money-market funds",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of Investment Account",
+            "limit": { "cmp": "GTE", "value": "50", "unit": "PERCENT" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Cash & Cash Equivalents** (Investment Grade) | 50% | 100%",
+          "thresholdQuote": "50%",
+          "importance": "KEY",
+          "notes": "Only the 50% minimum binds."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Single issuer limit",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": ["US_GOVERNMENT_AND_AGENCY"],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of Investment Account",
+            "limit": { "cmp": "LTE", "value": "15", "unit": "PERCENT" },
+            "approvalAbove": "10"
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Investment in any one issuer, on a consolidated basis (excluding U.S. Government) | 0% | 15%***",
+          "thresholdQuote": "15%***",
+          "importance": "KEY",
+          "notes": "Footnote ***: \"Investment in any one issuer in excess of 10% must be approved by at least two members of St. Joe Board Investment Committee.\" One rule: value 15 (maximum with approval), approvalAbove 10."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/COMMON_EQUITY",
+          "title": "No common equity",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["COMMON_EQUITY"], "subjectDetail": null },
+          "timing": "AT_PURCHASE",
+          "quote": "No investments in common equity",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "QUALITATIVE/securities-custodied-in-cash-only-account",
+          "title": "Securities custodied in cash-only account",
+          "accountScope": null,
+          "spec": { "kind": "QUALITATIVE", "statement": "All securities must be held in a cash-only account, so the account may not be a margin account." },
+          "timing": "AT_PURCHASE",
+          "quote": "All securities to be custodied in cash-only account",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Borderline custody wording kept as MINOR, as in SJ-01."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/AFFILIATED_FUNDS",
+          "title": "No funds advised by the Manager",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["AFFILIATED_FUNDS"], "subjectDetail": "shares of any fund advised by Manager" },
+          "timing": "AT_PURCHASE",
+          "quote": "No investments in shares of any fund advised by Manager (provided that, except as otherwise required by law, there shall be no restriction on investing in securities or other instruments held by any such fund)",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/MAX",
+          "title": "Average duration of fixed income",
+          "accountScope": null,
+          "spec": {
+            "kind": "PORTFOLIO_METRIC",
+            "metric": "AVERAGE_DURATION",
+            "universe": "FIXED_INCOME",
+            "limit": { "cmp": "LT", "value": "10", "unit": "YEARS" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The average duration for fixed coupon bonds or fixed dividend preferred stock must be less than ten years. This restriction excludes variable interest rate bonds and variable dividend rate preferred.",
+          "thresholdQuote": "must be less than ten years",
+          "importance": "KEY",
+          "notes": "Universe is fixed coupon bonds and fixed dividend preferred stock; FIXED_INCOME is the closest value."
+        }
+      ],
+      "notes": "Section 3 again deletes \"the original Schedule B\" in its entirety and replaces it; read as replacing the schedule then in force (the February 2014 one). REPLACES_ALL. Footnote + still makes the schedule a trade-date test (it drops only \"following purchase\" from the passive-breach sentence). The exception approval body becomes the St. Joe Board Investment Committee (a provision, not a rule)."
+    },
+    {
+      "docId": "SJ-04",
+      "kind": "BASE",
+      "effectiveFrom": "2015-10-09",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This Investment Management Agreement (this \"Agreement\") is made and entered into this 9th day of October, 2015",
+      "rules": [
+        {
+          "key": "BUCKET/CASH_AND_EQUIVALENTS/MIN",
+          "title": "Cash and cash equivalents minimum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "CASH_AND_EQUIVALENTS",
+            "subjectDetail": "Cash & Cash Equivalents (Investment Grade); Cash Equivalents are commercial paper, deposit accounts, U.S. Treasury Bills and money-market funds",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of Investment Account",
+            "limit": { "cmp": "GTE", "value": "50", "unit": "PERCENT" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Cash & Cash Equivalents** (Investment Grade) | 50% | 100%",
+          "thresholdQuote": "50%",
+          "importance": "KEY",
+          "notes": "Only the 50% minimum binds. Section 2(e) and footnote + both make Schedule B a purchase-date test."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Single issuer limit",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": ["US_GOVERNMENT_AND_AGENCY"],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of Investment Account",
+            "limit": { "cmp": "LTE", "value": "15", "unit": "PERCENT" },
+            "approvalAbove": "10"
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Investment in any one issuer, on a consolidated basis\n\n(excluding U.S. Government) | 0% | 15%***",
+          "thresholdQuote": "15%***",
+          "importance": "KEY",
+          "notes": "Footnote ***: above 10% needs approval of at least two members of the St. Joe Board Investment Committee. value 15, approvalAbove 10. The table row is broken over two lines in the text."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/COMMON_EQUITY",
+          "title": "No common equity",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["COMMON_EQUITY"], "subjectDetail": null },
+          "timing": "AT_PURCHASE",
+          "quote": "No investments in common equity",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "QUALITATIVE/securities-custodied-in-cash-only-account",
+          "title": "Securities custodied in cash-only account",
+          "accountScope": null,
+          "spec": { "kind": "QUALITATIVE", "statement": "All securities must be held in a cash-only account, so the account may not be a margin account." },
+          "timing": "AT_PURCHASE",
+          "quote": "All securities to be custodied in cash-only account",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Borderline custody wording kept as MINOR, as in SJ-01."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/AFFILIATED_FUNDS",
+          "title": "No funds advised by the Manager",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["AFFILIATED_FUNDS"], "subjectDetail": "shares of any fund advised by ITC [sic, FTC] or FCM" },
+          "timing": "AT_PURCHASE",
+          "quote": "No investments in shares of any fund advised by ITC or FCM (provided that, except as otherwise required by law, there shall be no restriction on investing in securities or other instruments held by any such fund)",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "\"ITC\" is undefined and is read as a typo for FTC; Section 2(b)(ii) also excludes funds advised by FTC or FCM."
+        },
+        {
+          "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/MAX",
+          "title": "Average duration of fixed income",
+          "accountScope": null,
+          "spec": {
+            "kind": "PORTFOLIO_METRIC",
+            "metric": "AVERAGE_DURATION",
+            "universe": "FIXED_INCOME",
+            "limit": { "cmp": "LT", "value": "10", "unit": "YEARS" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The average duration for fixed coupon bonds or fixed dividend preferred stock must be less than ten years. This restriction excludes variable interest rate bonds and variable dividend rate preferred.",
+          "thresholdQuote": "must be less than ten years",
+          "importance": "KEY",
+          "notes": "Universe is fixed coupon bonds and fixed dividend preferred stock; FIXED_INCOME is the closest value."
+        },
+        {
+          "key": "ELIGIBILITY/ALLOW_ONLY",
+          "title": "Instruments within the Manager's discretionary authority",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "ALLOW_ONLY",
+            "subjects": ["FIXED_INCOME", "CASH_AND_EQUIVALENTS", "INVESTMENT_FUNDS"],
+            "subjectDetail": "any bond, other fixed-income securities or cash equivalent securities or mutual funds (other than a fund advised by FTC or FCM)"
+          },
+          "timing": "UNSTATED",
+          "quote": "buy, sell, exchange, convert, liquidate or otherwise trade in any bond, other fixed-income securities or cash equivalent securities or mutual funds (other than a fund advised by FTC or FTC's affiliate, Fairholme Capital Management, LLC (\"FCM\") in respect of the Account",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Section 2(b)(ii) body text, the same grant of trading authority as SJ-01 Section 3: it names only these instruments, so it works as a permitted list; not worded with \"only\", hence MINOR. Section 2(e) makes only Schedule B a purchase-date test, so timing is UNSTATED."
+        }
+      ],
+      "notes": "A new agreement with Fairholme Trust Company (an affiliate of the 2013 manager). No effective-date clause: it is \"made and entered into this 9th day of October, 2015\", which is used as the effective date; Schedule B is headed (as of October 9, 2015) although the signatures are dated 11/1/2015 and 11/2/2015. First filed in March 2017. Section 2(e) sets the purchase-date test and passive-breach rule for Schedule B. Not rules: Section 15 (FTC may amend terms other than Schedules A and B on 30 days notice), the exception approval footnote, and the risk acknowledgments in Section 4(b)."
+    },
+    {
+      "docId": "SJ-05",
+      "kind": "AMENDMENT",
+      "effectiveFrom": "2016-11-01",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This First Amendment to Investment Management Agreement (“First Amendment”) is made effective as of the 1st day of November, 2016",
+      "rules": [
+        {
+          "key": "BUCKET/CASH_AND_EQUIVALENTS/MIN",
+          "title": "Cash and cash equivalents minimum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "CASH_AND_EQUIVALENTS",
+            "subjectDetail": "Cash, Commercial Paper, Deposit accounts, US Treasury Bills, SEC registered Money Market Funds",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the St. Joe Investment Portfolio",
+            "limit": { "cmp": "GTE", "value": "25", "unit": "PERCENT" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Cash & Cash Equivalents must comprise no less than 25% of the St. Joe Investment Portfolio.",
+          "thresholdQuote": "no less than 25%",
+          "importance": "KEY",
+          "notes": "The General Guidelines make every restriction a time-of-purchase test measured against the cumulative market value of the St. Joe Investment Portfolio."
+        },
+        {
+          "key": "BUCKET/EQUITY/MAX",
+          "title": "Aggregate equity maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "EQUITY",
+            "subjectDetail": "common stock, preferred stock or other equity investments",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the St. Joe Investment Portfolio market value",
+            "limit": { "cmp": "LTE", "value": "25", "unit": "PERCENT" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The aggregate market value of investments in common stock, preferred stock or other equity investments cannot exceed 25% of the St. Joe Investment Portfolio market value at the time of purchase .",
+          "thresholdQuote": "cannot exceed 25%",
+          "importance": "KEY",
+          "notes": "New: equity was prohibited (common) before this schedule."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:common-stock-that-is-not-exchange-traded",
+          "title": "Common stock limited to exchange-traded equities",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["OTHER"], "subjectDetail": "common stock that is not exchange-traded" },
+          "timing": "AT_PURCHASE",
+          "quote": "In addition, common stock investments shall be limited to exchange-traded common equities, shall not exceed 5% ownership of a single issuer and cumulatively, the common stock held in the St. Joe Investment Portfolio shall not exceed $100,000,000 market value.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "\"limited to exchange-traded common equities\" prohibits common stock that is not exchange traded. A QUALITATIVE rule stating the same thing is an acceptable alternative form."
+        },
+        {
+          "key": "OWNERSHIP/COMMON_EQUITY",
+          "title": "Common stock ownership of a single issuer",
+          "accountScope": null,
+          "spec": { "kind": "OWNERSHIP", "subject": "COMMON_EQUITY", "limit": { "cmp": "LTE", "value": "5", "unit": "PERCENT" } },
+          "timing": "AT_PURCHASE",
+          "quote": "In addition, common stock investments shall be limited to exchange-traded common equities, shall not exceed 5% ownership of a single issuer and cumulatively, the common stock held in the St. Joe Investment Portfolio shall not exceed $100,000,000 market value.",
+          "thresholdQuote": "shall not exceed 5% ownership of a single issuer",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "ABSOLUTE_AMOUNT/COMMON_EQUITY",
+          "title": "Common stock aggregate market value cap",
+          "accountScope": null,
+          "spec": {
+            "kind": "ABSOLUTE_AMOUNT",
+            "subject": "COMMON_EQUITY",
+            "subjectDetail": "common stock held in the St. Joe Investment Portfolio",
+            "limit": { "cmp": "LTE", "value": "100000000", "unit": "USD" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "In addition, common stock investments shall be limited to exchange-traded common equities, shall not exceed 5% ownership of a single issuer and cumulatively, the common stock held in the St. Joe Investment Portfolio shall not exceed $100,000,000 market value.",
+          "thresholdQuote": "shall not exceed $100,000,000 market value",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Single issuer limit",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": ["US_GOVERNMENT_AND_AGENCY"],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the St. Joe Investment Portfolio",
+            "limit": { "cmp": "LTE", "value": "15", "unit": "PERCENT" },
+            "approvalAbove": "10"
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "With the exception of the U.S. Government, the cumulative investment in any one issuer (including investments in the issuer’s bonds, preferred stock, common of other equity) may not exceed 10% of the St. Joe Investment Portfolio. This amount can be increased to 15% of the St. Joe Investment Portfolio if at least two St. Joe Board Investment Committee members vote in favor of the investment.",
+          "thresholdQuote": "can be increased to 15%",
+          "importance": "KEY",
+          "notes": "10% raisable to 15% with two Board Investment Committee votes: value 15, approvalAbove 10. Covers all of an issuer's bonds, preferred and common (\"common of other equity\" is a typo for \"common or other equity\")."
+        },
+        {
+          "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/MAX",
+          "title": "Average duration of fixed income",
+          "accountScope": null,
+          "spec": {
+            "kind": "PORTFOLIO_METRIC",
+            "metric": "AVERAGE_DURATION",
+            "universe": "FIXED_INCOME",
+            "limit": { "cmp": "LT", "value": "10", "unit": "YEARS" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The average aggregate duration of fixed coupon bonds must be less than ten years. This is calculated based on the market value of the outstanding fixed bond portfolio at the time of investment.",
+          "thresholdQuote": "must be less than ten years",
+          "importance": "KEY",
+          "notes": "Universe is now fixed coupon bonds only (fixed dividend preferred dropped); market-value weighted at the time of investment."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/AFFILIATED_FUNDS",
+          "title": "No funds advised by the Manager",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["AFFILIATED_FUNDS"], "subjectDetail": "shares of any fund advised by FTC or FCM" },
+          "timing": "AT_PURCHASE",
+          "quote": "There shall be no investments in shares of any fund advised by FTC or FCM (provided that, except as otherwise required by law, there shall be no restriction on investing in securities or other instruments held by any such fund).",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "ELIGIBILITY/ALLOW_ONLY@st-joe-corporate-services-llc",
+          "title": "Corporate Services account permitted investments",
+          "accountScope": "St. Joe Corporate Services, LLC",
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "ALLOW_ONLY",
+            "subjects": ["US_TREASURIES", "CASH_AND_EQUIVALENTS"],
+            "subjectDetail": "U.S. Treasury Bills and SEC registered Money Market Funds"
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The account maintained in the name of St. Joe Corporate Services, LLC can only invest in U.S. Treasury Bills and SEC registered Money Market Funds.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Applies only to the St. Joe Corporate Services, LLC account; the St. Joe Company and Timberland accounts may hold anything the guidelines allow. Money market funds are cash equivalents under restriction 1."
+        }
+      ],
+      "notes": "Amends the FTC agreement dated October 9, 2015 (SJ-04). Section 3 deletes Schedule B in its entirety and replaces it as of the date hereof: REPLACES_ALL; new schedule headed (As of November 1, 2016). Section 2 replaces the indemnity in Section 9(c) (not a guideline change). The cash-only custody bullet and the common equity prohibition are gone. The St. Joe Investment Portfolio spans the accounts managed by FTC or FCM."
+    },
+    {
+      "docId": "SJ-06",
+      "kind": "BASE",
+      "effectiveFrom": "2019-08-23",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This Investment Management Agreement (the “Agreement”) is made and entered into this 23 day of August, 2019",
+      "rules": [
+        {
+          "key": "BUCKET/CASH_AND_EQUIVALENTS/MIN",
+          "title": "Cash and cash equivalents minimum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "CASH_AND_EQUIVALENTS",
+            "subjectDetail": "Cash, Commercial Paper, Deposit accounts, US Treasury Bills, SEC registered Money Market Funds",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the St. Joe Investment Portfolio",
+            "limit": { "cmp": "GTE", "value": "25", "unit": "PERCENT" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Cash & Cash Equivalents must comprise no less than 25% of the St. Joe Investment Portfolio.",
+          "thresholdQuote": "no less than 25%",
+          "importance": "KEY",
+          "notes": "Section 2(b) and the General Guidelines both make Schedule B a date-of-purchase test."
+        },
+        {
+          "key": "BUCKET/EQUITY/MAX",
+          "title": "Aggregate equity maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "EQUITY",
+            "subjectDetail": "common stock, preferred stock or other equity investments",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the St. Joe Investment Portfolio market value",
+            "limit": { "cmp": "LTE", "value": "25", "unit": "PERCENT" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The aggregate market value of investments in common stock, preferred stock or other equity investments cannot exceed 25% of the St. Joe Investment Portfolio market value at the time of purchase.",
+          "thresholdQuote": "cannot exceed 25%",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:common-stock-that-is-not-exchange-traded",
+          "title": "Common stock limited to exchange-traded equities",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["OTHER"], "subjectDetail": "common stock that is not exchange-traded" },
+          "timing": "AT_PURCHASE",
+          "quote": "In addition, common stock investments shall be limited to exchange-traded common equities, shall not exceed 5% ownership of a single issuer and cumulatively, the common stock held in the St. Joe Investment Portfolio shall not exceed $100,000,000 market value.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "As in SJ-05; a QUALITATIVE rule stating the same thing is an acceptable alternative form."
+        },
+        {
+          "key": "OWNERSHIP/COMMON_EQUITY",
+          "title": "Common stock ownership of a single issuer",
+          "accountScope": null,
+          "spec": { "kind": "OWNERSHIP", "subject": "COMMON_EQUITY", "limit": { "cmp": "LTE", "value": "5", "unit": "PERCENT" } },
+          "timing": "AT_PURCHASE",
+          "quote": "In addition, common stock investments shall be limited to exchange-traded common equities, shall not exceed 5% ownership of a single issuer and cumulatively, the common stock held in the St. Joe Investment Portfolio shall not exceed $100,000,000 market value.",
+          "thresholdQuote": "shall not exceed 5% ownership of a single issuer",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "ABSOLUTE_AMOUNT/COMMON_EQUITY",
+          "title": "Common stock aggregate market value cap",
+          "accountScope": null,
+          "spec": {
+            "kind": "ABSOLUTE_AMOUNT",
+            "subject": "COMMON_EQUITY",
+            "subjectDetail": "common stock held in the St. Joe Investment Portfolio",
+            "limit": { "cmp": "LTE", "value": "100000000", "unit": "USD" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "In addition, common stock investments shall be limited to exchange-traded common equities, shall not exceed 5% ownership of a single issuer and cumulatively, the common stock held in the St. Joe Investment Portfolio shall not exceed $100,000,000 market value.",
+          "thresholdQuote": "shall not exceed $100,000,000 market value",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Single issuer limit",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": ["US_GOVERNMENT_AND_AGENCY"],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the St. Joe Investment Portfolio",
+            "limit": { "cmp": "LTE", "value": "15", "unit": "PERCENT" },
+            "approvalAbove": "10"
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "With the exception of the U.S. Government, the cumulative investment in any one issuer (including investments in the issuer’s bonds, preferred stock, common of other equity) may not exceed 10% of the St. Joe Investment Portfolio. This amount can be increased to 15% of the St. Joe Investment Portfolio if at least two St. Joe Board Investment Committee members vote in favor of the investment.",
+          "thresholdQuote": "can be increased to 15%",
+          "importance": "KEY",
+          "notes": "value 15, approvalAbove 10."
+        },
+        {
+          "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/MAX",
+          "title": "Average duration of fixed income",
+          "accountScope": null,
+          "spec": {
+            "kind": "PORTFOLIO_METRIC",
+            "metric": "AVERAGE_DURATION",
+            "universe": "FIXED_INCOME",
+            "limit": { "cmp": "LT", "value": "10", "unit": "YEARS" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The average aggregate duration of fixed coupon bonds must be less than ten years. This is calculated based on the market value of the outstanding fixed bond portfolio at the time of investment.",
+          "thresholdQuote": "must be less than ten years",
+          "importance": "KEY",
+          "notes": "Universe is fixed coupon bonds."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/AFFILIATED_FUNDS",
+          "title": "No funds advised by the Manager",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["AFFILIATED_FUNDS"], "subjectDetail": "shares of any fund advised by FTC or FCM" },
+          "timing": "AT_PURCHASE",
+          "quote": "There shall be no investments in shares of any fund advised by FTC or FCM (provided that, except as otherwise required by law, there shall be no restriction on investing in securities or other instruments held by any such fund).",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Section 2(a)(i) also excludes funds advised or managed by Fairholme from the trading authority; reported once."
+        },
+        {
+          "key": "ELIGIBILITY/ALLOW_ONLY@st-joe-corporate-services-llc",
+          "title": "Corporate Services account permitted investments",
+          "accountScope": "St. Joe Corporate Services, LLC",
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "ALLOW_ONLY",
+            "subjects": ["US_TREASURIES", "CASH_AND_EQUIVALENTS"],
+            "subjectDetail": "U.S. Treasury Bills and SEC registered Money Market Funds"
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The account maintained in the name of St. Joe Corporate Services, LLC can only invest in U.S. Treasury Bills and SEC registered Money Market Funds.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": null
+        }
+      ],
+      "notes": "A new agreement with Fairholme Capital Management. No effective-date clause: \"made and entered into this 23 day of August, 2019\" is used (St. Joe signed August 23, 2019; Fairholme signed September 4, 2019). Its Schedule B repeats the November 1, 2016 schedule of SJ-05 word for word. Section 21 supersedes prior agreements between the parties. Not rules: the Section 2(a) grant of authority (broad: stocks, bonds, short sales, options, margin), the Section 5 paragraph withdrawing short sale, option and margin authority only if the Account is subject to ERISA (the client is a corporation, so the condition is not met), and Section 13 (amendment by Fairholme on 30 days notice)."
+    },
+    {
+      "docId": "SJ-07",
+      "kind": "AMENDMENT",
+      "effectiveFrom": "2021-02-23",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This First Amendment to Investment Management Agreement (“First Amendment”) is made effective as of the 23rd day of February 2021",
+      "rules": [
+        {
+          "key": "ELIGIBILITY/ALLOW_ONLY",
+          "title": "Purchases limited to U.S. Treasury issues and Treasury money market funds",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "ALLOW_ONLY",
+            "subjects": ["US_TREASURIES", "CASH_AND_EQUIVALENTS"],
+            "subjectDetail": "issues of the U.S. Treasury or U.S. Treasury Money Market Funds"
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Securities for purchase must be issues of the U.S. Treasury or U.S. Treasury Money Market Funds.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Governs purchases (\"Securities for purchase\"; compliance reviewed \"before a securities transaction\"). Treasury money market funds mapped to CASH_AND_EQUIVALENTS, as money market funds are cash equivalents in the earlier schedules; INVESTMENT_FUNDS would be a defensible alternative."
+        }
+      ],
+      "notes": "Amends the FCM agreement dated August 23, 2019 (SJ-06). Section 2 deletes Schedule B in its entirety and replaces it as of the date hereof, and the new schedule says \"Specific restrictions from previous Investment Guidelines and Restrictions are terminated\": REPLACES_ALL. The cash floor, equity, issuer, duration, affiliated fund and Corporate Services account rules all end. The pre-trade review sentence is a measurement provision, not a rule."
+    },
+    {
+      "docId": "SJ-08",
+      "kind": "AMENDMENT",
+      "effectiveFrom": "2025-07-14",
+      "effectiveTo": null,
+      "guidelineEffect": "NO_GUIDELINE_CHANGE",
+      "effectiveQuote": "Dated as of: July 14, 2025",
+      "rules": [],
+      "notes": "Restates Section 8(a) (liability) and adds a no-waiver-of-rights paragraph; no investment restriction changes. The amended Agreement is not identified by date; Section 8(a) and the Section 22 arbitration reference match the 2019 FCM agreement (SJ-06). Only a \"Dated as of\" date is given, so it is used as the effective date."
+    }
+  ],
+  "auditLog": [
+    { "docId": "SJ-01", "change": "Exception governance footnote (St. Joe Investment Committee approval) dropped as a rule: it is an approval provision, not a restriction." },
+    { "docId": "SJ-01", "change": "Cash row 50-100% reduced to one MIN rule (the 100% maximum does not bind); Fixed-Income row 0-50% reduced to one MAX rule (the 0% minimum does not bind)." },
+    { "docId": "SJ-01", "change": "\"No investments in preferred or common equity\" split into two PROHIBIT rules (PREFERRED_EQUITY, COMMON_EQUITY) with the same quote." },
+    { "docId": "SJ-01", "change": "Draft's cash-only custody requirement kept, but as a MINOR QUALITATIVE rule (custody wording; effect is no margin account)." },
+    { "docId": "SJ-01", "change": "Draft's Section 3(a) permitted-instruments item kept as ELIGIBILITY ALLOW_ONLY, MINOR, timing UNSTATED (grant of authority outside Schedule B); quote shortened to the verbatim clause (b) text." },
+    { "docId": "SJ-01", "change": "Timing for all Schedule B rules set to AT_PURCHASE from footnote + (trade-date test covering the whole schedule)." },
+    { "docId": "SJ-02", "change": "Draft's Cash Equivalents definition dropped as a rule (a definition on its own); folded into the cash rule's subjectDetail. Exception governance footnote dropped (provision)." },
+    { "docId": "SJ-02", "change": "Draft's schedule_replacement item expressed as guidelineEffect REPLACES_ALL rather than a rule; the removed Fixed-Income row produces no rule in this document." },
+    { "docId": "SJ-02", "change": "Duration universe recorded as FIXED_INCOME (fixed coupon bonds and fixed dividend preferred) with cmp LT, as the draft noted." },
+    { "docId": "SJ-03", "change": "Added two restrictions the draft omitted although they are in the SJ-03 schedule: the cash-only custody bullet (MINOR) and the prohibition on shares of funds advised by the Manager (KEY)." },
+    { "docId": "SJ-03", "change": "Single issuer limit expressed canonically as value 15 with approvalAbove 10 (draft: max 15, approval threshold 10)." },
+    { "docId": "SJ-03", "change": "Timing AT_PURCHASE: the draft listed only footnote * as time-of-purchase language, but footnote + still says compliance is determined on the trade date." },
+    { "docId": "SJ-03", "change": "Exception approval body change dropped as a rule (provision)." },
+    { "docId": "SJ-04", "change": "effectiveFrom set to 2015-10-09 (the \"made and entered into\" date) where the draft gave no effective date; effectiveQuote is that preamble." },
+    { "docId": "SJ-04", "change": "Draft's amendment_mechanics item (Section 15, FTC may amend on 30 days notice) dropped: not an investment restriction." },
+    { "docId": "SJ-04", "change": "Added Section 2(b)(ii) permitted-instruments rule (ELIGIBILITY ALLOW_ONLY, MINOR), the same grant the draft recorded for SJ-01 but omitted here." },
+    { "docId": "SJ-04", "change": "Draft's passive breach items treated as provisions; they fix timing AT_PURCHASE (Section 2(e) and footnote +)." },
+    { "docId": "SJ-05", "change": "Draft's single 'equity_limit' common stock item split into three rules: ELIGIBILITY PROHIBIT OTHER (common stock that is not exchange-traded), OWNERSHIP COMMON_EQUITY 5%, ABSOLUTE_AMOUNT COMMON_EQUITY $100,000,000." },
+    { "docId": "SJ-05", "change": "Single issuer limit: draft gave max 10 with 15 on approval; canonical form is value 15, approvalAbove 10." },
+    { "docId": "SJ-05", "change": "Cash & Cash Equivalents definition dropped as a rule (definition), kept in subjectDetail; draft's 'custody_requirement removed' entry produces no rule." },
+    { "docId": "SJ-05", "change": "Corporate Services account restriction recorded as ELIGIBILITY ALLOW_ONLY with accountScope \"St. Joe Corporate Services, LLC\" and subjects US_TREASURIES + CASH_AND_EQUIVALENTS." },
+    { "docId": "SJ-06", "change": "effectiveFrom set to 2019-08-23 (the \"made and entered into\" date) where the draft gave none; Fairholme's September 4, 2019 signature date noted." },
+    { "docId": "SJ-06", "change": "Added restrictions the draft omitted although they are in this Schedule B: no shares of funds advised by FTC or FCM (restriction 5), the 5% single-issuer ownership cap on common stock, and the exchange-traded-only rule for common stock; the draft's combined equity item is split as in SJ-05." },
+    { "docId": "SJ-06", "change": "Draft's amendment_mechanics item (Section 13) dropped: not an investment restriction." },
+    { "docId": "SJ-07", "change": "Draft's pre_trade_check item dropped as a rule (measurement provision); it supports timing AT_PURCHASE. Draft's schedule_replacement item expressed as REPLACES_ALL." },
+    { "docId": "SJ-07", "change": "Permitted instruments recorded as ELIGIBILITY ALLOW_ONLY [US_TREASURIES, CASH_AND_EQUIVALENTS]." },
+    { "docId": "SJ-08", "change": "effectiveFrom set to 2025-07-14 from \"Dated as of: July 14, 2025\" (the draft gave the date only as dated); guidelineEffect NO_GUIDELINE_CHANGE." }
+  ]
+}

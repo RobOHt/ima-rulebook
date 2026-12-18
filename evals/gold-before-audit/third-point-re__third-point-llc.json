@@ -1,0 +1,1332 @@
+{
+  "relationship": "third-point-re__third-point-llc",
+  "documents": [
+    {
+      "docId": "TP-01",
+      "kind": "BASE",
+      "effectiveFrom": "2011-12-22",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "“Effective Date” means December 22, 2011.",
+      "rules": [
+        {
+          "key": "QUALITATIVE/avoid-u-s-trade-or-business-and-u-s-real-propert",
+          "title": "Avoid U.S. trade or business and U.S. real property interests",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Use commercially reasonable efforts to avoid activities that would cause the client to be engaged in a U.S. trade or business, including investing in assets outside the Section 864(b)(2) trading safe harbor or in U.S. real property interests (investing through entities taxed as corporations is allowed)."
+          },
+          "timing": "UNSTATED",
+          "quote": "U.S. federal income tax purposes, including investing in any asset that (i) does not qualify for the trading safe harbor provided in Section 864(b)(2) of the Code and the Treasury Regulations promulgated thereunder, or (ii) would be considered a United States real property interest for purposes of Section 897 of the Code.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Section 4.1(e). The sentence is split by a page break in this filing, so the quote is its second part (the assets clause)."
+        },
+        {
+          "key": "QUALITATIVE/pari-passu-with-third-point-funds",
+          "title": "Pari passu with Third Point funds",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "After an initial build from equivalent positions of the Third Point Funds, investments are acquired and disposed of pari passu with the investment decisions for the Third Point Funds (given each fund's targeted exposure); Non-Parallel Investments need Investment Committee approval."
+          },
+          "timing": "UNSTATED",
+          "quote": "Thereafter, Third Point shall acquire and dispose of investments for the Joint Venture on a pari passu basis (given each fund’s targeted exposure levels) with the investment decisions made for the Third Point Funds, subject to the following provisions.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Exhibit A bullets 1-3: the first bullet's initial build-out is a one-time instruction and the Non-Parallel Investment approval is the exception process for this rule. Third Point Funds: Third Point Offshore, Third Point Ultra, Third Point Partners and Third Point Partners Qualified."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/AFFILIATED_FUNDS",
+          "title": "No investment in Third Point Funds",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "AFFILIATED_FUNDS"
+            ],
+            "subjectDetail": "Third Point Funds (Third Point Offshore, Third Point Ultra, Third Point Partners, Third Point Partners Qualified), including Third Point Offshore Limited unless the Investment Committee consents"
+          },
+          "timing": "UNSTATED",
+          "quote": "For the avoidance of doubt, the Joint Venture will not make an investment in a Third Point Fund (including, without limitation, unless consented to by the Investment Committee, in Third Point Offshore Limited traded on the London Stock Exchange).",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Investment Committee consent can permit an investment in the listed Third Point Offshore Limited."
+        },
+        {
+          "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN",
+          "title": "Minimum 60% in listed, OECD government, ABS, cash and precious metal holdings",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the investment portfolio",
+            "limit": {
+              "cmp": "GTE",
+              "value": "60",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "At least 60% of the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals.",
+          "thresholdQuote": "At least 60%",
+          "importance": "KEY",
+          "notes": "Composition of Investments."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/PRIVATE_OR_RESTRICTED",
+          "title": "No venture capital or private equity",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "PRIVATE_OR_RESTRICTED"
+            ],
+            "subjectDetail": "illiquid investments traditionally considered venture capital or private equity"
+          },
+          "timing": "UNSTATED",
+          "quote": "Except with the prior written consent of the Investment Committee, none of the assets in the investment portfolio will be held in illiquid investments traditionally considered “venture capital” or private equity investments.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Allowed with the Investment Committee's prior written consent."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/INVESTMENT_FUNDS",
+          "title": "No third party managed funds",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "INVESTMENT_FUNDS"
+            ],
+            "subjectDetail": "third party managed funds or other investment vehicles"
+          },
+          "timing": "UNSTATED",
+          "quote": "In addition, no investments in third party managed funds or other investment vehicles will be made without the consent of the Investment Committee.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Allowed with the Investment Committee's consent."
+        },
+        {
+          "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX",
+          "title": "Single investment maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "SINGLE_INVESTMENT",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [
+              "CASH_AND_EQUIVALENTS",
+              "US_GOVERNMENT_AND_AGENCY"
+            ],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "15",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Other than cash, cash equivalents and United States government obligations, no single investment in the investment portfolio will constitute more than 15% of the portfolio.",
+          "thresholdQuote": "15% of the portfolio",
+          "importance": "KEY",
+          "notes": "Concentration of Investments: any single investment (not yet per issuer); cash, cash equivalents and U.S. government obligations exempt."
+        },
+        {
+          "key": "QUALITATIVE/liquidity-to-meet-liabilities-as-they-become-due",
+          "title": "Liquidity to meet liabilities as they become due",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Assets must be invested so that TP Re has a reasonable expectation of meeting its liabilities as they become due; TP Re reviews portfolio liquidity with the manager periodically."
+          },
+          "timing": "UNSTATED",
+          "quote": "Assets will be invested in such fashion that TP Re has a reasonable expectation that it can meet any of its liabilities as they become due.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Liquidity guideline."
+        },
+        {
+          "key": "LEVERAGE/NET_EXPOSURE/WITHIN_10/MAX",
+          "title": "Net exposure limit over 30 trading days",
+          "accountScope": null,
+          "spec": {
+            "kind": "LEVERAGE",
+            "measure": "NET_EXPOSURE",
+            "denominator": "UNSTATED",
+            "denominatorDetail": null,
+            "limit": {
+              "cmp": "LTE",
+              "value": "1.5",
+              "unit": "MULTIPLE"
+            },
+            "window": {
+              "maxDays": 10,
+              "outOfDays": 30,
+              "dayType": "TRADING"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "The investment portfolio may not employ greater than 1.5 times net exposure for more than 10 trading days in any 30-trading day period.",
+          "thresholdQuote": "1.5 times net exposure",
+          "importance": "KEY",
+          "notes": "The base of the 1.5 times is not stated (net asset value is implied and made explicit in TP-02); may exceed on no more than 10 trading days in any 30-trading-day period."
+        }
+      ],
+      "notes": "Joint venture agreement made as of December 22, 2011, with 'Effective Date' defined as the same day; filed with the 2013 S-1. Third Point must follow the Exhibit A Guidelines (Section 4.1(i)); a material Guidelines breach not cured within 15 days of notice is a Cause Event. Not encoded: principal trades needing Disinterested Board consent and risk-sharing arrangements needing Investment Committee approval (Section 4.3(e)-(f)), which are affiliated-transaction procedures rather than investment restrictions, and the general covenant to follow the Guidelines."
+    },
+    {
+      "docId": "TP-02",
+      "kind": "AMENDED_AND_RESTATED",
+      "effectiveFrom": "2016-12-22",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "“Effective Date” means December 22, 2016.",
+      "rules": [
+        {
+          "key": "QUALITATIVE/avoid-u-s-trade-or-business-and-u-s-real-propert",
+          "title": "Avoid U.S. trade or business and U.S. real property interests",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Use commercially reasonable efforts to avoid activities that would cause the client to be engaged in a U.S. trade or business, including investing in assets outside the Section 864(b)(2) trading safe harbor or in U.S. real property interests (investing through entities taxed as corporations is allowed)."
+          },
+          "timing": "UNSTATED",
+          "quote": "Notwithstanding anything to the contrary in this Agreement, Third Point shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause TP Re to be treated as engaged in a U.S. trade or business for U.S. federal income tax purposes, including investing in any asset that (i) does not qualify for the trading safe harbor provided in Section 864(b)(2) of the Code and the Treasury Regulations promulgated thereunder, or (ii) would be considered a United States real property interest for purposes of Section 897 of the Code.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Section 4.1(e); investments through entities taxed as corporations are made only alongside Third Point Offshore or when Third Point judges them in the Joint Venture's best interest."
+        },
+        {
+          "key": "QUALITATIVE/pari-passu-with-third-point-funds",
+          "title": "Pari passu with Third Point funds",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Investments are acquired and disposed of pari passu with the investment decisions for the Third Point Funds (given each fund's targeted exposure); Non-Parallel Investments need Investment Committee approval."
+          },
+          "timing": "UNSTATED",
+          "quote": "Third Point shall acquire and dispose of investments for the Joint Venture on a pari passu basis (given each fund’s targeted exposure levels) with the investment decisions made for the investment funds managed by Third Point LLC (including, but not limited to, Third Point Offshore, Third Point Ultra, Third Point Partners and Third Point Partners Qualified, collectively, the “Third Point Funds”), subject to the following provisions.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "The Non-Parallel Investment approval bullet is the exception process for this rule."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/AFFILIATED_FUNDS",
+          "title": "No investment in Third Point Funds",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "AFFILIATED_FUNDS"
+            ],
+            "subjectDetail": "Third Point Funds (investment funds managed by Third Point LLC), including Third Point Offshore Limited unless the Investment Committee consents"
+          },
+          "timing": "UNSTATED",
+          "quote": "The Joint Venture will not make an investment in a Third Point Fund (including, without limitation, unless consented to by the Investment Committee, in Third Point Offshore Limited traded on the London Stock Exchange).",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Investment Committee consent can permit an investment in the listed Third Point Offshore Limited."
+        },
+        {
+          "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN",
+          "title": "Minimum 60% in listed, OECD government, ABS, cash and precious metal holdings",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the investment portfolio",
+            "limit": {
+              "cmp": "GTE",
+              "value": "60",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "At least 60% of the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co‑operation and Development) high income countries, asset‑backed securities, cash, cash equivalents and gold and other precious metals.",
+          "thresholdQuote": "At least 60%",
+          "importance": "KEY",
+          "notes": "Composition of Investments."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/PRIVATE_OR_RESTRICTED",
+          "title": "No venture capital or private equity",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "PRIVATE_OR_RESTRICTED"
+            ],
+            "subjectDetail": "illiquid investments traditionally considered venture capital or private equity"
+          },
+          "timing": "UNSTATED",
+          "quote": "Except with the prior written consent of the Investment Committee, none of the assets in the investment portfolio will be held in illiquid investments traditionally considered “venture capital” or private equity investments.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Allowed with the Investment Committee's prior written consent."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/INVESTMENT_FUNDS",
+          "title": "No third party managed funds",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "INVESTMENT_FUNDS"
+            ],
+            "subjectDetail": "third-party managed funds or other investment vehicles"
+          },
+          "timing": "UNSTATED",
+          "quote": "In addition, no investments in third-party managed funds or other investment vehicles will be made without the consent of the Investment Committee.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Allowed with the Investment Committee's consent."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Issuer exposure maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [
+              "CASH_AND_EQUIVALENTS",
+              "US_GOVERNMENT_AND_AGENCY"
+            ],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "15",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Other than cash, cash equivalents and United States government obligations, no investment in any one issuer in the investment portfolio will constitute more than 15% of the portfolio.",
+          "thresholdQuote": "15% of the portfolio",
+          "importance": "KEY",
+          "notes": "Now per issuer (TP-01: per single investment); cash, cash equivalents and U.S. government obligations exempt."
+        },
+        {
+          "key": "QUALITATIVE/liquidity-to-meet-liabilities-as-they-become-due",
+          "title": "Liquidity to meet liabilities as they become due",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Assets must be invested so that TP Re has a reasonable expectation of meeting its liabilities as they become due; TP Re reviews portfolio liquidity with the manager periodically."
+          },
+          "timing": "UNSTATED",
+          "quote": "Assets will be invested in such fashion that TP Re has a reasonable expectation that it can meet any of its liabilities as they become due.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Liquidity guideline."
+        },
+        {
+          "key": "LEVERAGE/NET_EXPOSURE/WITHIN_10/MAX",
+          "title": "Net exposure limit over 30 trading days",
+          "accountScope": null,
+          "spec": {
+            "kind": "LEVERAGE",
+            "measure": "NET_EXPOSURE",
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "net asset value",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1.5",
+              "unit": "MULTIPLE"
+            },
+            "window": {
+              "maxDays": 10,
+              "outOfDays": 30,
+              "dayType": "TRADING"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "The net position (long positions less short positions) may not exceed 1.5 times net asset value for more than ten trading days in any 30-trading day period.",
+          "thresholdQuote": "may not exceed 1.5 times net asset value",
+          "importance": "KEY",
+          "notes": "Net position = long positions less short positions; may exceed 1.5x NAV on no more than ten trading days in any 30-trading-day period."
+        }
+      ],
+      "notes": "Dated (made) as of June 22, 2016; the defined Effective Date is December 22, 2016 and the Original Agreement stays in effect until then (Section 2.1(d)), so effectiveFrom is 2016-12-22. Exhibit A drops the initial build-out, makes the 15% limit per issuer and states the net exposure base (net asset value). TP Re senior management may permit variations in exigent circumstances (Section 4.1(j), an exception process). Principal trade consent and nominee arrangements appear only in the Exhibit D conflicts disclosure and are not encoded."
+    },
+    {
+      "docId": "TP-03",
+      "kind": "AMENDED_AND_RESTATED",
+      "effectiveFrom": "2018-08-31",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "is executed and delivered as a deed on July 31, 2018, with effect beginning on August 31, 2018 (the “Effective Date”)",
+      "rules": [
+        {
+          "key": "QUALITATIVE/avoid-u-s-trade-or-business-and-u-s-real-propert",
+          "title": "Avoid U.S. trade or business and U.S. real property interests",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Use commercially reasonable efforts to avoid activities that would cause the client to be engaged in a U.S. trade or business, including investing in assets outside the Section 864(b)(2) trading safe harbor or in U.S. real property interests (investing through entities taxed as corporations is allowed)."
+          },
+          "timing": "UNSTATED",
+          "quote": "Notwithstanding anything to the contrary in this Agreement, except as provided in clause (b) of this Section 6.1.2, the General Partner shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause TP Re Bermuda to be treated as engaged in a U.S. trade or business for U.S. federal income tax purposes, including investing in any asset that (i) does not qualify for the trading safe harbor provided in Section 864(b)(2) of the Code and the Treasury Regulations, or (ii) would be considered a United States real property interest for purposes of Section 897 of the Code.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Section 6.1.2(a). The following clause lets the General Partner invest in assets producing effectively connected income (including U.S. real estate) if they are allocated only to the General Partner, Excluded Investors and TP Re USA."
+        },
+        {
+          "key": "QUALITATIVE/pari-passu-with-third-point-funds",
+          "title": "Pari passu with Third Point funds",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "The Partnership generally acquires and disposes of investments pari passu with the Offshore Master Fund, with increased exposure through additional leverage; Non-Parallel Investments need Investment Committee approval."
+          },
+          "timing": "UNSTATED",
+          "quote": "Subject to the following provisions, the Partnership shall generally acquire and dispose of investments on a pari passu basis with the Offshore Master Fund, however with increased exposure to investments through the use of additional leverage.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "The Non-Parallel Investment approval bullet is the exception process for this rule."
+        },
+        {
+          "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
+          "title": "Leverage factor target for liquid securities",
+          "accountScope": null,
+          "spec": {
+            "kind": "LEVERAGE",
+            "measure": "GROSS_EXPOSURE",
+            "denominator": "OTHER",
+            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1.5",
+              "unit": "MULTIPLE"
+            },
+            "window": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The General Partner will generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its sole discretion, determine to vary the “leverage factor” with respect to certain securities) and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its sole discretion; provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Board, and (ii) may decrease the leverage factor below such aforementioned targets but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Board.",
+          "thresholdQuote": "one and one half times (1.5x)",
+          "importance": "KEY",
+          "notes": "Target leverage factor for liquid securities (the General Partner may vary it for certain securities); raising it above the target needs the prior written consent of the Board. The leverage factor scales exposure relative to the Offshore Master Fund (compare the Exposure Multiplier of Section 8.3.1, a ratio of gross exposure leverage)."
+        },
+        {
+          "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
+          "title": "Leverage factor target for illiquid securities and ABS",
+          "accountScope": null,
+          "spec": {
+            "kind": "LEVERAGE",
+            "measure": "GROSS_EXPOSURE",
+            "denominator": "OTHER",
+            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "MULTIPLE"
+            },
+            "window": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The General Partner will generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its sole discretion, determine to vary the “leverage factor” with respect to certain securities) and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its sole discretion; provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Board, and (ii) may decrease the leverage factor below such aforementioned targets but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Board.",
+          "thresholdQuote": "one times (1x)",
+          "importance": "KEY",
+          "notes": "Target leverage factor for illiquid securities and ABS; raising it above the target needs the prior written consent of the Board. The leverage factor scales exposure relative to the Offshore Master Fund (compare the Exposure Multiplier of Section 8.3.1, a ratio of gross exposure leverage)."
+        },
+        {
+          "key": "QUALITATIVE/leverage-factor-not-below-third-point-ultra",
+          "title": "Leverage factor not below Third Point Ultra",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "The leverage factor may be decreased below the targets but not below that of Third Point Ultra Master Fund L.P. without the Board's prior written consent."
+          },
+          "timing": "UNSTATED",
+          "quote": "The General Partner will generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its sole discretion, determine to vary the “leverage factor” with respect to certain securities) and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its sole discretion; provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Board, and (ii) may decrease the leverage factor below such aforementioned targets but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Board.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Relative floor with no fixed number."
+        },
+        {
+          "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN",
+          "title": "Minimum 60% in listed, OECD government, ABS, cash and precious metal holdings",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the investment portfolio",
+            "limit": {
+              "cmp": "GTE",
+              "value": "60",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "At least 60% of the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals.",
+          "thresholdQuote": "At least 60%",
+          "importance": "KEY",
+          "notes": "Composition of Investments."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Issuer exposure maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [
+              "CASH_AND_EQUIVALENTS",
+              "US_GOVERNMENT_AND_AGENCY"
+            ],
+            "denominator": "LONG_EXPOSURE",
+            "denominatorDetail": "of the investment portfolio’s total long exposure",
+            "limit": {
+              "cmp": "LTE",
+              "value": "15",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Other than cash, cash equivalents and United States government obligations, the Partnership’s total exposure to any one issuer or entity will constitute no more than 15% (multiplied by the Exposure Multiplier) of the investment portfolio’s total long exposure.",
+          "thresholdQuote": "no more than 15% (multiplied by the Exposure Multiplier)",
+          "importance": "KEY",
+          "notes": "Per issuer or entity; 15% is multiplied by the Exposure Multiplier (Section 8.3.1: the Partnership's average daily gross exposure leverage divided by the Offshore Master Fund's). Cash, cash equivalents and U.S. government obligations exempt. On excess the General Partner notifies the Board and, if asked, reduces at the earliest practicable time."
+        },
+        {
+          "key": "QUALITATIVE/liquidity-to-meet-liabilities-as-they-become-due",
+          "title": "Liquidity to meet liabilities as they become due",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Assets must be invested so that TP Re has a reasonable expectation of meeting its liabilities as they become due; TP Re reviews portfolio liquidity with the manager periodically."
+          },
+          "timing": "UNSTATED",
+          "quote": "The portfolio of the Partnership will be invested in such fashion that TP Re has a reasonable expectation that it can meet any of its liabilities as they become due.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Liquidity guideline."
+        },
+        {
+          "key": "LEVERAGE/NET_EXPOSURE/WITHIN_10/MAX",
+          "title": "Net exposure limit over 30 trading days",
+          "accountScope": null,
+          "spec": {
+            "kind": "LEVERAGE",
+            "measure": "NET_EXPOSURE",
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "net asset value",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "MULTIPLE"
+            },
+            "window": {
+              "maxDays": 10,
+              "outOfDays": 30,
+              "dayType": "TRADING"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "The net position (long positions less short positions) may not exceed 2 times net asset value for more than ten trading days in any 30-trading day period.",
+          "thresholdQuote": "may not exceed 2 times net asset value",
+          "importance": "KEY",
+          "notes": "Net position = long positions less short positions; may exceed 2x NAV on no more than 10 trading days in any 30-trading-day period."
+        }
+      ],
+      "notes": "Restructures the joint venture as Third Point Enhanced LP; executed July 31, 2018 with effect from August 31, 2018. Exhibit A adds leverage factor targets, measures the 15% issuer limit against total long exposure scaled by the Exposure Multiplier, raises net exposure to 2x NAV, and no longer contains the Third Point Fund, venture capital/private equity and third-party fund prohibitions, which end here. TP Re senior management may permit variations in exigent circumstances (Section 6.1.6). Principal transactions are reviewed by the UCC (Section 6.10), a governance procedure not encoded."
+    },
+    {
+      "docId": "TP-04",
+      "kind": "AMENDED_AND_RESTATED",
+      "effectiveFrom": "2019-01-01",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "is executed and delivered as a deed on February 28, 2019, effective as of January 1, 2019 (the “Effective Date”)",
+      "rules": [
+        {
+          "key": "QUALITATIVE/avoid-u-s-trade-or-business-and-u-s-real-propert",
+          "title": "Avoid U.S. trade or business and U.S. real property interests",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Use commercially reasonable efforts to avoid activities that would cause the client to be engaged in a U.S. trade or business, including investing in assets outside the Section 864(b)(2) trading safe harbor or in U.S. real property interests (investing through entities taxed as corporations is allowed)."
+          },
+          "timing": "UNSTATED",
+          "quote": "Notwithstanding anything to the contrary in this Agreement, except as provided in Section 6.1.2.2, the General Partner shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause TP Re Bermuda to be treated as engaged in a U.S. trade or business for U.S. federal income tax purposes, including investing in any asset that (i) does not qualify for the trading safe harbor provided in Section 864(b)(2) of the Code and the Treasury Regulations; or (ii) would be considered a United States real property interest for purposes of Section 897 of the Code.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Section 6.1.2.1. The following clause lets the General Partner invest in assets producing effectively connected income (including U.S. real estate) if they are allocated only to the General Partner, Excluded Investors and TP Re USA."
+        },
+        {
+          "key": "QUALITATIVE/pari-passu-with-third-point-funds",
+          "title": "Pari passu with Third Point funds",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "The Partnership generally acquires and disposes of investments pari passu with the Offshore Master Fund, with increased exposure through additional leverage; Non-Parallel Investments need Investment Committee approval."
+          },
+          "timing": "UNSTATED",
+          "quote": "Subject to the following provisions, the Partnership shall generally acquire and dispose of investments on a pari passu basis with the Offshore Master Fund, however with increased exposure to investments through the use of additional leverage.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "The Non-Parallel Investment approval bullet is the exception process for this rule."
+        },
+        {
+          "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
+          "title": "Leverage factor target for liquid securities",
+          "accountScope": null,
+          "spec": {
+            "kind": "LEVERAGE",
+            "measure": "GROSS_EXPOSURE",
+            "denominator": "OTHER",
+            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1.5",
+              "unit": "MULTIPLE"
+            },
+            "window": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its discretion, determine to vary the “leverage factor” with respect to certain securities); and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its discretion; provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Board; and (ii) may decrease the leverage factor below such aforementioned targets but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Board.",
+          "thresholdQuote": "one and one half times (1.5x)",
+          "importance": "KEY",
+          "notes": "Target leverage factor for liquid securities (the General Partner may vary it for certain securities); raising it above the target needs the prior written consent of the Board. The leverage factor scales exposure relative to the Offshore Master Fund."
+        },
+        {
+          "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
+          "title": "Leverage factor target for illiquid securities and ABS",
+          "accountScope": null,
+          "spec": {
+            "kind": "LEVERAGE",
+            "measure": "GROSS_EXPOSURE",
+            "denominator": "OTHER",
+            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "MULTIPLE"
+            },
+            "window": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its discretion, determine to vary the “leverage factor” with respect to certain securities); and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its discretion; provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Board; and (ii) may decrease the leverage factor below such aforementioned targets but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Board.",
+          "thresholdQuote": "one times (1x)",
+          "importance": "KEY",
+          "notes": "Target leverage factor for illiquid securities and ABS; raising it above the target needs the prior written consent of the Board. The leverage factor scales exposure relative to the Offshore Master Fund."
+        },
+        {
+          "key": "QUALITATIVE/leverage-factor-not-below-third-point-ultra",
+          "title": "Leverage factor not below Third Point Ultra",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "The leverage factor may be decreased below the targets but not below that of Third Point Ultra Master Fund L.P. without the Board's prior written consent."
+          },
+          "timing": "UNSTATED",
+          "quote": "The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its discretion, determine to vary the “leverage factor” with respect to certain securities); and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its discretion; provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Board; and (ii) may decrease the leverage factor below such aforementioned targets but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Board.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Relative floor with no fixed number."
+        },
+        {
+          "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN",
+          "title": "Minimum 60% in listed, OECD government, ABS, cash and precious metal holdings",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the investment portfolio",
+            "limit": {
+              "cmp": "GTE",
+              "value": "60",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "At least 60% of the investment portfolio shall be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals.",
+          "thresholdQuote": "At least 60%",
+          "importance": "KEY",
+          "notes": "Composition of Investments."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Issuer exposure maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [
+              "CASH_AND_EQUIVALENTS",
+              "US_GOVERNMENT_AND_AGENCY"
+            ],
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "of the investment portfolio’s Net Assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "15",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Other than cash, cash equivalents and United States government obligations, the Partnership’s total exposure to any one issuer or entity shall constitute no more than 15% (multiplied by the Exposure Multiplier) of the investment portfolio’s Net Assets.",
+          "thresholdQuote": "no more than 15% (multiplied by the Exposure Multiplier)",
+          "importance": "KEY",
+          "notes": "Per issuer or entity; 15% multiplied by the Exposure Multiplier (Section 8.3.1); base changed from total long exposure to Net Assets. Cash, cash equivalents and U.S. government obligations exempt. On excess the General Partner notifies the Board and, if asked, reduces at the earliest practicable time."
+        },
+        {
+          "key": "QUALITATIVE/liquidity-to-meet-liabilities-as-they-become-due",
+          "title": "Liquidity to meet liabilities as they become due",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Assets must be invested so that TP Re has a reasonable expectation of meeting its liabilities as they become due; TP Re reviews portfolio liquidity with the manager periodically."
+          },
+          "timing": "UNSTATED",
+          "quote": "The portfolio of the Partnership shall be invested in such fashion that TP Re has a reasonable expectation that it can meet any of its liabilities as they become due.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Liquidity guideline."
+        },
+        {
+          "key": "LEVERAGE/NET_EXPOSURE/WITHIN_10/MAX",
+          "title": "Net exposure limit over 30 trading days",
+          "accountScope": null,
+          "spec": {
+            "kind": "LEVERAGE",
+            "measure": "NET_EXPOSURE",
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "net asset value",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "MULTIPLE"
+            },
+            "window": {
+              "maxDays": 10,
+              "outOfDays": 30,
+              "dayType": "TRADING"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "The net position (long positions less short positions) may not exceed 2 times net asset value for more than 10 trading days in any 30-trading day period.",
+          "thresholdQuote": "may not exceed 2 times net asset value",
+          "importance": "KEY",
+          "notes": "Net position = long positions less short positions; may exceed 2x NAV on no more than 10 trading days in any 30-trading-day period."
+        }
+      ],
+      "notes": "Executed February 28, 2019 and effective as of January 1, 2019 (Section 13.15 repeats that rights and obligations have effect from January 1, 2019), so effectiveFrom is retroactive. The 15% issuer limit is now measured against Net Assets instead of total long exposure; the management fee drops to 1.25%. Other guidelines restate TP-03."
+    },
+    {
+      "docId": "TP-05",
+      "kind": "AMENDED_AND_RESTATED",
+      "effectiveFrom": "2021-02-26",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "is executed and delivered as a deed on August 6, 2020 and effective as of the Effective Date (other than as set forth in Section 4.1.3.6)",
+      "rules": [
+        {
+          "key": "QUALITATIVE/avoid-u-s-trade-or-business-and-u-s-real-propert",
+          "title": "Avoid U.S. trade or business and U.S. real property interests",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Use commercially reasonable efforts to avoid activities that would cause the client to be engaged in a U.S. trade or business, including investing in assets outside the Section 864(b)(2) trading safe harbor or in U.S. real property interests (investing through entities taxed as corporations is allowed)."
+          },
+          "timing": "UNSTATED",
+          "quote": "Notwithstanding anything to the contrary in this Agreement, except as provided in Section 6.1.2.2, the General Partner shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause TP Re Bermuda to be treated as engaged in a U.S. trade or business for U.S. federal income tax purposes, including investing in any asset that (i) does not qualify for the trading safe harbor provided in Section 864(b)(2) of the Code and the Treasury Regulations; or (ii) would be considered a United States real property interest for purposes of Section 897 of the Code.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Section 6.1.2.1. The following clause lets the General Partner invest in assets producing effectively connected income (including U.S. real estate) if they are allocated only to the General Partner, Excluded Investors and TP Re USA."
+        },
+        {
+          "key": "QUALITATIVE/pari-passu-with-third-point-funds",
+          "title": "Pari passu with Third Point funds",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "The Partnership generally acquires and disposes of investments pari passu with the Offshore Master Fund, with increased exposure through additional leverage; Non-Parallel Investments need Investment Committee approval."
+          },
+          "timing": "UNSTATED",
+          "quote": "Subject to the following provisions, the Partnership shall generally acquire and dispose of investments on a pari passu basis with the Offshore Master Fund, however with increased exposure to investments through the use of additional leverage.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "The Non-Parallel Investment approval bullet is the exception process for this rule."
+        },
+        {
+          "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
+          "title": "Leverage factor target for liquid securities",
+          "accountScope": null,
+          "spec": {
+            "kind": "LEVERAGE",
+            "measure": "GROSS_EXPOSURE",
+            "denominator": "OTHER",
+            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1.5",
+              "unit": "MULTIPLE"
+            },
+            "window": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its discretion, determine to vary the “leverage factor” with respect to certain securities); and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its discretion; provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Investment Committee; and (ii) with respect to liquid securities, may decrease the leverage factor below such aforementioned target but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Investment Committee.",
+          "thresholdQuote": "one and one half times (1.5x)",
+          "importance": "KEY",
+          "notes": "Target leverage factor for liquid securities (the General Partner may vary it for certain securities); raising it above the target needs the prior written consent of the Investment Committee. The leverage factor scales exposure relative to the Offshore Master Fund."
+        },
+        {
+          "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
+          "title": "Leverage factor target for illiquid securities and ABS",
+          "accountScope": null,
+          "spec": {
+            "kind": "LEVERAGE",
+            "measure": "GROSS_EXPOSURE",
+            "denominator": "OTHER",
+            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "MULTIPLE"
+            },
+            "window": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its discretion, determine to vary the “leverage factor” with respect to certain securities); and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its discretion; provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Investment Committee; and (ii) with respect to liquid securities, may decrease the leverage factor below such aforementioned target but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Investment Committee.",
+          "thresholdQuote": "one times (1x)",
+          "importance": "KEY",
+          "notes": "Target leverage factor for illiquid securities and ABS; raising it above the target needs the prior written consent of the Investment Committee. The leverage factor scales exposure relative to the Offshore Master Fund."
+        },
+        {
+          "key": "QUALITATIVE/leverage-factor-not-below-third-point-ultra",
+          "title": "Leverage factor not below Third Point Ultra",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "For liquid securities, the leverage factor may be decreased below the target but not below that of Third Point Ultra Master Fund L.P. without the Investment Committee's prior written consent."
+          },
+          "timing": "UNSTATED",
+          "quote": "The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its discretion, determine to vary the “leverage factor” with respect to certain securities); and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its discretion; provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Investment Committee; and (ii) with respect to liquid securities, may decrease the leverage factor below such aforementioned target but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Investment Committee.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Relative floor with no fixed number."
+        },
+        {
+          "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN",
+          "title": "Minimum 60% in listed, OECD government, ABS, cash and precious metal holdings",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the investment portfolio",
+            "limit": {
+              "cmp": "GTE",
+              "value": "60",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "At least 60% of the investment portfolio shall be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals.",
+          "thresholdQuote": "At least 60%",
+          "importance": "KEY",
+          "notes": "Composition of Investments."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Issuer exposure maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [
+              "CASH_AND_EQUIVALENTS",
+              "US_GOVERNMENT_AND_AGENCY"
+            ],
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "of the investment portfolio’s Net Assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "15",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Other than cash, cash equivalents and United States government obligations, the Partnership’s total exposure to any one issuer or entity shall constitute no more than 15% (multiplied by the “leverage factor”) of the investment portfolio’s Net Assets.",
+          "thresholdQuote": "no more than 15% (multiplied by the “leverage factor”)",
+          "importance": "KEY",
+          "notes": "Per issuer or entity; 15% multiplied by the leverage factor (replacing the Exposure Multiplier). Cash, cash equivalents and U.S. government obligations exempt. On excess the General Partner notifies the Investment Committee and, if asked, reduces at the earliest practicable time."
+        },
+        {
+          "key": "LEVERAGE/NET_EXPOSURE/WITHIN_10/MAX",
+          "title": "Net exposure limit over 30 trading days",
+          "accountScope": null,
+          "spec": {
+            "kind": "LEVERAGE",
+            "measure": "NET_EXPOSURE",
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "net asset value",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "MULTIPLE"
+            },
+            "window": {
+              "maxDays": 10,
+              "outOfDays": 30,
+              "dayType": "TRADING"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "The net position (long positions less short positions) may not exceed 2 times net asset value for more than 10 trading days in any 30-trading day period.",
+          "thresholdQuote": "may not exceed 2 times net asset value",
+          "importance": "KEY",
+          "notes": "Net position = long positions less short positions; may exceed 2x NAV on no more than 10 trading days in any 30-trading-day period."
+        }
+      ],
+      "notes": "Executed August 6, 2020 and effective as of the 'Effective Date', defined here as the date of consummation of the Merger (Third Point Re with Sirius), which this document does not date. TP-07 states that the Merger was consummated on February 26, 2021, so effectiveFrom is 2021-02-26. Section 4.1.3.6 (a fiscal 2020 profit allocation for the Fixed Income Portfolio Account, not a guideline) is effective December 31, 2020. Approvals move from the Board to the Investment Committee, the 15% issuer limit is scaled by the leverage factor, and the liquidity guideline is dropped. New quarterly compliance statement within 5 Business Days (Exhibit B) and a cure path to the first month-end at least 7 days after discovery (Section 6.1.4) are provisions, not rules."
+    },
+    {
+      "docId": "TP-06",
+      "kind": "BASE",
+      "effectiveFrom": "2021-02-26",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "dated as of August 6, 2020 and effective as of the Effective Date (as defined in the Partnership Agreement (as defined below))",
+      "rules": [],
+      "notes": "Investment Management Agreement (Third Point Insurance Portfolio Solutions) for the Company's investable assets outside the Partnership. Dated August 6, 2020 and effective as of the Effective Date defined in the Partnership Agreement (TP-05), i.e. the consummation of the Merger, which TP-07 dates February 26, 2021; effectiveFrom is therefore 2021-02-26. Schedule 1 (Investment Guidelines) is blank in the filed copy and Schedule 2 is a placeholder, so the document states no restriction; guidelines are 'provided by the Company from time to time'. Cross trades with affiliated accounts need prior Company approval per transaction (Section 18(d)), an affiliated-transaction procedure not encoded. This is a separate agreement and account from the Partnership: a timeline that compiles the whole relationship as one agreement would, through this REPLACES_ALL, also end the Partnership's guidelines."
+    },
+    {
+      "docId": "TP-07",
+      "kind": "AMENDED_AND_RESTATED",
+      "effectiveFrom": "2022-02-23",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "is executed and delivered as a deed on February 23, 2022 by and among the undersigned Persons and shall hereafter govern the Partnership",
+      "rules": [
+        {
+          "key": "QUALITATIVE/avoid-u-s-trade-or-business-and-u-s-real-propert",
+          "title": "Avoid U.S. trade or business and U.S. real property interests",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Use commercially reasonable efforts to avoid activities that would cause the client to be engaged in a U.S. trade or business, including investing in assets outside the Section 864(b)(2) trading safe harbor or in U.S. real property interests (investing through entities taxed as corporations is allowed)."
+          },
+          "timing": "UNSTATED",
+          "quote": "Notwithstanding anything to the contrary in this Agreement, except as provided in Section 6.1.2.2, the General Partner shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause SiriusPoint Bermuda to be treated as engaged in a U.S. trade or business for U.S. federal income tax purposes, including investing in any asset that (i) does not qualify for the trading safe harbor provided in Section 864(b)(2) of the Code and the Treasury Regulations; or (ii) would be considered a United States real property interest for purposes of Section 897 of the Code.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Section 6.1.2.1. The following clause lets the General Partner invest in assets producing effectively connected income (including U.S. real estate) if they are allocated only to the General Partner, Excluded Investors and TP Re USA."
+        },
+        {
+          "key": "QUALITATIVE/pari-passu-with-third-point-funds",
+          "title": "Pari passu with Third Point funds",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "The Partnership generally acquires and disposes of investments pari passu with the Offshore Master Fund, with increased exposure through additional leverage; Non-Parallel Investments need Chief Investment Officer approval, and non-pari passu and bespoke transactions are allowed at the General Partner's discretion in consultation with the Company."
+          },
+          "timing": "UNSTATED",
+          "quote": "Subject to the following provisions, the Partnership shall generally acquire and dispose of investments on a pari passu basis with the Offshore Master Fund, however with increased exposure to investments through the use of additional leverage.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "The Non-Parallel Investment approval and the non-pari passu/bespoke transaction bullet relax this rule."
+        },
+        {
+          "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
+          "title": "Leverage factor target for liquid securities",
+          "accountScope": null,
+          "spec": {
+            "kind": "LEVERAGE",
+            "measure": "GROSS_EXPOSURE",
+            "denominator": "OTHER",
+            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1.5",
+              "unit": "MULTIPLE"
+            },
+            "window": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its discretion, determine to vary the “leverage factor” with respect to certain securities); and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its discretion; provided that (i) the General Partner (A) may increase the leverage factor above such aforementioned targets with the prior written consent of the Chief Investment Officer; and (B) with respect to liquid securities, may decrease the leverage factor below such aforementioned target but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Chief Investment Officer, and (ii) the Company may, upon reasonable prior written notice to the General Partner, increase or decrease the leverage factor above or below such aforementioned targets in good faith to meet legitimate business needs of the Company, provided that such change is operationally practical in light of the Partnership’s investment program and borrowing ability (as determined by the General Partner in its reasonable discretion).",
+          "thresholdQuote": "one and one half times (1.5x)",
+          "importance": "KEY",
+          "notes": "Target leverage factor for liquid securities (the General Partner may vary it for certain securities); raising it above the target needs the prior written consent of the Chief Investment Officer. The Company may, on reasonable prior written notice, raise or lower the leverage factor in good faith to meet its legitimate business needs, which also moves the 15% issuer limit."
+        },
+        {
+          "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
+          "title": "Leverage factor target for illiquid securities and ABS",
+          "accountScope": null,
+          "spec": {
+            "kind": "LEVERAGE",
+            "measure": "GROSS_EXPOSURE",
+            "denominator": "OTHER",
+            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1",
+              "unit": "MULTIPLE"
+            },
+            "window": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its discretion, determine to vary the “leverage factor” with respect to certain securities); and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its discretion; provided that (i) the General Partner (A) may increase the leverage factor above such aforementioned targets with the prior written consent of the Chief Investment Officer; and (B) with respect to liquid securities, may decrease the leverage factor below such aforementioned target but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Chief Investment Officer, and (ii) the Company may, upon reasonable prior written notice to the General Partner, increase or decrease the leverage factor above or below such aforementioned targets in good faith to meet legitimate business needs of the Company, provided that such change is operationally practical in light of the Partnership’s investment program and borrowing ability (as determined by the General Partner in its reasonable discretion).",
+          "thresholdQuote": "one times (1x)",
+          "importance": "KEY",
+          "notes": "Target leverage factor for illiquid securities and ABS; raising it above the target needs the prior written consent of the Chief Investment Officer. The Company may, on reasonable prior written notice, raise or lower the leverage factor in good faith to meet its legitimate business needs, which also moves the 15% issuer limit."
+        },
+        {
+          "key": "QUALITATIVE/leverage-factor-not-below-third-point-ultra",
+          "title": "Leverage factor not below Third Point Ultra",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "For liquid securities, the leverage factor may be decreased below the target but not below that of Third Point Ultra Master Fund L.P. without the Chief Investment Officer's prior written consent (the Company may itself reset the leverage factor)."
+          },
+          "timing": "UNSTATED",
+          "quote": "The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its discretion, determine to vary the “leverage factor” with respect to certain securities); and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its discretion; provided that (i) the General Partner (A) may increase the leverage factor above such aforementioned targets with the prior written consent of the Chief Investment Officer; and (B) with respect to liquid securities, may decrease the leverage factor below such aforementioned target but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Chief Investment Officer, and (ii) the Company may, upon reasonable prior written notice to the General Partner, increase or decrease the leverage factor above or below such aforementioned targets in good faith to meet legitimate business needs of the Company, provided that such change is operationally practical in light of the Partnership’s investment program and borrowing ability (as determined by the General Partner in its reasonable discretion).",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Relative floor with no fixed number."
+        },
+        {
+          "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN",
+          "title": "Minimum 60% in listed, OECD government, ABS, cash and precious metal holdings",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the investment portfolio",
+            "limit": {
+              "cmp": "GTE",
+              "value": "60",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "At least 60% of the investment portfolio shall be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals.",
+          "thresholdQuote": "At least 60%",
+          "importance": "KEY",
+          "notes": "Composition of Investments."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Issuer exposure maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [
+              "CASH_AND_EQUIVALENTS",
+              "US_GOVERNMENT_AND_AGENCY"
+            ],
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "of the investment portfolio’s Net Assets",
+            "limit": {
+              "cmp": "LTE",
+              "value": "15",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Other than cash, cash equivalents and United States government obligations, the Partnership’s total exposure to any one issuer or entity shall constitute no more than 15% (multiplied by the “leverage factor”) of the investment portfolio’s Net Assets.",
+          "thresholdQuote": "no more than 15% (multiplied by the “leverage factor”)",
+          "importance": "KEY",
+          "notes": "Per issuer or entity; 15% multiplied by the leverage factor. Cash, cash equivalents and U.S. government obligations exempt. On excess the General Partner notifies the Chief Investment Officer and, if asked, reduces at the earliest practicable time."
+        },
+        {
+          "key": "LEVERAGE/NET_EXPOSURE/WITHIN_10/MAX",
+          "title": "Net exposure limit over 30 trading days",
+          "accountScope": null,
+          "spec": {
+            "kind": "LEVERAGE",
+            "measure": "NET_EXPOSURE",
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "net asset value",
+            "limit": {
+              "cmp": "LTE",
+              "value": "2",
+              "unit": "MULTIPLE"
+            },
+            "window": {
+              "maxDays": 10,
+              "outOfDays": 30,
+              "dayType": "TRADING"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "The net position (long positions less short positions) may not exceed 2 times net asset value for more than 10 trading days in any 30-trading day period.",
+          "thresholdQuote": "may not exceed 2 times net asset value",
+          "importance": "KEY",
+          "notes": "Net position = long positions less short positions; may exceed 2x NAV on no more than 10 trading days in any 30-trading-day period."
+        }
+      ],
+      "notes": "Executed as a deed on February 23, 2022 and 'shall hereafter govern the Partnership'; there is no separate effective-as-of date, so effectiveFrom is the execution date. The defined Effective Date (Merger consummation, February 26, 2021) is a reference date used elsewhere. Approvals move to the Chief Investment Officer, the Company may reset the leverage factor, and non-pari passu and bespoke transactions are allowed in consultation with the Company. The Company may amend the Guidelines with the General Partner's consent; the Chief Investment Officer may permit variations in exigent circumstances."
+    },
+    {
+      "docId": "TP-08",
+      "kind": "AMENDED_AND_RESTATED",
+      "effectiveFrom": "2022-02-23",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "on or after February 23, 2022 (the “Amendment Effective Date”)",
+      "rules": [
+        {
+          "key": "QUALITATIVE/securities-lending-only-within-agreed-parameters@tpoc-portfolio",
+          "title": "Securities lending only within agreed parameters",
+          "accountScope": "TPOC Portfolio",
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Securities lending of TPOC Portfolio securities only within general securities lending parameters (which may include approved or prohibited counterparties) agreed between the Investment Manager and the Company."
+          },
+          "timing": "UNSTATED",
+          "quote": "provided that the Investment Manager shall only engage in securities lending with respect to securities held in the TPOC Portfolio in accordance with appropriate general securities lending parameters (which may include approved and/or prohibited counterparties) established by mutual agreement of the Investment Manager and the Company.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Section 3(a)(vi); no security-by-security approval is needed."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:investments-in-a-portfolio-company-where-an-othe@tpoc-portfolio",
+          "title": "No investment opposite Other TP Accounts in another part of the capital structure",
+          "accountScope": "TPOC Portfolio",
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "OTHER"
+            ],
+            "subjectDetail": "investments in a portfolio company where an Other TP Account already owns or is concurrently making an investment in a different part of its capital structure"
+          },
+          "timing": "UNSTATED",
+          "quote": "without the prior written approval of the Company, the Investment Manager shall not cause the TPOC Portfolio to make an investment in a portfolio company if an Other TP Account already owns, or is concurrently making, an investment in a different part of the capital structure of the same portfolio company;",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Section 22(b); allowed with the Company's prior written approval. Other TP Accounts are other funds and accounts managed by the Investment Manager or its affiliates."
+        },
+        {
+          "key": "QUALITATIVE/s-p-model-capital-charge-of-10-15@tpoc-portfolio",
+          "title": "S&P Model capital charge of 10-15%",
+          "accountScope": "TPOC Portfolio",
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Investments are to produce, on an overall TPOC Portfolio basis, a capital charge of 10-15% under the S&P Model, inclusive of credit and market risk (assuming non-life bonds)."
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The Investment Manager will seek to make investments for the TPOC Portfolio such that on an overall TPOC Portfolio basis, the credit and duration of the investments in the TPOC Portfolio produce a capital charge of 10-15% based on the S&P Model, inclusive of credit and market risk (assuming non-life bonds).",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Investment Principle tested at the time of investment; the CIO may approve exceptions. A range on a model capital charge, which no structured rule kind expresses."
+        },
+        {
+          "key": "BUCKET/BELOW_INVESTMENT_GRADE_OR_UNRATED/MAX@tpoc-portfolio",
+          "title": "Below investment grade or unrated bonds maximum",
+          "accountScope": "TPOC Portfolio",
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "BELOW_INVESTMENT_GRADE_OR_UNRATED",
+            "subjectDetail": "below investment-grade or unrated bonds (excluding whole loans)",
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "of the NAV of the TPOC Portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "30",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "No more than 30% of the NAV of the TPOC Portfolio shall be invested in below investment-grade or unrated bonds (excluding whole loans).",
+          "thresholdQuote": "No more than 30%",
+          "importance": "KEY",
+          "notes": "Investment Principle tested at the time of investment; the CIO may approve exceptions. Ratings are the average of all NRSRO ratings. NAV deemed $475 million until contributions reach $475 million."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX@tpoc-portfolio",
+          "title": "Single issuer maximum",
+          "accountScope": "TPOC Portfolio",
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [],
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "of the NAV of the TPOC Portfolio",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "No more than 10% of the NAV of the TPOC Portfolio shall be invested in the securities of any single issuer.",
+          "thresholdQuote": "No more than 10%",
+          "importance": "KEY",
+          "notes": "Investment Principle tested at the time of investment; the CIO may approve exceptions. NAV deemed $475 million until contributions reach $475 million."
+        },
+        {
+          "key": "QUALITATIVE/company-industry-and-issuer-limits-communicated-@tpoc-portfolio",
+          "title": "Company industry and issuer limits communicated by the CIO",
+          "accountScope": "TPOC Portfolio",
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "The TPOC Portfolio is managed subject to the Company's overall portfolio industry and single issuer limitations, to the extent the CIO communicates them to the Investment Manager."
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The Investment Manager will manage the TPOC Portfolio subject to the Company’s overall portfolio industry limitations and single issuer limitations, solely to the extent such limitations are communicated to the Investment Manager by the CIO.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Investment Principle; limits incorporated by reference and binding only once communicated."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:subscription-based-or-asset-based-credit-facilit@tpoc-portfolio",
+          "title": "No credit facility leverage without Company approval",
+          "accountScope": "TPOC Portfolio",
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "OTHER"
+            ],
+            "subjectDetail": "subscription-based or asset-based credit facilities or similar mechanisms to create leverage"
+          },
+          "timing": "UNSTATED",
+          "quote": "The Investment Manager will not otherwise cause the TPOC Portfolio to utilize any subscription-based credit facilities, asset-based credit facilities secured by the assets of the Company or other similar mechanisms to create leverage without the prior approval of the Company.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Leverage section; short-term margin borrowings, repurchase agreements, inherently leveraged derivatives and short selling are permitted. Allowed with the Company's prior approval."
+        }
+      ],
+      "notes": "Amends and restates the TP-06 agreement; dated as of February 23, 2022, the Amendment Effective Date. The Schedule I guidelines govern only the TPOC Portfolio, so its rules carry accountScope 'TPOC Portfolio' to keep them apart from the Partnership's rules. Investment Principles are tested at the time of investment and may be breached with CIO approval; percentage limits use a deemed NAV of $475 million until contributions reach $475 million (Section 3(b)(iii)); agreed remedial actions within 3 Business Days; quarterly compliance certification within 30 days. Not encoded: the 'target AA rating level', an optimization objective under the S&P capital adequacy model rather than a rating floor; the rating method (average of all NRSRO ratings), recorded in rule notes; the Company's guideline amendment process; cross trades needing Company approval (Section 22(e))."
+    }
+  ],
+  "auditLog": [
+    {
+      "docId": "TP-01",
+      "change": "Draft 'guidelines_covenant' (Section 4.1(i)) dropped: a general covenant to follow the Guidelines, not a restriction of its own."
+    },
+    {
+      "docId": "TP-01",
+      "change": "Draft 'mirror_mandate' kept as one QUALITATIVE pari passu rule quoting the standing 'Thereafter ... pari passu' bullet; the initial build-out bullet the draft quoted is a one-time instruction and goes in the rule notes."
+    },
+    {
+      "docId": "TP-01",
+      "change": "Draft 'approval_required' (Non-Parallel Investments) folded into the pari passu rule as its exception process rather than a separate rule."
+    },
+    {
+      "docId": "TP-01",
+      "change": "Draft entries encoded canonically: Third Point Fund ban as PROHIBIT AFFILIATED_FUNDS, venture capital/private equity ban as PROHIBIT PRIVATE_OR_RESTRICTED, third-party fund ban as PROHIBIT INVESTMENT_FUNDS, 15% as CONCENTRATION/SINGLE_INVESTMENT, net exposure as LEVERAGE NET_EXPOSURE 1.5x with a 10-of-30 trading day window and an UNSTATED base."
+    },
+    {
+      "docId": "TP-01",
+      "change": "Added the Section 4.1(e) restriction on assets that would create a U.S. trade or business or U.S. real property interests (MINOR), which the draft omitted."
+    },
+    {
+      "docId": "TP-02",
+      "change": "Effective quote corrected: the draft's sentence 'This Agreement shall be effective as of December 22, 2016' does not appear in the text; the key quotes the definition '“Effective Date” means December 22, 2016.'"
+    },
+    {
+      "docId": "TP-02",
+      "change": "The draft listed only changed items; the key restates every guideline the document states (Third Point Fund, venture capital/private equity and third-party fund bans, 60% composition, liquidity, U.S. trade or business clause)."
+    },
+    {
+      "docId": "TP-02",
+      "change": "Draft 'exception_mechanism' (exigent-circumstance variations, Section 4.1(j)) dropped: an exception process, not a restriction."
+    },
+    {
+      "docId": "TP-03",
+      "change": "Draft 'leverage_target' split into LEVERAGE GROSS_EXPOSURE 1.5x (liquid) and 1x (illiquid and ABS, #2), each raisable only with Board consent, plus a QUALITATIVE floor at Third Point Ultra's leverage factor."
+    },
+    {
+      "docId": "TP-03",
+      "change": "Draft 'guidelines_covenant' and 'compliance_reporting' (monthly pari passu report) dropped: covenant and reporting, not restrictions."
+    },
+    {
+      "docId": "TP-03",
+      "change": "Added the pari passu, liquidity and U.S. trade or business rules; recorded that the Third Point Fund, venture capital/private equity and third-party fund prohibitions are no longer stated (they end under REPLACES_ALL), which the draft did not mention."
+    },
+    {
+      "docId": "TP-03",
+      "change": "Issuer limit encoded with denominator LONG_EXPOSURE and the Exposure Multiplier in notes; the notify-and-reduce remedy is a provision, not part of the rule."
+    },
+    {
+      "docId": "TP-04",
+      "change": "The draft listed three items; the key restates the full guideline set (pari passu, leverage factor targets and floor, 60% composition, issuer limit on Net Assets, liquidity, net exposure, U.S. trade or business clause)."
+    },
+    {
+      "docId": "TP-05",
+      "change": "effectiveFrom set to 2021-02-26 (the draft has none): the document takes effect on the Merger consummation, which TP-07 dates February 26, 2021."
+    },
+    {
+      "docId": "TP-05",
+      "change": "Draft 'compliance_reporting' (quarterly statement within 5 Business Days) dropped as a reporting provision; draft 'liquidity removed' confirmed (no liquidity rule)."
+    },
+    {
+      "docId": "TP-05",
+      "change": "Leverage target approval moved to the Investment Committee and the floor now applies to liquid securities only; full restated set encoded."
+    },
+    {
+      "docId": "TP-06",
+      "change": "No restrictions, as in the draft. effectiveFrom 2021-02-26 (Merger consummation per TP-07); the draft gave none."
+    },
+    {
+      "docId": "TP-07",
+      "change": "effectiveFrom 2022-02-23, the execution date of the deed that 'shall hereafter govern the Partnership'; the draft gave no effective date."
+    },
+    {
+      "docId": "TP-07",
+      "change": "Draft 'mirror_mandate' (non-pari passu and bespoke transactions) and the Company's right to reset the leverage factor recorded in the notes of the pari passu and leverage rules: they relax restrictions rather than add one. Draft 'exception_mechanism' (CIO exigent variations) dropped."
+    },
+    {
+      "docId": "TP-08",
+      "change": "Draft 'average_credit_quality' (target AA) dropped: 'optimized for a target AA rating level under the S&P ... capital adequacy model' is an optimization objective under S&P's capital model, not a minimum average rating of holdings."
+    },
+    {
+      "docId": "TP-08",
+      "change": "Draft 'rating_methodology' and 'deemed_denominator' ($475 million deemed NAV) moved into rule notes: a rating convention and a measurement basis, not restrictions."
+    },
+    {
+      "docId": "TP-08",
+      "change": "Draft 'capital_charge_range' encoded as one QUALITATIVE rule (no rule kind expresses a model capital-charge range); draft 'external_limits' kept as QUALITATIVE; draft 'leverage_limit' encoded as PROHIBIT OTHER (credit facilities without Company approval)."
+    },
+    {
+      "docId": "TP-08",
+      "change": "Draft 'guidelines_amendment_mechanics' dropped (amendment process, not a restriction)."
+    },
+    {
+      "docId": "TP-08",
+      "change": "Added restrictions the draft missed: securities lending only within agreed parameters (Section 3(a)(vi)) and no investment opposite an Other TP Account in a different part of a portfolio company's capital structure without Company approval (Section 22(b))."
+    },
+    {
+      "docId": "TP-08",
+      "change": "All TP-08 rules carry accountScope 'TPOC Portfolio': the guidelines govern that account only, and an unscoped 10% issuer rule would otherwise share a key with the Partnership's 15% issuer rule."
+    }
+  ]
+}

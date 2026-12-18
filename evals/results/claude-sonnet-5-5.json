@@ -1,18 +1,18 @@
 {
  "model": "claude-sonnet-5-5",
- "scoredAt": "2026-12-18T04:00:15.062Z",
+ "scoredAt": "2026-12-18T04:25:22.760Z",
  "documents": 51,
  "detection": {
-  "gold": 486,
+  "gold": 470,
   "found": 373,
-  "matched": 368,
-  "recall": 0.757,
-  "precision": 0.987,
-  "keyRecall": 0.829
+  "matched": 366,
+  "recall": 0.779,
+  "precision": 0.981,
+  "keyRecall": 0.853
  },
  "strict": {
-  "recall": 0.644,
-  "precision": 0.839
+  "recall": 0.662,
+  "precision": 0.834
  },
  "byKind": {
   "ABSOLUTE_AMOUNT": {
@@ -31,25 +31,25 @@
    "gold": 146,
    "recall": 0.911,
    "precision": 0.992,
-   "strictRecall": 0.781
+   "strictRecall": 0.788
   },
   "CONCENTRATION": {
-   "gold": 85,
-   "recall": 0.976,
+   "gold": 86,
+   "recall": 0.977,
    "precision": 1,
-   "strictRecall": 0.894
+   "strictRecall": 0.884
   },
   "ELIGIBILITY": {
    "gold": 63,
-   "recall": 0.746,
+   "recall": 0.762,
    "precision": 1,
    "strictRecall": 0.54
   },
   "LEVERAGE": {
-   "gold": 44,
-   "recall": 0.773,
+   "gold": 36,
+   "recall": 0.944,
    "precision": 1,
-   "strictRecall": 0.545
+   "strictRecall": 0.667
   },
   "MIN_DISTINCT": {
    "gold": 7,
@@ -70,9 +70,9 @@
    "strictRecall": 0.667
   },
   "QUALITATIVE": {
-   "gold": 114,
-   "recall": 0.351,
-   "precision": 0.947,
+   "gold": 105,
+   "recall": 0.343,
+   "precision": 0.912,
    "strictRecall": 0.333
   },
   "RATING_FLOOR": {
@@ -90,36 +90,36 @@
  },
  "slots": {
   "kind": {
-   "accuracy": 0.943,
-   "n": 368
+   "accuracy": 0.94,
+   "n": 366
   },
   "subject": {
-   "accuracy": 0.851,
-   "n": 368
+   "accuracy": 0.852,
+   "n": 366
   },
   "value": {
    "accuracy": 0.964,
-   "n": 278
+   "n": 279
   },
   "cmp": {
    "accuracy": 0.968,
-   "n": 278
+   "n": 279
   },
   "unit": {
    "accuracy": 0.964,
-   "n": 278
+   "n": 279
   },
   "denominator": {
-   "accuracy": 0.854,
-   "n": 199
+   "accuracy": 0.855,
+   "n": 200
   },
   "timing": {
    "accuracy": 0.859,
    "n": 85
   },
   "key": {
-   "accuracy": 0.628,
-   "n": 368
+   "accuracy": 0.637,
+   "n": 366
   }
  },
  "documentFacts": {
@@ -142,11 +142,11 @@
  },
  "asOf": {
   "probes": 232,
-  "exact": 0.289,
+  "exact": 0.353,
   "knownAtProbes": 88,
-  "knownAtExact": 0.318,
-  "ruleRecall": 0.77,
-  "rulePrecision": 0.881,
+  "knownAtExact": 0.364,
+  "ruleRecall": 0.78,
+  "rulePrecision": 0.882,
   "byAgreement": {
    "st-joe__fcm": {
     "probes": 30,
@@ -182,7 +182,7 @@
    },
    "third-point__partnership": {
     "probes": 24,
-    "exact": 0.375
+    "exact": 1
    },
    "third-point__tpoc": {
     "probes": 8,
@@ -202,19 +202,19 @@
    ],
    "documents": 39,
    "detection": {
-    "recall": 0.756,
-    "precision": 0.99
+    "recall": 0.782,
+    "precision": 0.984
    },
    "strict": {
-    "recall": 0.65,
-    "precision": 0.852
+    "recall": 0.672,
+    "precision": 0.845
    },
    "effectiveFrom": 0.923,
    "asOf": {
     "probes": 172,
-    "exact": 0.326,
-    "ruleRecall": 0.783,
-    "rulePrecision": 0.88
+    "exact": 0.413,
+    "ruleRecall": 0.796,
+    "rulePrecision": 0.883
    }
   },
   "holdout": {
@@ -1695,6 +1695,29 @@
      ]
     },
     {
+     "goldKey": "CONCENTRATION/SINGLE_INVESTMENT/MAX#2",
+     "foundKey": "BUCKET/AFFILIATED_FUNDS/MAX",
+     "strict": false,
+     "slots": {
+      "kind": false,
+      "subject": false,
+      "value": true,
+      "cmp": true,
+      "unit": true,
+      "denominator": true,
+      "timing": null,
+      "key": false
+     },
+     "goldSpan": [
+      50828,
+      51076
+     ],
+     "foundSpan": [
+      50828,
+      51076
+     ]
+    },
+    {
      "goldKey": "PORTFOLIO_METRIC/MAXIMUM_MATURITY/MAX",
      "foundKey": "QUALITATIVE/reverse-repo-etc-term",
      "strict": false,
@@ -1715,29 +1738,6 @@
      "foundSpan": [
       48537,
       48610
-     ]
-    },
-    {
-     "goldKey": "QUALITATIVE/affiliated-fund-investments-of-3-or-more-need-co",
-     "foundKey": "BUCKET/AFFILIATED_FUNDS/MAX",
-     "strict": false,
-     "slots": {
-      "kind": false,
-      "subject": false,
-      "value": null,
-      "cmp": null,
-      "unit": null,
-      "denominator": null,
-      "timing": null,
-      "key": false
-     },
-     "goldSpan": [
-      50828,
-      51076
-     ],
-     "foundSpan": [
-      50828,
-      51076
      ]
     }
    ],
@@ -3843,6 +3843,29 @@
       41569,
       41699
      ]
+    },
+    {
+     "goldKey": "ELIGIBILITY/PROHIBIT/OTHER:securities-lending-repurchase-reverse-repurchase",
+     "foundKey": "QUALITATIVE/prior-written-approval-for-certain-investments",
+     "strict": false,
+     "slots": {
+      "kind": false,
+      "subject": false,
+      "value": null,
+      "cmp": null,
+      "unit": null,
+      "denominator": null,
+      "timing": null,
+      "key": false
+     },
+     "goldSpan": [
+      43098,
+      43566
+     ],
+     "foundSpan": [
+      43074,
+      43245
+     ]
     }
    ],
    "missed": [
@@ -3857,23 +3880,13 @@
      ]
     },
     {
-     "key": "ELIGIBILITY/PROHIBIT/OTHER:securities-lending-repurchase-reverse-repurchase",
-     "kind": "ELIGIBILITY",
-     "importance": "KEY",
-     "title": "Securities lending, repo and dollar rolls need prior Company approval",
-     "span": [
-      43249,
-      43374
-     ]
-    },
-    {
      "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES",
      "kind": "ELIGIBILITY",
      "importance": "KEY",
      "title": "Derivative transactions need prior Company approval",
      "span": [
-      43379,
-      43447
+      43098,
+      43566
      ]
     },
     {
@@ -3882,22 +3895,12 @@
      "importance": "KEY",
      "title": "Basket investments need prior Company approval",
      "span": [
-      43453,
+      43098,
       43566
      ]
     }
    ],
-   "extra": [
-    {
-     "key": "QUALITATIVE/prior-written-approval-for-certain-investments",
-     "kind": "QUALITATIVE",
-     "title": "Prior written approval for certain investments",
-     "span": [
-      43074,
-      43245
-     ]
-    }
-   ],
+   "extra": [],
    "costUsd": 0.1162436,
    "durationMs": 16404,
    "whole": true
@@ -4089,7 +4092,7 @@
    "gold": {
     "effectiveFrom": "2008-01-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 8
+    "rules": 7
    },
    "found": {
     "effectiveFrom": "2008-01-01",
@@ -4247,16 +4250,6 @@
       45176,
       45688
      ]
-    },
-    {
-     "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "kind": "QUALITATIVE",
-     "importance": "MINOR",
-     "title": "No affiliated cross trades or principal transactions without Board consent",
-     "span": [
-      52374,
-      52681
-     ]
     }
    ],
    "extra": [],
@@ -4291,7 +4284,7 @@
    "gold": {
     "effectiveFrom": "2010-08-31",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 16
+    "rules": 15
    },
    "found": {
     "effectiveFrom": "2010-08-31",
@@ -4598,29 +4591,6 @@
       50515,
       51095
      ]
-    },
-    {
-     "goldKey": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "foundKey": "QUALITATIVE/principal-transactions-require-board-consent",
-     "strict": true,
-     "slots": {
-      "kind": true,
-      "subject": true,
-      "value": null,
-      "cmp": null,
-      "unit": null,
-      "denominator": null,
-      "timing": null,
-      "key": false
-     },
-     "goldSpan": [
-      59441,
-      59760
-     ],
-     "foundSpan": [
-      59441,
-      59761
-     ]
     }
    ],
    "missed": [
@@ -4646,6 +4616,15 @@
     }
    ],
    "extra": [
+    {
+     "key": "QUALITATIVE/principal-transactions-require-board-consent",
+     "kind": "QUALITATIVE",
+     "title": "Principal transactions require Board consent",
+     "span": [
+      59441,
+      59761
+     ]
+    },
     {
      "key": "QUALITATIVE/pledge-limited-to-percentage-interest",
      "kind": "QUALITATIVE",
@@ -4826,7 +4805,7 @@
    "gold": {
     "effectiveFrom": "2014-01-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 16
+    "rules": 15
    },
    "found": {
     "effectiveFrom": "2014-01-01",
@@ -5179,33 +5158,20 @@
       47689,
       47918
      ]
-    },
+    }
+   ],
+   "missed": [],
+   "extra": [
     {
-     "goldKey": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "foundKey": "QUALITATIVE/no-principal-cross-trades-without-board-consent",
-     "strict": true,
-     "slots": {
-      "kind": true,
-      "subject": true,
-      "value": null,
-      "cmp": null,
-      "unit": null,
-      "denominator": null,
-      "timing": null,
-      "key": false
-     },
-     "goldSpan": [
-      53675,
-      53911
-     ],
-     "foundSpan": [
+     "key": "QUALITATIVE/no-principal-cross-trades-without-board-consent",
+     "kind": "QUALITATIVE",
+     "title": "No principal/cross trades without Board consent",
+     "span": [
       53675,
       53911
      ]
     }
    ],
-   "missed": [],
-   "extra": [],
    "costUsd": 0.2364495,
    "durationMs": 46956,
    "whole": true
@@ -5216,7 +5182,7 @@
    "gold": {
     "effectiveFrom": "2017-01-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 18
+    "rules": 17
    },
    "found": {
     "effectiveFrom": "2017-01-01",
@@ -5578,16 +5544,6 @@
       51046,
       51566
      ]
-    },
-    {
-     "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "kind": "QUALITATIVE",
-     "importance": "MINOR",
-     "title": "No affiliated cross trades or principal transactions without Board consent",
-     "span": [
-      57464,
-      57911
-     ]
     }
    ],
    "extra": [],
@@ -5601,7 +5557,7 @@
    "gold": {
     "effectiveFrom": "2018-09-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 19
+    "rules": 18
    },
    "found": {
     "effectiveFrom": "2018-09-01",
@@ -5965,16 +5921,6 @@
      ]
     },
     {
-     "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "kind": "QUALITATIVE",
-     "importance": "MINOR",
-     "title": "No affiliated cross trades or principal transactions without Board consent",
-     "span": [
-      98817,
-      99262
-     ]
-    },
-    {
      "key": "QUALITATIVE/cftc-rule-4-13-a-3-de-minimis-commodity-interest",
      "kind": "QUALITATIVE",
      "importance": "MINOR",
@@ -6174,7 +6120,7 @@
    "gold": {
     "effectiveFrom": "2021-01-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 22
+    "rules": 21
    },
    "found": {
     "effectiveFrom": "2021-01-01",
@@ -6411,7 +6357,7 @@
      ]
     },
     {
-     "key": "BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX",
+     "key": "BUCKET/ALL_INVESTMENTS/MAX",
      "kind": "BUCKET",
      "importance": "KEY",
      "title": "Investment Cap: combined Investment Portfolio at most Investment Cap times GLRE Surplus",
@@ -6451,16 +6397,6 @@
      ]
     },
     {
-     "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "kind": "QUALITATIVE",
-     "importance": "MINOR",
-     "title": "No affiliated cross trades or principal transactions without Board consent",
-     "span": [
-      101340,
-      101860
-     ]
-    },
-    {
      "key": "QUALITATIVE/cftc-rule-4-13-a-3-de-minimis-commodity-interest",
      "kind": "QUALITATIVE",
      "importance": "MINOR",
@@ -6492,18 +6428,18 @@
    },
    "matched": [
     {
-     "goldKey": "BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX",
+     "goldKey": "BUCKET/ALL_INVESTMENTS/MAX",
      "foundKey": "BUCKET/ALL_INVESTMENTS/MAX",
-     "strict": false,
+     "strict": true,
      "slots": {
       "kind": true,
-      "subject": false,
+      "subject": true,
       "value": true,
       "cmp": true,
       "unit": true,
       "denominator": true,
       "timing": null,
-      "key": false
+      "key": true
      },
      "goldSpan": [
       1233,
@@ -6537,18 +6473,18 @@
    },
    "matched": [
     {
-     "goldKey": "BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX",
+     "goldKey": "BUCKET/ALL_INVESTMENTS/MAX",
      "foundKey": "BUCKET/ALL_INVESTMENTS/MAX",
      "strict": false,
      "slots": {
       "kind": true,
-      "subject": false,
+      "subject": true,
       "value": false,
       "cmp": true,
       "unit": false,
       "denominator": true,
       "timing": null,
-      "key": false
+      "key": true
      },
      "goldSpan": [
       1263,
@@ -6572,7 +6508,7 @@
    "gold": {
     "effectiveFrom": "2021-01-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 23
+    "rules": 22
    },
    "found": {
     "effectiveFrom": "2021-01-01",
@@ -6858,29 +6794,6 @@
      ]
     },
     {
-     "goldKey": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "foundKey": "QUALITATIVE/no-transactions-with-gp-affiliates-without-board",
-     "strict": true,
-     "slots": {
-      "kind": true,
-      "subject": true,
-      "value": null,
-      "cmp": null,
-      "unit": null,
-      "denominator": null,
-      "timing": null,
-      "key": false
-     },
-     "goldSpan": [
-      100937,
-      101382
-     ],
-     "foundSpan": [
-      100937,
-      101383
-     ]
-    },
-    {
      "goldKey": "BUCKET/OTHER:secondary-risk-reducing-investments-excluded-fro/MAX@greenlight-re",
      "foundKey": "QUALITATIVE/greenlight-re-hedge-exclusion-from-leverage-capp@greenlight-re",
      "strict": false,
@@ -6992,7 +6905,7 @@
      ]
     },
     {
-     "key": "BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX",
+     "key": "BUCKET/ALL_INVESTMENTS/MAX",
      "kind": "BUCKET",
      "importance": "KEY",
      "title": "Investment Cap: combined Investment Portfolio at most Investment Cap times GLRE Surplus",
@@ -7022,7 +6935,17 @@
      ]
     }
    ],
-   "extra": [],
+   "extra": [
+    {
+     "key": "QUALITATIVE/no-transactions-with-gp-affiliates-without-board",
+     "kind": "QUALITATIVE",
+     "title": "No transactions with GP/affiliates without Board consent",
+     "span": [
+      100937,
+      101383
+     ]
+    }
+   ],
    "costUsd": 0.3419792,
    "durationMs": 41445,
    "whole": true
@@ -7033,7 +6956,7 @@
    "gold": {
     "effectiveFrom": "2026-05-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 23
+    "rules": 22
    },
    "found": {
     "effectiveFrom": "2026-05-01",
@@ -7384,7 +7307,7 @@
      ]
     },
     {
-     "key": "BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX",
+     "key": "BUCKET/ALL_INVESTMENTS/MAX",
      "kind": "BUCKET",
      "importance": "KEY",
      "title": "Investment Cap: combined Investment Portfolio at most Investment Cap times GLRE Surplus",
@@ -7404,7 +7327,7 @@
      ]
     },
     {
-     "key": "BUCKET/OTHER:investment-portfolio-of-greenlight-re-investment/MAX@greenlight-re",
+     "key": "BUCKET/ALL_INVESTMENTS/MAX@greenlight-re",
      "kind": "BUCKET",
      "importance": "KEY",
      "title": "Greenlight Re Investment Portfolio at most 110% of Greenlight Re Surplus times the Investment Cap",
@@ -7421,16 +7344,6 @@
      "span": [
       83869,
       84405
-     ]
-    },
-    {
-     "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-     "kind": "QUALITATIVE",
-     "importance": "MINOR",
-     "title": "No affiliated cross trades or principal transactions without Board consent",
-     "span": [
-      101334,
-      101779
      ]
     },
     {
@@ -9146,7 +9059,7 @@
      ]
     },
     {
-     "goldKey": "ELIGIBILITY/PROHIBIT/OTHER:common-stock-that-is-not-exchange-traded",
+     "goldKey": "ELIGIBILITY/PROHIBIT/PRIVATE_OR_RESTRICTED",
      "foundKey": "ELIGIBILITY/ALLOW_ONLY",
      "strict": false,
      "slots": {
@@ -9375,7 +9288,7 @@
      ]
     },
     {
-     "goldKey": "ELIGIBILITY/PROHIBIT/OTHER:common-stock-that-is-not-exchange-traded",
+     "goldKey": "ELIGIBILITY/PROHIBIT/PRIVATE_OR_RESTRICTED",
      "foundKey": "QUALITATIVE/common-stock-limited-to-exchange-traded",
      "strict": false,
      "slots": {
@@ -9884,7 +9797,7 @@
    "gold": {
     "effectiveFrom": "2018-08-31",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 9
+    "rules": 7
    },
    "found": {
     "effectiveFrom": "2018-08-31",
@@ -10029,26 +9942,6 @@
       179182,
       179425
      ]
-    },
-    {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for liquid securities",
-     "span": [
-      179426,
-      180210
-     ]
-    },
-    {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for illiquid securities and ABS",
-     "span": [
-      179426,
-      180210
-     ]
     }
    ],
    "extra": [],
@@ -10062,7 +9955,7 @@
    "gold": {
     "effectiveFrom": "2019-01-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 9
+    "rules": 7
    },
    "found": {
     "effectiveFrom": "2019-01-01",
@@ -10199,26 +10092,6 @@
      ]
     },
     {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for liquid securities",
-     "span": [
-      184701,
-      185477
-     ]
-    },
-    {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for illiquid securities and ABS",
-     "span": [
-      184701,
-      185477
-     ]
-    },
-    {
      "key": "QUALITATIVE/leverage-factor-not-below-third-point-ultra",
      "kind": "QUALITATIVE",
      "importance": "MINOR",
@@ -10240,7 +10113,7 @@
    "gold": {
     "effectiveFrom": "2021-02-26",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 8
+    "rules": 6
    },
    "found": {
     "effectiveFrom": null,
@@ -10341,26 +10214,6 @@
      ]
     },
     {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for liquid securities",
-     "span": [
-      168184,
-      169024
-     ]
-    },
-    {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for illiquid securities and ABS",
-     "span": [
-      168184,
-      169024
-     ]
-    },
-    {
      "key": "QUALITATIVE/leverage-factor-not-below-third-point-ultra",
      "kind": "QUALITATIVE",
      "importance": "MINOR",
@@ -10403,7 +10256,7 @@
    "gold": {
     "effectiveFrom": "2022-02-23",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 8
+    "rules": 6
    },
    "found": {
     "effectiveFrom": "2022-02-23",
@@ -10501,26 +10354,6 @@
      "span": [
       170495,
       170738
-     ]
-    },
-    {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for liquid securities",
-     "span": [
-      170739,
-      172018
-     ]
-    },
-    {
-     "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
-     "kind": "LEVERAGE",
-     "importance": "KEY",
-     "title": "Leverage factor target for illiquid securities and ABS",
-     "span": [
-      170739,
-      172018
      ]
     },
     {
@@ -11194,7 +11027,7 @@
    "goldCount": 9,
    "foundCount": 8,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": []
   },
@@ -11206,7 +11039,7 @@
    "goldCount": 9,
    "foundCount": 8,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": []
   },
@@ -11218,7 +11051,7 @@
    "goldCount": 9,
    "foundCount": 8,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": []
   },
@@ -11354,7 +11187,7 @@
    "goldCount": 9,
    "foundCount": 8,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": []
   },
@@ -11366,7 +11199,7 @@
    "goldCount": 9,
    "foundCount": 8,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": []
   },
@@ -11454,7 +11287,7 @@
    "goldCount": 9,
    "foundCount": 9,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": [
     "ELIGIBILITY|ALLOW_ONLY:COMMON_EQUITY|"
@@ -11468,7 +11301,7 @@
    "goldCount": 9,
    "foundCount": 9,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": [
     "ELIGIBILITY|ALLOW_ONLY:COMMON_EQUITY|"
@@ -11514,7 +11347,7 @@
    "goldCount": 9,
    "foundCount": 9,
    "missing": [
-    "ELIGIBILITY|PROHIBIT:OTHER|"
+    "ELIGIBILITY|PROHIBIT:PRIVATE_OR_RESTRICTED|"
    ],
    "extra": [
     "ELIGIBILITY|ALLOW_ONLY:COMMON_EQUITY|"
@@ -12400,13 +12233,14 @@
    "date": "2017-11-30",
    "knownAt": null,
    "exact": false,
-   "goldCount": 33,
+   "goldCount": 34,
    "foundCount": 31,
    "missing": [
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "CONCENTRATION|SINGLE_INVESTMENT|MAX:LT:3:PERCENT",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12420,13 +12254,14 @@
    "date": "2018-10-31",
    "knownAt": null,
    "exact": false,
-   "goldCount": 33,
+   "goldCount": 34,
    "foundCount": 31,
    "missing": [
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "CONCENTRATION|SINGLE_INVESTMENT|MAX:LT:3:PERCENT",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12440,13 +12275,14 @@
    "date": "2019-09-30",
    "knownAt": null,
    "exact": false,
-   "goldCount": 33,
+   "goldCount": 34,
    "foundCount": 31,
    "missing": [
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "CONCENTRATION|SINGLE_INVESTMENT|MAX:LT:3:PERCENT",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12468,7 +12304,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12493,7 +12329,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12518,7 +12354,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12543,7 +12379,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12567,7 +12403,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12591,7 +12427,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12615,7 +12451,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12639,7 +12475,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12663,7 +12499,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12725,13 +12561,14 @@
    "date": "2017-11-30",
    "knownAt": "2017-12-01",
    "exact": false,
-   "goldCount": 33,
+   "goldCount": 34,
    "foundCount": 31,
    "missing": [
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "CONCENTRATION|SINGLE_INVESTMENT|MAX:LT:3:PERCENT",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12745,13 +12582,14 @@
    "date": "2019-10-01",
    "knownAt": "2020-01-02",
    "exact": false,
-   "goldCount": 33,
+   "goldCount": 34,
    "foundCount": 31,
    "missing": [
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "CONCENTRATION|SINGLE_INVESTMENT|MAX:LT:3:PERCENT",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12773,7 +12611,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12798,7 +12636,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12823,7 +12661,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -12847,7 +12685,7 @@
     "BUCKET|OTHER|MAX:LTE:4:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:4:PERCENT",
     "CONCENTRATION|ISSUER|MAX:LTE:5:PERCENT",
-    "ELIGIBILITY|ALLOW_ONLY:CASH_AND_EQUIVALENTS+COMMON_EQUITY+CONVERTIBLES+DERIVATIVES+FIXED_INCOME+OTHER+PREFERRED_EQUITY+REAL_ESTATE+STRUCTURED_SECURITIES+US_GOVERNMENT_AND_AGENCY|",
+    "ELIGIBILITY|ALLOW_ONLY:OTHER|",
     "PORTFOLIO_METRIC|MAXIMUM_MATURITY|MAX:LTE:1:YEARS"
    ],
    "extra": [
@@ -13359,7 +13197,7 @@
    "goldCount": 14,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.5:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13379,7 +13217,7 @@
    "goldCount": 14,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.5:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13399,7 +13237,7 @@
    "goldCount": 14,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.5:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13419,7 +13257,6 @@
    "goldCount": 14,
    "foundCount": 13,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.6:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13427,7 +13264,6 @@
    ],
    "extra": [
     "ABSOLUTE_AMOUNT|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.6:MULTIPLE",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -13440,7 +13276,6 @@
    "goldCount": 14,
    "foundCount": 13,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.6:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13448,7 +13283,6 @@
    ],
    "extra": [
     "ABSOLUTE_AMOUNT|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.6:MULTIPLE",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -13461,7 +13295,6 @@
    "goldCount": 14,
    "foundCount": 13,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.6:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13469,7 +13302,6 @@
    ],
    "extra": [
     "ABSOLUTE_AMOUNT|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.6:MULTIPLE",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -13482,7 +13314,7 @@
    "goldCount": 14,
    "foundCount": 13,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13503,7 +13335,7 @@
    "goldCount": 14,
    "foundCount": 13,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13524,7 +13356,7 @@
    "goldCount": 14,
    "foundCount": 13,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13545,10 +13377,10 @@
    "goldCount": 15,
    "foundCount": 11,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:110:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
-    "BUCKET|OTHER|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
    ],
@@ -13565,10 +13397,10 @@
    "goldCount": 15,
    "foundCount": 11,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:110:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
-    "BUCKET|OTHER|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
    ],
@@ -13931,7 +13763,7 @@
    "goldCount": 13,
    "foundCount": 4,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.5:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MIN:GTE:80:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:10:PERCENT",
@@ -13954,7 +13786,6 @@
    "goldCount": 13,
    "foundCount": 5,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.6:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MIN:GTE:80:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:10:PERCENT",
@@ -13966,7 +13797,6 @@
     "TOP_N_CONCENTRATION|SINGLE_INVESTMENT|MAX:LTE:40:PERCENT"
    ],
    "extra": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.6:MULTIPLE",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
   },
@@ -13978,7 +13808,7 @@
    "goldCount": 13,
    "foundCount": 5,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MIN:GTE:80:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:10:PERCENT",
@@ -14002,7 +13832,7 @@
    "goldCount": 13,
    "foundCount": 4,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.5:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MIN:GTE:80:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:10:PERCENT",
@@ -14025,7 +13855,7 @@
    "goldCount": 14,
    "foundCount": 12,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.5:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -14045,7 +13875,7 @@
    "goldCount": 14,
    "foundCount": 13,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -14066,10 +13896,10 @@
    "goldCount": 15,
    "foundCount": 11,
    "missing": [
-    "BUCKET|OTHER|MAX:LTE:0.7:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:110:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
-    "BUCKET|OTHER|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT"
    ],
@@ -14152,143 +13982,110 @@
    "agreementId": "third-point__partnership",
    "date": "2018-08-31",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2018-10-31",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2018-12-31",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2019-01-01",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2020-01-29",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2021-02-25",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2021-02-26",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2021-08-26",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2022-02-22",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2022-02-23",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2026-12-17",
    "knownAt": null,
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
@@ -14315,52 +14112,40 @@
    "agreementId": "third-point__partnership",
    "date": "2019-01-01",
    "knownAt": "2019-02-27",
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2019-01-01",
    "knownAt": "2019-02-28",
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2022-02-23",
    "knownAt": "2022-02-28",
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {
    "agreementId": "third-point__partnership",
    "date": "2022-02-23",
    "knownAt": "2022-03-01",
-   "exact": false,
-   "goldCount": 5,
+   "exact": true,
+   "goldCount": 3,
    "foundCount": 3,
-   "missing": [
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1.5:MULTIPLE",
-    "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:1:MULTIPLE"
-   ],
+   "missing": [],
    "extra": []
   },
   {

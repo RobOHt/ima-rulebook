@@ -53,3 +53,8 @@ The limit value stays "15". The multiplier is recorded in notes. The TP-01 to TP
 - TP-06/TP-08 are a separate agreement (an IMA for assets outside the Partnership) from the LPA chain.
   - They are BASE and AMENDED_AND_RESTATED, so their guidelineEffect is REPLACES_ALL, as instructed.
   - A compile that treats the whole relationship as one agreement would let TP-06 (2021-02-26) and TP-08 (2022-02-23) end the Partnership's rules.
+
+## Key audit, 2026-12-17 (supersedes the calls above where they differ)
+See `evals/key-audit.md`; the pre-audit file is `evals/gold-before-audit/third-point-re__third-point-llc.json`.
+- The leverage factor targets (1.5x for liquid securities, 1x for illiquid securities and ABS) are no longer rules (convention C1: a target is not a restriction). Both LEVERAGE rules are removed from TP-03, TP-04, TP-05 and TP-07. The floor at Third Point Ultra's leverage factor in the same sentence is a bound and stays.
+- Confirmed and kept: the TP-08 capital charge principle (a binding Investment Principle, not a target), the exclusion of "target AA" and of cross trades, and the TP-08 PROHIBIT rules.

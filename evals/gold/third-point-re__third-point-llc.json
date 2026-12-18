@@ -402,50 +402,6 @@
           "notes": "The Non-Parallel Investment approval bullet is the exception process for this rule."
         },
         {
-          "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
-          "title": "Leverage factor target for liquid securities",
-          "accountScope": null,
-          "spec": {
-            "kind": "LEVERAGE",
-            "measure": "GROSS_EXPOSURE",
-            "denominator": "OTHER",
-            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
-            "limit": {
-              "cmp": "LTE",
-              "value": "1.5",
-              "unit": "MULTIPLE"
-            },
-            "window": null
-          },
-          "timing": "UNSTATED",
-          "quote": "The General Partner will generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its sole discretion, determine to vary the “leverage factor” with respect to certain securities) and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its sole discretion; provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Board, and (ii) may decrease the leverage factor below such aforementioned targets but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Board.",
-          "thresholdQuote": "one and one half times (1.5x)",
-          "importance": "KEY",
-          "notes": "Target leverage factor for liquid securities (the General Partner may vary it for certain securities); raising it above the target needs the prior written consent of the Board. The leverage factor scales exposure relative to the Offshore Master Fund (compare the Exposure Multiplier of Section 8.3.1, a ratio of gross exposure leverage)."
-        },
-        {
-          "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
-          "title": "Leverage factor target for illiquid securities and ABS",
-          "accountScope": null,
-          "spec": {
-            "kind": "LEVERAGE",
-            "measure": "GROSS_EXPOSURE",
-            "denominator": "OTHER",
-            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
-            "limit": {
-              "cmp": "LTE",
-              "value": "1",
-              "unit": "MULTIPLE"
-            },
-            "window": null
-          },
-          "timing": "UNSTATED",
-          "quote": "The General Partner will generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its sole discretion, determine to vary the “leverage factor” with respect to certain securities) and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its sole discretion; provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Board, and (ii) may decrease the leverage factor below such aforementioned targets but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Board.",
-          "thresholdQuote": "one times (1x)",
-          "importance": "KEY",
-          "notes": "Target leverage factor for illiquid securities and ABS; raising it above the target needs the prior written consent of the Board. The leverage factor scales exposure relative to the Offshore Master Fund (compare the Exposure Multiplier of Section 8.3.1, a ratio of gross exposure leverage)."
-        },
-        {
           "key": "QUALITATIVE/leverage-factor-not-below-third-point-ultra",
           "title": "Leverage factor not below Third Point Ultra",
           "accountScope": null,
@@ -549,7 +505,7 @@
           "notes": "Net position = long positions less short positions; may exceed 2x NAV on no more than 10 trading days in any 30-trading-day period."
         }
       ],
-      "notes": "Restructures the joint venture as Third Point Enhanced LP; executed July 31, 2018 with effect from August 31, 2018. Exhibit A adds leverage factor targets, measures the 15% issuer limit against total long exposure scaled by the Exposure Multiplier, raises net exposure to 2x NAV, and no longer contains the Third Point Fund, venture capital/private equity and third-party fund prohibitions, which end here. TP Re senior management may permit variations in exigent circumstances (Section 6.1.6). Principal transactions are reviewed by the UCC (Section 6.10), a governance procedure not encoded."
+      "notes": "Restructures the joint venture as Third Point Enhanced LP; executed July 31, 2018 with effect from August 31, 2018. Exhibit A adds leverage factor targets (not rules: audit convention C1; the Third Point Ultra floor is), measures the 15% issuer limit against total long exposure scaled by the Exposure Multiplier, raises net exposure to 2x NAV, and no longer contains the Third Point Fund, venture capital/private equity and third-party fund prohibitions, which end here. TP Re senior management may permit variations in exigent circumstances (Section 6.1.6). Principal transactions are reviewed by the UCC (Section 6.10), a governance procedure not encoded."
     },
     {
       "docId": "TP-04",
@@ -586,50 +542,6 @@
           "thresholdQuote": null,
           "importance": "KEY",
           "notes": "The Non-Parallel Investment approval bullet is the exception process for this rule."
-        },
-        {
-          "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
-          "title": "Leverage factor target for liquid securities",
-          "accountScope": null,
-          "spec": {
-            "kind": "LEVERAGE",
-            "measure": "GROSS_EXPOSURE",
-            "denominator": "OTHER",
-            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
-            "limit": {
-              "cmp": "LTE",
-              "value": "1.5",
-              "unit": "MULTIPLE"
-            },
-            "window": null
-          },
-          "timing": "UNSTATED",
-          "quote": "The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its discretion, determine to vary the “leverage factor” with respect to certain securities); and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its discretion; provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Board; and (ii) may decrease the leverage factor below such aforementioned targets but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Board.",
-          "thresholdQuote": "one and one half times (1.5x)",
-          "importance": "KEY",
-          "notes": "Target leverage factor for liquid securities (the General Partner may vary it for certain securities); raising it above the target needs the prior written consent of the Board. The leverage factor scales exposure relative to the Offshore Master Fund."
-        },
-        {
-          "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
-          "title": "Leverage factor target for illiquid securities and ABS",
-          "accountScope": null,
-          "spec": {
-            "kind": "LEVERAGE",
-            "measure": "GROSS_EXPOSURE",
-            "denominator": "OTHER",
-            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
-            "limit": {
-              "cmp": "LTE",
-              "value": "1",
-              "unit": "MULTIPLE"
-            },
-            "window": null
-          },
-          "timing": "UNSTATED",
-          "quote": "The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its discretion, determine to vary the “leverage factor” with respect to certain securities); and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its discretion; provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Board; and (ii) may decrease the leverage factor below such aforementioned targets but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Board.",
-          "thresholdQuote": "one times (1x)",
-          "importance": "KEY",
-          "notes": "Target leverage factor for illiquid securities and ABS; raising it above the target needs the prior written consent of the Board. The leverage factor scales exposure relative to the Offshore Master Fund."
         },
         {
           "key": "QUALITATIVE/leverage-factor-not-below-third-point-ultra",
@@ -774,50 +686,6 @@
           "notes": "The Non-Parallel Investment approval bullet is the exception process for this rule."
         },
         {
-          "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
-          "title": "Leverage factor target for liquid securities",
-          "accountScope": null,
-          "spec": {
-            "kind": "LEVERAGE",
-            "measure": "GROSS_EXPOSURE",
-            "denominator": "OTHER",
-            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
-            "limit": {
-              "cmp": "LTE",
-              "value": "1.5",
-              "unit": "MULTIPLE"
-            },
-            "window": null
-          },
-          "timing": "UNSTATED",
-          "quote": "The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its discretion, determine to vary the “leverage factor” with respect to certain securities); and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its discretion; provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Investment Committee; and (ii) with respect to liquid securities, may decrease the leverage factor below such aforementioned target but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Investment Committee.",
-          "thresholdQuote": "one and one half times (1.5x)",
-          "importance": "KEY",
-          "notes": "Target leverage factor for liquid securities (the General Partner may vary it for certain securities); raising it above the target needs the prior written consent of the Investment Committee. The leverage factor scales exposure relative to the Offshore Master Fund."
-        },
-        {
-          "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
-          "title": "Leverage factor target for illiquid securities and ABS",
-          "accountScope": null,
-          "spec": {
-            "kind": "LEVERAGE",
-            "measure": "GROSS_EXPOSURE",
-            "denominator": "OTHER",
-            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
-            "limit": {
-              "cmp": "LTE",
-              "value": "1",
-              "unit": "MULTIPLE"
-            },
-            "window": null
-          },
-          "timing": "UNSTATED",
-          "quote": "The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its discretion, determine to vary the “leverage factor” with respect to certain securities); and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its discretion; provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Investment Committee; and (ii) with respect to liquid securities, may decrease the leverage factor below such aforementioned target but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Investment Committee.",
-          "thresholdQuote": "one times (1x)",
-          "importance": "KEY",
-          "notes": "Target leverage factor for illiquid securities and ABS; raising it above the target needs the prior written consent of the Investment Committee. The leverage factor scales exposure relative to the Offshore Master Fund."
-        },
-        {
           "key": "QUALITATIVE/leverage-factor-not-below-third-point-ultra",
           "title": "Leverage factor not below Third Point Ultra",
           "accountScope": null,
@@ -954,50 +822,6 @@
           "thresholdQuote": null,
           "importance": "KEY",
           "notes": "The Non-Parallel Investment approval and the non-pari passu/bespoke transaction bullet relax this rule."
-        },
-        {
-          "key": "LEVERAGE/GROSS_EXPOSURE/MAX",
-          "title": "Leverage factor target for liquid securities",
-          "accountScope": null,
-          "spec": {
-            "kind": "LEVERAGE",
-            "measure": "GROSS_EXPOSURE",
-            "denominator": "OTHER",
-            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
-            "limit": {
-              "cmp": "LTE",
-              "value": "1.5",
-              "unit": "MULTIPLE"
-            },
-            "window": null
-          },
-          "timing": "UNSTATED",
-          "quote": "The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its discretion, determine to vary the “leverage factor” with respect to certain securities); and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its discretion; provided that (i) the General Partner (A) may increase the leverage factor above such aforementioned targets with the prior written consent of the Chief Investment Officer; and (B) with respect to liquid securities, may decrease the leverage factor below such aforementioned target but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Chief Investment Officer, and (ii) the Company may, upon reasonable prior written notice to the General Partner, increase or decrease the leverage factor above or below such aforementioned targets in good faith to meet legitimate business needs of the Company, provided that such change is operationally practical in light of the Partnership’s investment program and borrowing ability (as determined by the General Partner in its reasonable discretion).",
-          "thresholdQuote": "one and one half times (1.5x)",
-          "importance": "KEY",
-          "notes": "Target leverage factor for liquid securities (the General Partner may vary it for certain securities); raising it above the target needs the prior written consent of the Chief Investment Officer. The Company may, on reasonable prior written notice, raise or lower the leverage factor in good faith to meet its legitimate business needs, which also moves the 15% issuer limit."
-        },
-        {
-          "key": "LEVERAGE/GROSS_EXPOSURE/MAX#2",
-          "title": "Leverage factor target for illiquid securities and ABS",
-          "accountScope": null,
-          "spec": {
-            "kind": "LEVERAGE",
-            "measure": "GROSS_EXPOSURE",
-            "denominator": "OTHER",
-            "denominatorDetail": "“leverage factor” relative to positions held pari passu with the Offshore Master Fund",
-            "limit": {
-              "cmp": "LTE",
-              "value": "1",
-              "unit": "MULTIPLE"
-            },
-            "window": null
-          },
-          "timing": "UNSTATED",
-          "quote": "The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities (though the General Partner may, in its discretion, determine to vary the “leverage factor” with respect to certain securities); and (b) one times (1x) for investments in illiquid securities and ABS securities, in each case, as determined by the General Partner in its discretion; provided that (i) the General Partner (A) may increase the leverage factor above such aforementioned targets with the prior written consent of the Chief Investment Officer; and (B) with respect to liquid securities, may decrease the leverage factor below such aforementioned target but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Chief Investment Officer, and (ii) the Company may, upon reasonable prior written notice to the General Partner, increase or decrease the leverage factor above or below such aforementioned targets in good faith to meet legitimate business needs of the Company, provided that such change is operationally practical in light of the Partnership’s investment program and borrowing ability (as determined by the General Partner in its reasonable discretion).",
-          "thresholdQuote": "one times (1x)",
-          "importance": "KEY",
-          "notes": "Target leverage factor for illiquid securities and ABS; raising it above the target needs the prior written consent of the Chief Investment Officer. The Company may, on reasonable prior written notice, raise or lower the leverage factor in good faith to meet its legitimate business needs, which also moves the 15% issuer limit."
         },
         {
           "key": "QUALITATIVE/leverage-factor-not-below-third-point-ultra",
@@ -1327,6 +1151,22 @@
     {
       "docId": "TP-08",
       "change": "All TP-08 rules carry accountScope 'TPOC Portfolio': the guidelines govern that account only, and an unscoped 10% issuer rule would otherwise share a key with the Partnership's 15% issuer rule."
+    },
+    {
+      "docId": "TP-03",
+      "change": "audit: removed LEVERAGE/GROSS_EXPOSURE/MAX (1.5x, liquid securities) and LEVERAGE/GROSS_EXPOSURE/MAX#2 (1x, illiquid securities and ABS) (convention C1: a target is not a restriction and is not a rule). The text states targets, not limits: \"The General Partner will generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities ...\" and \"in each case, as determined by the General Partner in its sole discretion\". The floor in the same sentence, \"but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P.\", is a bound rather than a target and stays as QUALITATIVE/leverage-factor-not-below-third-point-ultra."
+    },
+    {
+      "docId": "TP-04",
+      "change": "audit: removed LEVERAGE/GROSS_EXPOSURE/MAX (1.5x, liquid securities) and LEVERAGE/GROSS_EXPOSURE/MAX#2 (1x, illiquid securities and ABS) (convention C1: a target is not a restriction and is not a rule). The text states targets, not limits: \"The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities ...\" and \"in each case, as determined by the General Partner in its discretion\". The floor in the same sentence, \"but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P.\", is a bound rather than a target and stays as QUALITATIVE/leverage-factor-not-below-third-point-ultra."
+    },
+    {
+      "docId": "TP-05",
+      "change": "audit: removed LEVERAGE/GROSS_EXPOSURE/MAX (1.5x, liquid securities) and LEVERAGE/GROSS_EXPOSURE/MAX#2 (1x, illiquid securities and ABS) (convention C1: a target is not a restriction and is not a rule). The text states targets, not limits: \"The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities ...\" and \"in each case, as determined by the General Partner in its discretion\". The floor in the same sentence, \"but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P.\", is a bound rather than a target and stays as QUALITATIVE/leverage-factor-not-below-third-point-ultra."
+    },
+    {
+      "docId": "TP-07",
+      "change": "audit: removed LEVERAGE/GROSS_EXPOSURE/MAX (1.5x, liquid securities) and LEVERAGE/GROSS_EXPOSURE/MAX#2 (1x, illiquid securities and ABS) (convention C1: a target is not a restriction and is not a rule). The text states targets, not limits: \"The General Partner shall generally target a “leverage factor” of (a) one and one half times (1.5x) for investments in liquid securities ...\" and \"in each case, as determined by the General Partner in its discretion\". The floor in the same sentence, \"but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P.\", is a bound rather than a target and stays as QUALITATIVE/leverage-factor-not-below-third-point-ultra."
     }
   ]
 }

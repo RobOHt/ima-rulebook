@@ -309,23 +309,9 @@
           "thresholdQuote": null,
           "importance": "MINOR",
           "notes": "Body covenant (efforts standard), not part of the guidelines exhibit."
-        },
-        {
-          "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-          "title": "No affiliated cross trades or principal transactions without Board consent",
-          "accountScope": null,
-          "spec": {
-            "kind": "QUALITATIVE",
-            "statement": "Without the Board's prior written consent DME may not buy assets for the venture from, or sell them to, DME or any managed account it or an affiliate advises or beneficially owns."
-          },
-          "timing": "UNSTATED",
-          "quote": "provided, however, that DME shall not, without the prior written consent of the Board, purchase pursuant to this Agreement any Asset from, or sell pursuant to this Agreement any Asset to, DME or any Managed Account which DME or an Affiliate is the investment advisor to or is otherwise a beneficial owner of",
-          "thresholdQuote": null,
-          "importance": "MINOR",
-          "notes": "Section 4.3(b). Failure to obtain consent is not a breach if the Board ratifies afterwards; book transfers among parallel accounts need no consent."
         }
       ],
-      "notes": "Joint venture agreement that replaces the terminated advisory agreement; 'Commencement Date' means the date of this Agreement and the term commences on it. Exhibit A repeats GL-01's guidelines (private equity cap now sits in the Composition bullet). Body restrictions added as qualitative rules: Section 4.1(c) U.S. trade or business covenant and Section 4.3(b) affiliated cross-trade restriction. Not rules: Monitoring bullet; Section 4.1(a) duty not to favour DME on tax grounds (a fiduciary standard); Section 4.1(c) general duty to follow the Guidelines; Section 4.1(d) exclusivity and Regulation 114 trust carve-out (limits what Greenlight Re contributes); DME's 1% minimum interest; the 15-day cure in Section 4.4 (a provision). Exhibit B (initial capital) is blank in the filed copy."
+      "notes": "Joint venture agreement that replaces the terminated advisory agreement; 'Commencement Date' means the date of this Agreement and the term commences on it. Exhibit A repeats GL-01's guidelines (private equity cap now sits in the Composition bullet). Body restriction added as a qualitative rule: Section 4.1(c) U.S. trade or business covenant. (Audit: the Section 4.3(b) affiliated cross-trade consent is no longer a rule, convention C3 in evals/key-audit.md.) Not rules: Monitoring bullet; Section 4.1(a) duty not to favour DME on tax grounds (a fiduciary standard); Section 4.1(c) general duty to follow the Guidelines; Section 4.1(d) exclusivity and Regulation 114 trust carve-out (limits what Greenlight Re contributes); DME's 1% minimum interest; the 15-day cure in Section 4.4 (a provision). Exhibit B (initial capital) is blank in the filed copy."
     },
     {
       "docId": "GL-04",
@@ -665,20 +651,6 @@
           "thresholdQuote": null,
           "importance": "MINOR",
           "notes": "Body covenant (efforts standard), not part of the guidelines exhibit."
-        },
-        {
-          "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-          "title": "No affiliated cross trades or principal transactions without Board consent",
-          "accountScope": null,
-          "spec": {
-            "kind": "QUALITATIVE",
-            "statement": "Without the applicable Board's prior written consent DME may not buy assets for the venture from, or sell them to, DME or any managed account it or an affiliate advises or beneficially owns."
-          },
-          "timing": "UNSTATED",
-          "quote": "provided, however, that DME shall not, without the prior written consent of the applicable Board, purchase pursuant to this Agreement any Asset from, or sell pursuant to this Agreement, any Asset to, DME or any Managed Account which DME or an Affiliate is the investment advisor to or is otherwise a beneficial owner of",
-          "thresholdQuote": null,
-          "importance": "MINOR",
-          "notes": "Section 4.3(b). Board ratification after the fact cures a missing consent; book transfers among parallel accounts need no consent."
         }
       ],
       "notes": "Amended and restated venture agreement adding Greenlight Reinsurance Ireland (GRIL) as a participant. Section 4.1(h): DME follows the Greenlight Re Guidelines (Exhibit A-1) only for assets in which Greenlight Re has an interest and the GRIL Guidelines (Exhibit A-2) only for GRIL's interest, so exhibit rules carry accountScope 'Greenlight Re' or 'GRIL' from here on; body covenants that cover the whole venture have no scope. The 80% qualifying set now adds '(or their subsidiaries)' and gold and no longer lists United States government obligations. GRIL gets tighter concentration (10% single, 50% top ten, at least 50 securities). Not rules: Monitoring bullets, the general duty in 4.1(h), exclusivity and Regulation 114 carve-outs in 4.1(d), the 15-day cure in the Cause definitions and 4.4 (provisions)."
@@ -1157,23 +1129,9 @@
           "thresholdQuote": null,
           "importance": "MINOR",
           "notes": "Body covenant (efforts standard), not part of the guidelines exhibit."
-        },
-        {
-          "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-          "title": "No affiliated cross trades or principal transactions without Board consent",
-          "accountScope": null,
-          "spec": {
-            "kind": "QUALITATIVE",
-            "statement": "Without the applicable Board's prior written consent DME may not buy assets for the venture from, or sell them to, DME or any managed account it or an affiliate advises or beneficially owns."
-          },
-          "timing": "UNSTATED",
-          "quote": "provided, however, that DME shall not, without the prior written consent of the applicable Board, purchase pursuant to this Agreement any Asset from, or sell pursuant to this Agreement, any Asset to, DME or any Managed Account which DME",
-          "thresholdQuote": null,
-          "importance": "MINOR",
-          "notes": "Section 4.3(b). The clause runs over a page break after 'which DME' (page number 17), so the quote stops there; it continues 'or an Affiliate is the investment advisor to or is otherwise a beneficial owner of'. Board ratification cures a missing consent."
         }
       ],
-      "notes": "Second amended and restated venture agreement (made as of January 1, 2014). DME Advisors, LLC replaces DME Advisors, LP as participant and advice moves to a separate Investment Advisory Agreement with DMELP (not in the corpus). Exhibit A-1 carries GL-06's Greenlight Re guidelines (15% / 30% leverage, gold carve-out); Exhibit A-2 GRIL guidelines unchanged from GL-05. Body covenants (U.S. trade or business, cross trades) repeated. Not rules: Monitoring bullets, Section 4.1(e) general duty, exclusivity and Regulation 114 carve-outs, cure periods."
+      "notes": "Second amended and restated venture agreement (made as of January 1, 2014). DME Advisors, LLC replaces DME Advisors, LP as participant and advice moves to a separate Investment Advisory Agreement with DMELP (not in the corpus). Exhibit A-1 carries GL-06's Greenlight Re guidelines (15% / 30% leverage, gold carve-out); Exhibit A-2 GRIL guidelines unchanged from GL-05. Body covenant (U.S. trade or business) repeated; the cross-trade consent is not a rule (audit convention C3). Not rules: Monitoring bullets, Section 4.1(e) general duty, exclusivity and Regulation 114 carve-outs, cure periods."
     },
     {
       "docId": "GL-08",
@@ -1544,23 +1502,9 @@
           "thresholdQuote": null,
           "importance": "MINOR",
           "notes": "Body covenant (efforts standard), not part of the guidelines exhibit."
-        },
-        {
-          "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-          "title": "No affiliated cross trades or principal transactions without Board consent",
-          "accountScope": null,
-          "spec": {
-            "kind": "QUALITATIVE",
-            "statement": "Without the applicable Board's prior written consent DME may not buy assets for the venture from, or sell them to, DME or any managed account it or an affiliate advises or beneficially owns, or cause the venture to enter into an Advisers Act principal transaction."
-          },
-          "timing": "UNSTATED",
-          "quote": "the prior written consent of the applicable Board, either (i) purchase pursuant to this Agreement any Asset from, or sell pursuant to this Agreement, any Asset to, DME or any Managed Account which DME or an Affiliate is the investment advisor to or is otherwise a beneficial owner of, or (ii) cause the venture to enter into any transaction that would constitute a “principal transaction” under the U.S. Investment Advisers Act of 1940, as amended",
-          "thresholdQuote": null,
-          "importance": "MINOR",
-          "notes": "Section 4.3(d). The clause starts 'provided, however, that DME shall not, without' before a page break (page number 17); the quote is the contiguous text after it. Board ratification cures a missing consent."
         }
       ],
-      "notes": "Third amended and restated venture agreement, made as of September 30, 2016 (filed 2016-10-06) and effective January 1, 2017. New: Greenlight Re may exclude currency hedging from leverage calculations and, with CFO approval, risk-reducing secondary investments, capped at 10% of indebtedness; GRIL may not sell credit default swaps; the cross-trade clause now also covers Advisers Act principal transactions. The currency hedging exclusion is a measurement basis for the leverage limits, not a rule of its own. 'the Company’s Chief Financial Officer' is an undefined holdover term. Section 4.1(h) (comply with law) is a general covenant, not a rule. Everything else as in GL-07."
+      "notes": "Third amended and restated venture agreement, made as of September 30, 2016 (filed 2016-10-06) and effective January 1, 2017. New: Greenlight Re may exclude currency hedging from leverage calculations and, with CFO approval, risk-reducing secondary investments, capped at 10% of indebtedness; GRIL may not sell credit default swaps; the cross-trade clause now also covers Advisers Act principal transactions (a consent procedure, not a rule: audit convention C3). The currency hedging exclusion is a measurement basis for the leverage limits, not a rule of its own. 'the Company’s Chief Financial Officer' is an undefined holdover term. Section 4.1(h) (comply with law) is a general covenant, not a rule. Everything else as in GL-07."
     },
     {
       "docId": "GL-09",
@@ -1931,20 +1875,6 @@
           "thresholdQuote": null,
           "importance": "MINOR",
           "notes": "Section 4.1(a); body covenant (efforts standard), not part of the guidelines exhibits."
-        },
-        {
-          "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-          "title": "No affiliated cross trades or principal transactions without Board consent",
-          "accountScope": null,
-          "spec": {
-            "kind": "QUALITATIVE",
-            "statement": "Without the applicable Board's prior written consent the Partnership may not buy assets from, or sell them to, the General Partner or any managed account it or an affiliate advises or beneficially owns, or enter into an Advisers Act principal transaction."
-          },
-          "timing": "UNSTATED",
-          "quote": "provided, however, that the Partnership shall not, without the prior written consent of the applicable Board, either (i) purchase any Asset from the General Partner, or sell any Asset to, the General Partner or any Managed Account which the General Partner or an Affiliate is the investment advisor to or is otherwise a beneficial owner of or (ii) enter into any transaction that would constitute a “principal transaction” under the Advisers Act",
-          "thresholdQuote": null,
-          "importance": "MINOR",
-          "notes": "'Certain Transactions' clause. Board ratification cures a missing consent; book transfers among parallel accounts need no consent."
         },
         {
           "key": "QUALITATIVE/cftc-rule-4-13-a-3-de-minimis-commodity-interest",
@@ -2449,12 +2379,12 @@
           "notes": "Measure is the partner's pro rata share of Assets excluding cash equivalents (long holdings), read as LONG_EXPOSURE. 'In any event' makes it an absolute cap, but no measurement time is stated."
         },
         {
-          "key": "BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX",
+          "key": "BUCKET/ALL_INVESTMENTS/MAX",
           "title": "Investment Cap: combined Investment Portfolio at most Investment Cap times GLRE Surplus",
           "accountScope": null,
           "spec": {
             "kind": "BUCKET",
-            "subject": "OTHER",
+            "subject": "ALL_INVESTMENTS",
             "subjectDetail": "combined Investment Portfolio of Greenlight Re and GRIL (Investment Cap)",
             "denominator": "CLIENT_SURPLUS",
             "denominatorDetail": "the GLRE Surplus",
@@ -2468,7 +2398,7 @@
           "quote": "“Additional Investment Ratio” means a ratio where (x) the numerator is the product of (a) 0.50 (the “Investment Cap”) multiplied by (b) the GLRE Surplus, and (y) the denominator is the sum of the Capital Account of each of Greenlight Re and GRIL.",
           "thresholdQuote": "0.50 (the “Investment Cap”)",
           "importance": "KEY",
-          "notes": "The Additional Investment Ratio's numerator, 0.50 (the 'Investment Cap') times GLRE Surplus, sizes the combined Investment Portfolio of Greenlight Re and GRIL; the defined name and Section 4.1(c) make it a cap. The text writes it as a multiplier ('the product of (a) 0.50 ... multiplied by (b) the GLRE Surplus'), so value 0.5 unit MULTIPLE. GLRE Surplus is Greenlight Capital Re's shareholders' equity from its latest quarterly GAAP statements, adjusted monthly for Net Profits and Net Losses."
+          "notes": "The Additional Investment Ratio's numerator, 0.50 (the 'Investment Cap') times GLRE Surplus, sizes the combined Investment Portfolio of Greenlight Re and GRIL; the defined name and Section 4.1(c) make it a cap. The text writes it as a multiplier ('the product of (a) 0.50 ... multiplied by (b) the GLRE Surplus'), so value 0.5 unit MULTIPLE. GLRE Surplus is Greenlight Capital Re's shareholders' equity from its latest quarterly GAAP statements, adjusted monthly for Net Profits and Net Losses. Audit: subject ALL_INVESTMENTS (was OTHER), the vocabulary value for the whole portfolio; subjectDetail names the defined term (convention C6)."
         },
         {
           "key": "QUALITATIVE/investment-portfolio-within-own-surplus-times-th@greenlight-re",
@@ -2513,20 +2443,6 @@
           "notes": "Section 4.1(a); body covenant (efforts standard), not part of the guidelines exhibits."
         },
         {
-          "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-          "title": "No affiliated cross trades or principal transactions without Board consent",
-          "accountScope": null,
-          "spec": {
-            "kind": "QUALITATIVE",
-            "statement": "Without the applicable Board's prior written consent the Partnership may not buy assets from, or sell them to, the General Partner or any managed account it or an affiliate advises or beneficially owns, or enter into an Advisers Act principal transaction."
-          },
-          "timing": "UNSTATED",
-          "quote": "purchase any Asset from the General Partner, or sell any Asset to, the General Partner or any Managed Account which the General Partner or an Affiliate is the investment advisor to or is otherwise a beneficial owner of or (ii) enter into any transaction that would constitute a “principal transaction” under the Advisers Act; provided further, however, that failure to obtain such prior written consent shall not be deemed a breach of this Agreement if the applicable Board ratifies such purchase or sale after the fact.",
-          "thresholdQuote": null,
-          "importance": "MINOR",
-          "notes": "'Certain Transactions' clause. A page break (page -31-) falls after 'provided, however, that the Partnership shall not, without the prior written consent of the applicable Board, either (i)', so the quote is the contiguous text after it. Board ratification cures a missing consent."
-        },
-        {
           "key": "QUALITATIVE/cftc-rule-4-13-a-3-de-minimis-commodity-interest",
           "title": "CFTC Rule 4.13(a)(3) de minimis commodity interest test",
           "accountScope": null,
@@ -2552,12 +2468,12 @@
       "effectiveQuote": "is entered into on this 15th day of December 2022 and effective as of January 1, 2023",
       "rules": [
         {
-          "key": "BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX",
+          "key": "BUCKET/ALL_INVESTMENTS/MAX",
           "title": "Investment Cap: combined Investment Portfolio at most Investment Cap times GLRE Surplus",
           "accountScope": null,
           "spec": {
             "kind": "BUCKET",
-            "subject": "OTHER",
+            "subject": "ALL_INVESTMENTS",
             "subjectDetail": "combined Investment Portfolio of Greenlight Re and GRIL (Investment Cap)",
             "denominator": "CLIENT_SURPLUS",
             "denominatorDetail": "the GLRE Surplus",
@@ -2571,7 +2487,7 @@
           "quote": "“Additional Investment Ratio” means a ratio where (x) the numerator is the product of (a) 0.60 (the “Investment Cap”) multiplied by (b) the GLRE Surplus, and (y) the denominator is the sum of the Capital Account of each of Greenlight Re and GRIL.",
           "thresholdQuote": "0.60 (the “Investment Cap”)",
           "importance": "KEY",
-          "notes": "Investment Cap 0.50 -> 0.60; supersedes GL-14's rule of the same key from 2023-01-01. Value 0.6 unit MULTIPLE (written as a multiplier of GLRE Surplus)."
+          "notes": "Investment Cap 0.50 -> 0.60; supersedes GL-14's rule of the same key from 2023-01-01. Value 0.6 unit MULTIPLE (written as a multiplier of GLRE Surplus). Audit: subject ALL_INVESTMENTS (was OTHER), the vocabulary value for the whole portfolio; subjectDetail names the defined term (convention C6)."
         }
       ],
       "notes": "Amendment No. 1 to the GL-14 agreement, entered into December 15, 2022 and effective January 1, 2023. Amends and restates only the 'Additional Investment Ratio' definition, raising the Investment Cap from 0.50 to 0.60. The Section 4.1(c) per-partner limits refer to 'the Investment Cap' and so also rise to 0.60 times each partner's surplus; they are not restated here and are kept symbolic in GL-14, so they need no new version."
@@ -2585,12 +2501,12 @@
       "effectiveQuote": "is entered into on this 1st day of August 2024 and effective as of August 1, 2024",
       "rules": [
         {
-          "key": "BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX",
+          "key": "BUCKET/ALL_INVESTMENTS/MAX",
           "title": "Investment Cap: combined Investment Portfolio at most Investment Cap times GLRE Surplus",
           "accountScope": null,
           "spec": {
             "kind": "BUCKET",
-            "subject": "OTHER",
+            "subject": "ALL_INVESTMENTS",
             "subjectDetail": "combined Investment Portfolio of Greenlight Re and GRIL (Investment Cap)",
             "denominator": "CLIENT_SURPLUS",
             "denominatorDetail": "the GLRE Surplus",
@@ -2604,7 +2520,7 @@
           "quote": "“Additional Investment Ratio” means a ratio where (x) the numerator is the product of (a) 0.70 (the “Investment Cap”) multiplied by (b) the GLRE Surplus, and (y) the denominator is the sum of the Capital Account of each of Greenlight Re and GRIL.",
           "thresholdQuote": "0.70 (the “Investment Cap”)",
           "importance": "KEY",
-          "notes": "Investment Cap 0.60 -> 0.70; supersedes GL-15's rule of the same key from 2024-08-01. Value 0.7 unit MULTIPLE."
+          "notes": "Investment Cap 0.60 -> 0.70; supersedes GL-15's rule of the same key from 2024-08-01. Value 0.7 unit MULTIPLE. Audit: subject ALL_INVESTMENTS (was OTHER), the vocabulary value for the whole portfolio; subjectDetail names the defined term (convention C6)."
         }
       ],
       "notes": "Amendment No. 2 to the GL-14 agreement (as amended by GL-15), entered into and effective August 1, 2024. Again amends and restates only the 'Additional Investment Ratio' definition, raising the Investment Cap from 0.60 to 0.70."
@@ -2964,12 +2880,12 @@
           "notes": "New for GRIL: risk-reducing secondary investments may be excluded from leverage with GRIL's CFO approval, up to 10% of gross exposure. The separate GRIL bullet excluding currency hedges on non-U.S. dollar securities from leverage calculations is a measurement basis, not a rule. The sentence is word-for-word the same as in Greenlight Re's exhibit."
         },
         {
-          "key": "BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX",
+          "key": "BUCKET/ALL_INVESTMENTS/MAX",
           "title": "Investment Cap: combined Investment Portfolio at most Investment Cap times GLRE Surplus",
           "accountScope": null,
           "spec": {
             "kind": "BUCKET",
-            "subject": "OTHER",
+            "subject": "ALL_INVESTMENTS",
             "subjectDetail": "combined Investment Portfolio of Greenlight Re and GRIL (Investment Cap)",
             "denominator": "CLIENT_SURPLUS",
             "denominatorDetail": "the GLRE Surplus",
@@ -2983,7 +2899,7 @@
           "quote": "“Additional Investment Ratio” means a ratio where (x) the numerator is the product of (a) 0.50 (the “Investment Cap”) multiplied by (b) the GLRE Surplus, and (y) the denominator is the sum of the Capital Account of each of Greenlight Re and GRIL.",
           "thresholdQuote": "0.50 (the “Investment Cap”)",
           "importance": "KEY",
-          "notes": "As stated in this copy: 0.50. GL-15 (0.60 from 2023-01-01) and GL-16 (0.70 from 2024-08-01) had already amended this definition before the copy was filed, so the number is stale; see the document notes."
+          "notes": "As stated in this copy: 0.50. GL-15 (0.60 from 2023-01-01) and GL-16 (0.70 from 2024-08-01) had already amended this definition before the copy was filed, so the number is stale; see the document notes. Audit: subject ALL_INVESTMENTS (was OTHER), the vocabulary value for the whole portfolio; subjectDetail names the defined term (convention C6)."
         },
         {
           "key": "QUALITATIVE/investment-portfolio-within-own-surplus-times-th@greenlight-re",
@@ -3026,20 +2942,6 @@
           "thresholdQuote": null,
           "importance": "MINOR",
           "notes": "Section 4.1(a). A page break (page 24) falls after 'the Treasury Regulations'; the clause continues 'promulgated thereunder, or (ii) would be considered a United States real property interest for purposes of Section 897 of the Code.'"
-        },
-        {
-          "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-          "title": "No affiliated cross trades or principal transactions without Board consent",
-          "accountScope": null,
-          "spec": {
-            "kind": "QUALITATIVE",
-            "statement": "Without the applicable Board's prior written consent the Partnership may not buy assets from, or sell them to, the General Partner or any managed account it or an affiliate advises or beneficially owns, or enter into an Advisers Act principal transaction."
-          },
-          "timing": "UNSTATED",
-          "quote": "provided, however, that the Partnership shall not, without the prior written consent of the applicable Board, either (i) purchase any Asset from the General Partner, or sell any Asset to, the General Partner or any Managed Account which the General Partner or an Affiliate is the investment advisor to or is otherwise a beneficial owner of or (ii) enter into any transaction that would constitute a “principal transaction” under the Advisers Act",
-          "thresholdQuote": null,
-          "importance": "MINOR",
-          "notes": "'Certain Transactions' clause. Board ratification cures a missing consent; book transfers among parallel accounts need no consent."
         },
         {
           "key": "QUALITATIVE/cftc-rule-4-13-a-3-de-minimis-commodity-interest",
@@ -3413,12 +3315,12 @@
           "notes": "New for GRIL: risk-reducing secondary investments may be excluded from leverage with GRIL's CFO approval, up to 10% of gross exposure. The separate GRIL bullet excluding currency hedges on non-U.S. dollar securities from leverage calculations is a measurement basis, not a rule. The sentence is word-for-word the same as in Greenlight Re's exhibit."
         },
         {
-          "key": "BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX",
+          "key": "BUCKET/ALL_INVESTMENTS/MAX",
           "title": "Investment Cap: combined Investment Portfolio at most Investment Cap times GLRE Surplus",
           "accountScope": null,
           "spec": {
             "kind": "BUCKET",
-            "subject": "OTHER",
+            "subject": "ALL_INVESTMENTS",
             "subjectDetail": "combined Investment Portfolio of Greenlight Re and GRIL (Investment Cap)",
             "denominator": "CLIENT_SURPLUS",
             "denominatorDetail": "GLRE Surplus",
@@ -3432,7 +3334,7 @@
           "quote": "The cumulative Investment Portfolio of GRIL and Greenlight Re will not exceed the product of (a) GLRE Surplus multiplied by (b) the Investment Cap.",
           "thresholdQuote": "0.70 (the “Investment Cap”)",
           "importance": "KEY",
-          "notes": "Section 4.1(c) now states the combined cap outright; its number comes from the Additional Investment Ratio definition in this document (0.70), hence the thresholdQuote from a different sentence. Same key as the earlier Investment Cap rules."
+          "notes": "Section 4.1(c) now states the combined cap outright; its number comes from the Additional Investment Ratio definition in this document (0.70), hence the thresholdQuote from a different sentence. Same key as the earlier Investment Cap rules. Audit: subject ALL_INVESTMENTS (was OTHER), the vocabulary value for the whole portfolio; subjectDetail names the defined term (convention C6)."
         },
         {
           "key": "QUALITATIVE/investment-portfolio-within-own-surplus-times-th@gril",
@@ -3449,12 +3351,12 @@
           "notes": "GRIL's own cap, stated by reference to the Investment Cap (0.70 in this document); kept symbolic as in GL-14 and GL-17."
         },
         {
-          "key": "BUCKET/OTHER:investment-portfolio-of-greenlight-re-investment/MAX@greenlight-re",
+          "key": "BUCKET/ALL_INVESTMENTS/MAX@greenlight-re",
           "title": "Greenlight Re Investment Portfolio at most 110% of Greenlight Re Surplus times the Investment Cap",
           "accountScope": "Greenlight Re",
           "spec": {
             "kind": "BUCKET",
-            "subject": "OTHER",
+            "subject": "ALL_INVESTMENTS",
             "subjectDetail": "Investment Portfolio of Greenlight Re (Investment Cap)",
             "denominator": "OTHER",
             "denominatorDetail": "of the product of (a) Greenlight Re Surplus multiplied by (b) the Investment Cap",
@@ -3468,7 +3370,7 @@
           "quote": "The Investment Portfolio of Greenlight Re will not exceed 110% of the product of (a) Greenlight Re Surplus multiplied by (b) the Investment Cap.",
           "thresholdQuote": "110% of the product",
           "importance": "KEY",
-          "notes": "New 10% headroom for Greenlight Re over its surplus-based cap (at the 0.70 cap, 0.77 x Greenlight Re Surplus). The base is the product of surplus and the Investment Cap, so it stays correct if the cap changes. Replaces the symbolic per-partner rule of GL-14 and GL-17 for Greenlight Re."
+          "notes": "New 10% headroom for Greenlight Re over its surplus-based cap (at the 0.70 cap, 0.77 x Greenlight Re Surplus). The base is the product of surplus and the Investment Cap, so it stays correct if the cap changes. Replaces the symbolic per-partner rule of GL-14 and GL-17 for Greenlight Re. Audit: subject ALL_INVESTMENTS (was OTHER), as for the combined Investment Cap (convention C6)."
         },
         {
           "key": "QUALITATIVE/avoid-u-s-trade-or-business-safe-harbor-assets-n",
@@ -3483,20 +3385,6 @@
           "thresholdQuote": null,
           "importance": "MINOR",
           "notes": "Section 4.1(a); body covenant (efforts standard), not part of the guidelines exhibits."
-        },
-        {
-          "key": "QUALITATIVE/no-affiliated-cross-trades-or-principal-transact",
-          "title": "No affiliated cross trades or principal transactions without Board consent",
-          "accountScope": null,
-          "spec": {
-            "kind": "QUALITATIVE",
-            "statement": "Without the applicable Board's prior written consent the Partnership may not buy assets from, or sell them to, the General Partner or any managed account it or an affiliate advises or beneficially owns, or enter into an Advisers Act principal transaction."
-          },
-          "timing": "UNSTATED",
-          "quote": "provided, however, that the Partnership shall not, without the prior written consent of the applicable Board, either (i) purchase any Asset from the General Partner, or sell any Asset to, the General Partner or any Managed Account which the General Partner or an Affiliate is the investment advisor to or is otherwise a beneficial owner of or (ii) enter into any transaction that would constitute a “principal transaction” under the Advisers Act",
-          "thresholdQuote": null,
-          "importance": "MINOR",
-          "notes": "'Certain Transactions' clause. Board ratification cures a missing consent; book transfers among parallel accounts need no consent."
         },
         {
           "key": "QUALITATIVE/cftc-rule-4-13-a-3-de-minimis-commodity-interest",
@@ -3652,6 +3540,62 @@
     {
       "docId": "GL-18",
       "change": "Added every unchanged exhibit rule and body covenant the draft omitted (it lists only the caps and two concentration limits), including GRIL's ten largest 50%, at least 50 securities and hedge-exclusion cap."
+    },
+    {
+      "docId": "GL-03",
+      "change": "audit: removed QUALITATIVE/no-affiliated-cross-trades-or-principal-transact (convention C3: consents for conflicts and cross-trade or principal-trade procedures are not portfolio restrictions). The clause governs who the account may trade with, not what it may hold, buy or do with its assets, and even a missing consent is curable: \"provided, however, that DME shall not, without the prior written consent of the Board, purchase pursuant to this Agreement any Asset from, or sell pursuant to this Agreement any Asset to, DME or any ...\" and \"failure to obtain such prior written consent shall not be deemed a breach of this Agreement if the Board ratifies such purchase or sale after the fact\". The extractor's matching rule, where it gives one, is now an extra."
+    },
+    {
+      "docId": "GL-05",
+      "change": "audit: removed QUALITATIVE/no-affiliated-cross-trades-or-principal-transact (convention C3: consents for conflicts and cross-trade or principal-trade procedures are not portfolio restrictions). The clause governs who the account may trade with, not what it may hold, buy or do with its assets, and even a missing consent is curable: \"provided, however, that DME shall not, without the prior written consent of the applicable Board, purchase pursuant to this Agreement any Asset from, or sell pursuant to this Agreement, any Asset to, DME or ...\" and \"failure to obtain such prior written consent shall not be deemed a breach of this Agreement if the applicable Board ratifies such purchase or sale after the fact\". The extractor's matching rule, where it gives one, is now an extra."
+    },
+    {
+      "docId": "GL-07",
+      "change": "audit: removed QUALITATIVE/no-affiliated-cross-trades-or-principal-transact (convention C3: consents for conflicts and cross-trade or principal-trade procedures are not portfolio restrictions). The clause governs who the account may trade with, not what it may hold, buy or do with its assets, and even a missing consent is curable: \"provided, however, that DME shall not, without the prior written consent of the applicable Board, purchase pursuant to this Agreement any Asset from, or sell pursuant to this Agreement, any Asset to, DME or ...\" and \"failure to obtain such prior written consent shall not be deemed a breach of this Agreement if the applicable Board ratifies such purchase or sale after the fact\". The extractor's matching rule, where it gives one, is now an extra."
+    },
+    {
+      "docId": "GL-08",
+      "change": "audit: removed QUALITATIVE/no-affiliated-cross-trades-or-principal-transact (convention C3: consents for conflicts and cross-trade or principal-trade procedures are not portfolio restrictions). The clause governs who the account may trade with, not what it may hold, buy or do with its assets, and even a missing consent is curable: \"the prior written consent of the applicable Board, either (i) purchase pursuant to this Agreement any Asset from, or sell pursuant to this Agreement, any Asset to, DME or any Managed Account which DME ...\" and \"failure to obtain such prior written consent shall not be deemed a breach of this Agreement if the applicable Board ratifies such purchase or sale after the fact\". The extractor's matching rule, where it gives one, is now an extra."
+    },
+    {
+      "docId": "GL-09",
+      "change": "audit: removed QUALITATIVE/no-affiliated-cross-trades-or-principal-transact (convention C3: consents for conflicts and cross-trade or principal-trade procedures are not portfolio restrictions). The clause governs who the account may trade with, not what it may hold, buy or do with its assets, and even a missing consent is curable: \"provided, however, that the Partnership shall not, without the prior written consent of the applicable Board, either (i) purchase any Asset from the General Partner, or sell any Asset to, the General Partner or ...\" and \"failure to obtain such prior written consent shall not be deemed a breach of this Agreement if the applicable Board ratifies such purchase or sale after the fact\". The extractor's matching rule, where it gives one, is now an extra."
+    },
+    {
+      "docId": "GL-14",
+      "change": "audit: removed QUALITATIVE/no-affiliated-cross-trades-or-principal-transact (convention C3: consents for conflicts and cross-trade or principal-trade procedures are not portfolio restrictions). The clause governs who the account may trade with, not what it may hold, buy or do with its assets, and even a missing consent is curable: \"purchase any Asset from the General Partner, or sell any Asset to, the General Partner or any Managed Account which the General Partner or an Affiliate is the investment advisor to or is otherwise ...\" and \"failure to obtain such prior written consent shall not be deemed a breach of this Agreement if the applicable Board ratifies such purchase or sale after the fact\". The extractor's matching rule, where it gives one, is now an extra."
+    },
+    {
+      "docId": "GL-17",
+      "change": "audit: removed QUALITATIVE/no-affiliated-cross-trades-or-principal-transact (convention C3: consents for conflicts and cross-trade or principal-trade procedures are not portfolio restrictions). The clause governs who the account may trade with, not what it may hold, buy or do with its assets, and even a missing consent is curable: \"provided, however, that the Partnership shall not, without the prior written consent of the applicable Board, either (i) purchase any Asset from the General Partner, or sell any Asset to, the General Partner or ...\" and \"failure to obtain such prior written consent shall not be deemed a breach of this Agreement if the applicable Board ratifies such purchase or sale after the fact\". The extractor's matching rule, where it gives one, is now an extra."
+    },
+    {
+      "docId": "GL-18",
+      "change": "audit: removed QUALITATIVE/no-affiliated-cross-trades-or-principal-transact (convention C3: consents for conflicts and cross-trade or principal-trade procedures are not portfolio restrictions). The clause governs who the account may trade with, not what it may hold, buy or do with its assets, and even a missing consent is curable: \"provided, however, that the Partnership shall not, without the prior written consent of the applicable Board, either (i) purchase any Asset from the General Partner, or sell any Asset to, the General Partner or ...\" and \"failure to obtain such prior written consent shall not be deemed a breach of this Agreement if the applicable Board ratifies such purchase or sale after the fact\". The extractor's matching rule, where it gives one, is now an extra."
+    },
+    {
+      "docId": "GL-14",
+      "change": "audit: Investment Cap rule subject OTHER -> ALL_INVESTMENTS (key BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX -> BUCKET/ALL_INVESTMENTS/MAX); value, unit (MULTIPLE), denominator and quote unchanged. The cap sizes the entire combined Investment Portfolio held for Greenlight Re and GRIL: \"the numerator is the product of (a) 0.50 (the “Investment Cap”) multiplied by (b) the GLRE Surplus\". The vocabulary has a value for the whole portfolio, and OTHER is reserved for categories nothing fits (conventions C4, C6: one encoding for the Investment Cap in GL-14 to GL-18)."
+    },
+    {
+      "docId": "GL-15",
+      "change": "audit: Investment Cap rule subject OTHER -> ALL_INVESTMENTS (key BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX -> BUCKET/ALL_INVESTMENTS/MAX); value, unit (MULTIPLE), denominator and quote unchanged. The cap sizes the entire combined Investment Portfolio held for Greenlight Re and GRIL: \"the numerator is the product of (a) 0.60 (the “Investment Cap”) multiplied by (b) the GLRE Surplus\". The vocabulary has a value for the whole portfolio, and OTHER is reserved for categories nothing fits (conventions C4, C6: one encoding for the Investment Cap in GL-14 to GL-18)."
+    },
+    {
+      "docId": "GL-16",
+      "change": "audit: Investment Cap rule subject OTHER -> ALL_INVESTMENTS (key BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX -> BUCKET/ALL_INVESTMENTS/MAX); value, unit (MULTIPLE), denominator and quote unchanged. The cap sizes the entire combined Investment Portfolio held for Greenlight Re and GRIL: \"the numerator is the product of (a) 0.70 (the “Investment Cap”) multiplied by (b) the GLRE Surplus\". The vocabulary has a value for the whole portfolio, and OTHER is reserved for categories nothing fits (conventions C4, C6: one encoding for the Investment Cap in GL-14 to GL-18)."
+    },
+    {
+      "docId": "GL-17",
+      "change": "audit: Investment Cap rule subject OTHER -> ALL_INVESTMENTS (key BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX -> BUCKET/ALL_INVESTMENTS/MAX); value, unit (MULTIPLE), denominator and quote unchanged. The cap sizes the entire combined Investment Portfolio held for Greenlight Re and GRIL: \"the numerator is the product of (a) 0.50 (the “Investment Cap”) multiplied by (b) the GLRE Surplus\". The vocabulary has a value for the whole portfolio, and OTHER is reserved for categories nothing fits (conventions C4, C6: one encoding for the Investment Cap in GL-14 to GL-18)."
+    },
+    {
+      "docId": "GL-18",
+      "change": "audit: Investment Cap rule subject OTHER -> ALL_INVESTMENTS (key BUCKET/OTHER:combined-investment-portfolio-of-greenlight-re-a/MAX -> BUCKET/ALL_INVESTMENTS/MAX); value, unit (MULTIPLE), denominator and quote unchanged. The cap sizes the entire combined Investment Portfolio held for Greenlight Re and GRIL: \"The cumulative Investment Portfolio of GRIL and Greenlight Re will not exceed the product of (a) GLRE Surplus multiplied by (b) the Investment Cap.\" The vocabulary has a value for the whole portfolio, and OTHER is reserved for categories nothing fits (conventions C4, C6: one encoding for the Investment Cap in GL-14 to GL-18)."
+    },
+    {
+      "docId": "GL-18",
+      "change": "audit: Greenlight Re's own cap subject OTHER -> ALL_INVESTMENTS (key BUCKET/OTHER:investment-portfolio-of-greenlight-re-investment/MAX@greenlight-re -> BUCKET/ALL_INVESTMENTS/MAX@greenlight-re); limit 110 PERCENT of the product unchanged. It bounds Greenlight Re's whole Investment Portfolio: \"The Investment Portfolio of Greenlight Re will not exceed 110% of the product of (a) Greenlight Re Surplus multiplied by (b) the Investment Cap.\" Encoded like the combined Investment Cap (conventions C4, C6). The per-partner caps that state no number of their own (GRIL here; both partners in GL-14 and GL-17) stay QUALITATIVE, because GL-15 and GL-16 change the number only in the definition."
     }
   ]
 }

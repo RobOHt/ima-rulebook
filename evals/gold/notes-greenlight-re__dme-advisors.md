@@ -31,3 +31,9 @@ GL-17 is a copy of the Second A&R LPA filed 2025-05-07 with unsigned signature b
 
 ## Compiler observation (not changed)
 Compiling this key with `validTimeline` brings GL-11's cash floor back from 2020-07-01 to 2021-01-01 (changeReason EXPIRY) after GL-12 expires. When GL-12 displaces GL-11's temporary row, `ADDS_TEMPORARY` schedules that row to resume at GL-12's end, and `advanceTo` reopens it with `validTo` 9999-12-31 without checking that the row's own period (to 2019-12-31) has already ended. The key is not bent to avoid this.
+
+## Key audit, 2026-12-17 (supersedes the calls above where they differ)
+See `evals/key-audit.md`; the pre-audit file is `evals/gold-before-audit/greenlight-re__dme-advisors.json`.
+- The bar on buying from or selling to DME-affiliated accounts and on principal transactions without Board consent is no longer a rule (convention C3: consents for conflicts and cross-trade procedures are not portfolio restrictions). Removed in GL-03, GL-05, GL-07, GL-08, GL-09, GL-14, GL-17 and GL-18.
+- The Investment Cap rule (GL-14 to GL-18) and Greenlight Re's own 110% cap in GL-18 use subject ALL_INVESTMENTS instead of OTHER (convention C6); keys `BUCKET/ALL_INVESTMENTS/MAX` and `BUCKET/ALL_INVESTMENTS/MAX@greenlight-re`. Value, unit, denominator and quotes are unchanged, and the per-partner caps with no number of their own stay QUALITATIVE.
+- Confirmed and kept: the CFTC Rule 4.13(a)(3) legend, the U.S. trade or business covenant, the liquidity bullets, the hedge-exclusion caps as BUCKET, MIN_DISTINCT on ISSUE and the CLIENT_SURPLUS denominators.
