@@ -5,71 +5,198 @@
       "id": "st-joe__fcm",
       "relationship": "st-joe__fairholme",
       "title": "The St. Joe Company and Fairholme Capital Management",
-      "documents": ["SJ-01", "SJ-02", "SJ-03", "SJ-06", "SJ-07", "SJ-08"],
-      "reason": "SJ-02 and SJ-03 amend the IMA dated April 8, 2013 (SJ-01). SJ-06 is a new IMA between the same parties that 'supersedes prior written or oral agreements between the parties', so it replaces the 2013 agreement on its effective date. SJ-07 and SJ-08 amend SJ-06. The public record shows no termination of the 2013 agreement before 2019, so it is treated as in force until SJ-06."
+      "documents": [
+        "SJ-01",
+        "SJ-02",
+        "SJ-03",
+        "SJ-06",
+        "SJ-07",
+        "SJ-08"
+      ],
+      "reason": "SJ-02 and SJ-03 amend the IMA dated April 8, 2013 (SJ-01). SJ-06 is a new IMA between the same parties that 'supersedes prior written or oral agreements between the parties', so it replaces the 2013 agreement on its effective date. SJ-07 and SJ-08 amend SJ-06. The public record shows no termination of the 2013 agreement before 2019, so it is treated as in force until SJ-06.",
+      "accounts": [
+        {
+          "scope": "St. Joe Corporate Services, LLC",
+          "aliases": [
+            "St. Joe Corporate Services",
+            "Corporate Services account"
+          ]
+        }
+      ]
     },
     {
       "id": "st-joe__ftc",
       "relationship": "st-joe__fairholme",
       "title": "The St. Joe Company and Fairholme Trust Company",
-      "documents": ["SJ-04", "SJ-05"],
-      "reason": "SJ-04 is an IMA with a different manager entity, Fairholme Trust Company, LLC, and does not supersede the Fairholme Capital Management agreement. SJ-05 amends it. No filing shows when it ended."
+      "documents": [
+        "SJ-04",
+        "SJ-05"
+      ],
+      "reason": "SJ-04 is an IMA with a different manager entity, Fairholme Trust Company, LLC, and does not supersede the Fairholme Capital Management agreement. SJ-05 amends it. No filing shows when it ended.",
+      "accounts": [
+        {
+          "scope": "St. Joe Corporate Services, LLC",
+          "aliases": [
+            "St. Joe Corporate Services",
+            "Corporate Services account"
+          ]
+        }
+      ]
     },
     {
       "id": "onebeacon__prospector",
       "relationship": "onebeacon__prospector-partners",
       "title": "OneBeacon and Prospector Partners",
-      "documents": ["OB-01", "OB-02", "OB-03", "OB-04", "OB-05"],
-      "reason": "One chain of agreements and amendments between OneBeacon entities and Prospector Partners."
+      "documents": [
+        "OB-01",
+        "OB-02",
+        "OB-03",
+        "OB-04",
+        "OB-05"
+      ],
+      "reason": "One chain of agreements and amendments between OneBeacon entities and Prospector Partners.",
+      "accounts": [
+        {
+          "scope": "entities subject to insurance regulations",
+          "aliases": []
+        },
+        {
+          "scope": "entities not subject to insurance regulations",
+          "aliases": []
+        }
+      ]
     },
     {
       "id": "watford__hps-2018-ar",
       "relationship": "watford-re__hps",
       "title": "Watford Re and HPS, second amended and restated IMA",
-      "documents": ["WA-01"],
-      "reason": "Governs the account under the 2014 agreement as restated effective January 1, 2018."
+      "documents": [
+        "WA-01"
+      ],
+      "reason": "Governs the account under the 2014 agreement as restated effective January 1, 2018.",
+      "accounts": []
     },
     {
       "id": "watford__hps-investment-account",
       "relationship": "watford-re__hps",
       "title": "Watford Re and HPS, HPS Investment Account",
-      "documents": ["WA-02"],
-      "reason": "A separate IMA dated December 7, 2018 for 'the HPS Investment Account', with its own Exhibit A guidelines; it does not amend WA-01."
+      "documents": [
+        "WA-02"
+      ],
+      "reason": "A separate IMA dated December 7, 2018 for 'the HPS Investment Account', with its own Exhibit A guidelines; it does not amend WA-01.",
+      "accounts": []
     },
     {
       "id": "athene__aem",
       "relationship": "athene__apollo-aem",
       "title": "Athene Asset Management and Apollo sub-advisors (AEM)",
-      "documents": ["AT-01", "AT-02", "AT-03", "AT-04", "AT-05"],
-      "reason": "One master sub-advisory agreement, its addenda and its 2019 restatement."
+      "documents": [
+        "AT-01",
+        "AT-02",
+        "AT-03",
+        "AT-04",
+        "AT-05"
+      ],
+      "reason": "One master sub-advisory agreement, its addenda and its 2019 restatement.",
+      "accounts": [
+        {
+          "scope": "Hybrid Value Managed Account",
+          "aliases": [
+            "HV Managed Account"
+          ]
+        }
+      ]
     },
     {
       "id": "fgl__blackstone",
       "relationship": "fgl-insurance__blackstone-isg-i",
       "title": "Fidelity & Guaranty Life and Blackstone ISG-I",
-      "documents": ["FG-01", "FG-02", "FG-03", "FG-04", "FG-05"],
-      "reason": "One IMA, its restatements and an omnibus amendment."
+      "documents": [
+        "FG-01",
+        "FG-02",
+        "FG-03",
+        "FG-04",
+        "FG-05"
+      ],
+      "reason": "One IMA, its restatements and an omnibus amendment.",
+      "accounts": []
     },
     {
       "id": "greenlight__dme",
       "relationship": "greenlight-re__dme-advisors",
       "title": "Greenlight Re and DME Advisors",
-      "documents": ["GL-01", "GL-02", "GL-03", "GL-04", "GL-05", "GL-06", "GL-07", "GL-08", "GL-09", "GL-10", "GL-11", "GL-12", "GL-13", "GL-14", "GL-15", "GL-16", "GL-17", "GL-18"],
-      "reason": "The advisory agreement (terminated January 1, 2008), the joint venture agreement that replaced it and its restatements, then the Solasglas partnership agreement, its amendments, side letters and restatements. Each restatement replaces the guidelines in full."
+      "documents": [
+        "GL-01",
+        "GL-02",
+        "GL-03",
+        "GL-04",
+        "GL-05",
+        "GL-06",
+        "GL-07",
+        "GL-08",
+        "GL-09",
+        "GL-10",
+        "GL-11",
+        "GL-12",
+        "GL-13",
+        "GL-14",
+        "GL-15",
+        "GL-16",
+        "GL-17",
+        "GL-18"
+      ],
+      "reason": "The advisory agreement (terminated January 1, 2008), the joint venture agreement that replaced it and its restatements, then the Solasglas partnership agreement, its amendments, side letters and restatements. Each restatement replaces the guidelines in full.",
+      "accounts": [
+        {
+          "scope": "Greenlight Re",
+          "aliases": [
+            "Greenlight Reinsurance, Ltd.",
+            "Greenlight Reinsurance Ltd"
+          ]
+        },
+        {
+          "scope": "GRIL",
+          "aliases": [
+            "Greenlight Reinsurance Ireland, Ltd.",
+            "Greenlight Reinsurance Ireland, Designated Activity Company",
+            "Greenlight Reinsurance Ireland"
+          ]
+        }
+      ]
     },
     {
       "id": "third-point__partnership",
       "relationship": "third-point-re__third-point-llc",
       "title": "Third Point Re and Third Point, joint venture and partnership",
-      "documents": ["TP-01", "TP-02", "TP-03", "TP-04", "TP-05", "TP-07"],
-      "reason": "The joint venture and investment management agreement and the exempted limited partnership agreements that restate it."
+      "documents": [
+        "TP-01",
+        "TP-02",
+        "TP-03",
+        "TP-04",
+        "TP-05",
+        "TP-07"
+      ],
+      "reason": "The joint venture and investment management agreement and the exempted limited partnership agreements that restate it.",
+      "accounts": []
     },
     {
       "id": "third-point__tpoc",
       "relationship": "third-point-re__third-point-llc",
       "title": "SiriusPoint and Third Point Insurance Portfolio Solutions",
-      "documents": ["TP-06", "TP-08"],
-      "reason": "A separate IMA dated August 6, 2020 for the company's own account, managed by Third Point d/b/a Third Point Insurance Portfolio Solutions, and its 2022 restatement; it does not amend the partnership agreement."
+      "documents": [
+        "TP-06",
+        "TP-08"
+      ],
+      "reason": "A separate IMA dated August 6, 2020 for the company's own account, managed by Third Point d/b/a Third Point Insurance Portfolio Solutions, and its 2022 restatement; it does not amend the partnership agreement.",
+      "accounts": [
+        {
+          "scope": "TPOC Portfolio",
+          "aliases": [
+            "TPOC"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "_accounts": "Each agreement's accounts or entities with their own guidelines, by the short name the texts define and the legal names they use. In production this is the OMS account master. Extracted scopes resolve against it; a scope naming several accounts becomes one rule per account; anything else is flagged."
 }

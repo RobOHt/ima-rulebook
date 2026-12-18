@@ -1,18 +1,18 @@
 {
  "model": "claude-sonnet-5-5.v2",
- "scoredAt": "2026-12-18T05:12:08.536Z",
+ "scoredAt": "2026-12-18T14:07:18.536Z",
  "documents": 51,
  "detection": {
   "gold": 470,
-  "found": 452,
+  "found": 453,
   "matched": 443,
   "recall": 0.943,
-  "precision": 0.98,
+  "precision": 0.978,
   "keyRecall": 0.956
  },
  "strict": {
   "recall": 0.885,
-  "precision": 0.92
+  "precision": 0.918
  },
  "byKind": {
   "ABSOLUTE_AMOUNT": {
@@ -72,7 +72,7 @@
   "QUALITATIVE": {
    "gold": 105,
    "recall": 0.857,
-   "precision": 0.946,
+   "precision": 0.935,
    "strictRecall": 0.819
   },
   "RATING_FLOOR": {
@@ -131,7 +131,7 @@
   "guidelineEffect": 0.961
  },
  "grounding": {
-  "kept": 452,
+  "kept": 453,
   "disqualified": 3,
   "disqualificationRate": 0.007
  },
@@ -207,11 +207,11 @@
    "documents": 39,
    "detection": {
     "recall": 0.959,
-    "precision": 0.987
+    "precision": 0.984
    },
    "strict": {
     "recall": 0.931,
-    "precision": 0.958
+    "precision": 0.955
    },
    "effectiveFrom": 0.923,
    "asOf": {
@@ -5770,7 +5770,7 @@
    "found": {
     "effectiveFrom": "2017-01-01",
     "guidelineEffect": "REPLACES_ALL",
-    "rules": 17,
+    "rules": 18,
     "disqualified": 0
    },
    "matched": [
@@ -6160,7 +6160,7 @@
     },
     {
      "goldKey": "QUALITATIVE/avoid-u-s-trade-or-business-safe-harbor-assets-n",
-     "foundKey": "QUALITATIVE/greenlight-re-us-trade-or-business-avoidance@greenlight-re-and-gril",
+     "foundKey": "QUALITATIVE/greenlight-re-us-trade-or-business-avoidance@greenlight-re",
      "strict": true,
      "slots": {
       "kind": true,
@@ -6184,7 +6184,17 @@
     }
    ],
    "missed": [],
-   "extra": [],
+   "extra": [
+    {
+     "key": "QUALITATIVE/greenlight-re-us-trade-or-business-avoidance@gril",
+     "kind": "QUALITATIVE",
+     "title": "Greenlight Re: US trade or business avoidance",
+     "span": [
+      51046,
+      51566
+     ]
+    }
+   ],
    "costUsd": 0.2262286,
    "durationMs": 37803,
    "whole": true

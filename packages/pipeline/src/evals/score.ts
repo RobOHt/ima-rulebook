@@ -23,6 +23,7 @@ import {
   type Span,
   type StatedRule,
 } from "@ima/core";
+import { canonicalizeScopes } from "../build/accounts.ts";
 import { loadAgreements } from "../build/agreements.ts";
 import type { ExtractionRecord } from "../extract/run.ts";
 import type { IngestedDocument } from "../ingest/run.ts";
@@ -270,7 +271,11 @@ function main(): void {
     if (info === undefined || agreementId === undefined) throw new Error(`no metadata or agreement for ${docId}`);
     const text = readFileSync(join(ROOT, info.textPath), "utf8");
     const folded = fold(text);
-    const validated = JSON.parse(readFileSync(join(ROOT, "data/validated", model, `${docId}.json`), "utf8")) as ValidatedDocument;
+    const raw = JSON.parse(readFileSync(join(ROOT, "data/validated", model, `${docId}.json`), "utf8")) as ValidatedDocument;
+    const agreement = agreements.find((a) => a.id === agreementId);
+    if (agreement === undefined) throw new Error(`${docId} has no agreement`);
+    // Score the system as it ships: extracted scopes resolve against the account list before keys are compared.
+    const validated: ValidatedDocument = { ...raw, rules: canonicalizeScopes(agreement, raw.rules) };
     const record = JSON.parse(readFileSync(join(ROOT, "data/extractions", model, `${docId}.json`), "utf8")) as ExtractionRecord;
 
     const goldRules: GoldWithSpan[] = gold.rules.map((r) => {
