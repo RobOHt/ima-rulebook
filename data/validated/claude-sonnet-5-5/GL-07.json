@@ -1,28 +1,28 @@
 {
  "docId": "GL-07",
  "kind": "AMENDED_AND_RESTATED",
- "title": "Second Amended and Restated Agreement (Greenlight Re / GRIL / DME Advisors, LLC)",
+ "title": "Second Amended and Restated Agreement (Greenlight Re / GRIL / DME joint venture)",
  "datedAsOf": "2014-01-01",
  "effectiveFrom": "2014-01-01",
  "effectiveTo": null,
  "effectSpan": {
   "docId": "GL-07",
-  "start": 262,
-  "end": 304,
-  "exact": "AMENDED AND RESTATED AS OF JANUARY 1, 2014"
+  "start": 2370,
+  "end": 2413,
+  "exact": "is made as of this 1st day of January, 2014"
  },
  "guidelineEffect": "REPLACES_ALL",
- "priorInstruments": "Original Agreement of Jan 1, 2008 among Greenlight Re, DME Advisors LP and Greenlight Capital Re, as amended by Amendment No. 1 (Feb 20, 2009) and amended and restated Aug 31, 2010",
+ "priorInstruments": "Original Agreement of Jan 1, 2008, as amended by Amendment No. 1 (Feb 20, 2009) and amended and restated Aug 31, 2010",
  "rules": [
   {
    "docId": "GL-07",
-   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN@greenlight-re",
-   "accountScope": "Greenlight Re",
-   "title": "Greenlight Re: minimum in publicly traded/OECD/cash/gold",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-incl-swaps-of-publicly/MIN@greenlight-re-guidelines",
+   "accountScope": "Greenlight Re Guidelines",
+   "title": "Greenlight Re: minimum 80% in listed/OECD/cash/gold",
    "spec": {
     "kind": "BUCKET",
     "subject": "OTHER",
-    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income governments, cash, cash equivalents and gold",
+    "subjectDetail": "Debt or equity securities (incl. swaps) of publicly traded companies and OECD high income governments, cash, cash equivalents and gold",
     "denominator": "ACCOUNT_VALUE",
     "denominatorDetail": "of the assets in the investment portfolio",
     "limit": {
@@ -34,9 +34,9 @@
    "timing": "UNSTATED",
    "span": {
     "docId": "GL-07",
-    "start": 98765,
+    "start": 98737,
     "end": 99079,
-    "exact": "At least 80% of the assets in the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of the Organization of Economic Co-operation and Development (the “OECD”), high income countries, cash, cash equivalents and gold."
+    "exact": "Composition of Investments: At least 80% of the assets in the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of the Organization of Economic Co-operation and Development (the “OECD”), high income countries, cash, cash equivalents and gold."
    },
    "thresholdSpan": {
     "docId": "GL-07",
@@ -48,9 +48,9 @@
   },
   {
    "docId": "GL-07",
-   "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX@greenlight-re",
-   "accountScope": "Greenlight Re",
-   "title": "Greenlight Re: maximum private equity",
+   "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX@greenlight-re-guidelines",
+   "accountScope": "Greenlight Re Guidelines",
+   "title": "Greenlight Re: private equity maximum 10%",
    "spec": {
     "kind": "BUCKET",
     "subject": "PRIVATE_OR_RESTRICTED",
@@ -80,9 +80,9 @@
   },
   {
    "docId": "GL-07",
-   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@greenlight-re",
-   "accountScope": "Greenlight Re",
-   "title": "Greenlight Re: single investment concentration",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@greenlight-re-guidelines",
+   "accountScope": "Greenlight Re Guidelines",
+   "title": "Greenlight Re: single investment maximum 20%",
    "spec": {
     "kind": "CONCENTRATION",
     "groupBy": "SINGLE_INVESTMENT",
@@ -90,7 +90,7 @@
     "exempt": [
      "CASH_AND_EQUIVALENTS",
      "US_GOVERNMENT_AND_AGENCY",
-     "COMMODITIES"
+     "OTHER"
     ],
     "denominator": "ACCOUNT_VALUE",
     "denominatorDetail": "of the portfolio",
@@ -104,9 +104,9 @@
    "timing": "UNSTATED",
    "span": {
     "docId": "GL-07",
-    "start": 99217,
+    "start": 99187,
     "end": 99398,
-    "exact": "Other than cash, cash equivalents and United States government obligations and gold, no single investment in the investment portfolio will constitute more than 20% of the portfolio."
+    "exact": "Concentration of Investments: Other than cash, cash equivalents and United States government obligations and gold, no single investment in the investment portfolio will constitute more than 20% of the portfolio."
    },
    "thresholdSpan": {
     "docId": "GL-07",
@@ -120,9 +120,9 @@
   },
   {
    "docId": "GL-07",
-   "key": "LEVERAGE/BORROWINGS/MAX@greenlight-re",
-   "accountScope": "Greenlight Re",
-   "title": "Greenlight Re: borrowings for extended periods",
+   "key": "LEVERAGE/BORROWINGS/MAX@greenlight-re-guidelines",
+   "accountScope": "Greenlight Re Guidelines",
+   "title": "Greenlight Re: borrowings maximum 15% for extended periods",
    "spec": {
     "kind": "LEVERAGE",
     "measure": "BORROWINGS",
@@ -138,9 +138,9 @@
    "timing": "UNSTATED",
    "span": {
     "docId": "GL-07",
-    "start": 99984,
+    "start": 99974,
     "end": 100131,
-    "exact": "The investment portfolio may not employ greater than 15% indebtedness for borrowed money, including net margin balances, for extended time periods."
+    "exact": "Leverage: The investment portfolio may not employ greater than 15% indebtedness for borrowed money, including net margin balances, for extended time periods."
    },
    "thresholdSpan": {
     "docId": "GL-07",
@@ -148,13 +148,15 @@
     "end": 100040,
     "exact": "greater than 15%"
    },
-   "flags": []
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
   },
   {
    "docId": "GL-07",
-   "key": "LEVERAGE/BORROWINGS/WITHIN_30/MAX@greenlight-re",
-   "accountScope": "Greenlight Re",
-   "title": "Greenlight Re: borrowings for short periods",
+   "key": "LEVERAGE/BORROWINGS/WITHIN_30/MAX@greenlight-re-guidelines",
+   "accountScope": "Greenlight Re Guidelines",
+   "title": "Greenlight Re: borrowings up to 30% for periods under 30 days",
    "spec": {
     "kind": "LEVERAGE",
     "measure": "BORROWINGS",
@@ -188,13 +190,32 @@
   },
   {
    "docId": "GL-07",
-   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN@gril",
-   "accountScope": "GRIL",
-   "title": "GRIL: minimum in publicly traded/OECD/cash/gold",
+   "key": "QUALITATIVE/greenlight-re-liquidity@greenlight-re-guidelines",
+   "accountScope": "Greenlight Re Guidelines",
+   "title": "Greenlight Re: liquidity",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Assets must be invested so Greenlight Re reasonably expects to meet its liabilities as they become due."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-07",
+    "start": 99404,
+    "end": 99562,
+    "exact": "Liquidity: Assets will be invested in such fashion that Greenlight Re has a reasonable expectation that it can meet any of its liabilities as they become due."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-07",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-incl-swaps-of-publicly/MIN@gril-guidelines",
+   "accountScope": "GRIL Guidelines",
+   "title": "GRIL: minimum 80% in listed/OECD/cash/gold",
    "spec": {
     "kind": "BUCKET",
     "subject": "OTHER",
-    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income governments, cash, cash equivalents and gold",
+    "subjectDetail": "Debt or equity securities (incl. swaps) of publicly traded companies and OECD high income governments, cash, cash equivalents and gold",
     "denominator": "ACCOUNT_VALUE",
     "denominatorDetail": "of the assets in the investment portfolio",
     "limit": {
@@ -206,9 +227,9 @@
    "timing": "UNSTATED",
    "span": {
     "docId": "GL-07",
-    "start": 100326,
+    "start": 100298,
     "end": 100633,
-    "exact": "At least 80% of the assets in the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, cash, cash equivalents and gold."
+    "exact": "Composition of Investments: At least 80% of the assets in the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, cash, cash equivalents and gold."
    },
    "thresholdSpan": {
     "docId": "GL-07",
@@ -220,9 +241,9 @@
   },
   {
    "docId": "GL-07",
-   "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX@gril",
-   "accountScope": "GRIL",
-   "title": "GRIL: maximum private equity",
+   "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX@gril-guidelines",
+   "accountScope": "GRIL Guidelines",
+   "title": "GRIL: private equity maximum 10%",
    "spec": {
     "kind": "BUCKET",
     "subject": "PRIVATE_OR_RESTRICTED",
@@ -252,9 +273,9 @@
   },
   {
    "docId": "GL-07",
-   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@gril",
-   "accountScope": "GRIL",
-   "title": "GRIL: single investment concentration",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@gril-guidelines",
+   "accountScope": "GRIL Guidelines",
+   "title": "GRIL: single investment maximum 10%",
    "spec": {
     "kind": "CONCENTRATION",
     "groupBy": "SINGLE_INVESTMENT",
@@ -275,23 +296,23 @@
    "timing": "UNSTATED",
    "span": {
     "docId": "GL-07",
-    "start": 100849,
-    "end": 100949,
-    "exact": "(1) no single investment in the investment portfolio will constitute more than 10% of the portfolio,"
+    "start": 100741,
+    "end": 101217,
+    "exact": "Concentration of Investments: Other than cash or cash equivalents and United States government obligations, (1) no single investment in the investment portfolio will constitute more than 10% of the portfolio, (2) the 10 largest investments shall not constitute greater than 50% of the total investment portfolio, and (3) the investment portfolio shall at all times be comprised of a minimum of 50 debt or equity securities of publicly traded companies (or their subsidiaries)."
    },
    "thresholdSpan": {
     "docId": "GL-07",
     "start": 100918,
-    "end": 100931,
-    "exact": "more than 10%"
+    "end": 100948,
+    "exact": "more than 10% of the portfolio"
    },
    "flags": []
   },
   {
    "docId": "GL-07",
-   "key": "TOP_N/SINGLE_INVESTMENT/10@gril",
-   "accountScope": "GRIL",
-   "title": "GRIL: ten largest investments",
+   "key": "TOP_N/SINGLE_INVESTMENT/10@gril-guidelines",
+   "accountScope": "GRIL Guidelines",
+   "title": "GRIL: 10 largest investments maximum 50%",
    "spec": {
     "kind": "TOP_N_CONCENTRATION",
     "groupBy": "SINGLE_INVESTMENT",
@@ -307,22 +328,22 @@
    "timing": "UNSTATED",
    "span": {
     "docId": "GL-07",
-    "start": 100950,
-    "end": 101053,
-    "exact": "(2) the 10 largest investments shall not constitute greater than 50% of the total investment portfolio,"
+    "start": 100741,
+    "end": 101217,
+    "exact": "Concentration of Investments: Other than cash or cash equivalents and United States government obligations, (1) no single investment in the investment portfolio will constitute more than 10% of the portfolio, (2) the 10 largest investments shall not constitute greater than 50% of the total investment portfolio, and (3) the investment portfolio shall at all times be comprised of a minimum of 50 debt or equity securities of publicly traded companies (or their subsidiaries)."
    },
    "thresholdSpan": {
     "docId": "GL-07",
     "start": 101002,
-    "end": 101018,
-    "exact": "greater than 50%"
+    "end": 101052,
+    "exact": "greater than 50% of the total investment portfolio"
    },
    "flags": []
   },
   {
    "docId": "GL-07",
-   "key": "MIN_DISTINCT/ISSUE@gril",
-   "accountScope": "GRIL",
+   "key": "MIN_DISTINCT/ISSUE@gril-guidelines",
+   "accountScope": "GRIL Guidelines",
    "title": "GRIL: minimum 50 securities",
    "spec": {
     "kind": "MIN_DISTINCT",
@@ -336,42 +357,23 @@
    "timing": "CONTINUOUS",
    "span": {
     "docId": "GL-07",
-    "start": 101058,
+    "start": 100741,
     "end": 101217,
-    "exact": "(3) the investment portfolio shall at all times be comprised of a minimum of 50 debt or equity securities of publicly traded companies (or their subsidiaries)."
+    "exact": "Concentration of Investments: Other than cash or cash equivalents and United States government obligations, (1) no single investment in the investment portfolio will constitute more than 10% of the portfolio, (2) the 10 largest investments shall not constitute greater than 50% of the total investment portfolio, and (3) the investment portfolio shall at all times be comprised of a minimum of 50 debt or equity securities of publicly traded companies (or their subsidiaries)."
    },
    "thresholdSpan": {
     "docId": "GL-07",
     "start": 101122,
-    "end": 101137,
-    "exact": "a minimum of 50"
+    "end": 101163,
+    "exact": "a minimum of 50 debt or equity securities"
    },
    "flags": []
   },
   {
    "docId": "GL-07",
-   "key": "QUALITATIVE/gril-liquidity@gril",
-   "accountScope": "GRIL",
-   "title": "GRIL: liquidity",
-   "spec": {
-    "kind": "QUALITATIVE",
-    "statement": "Assets must be invested so GRIL has a reasonable expectation of meeting its liabilities as they become due."
-   },
-   "timing": "UNSTATED",
-   "span": {
-    "docId": "GL-07",
-    "start": 101234,
-    "end": 101372,
-    "exact": "Assets will be invested in such fashion that GRIL has a reasonable expectation that it can meet any of its liabilities as they become due."
-   },
-   "thresholdSpan": null,
-   "flags": []
-  },
-  {
-   "docId": "GL-07",
-   "key": "LEVERAGE/BORROWINGS/MAX@gril",
-   "accountScope": "GRIL",
-   "title": "GRIL: borrowings for extended periods",
+   "key": "LEVERAGE/BORROWINGS/MAX@gril-guidelines",
+   "accountScope": "GRIL Guidelines",
+   "title": "GRIL: borrowings maximum 5% for extended periods",
    "spec": {
     "kind": "LEVERAGE",
     "measure": "BORROWINGS",
@@ -387,9 +389,9 @@
    "timing": "UNSTATED",
    "span": {
     "docId": "GL-07",
-    "start": 101758,
+    "start": 101748,
     "end": 101904,
-    "exact": "The investment portfolio may not employ greater than 5% indebtedness for borrowed money, including net margin balances, for extended time periods."
+    "exact": "Leverage: The investment portfolio may not employ greater than 5% indebtedness for borrowed money, including net margin balances, for extended time periods."
    },
    "thresholdSpan": {
     "docId": "GL-07",
@@ -397,13 +399,15 @@
     "end": 101813,
     "exact": "greater than 5%"
    },
-   "flags": []
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
   },
   {
    "docId": "GL-07",
-   "key": "LEVERAGE/BORROWINGS/WITHIN_30/MAX@gril",
-   "accountScope": "GRIL",
-   "title": "GRIL: net margin leverage for short periods",
+   "key": "LEVERAGE/BORROWINGS/WITHIN_30/MAX@gril-guidelines",
+   "accountScope": "GRIL Guidelines",
+   "title": "GRIL: net margin leverage up to 20% for periods under 30 days",
    "spec": {
     "kind": "LEVERAGE",
     "measure": "BORROWINGS",
@@ -434,6 +438,63 @@
     "exact": "up to 20%"
    },
    "flags": []
+  },
+  {
+   "docId": "GL-07",
+   "key": "QUALITATIVE/gril-liquidity@gril-guidelines",
+   "accountScope": "GRIL Guidelines",
+   "title": "GRIL: liquidity",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Assets must be invested so GRIL reasonably expects to meet its liabilities as they become due."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-07",
+    "start": 101223,
+    "end": 101372,
+    "exact": "Liquidity: Assets will be invested in such fashion that GRIL has a reasonable expectation that it can meet any of its liabilities as they become due."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-07",
+   "key": "QUALITATIVE/avoid-u-s-trade-or-business-investments",
+   "accountScope": null,
+   "title": "Avoid U.S. trade or business investments",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "DME must use commercially reasonable efforts to avoid activity, including investing in assets outside the trading safe harbor or that are U.S. real property interests, causing Greenlight Re or GRIL to be engaged in a U.S. trade or business."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-07",
+    "start": 47689,
+    "end": 47918,
+    "exact": "DME shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause Greenlight Re or GRIL to be treated as engaged in a U.S. trade or business for U.S. federal income tax purposes"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-07",
+   "key": "QUALITATIVE/no-principal-cross-trades-without-board-consent",
+   "accountScope": null,
+   "title": "No principal/cross trades without Board consent",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "DME may not buy assets from or sell assets to itself or affiliated Managed Accounts without prior written Board consent (or after-the-fact ratification)."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-07",
+    "start": 53675,
+    "end": 53911,
+    "exact": "provided, however, that DME shall not, without the prior written consent of the applicable Board, purchase pursuant to this Agreement any Asset from, or sell pursuant to this Agreement, any Asset to, DME or any Managed Account which DME"
+   },
+   "thresholdSpan": null,
+   "flags": []
   }
  ],
  "provisions": [
@@ -443,12 +504,12 @@
    "days": 15,
    "dayType": "UNSTATED",
    "anchor": "DISCOVERY",
-   "statement": "DME is liable for guideline breaches not cured within 15 days of the earlier of its awareness or written notice of the breach.",
+   "statement": "A material guideline breach by DME is Cause only if not cured within 15 days of the earlier of DME becoming aware or receiving written notice.",
    "span": {
     "docId": "GL-07",
-    "start": 57378,
-    "end": 57680,
-    "exact": "(iii) for breaches of the applicable Guidelines by DME which are not cured within 15 days of the earlier of (x) the date on which DME becomes aware of such breach, and (y) the date on which DME receives a written notice of such breach from a Participant or an authorized representative of a Participant"
+    "start": 10025,
+    "end": 10332,
+    "exact": "a material breach by DME or DMELP of the Greenlight Re Guidelines, if such breach is not cured within fifteen (15) days following the earlier of (a) the date that DME or DMELP becomes aware of such breach and (b) the date on which DME or DMELP receives written notification of such breach from Greenlight Re"
    }
   },
   {
@@ -457,7 +518,7 @@
    "days": null,
    "dayType": null,
    "anchor": null,
-   "statement": "Transactions inconsistent with the Guidelines require written approval of Greenlight Re or GRIL.",
+   "statement": "DME may effect transactions inconsistent with the Guidelines only if approved in writing by Greenlight Re or GRIL.",
    "span": {
     "docId": "GL-07",
     "start": 51518,
@@ -466,17 +527,17 @@
    }
   },
   {
-   "kind": "REPORT",
+   "kind": "MEASUREMENT_BASIS",
    "appliesTo": "ALL_GUIDELINES",
    "days": null,
    "dayType": null,
    "anchor": null,
-   "statement": "Investment advisor must provide monthly reports on the portfolio to GRIL.",
+   "statement": "Transactions are accounted for on the trade date unless DME reasonably determines otherwise.",
    "span": {
     "docId": "GL-07",
-    "start": 101487,
-    "end": 101742,
-    "exact": "GRIL will require the investment advisor to re-evaluate each position in the investment portfolio and to monitor changes in intrinsic value and trading value and provide monthly reports on the investment portfolio to GRIL as GRIL may reasonably determine."
+    "start": 87589,
+    "end": 87716,
+    "exact": "Except as otherwise reasonably determined by DME, investment and trading transactions shall be accounted for on the trade date."
    }
   }
  ],

@@ -18,7 +18,7 @@
    "docId": "GL-03",
    "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN",
    "accountScope": null,
-   "title": "Composition: publicly traded OECD securities, cash, US government obligations",
+   "title": "Minimum in OECD public securities, cash and US government obligations",
    "spec": {
     "kind": "BUCKET",
     "subject": "OTHER",
@@ -50,11 +50,11 @@
    "docId": "GL-03",
    "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX",
    "accountScope": null,
-   "title": "Private equity securities cap",
+   "title": "Maximum private equity securities",
    "spec": {
     "kind": "BUCKET",
     "subject": "PRIVATE_OR_RESTRICTED",
-    "subjectDetail": "private equity securities",
+    "subjectDetail": "Private equity securities",
     "denominator": "ACCOUNT_VALUE",
     "denominatorDetail": "of the assets in the investment portfolio",
     "limit": {
@@ -119,7 +119,7 @@
    "docId": "GL-03",
    "key": "LEVERAGE/BORROWINGS/MAX",
    "accountScope": null,
-   "title": "Borrowings for extended periods",
+   "title": "Borrowing leverage for extended periods",
    "spec": {
     "kind": "LEVERAGE",
     "measure": "BORROWINGS",
@@ -151,12 +151,12 @@
   },
   {
    "docId": "GL-03",
-   "key": "LEVERAGE/NET_EXPOSURE/WITHIN_30/MAX",
+   "key": "LEVERAGE/BORROWINGS/WITHIN_30/MAX",
    "accountScope": null,
    "title": "Short-term net margin leverage",
    "spec": {
     "kind": "LEVERAGE",
-    "measure": "NET_EXPOSURE",
+    "measure": "BORROWINGS",
     "denominator": "UNSTATED",
     "denominatorDetail": null,
     "limit": {
@@ -183,6 +183,27 @@
     "end": 96199,
     "exact": "up to 20%"
    },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "GL-03",
+   "key": "QUALITATIVE/liquidity",
+   "accountScope": null,
+   "title": "Liquidity",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Assets must be invested so Greenlight Re has a reasonable expectation it can meet its liabilities as they become due."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-03",
+    "start": 95449,
+    "end": 95596,
+    "exact": "Assets will be invested in such fashion that Greenlight Re has a reasonable expectation that it can meet any of its liabilities as they become due."
+   },
+   "thresholdSpan": null,
    "flags": []
   }
  ],
@@ -191,9 +212,9 @@
    "kind": "CURE",
    "appliesTo": "ALL_GUIDELINES",
    "days": 15,
-   "dayType": "UNSTATED",
+   "dayType": "CALENDAR",
    "anchor": "DISCOVERY",
-   "statement": "Guideline breaches by DME must be cured within 15 days of the earlier of DME becoming aware or receiving written notice, otherwise DME is liable.",
+   "statement": "Guideline breaches by DME not cured within 15 days of DME becoming aware or receiving written notice give rise to liability.",
    "span": {
     "docId": "GL-03",
     "start": 56037,
@@ -202,12 +223,26 @@
    }
   },
   {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "DME may not make transactions inconsistent with the Guidelines unless Greenlight Re approves in writing.",
+   "span": {
+    "docId": "GL-03",
+    "start": 45790,
+    "end": 46089,
+    "exact": "DME shall not, except as otherwise approved by Greenlight Re in writing, effect any investment transactions for the accounts of the venture and it Participants which are inconsistent with the Guidelines or other investment restrictions from time to time imposed by regulation or adopted by the Board"
+   }
+  },
+  {
    "kind": "REPORT",
    "appliesTo": "ALL_GUIDELINES",
    "days": null,
    "dayType": null,
    "anchor": null,
-   "statement": "DME must re-evaluate positions and provide monthly portfolio reports as Greenlight Re reasonably determines.",
+   "statement": "DME must re-evaluate each position and provide monthly portfolio reports as Greenlight Re may reasonably determine.",
    "span": {
     "docId": "GL-03",
     "start": 95701,

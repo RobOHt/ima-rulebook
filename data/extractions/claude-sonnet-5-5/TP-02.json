@@ -1,169 +1,41 @@
 {
  "docId": "TP-02",
  "model": "claude-sonnet-5-5",
- "cacheKey": "9f4eefcbfd5edd56086fd6d5de01e941d4677484c14dbfc29097266acf29529b",
+ "cacheKey": "4040a1aa6cbde19734211ad0875f52601b9eb68335b0c0a8810d6222600a7b3a",
  "cached": false,
- "costUsd": 0.07660589999999999,
- "durationMs": 13336,
- "inputTokens": 21070,
- "outputTokens": 2766,
- "excerptChars": 31554,
- "whole": false,
+ "costUsd": 0.2757357,
+ "durationMs": 18978,
+ "inputTokens": 67328,
+ "outputTokens": 3713,
+ "excerptChars": 178407,
+ "whole": true,
  "ranges": [
   [
    0,
-   4135
-  ],
-  [
-   4367,
-   4561
-  ],
-  [
-   4563,
-   4667
-  ],
-  [
-   8391,
-   8771
-  ],
-  [
-   8776,
-   9674
-  ],
-  [
-   11586,
-   11627
-  ],
-  [
-   20420,
-   21600
-  ],
-  [
-   21602,
-   21742
-  ],
-  [
-   28601,
-   28721
-  ],
-  [
-   29655,
-   30135
-  ],
-  [
-   31027,
-   31217
-  ],
-  [
-   32496,
-   32666
-  ],
-  [
-   42214,
-   42674
-  ],
-  [
-   57308,
-   58441
-  ],
-  [
-   61976,
-   63476
-  ],
-  [
-   87998,
-   88669
-  ],
-  [
-   94761,
-   94964
-  ],
-  [
-   95356,
-   101099
-  ],
-  [
-   102901,
-   103151
-  ],
-  [
-   103505,
-   103788
-  ],
-  [
-   104864,
-   104891
-  ],
-  [
-   104897,
-   104939
-  ],
-  [
-   104941,
-   105077
-  ],
-  [
-   105449,
-   105921
-  ],
-  [
-   105964,
-   106313
-  ],
-  [
-   107515,
-   108385
-  ],
-  [
-   119112,
-   120382
-  ],
-  [
-   120388,
-   124107
-  ],
-  [
-   136915,
-   137434
-  ],
-  [
-   137459,
-   137733
-  ],
-  [
-   139845,
-   141344
-  ],
-  [
-   141375,
-   142178
-  ],
-  [
-   154342,
-   157014
+   178407
   ]
  ],
  "output": {
   "document": {
    "kind": "AMENDED_AND_RESTATED",
-   "title": "Amended and Restated Joint Venture and Investment Management Agreement",
+   "title": "AMENDED AND RESTATED JOINT VENTURE AND INVESTMENT MANAGEMENT AGREEMENT",
    "datedAsOf": "2016-06-22",
    "effectiveFrom": "2016-12-22",
    "effectiveQuote": "This Agreement shall be effective as of December 22, 2016 (the “Effective Date”).",
    "effectiveTo": null,
    "effectiveToQuote": null,
    "guidelineEffect": "REPLACES_ALL",
-   "guidelineEffectQuote": "the parties wish to amend and restate the Original Agreement in its entirety and to continue the joint venture pursuant to the terms set forth herein effective as of the Effective Date;",
+   "guidelineEffectQuote": "the parties wish to amend and restate the Original Agreement in its entirety",
    "priorInstruments": "Joint Venture and Investment Management Agreement dated as of December 22, 2011 (the Original Agreement)"
   },
   "rules": [
    {
-    "title": "Minimum publicly traded/liquid composition",
+    "title": "Minimum composition in liquid/public securities",
     "kind": "BUCKET",
     "accountScope": null,
     "subject": "OTHER",
     "subjects": [],
-    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and governments of OECD high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+    "subjectDetail": "Debt or equity securities of publicly traded companies and OECD high income country governments, asset-backed securities, cash, cash equivalents, gold and other precious metals",
     "groupBy": null,
     "universe": null,
     "exempt": [],
@@ -191,15 +63,14 @@
     "ambiguity": null
    },
    {
-    "title": "No venture capital or private equity without consent",
+    "title": "No illiquid venture capital/private equity without consent",
     "kind": "ELIGIBILITY",
     "accountScope": null,
     "subject": null,
     "subjects": [
-     "PRIVATE_OR_RESTRICTED",
-     "ILLIQUID_INVESTMENTS"
+     "PRIVATE_OR_RESTRICTED"
     ],
-    "subjectDetail": "Illiquid investments traditionally considered venture capital or private equity, absent prior written consent of the Investment Committee",
+    "subjectDetail": "Illiquid investments traditionally considered venture capital or private equity; prohibited absent prior written consent of the Investment Committee",
     "groupBy": null,
     "universe": null,
     "exempt": [],
@@ -262,6 +133,41 @@
     "ambiguity": null
    },
    {
+    "title": "No investment in Third Point Funds",
+    "kind": "ELIGIBILITY",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [
+     "AFFILIATED_FUNDS"
+    ],
+    "subjectDetail": "Third Point Funds, unless consented to by the Investment Committee",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": "PROHIBIT",
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "UNSTATED",
+    "quote": "The Joint Venture will not make an investment in a Third Point Fund (including, without limitation, unless consented to by the Investment Committee, in Third Point Offshore Limited traded on the London Stock Exchange).",
+    "thresholdQuote": null,
+    "ambiguity": null
+   },
+   {
     "title": "Single issuer concentration 15%",
     "kind": "CONCENTRATION",
     "accountScope": null,
@@ -298,40 +204,7 @@
     "ambiguity": null
    },
    {
-    "title": "Liquidity",
-    "kind": "QUALITATIVE",
-    "accountScope": null,
-    "subject": null,
-    "subjects": [],
-    "subjectDetail": null,
-    "groupBy": null,
-    "universe": null,
-    "exempt": [],
-    "n": null,
-    "denominator": null,
-    "denominatorDetail": null,
-    "cmp": null,
-    "value": null,
-    "unit": null,
-    "approvalAbove": null,
-    "eligibilityMode": null,
-    "ratingMinimum": null,
-    "ratingCombine": null,
-    "ratingUnrated": null,
-    "averageMethod": null,
-    "metric": null,
-    "leverageMeasure": null,
-    "windowMaxDays": null,
-    "windowOutOfDays": null,
-    "windowDayType": null,
-    "statement": "Assets must be invested so TP Re reasonably expects it can meet its liabilities as they become due.",
-    "timing": "UNSTATED",
-    "quote": "Liquidity: Assets will be invested in such fashion that TP Re has a reasonable expectation that it can meet any of its liabilities as they become due.",
-    "thresholdQuote": null,
-    "ambiguity": null
-   },
-   {
-    "title": "Net exposure limit",
+    "title": "Net exposure limit 1.5x NAV",
     "kind": "LEVERAGE",
     "accountScope": null,
     "subject": null,
@@ -362,8 +235,69 @@
     "quote": "Net Exposure Limits: The net position (long positions less short positions) may not exceed 1.5 times net asset value for more than ten trading days in any 30-trading day period.",
     "thresholdQuote": "1.5 times net asset value",
     "ambiguity": null
+   },
+   {
+    "title": "Liquidity to meet liabilities",
+    "kind": "QUALITATIVE",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "Assets must be invested so TP Re has a reasonable expectation it can meet its liabilities as they become due.",
+    "timing": "UNSTATED",
+    "quote": "Liquidity: Assets will be invested in such fashion that TP Re has a reasonable expectation that it can meet any of its liabilities as they become due.",
+    "thresholdQuote": null,
+    "ambiguity": null
    }
   ],
-  "provisions": []
+  "provisions": [
+   {
+    "kind": "APPROVAL",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "Senior management of TP Re may, on Third Point's written request, permit variations from the Guidelines in exigent circumstances.",
+    "quote": "provided that, upon written request of Third Point, the senior management of TP Re may, in exigent circumstances, permit any variation from the Guidelines."
+   },
+   {
+    "kind": "NOTIFY",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": "DISCOVERY",
+    "statement": "Third Point must use commercially reasonable efforts to notify Participants when it has actual knowledge of a violation or reasonable likelihood of violation; not required for potential violations based on anticipated performance of Securities.",
+    "quote": "Third Point shall use commercially reasonable efforts to notify the Participants when it has actual knowledge of a violation or a reasonable likelihood of a violation of the Guidelines; provided that notification shall not be required in connection with potential violations of the Guidelines based on anticipated performance of Securities."
+   },
+   {
+    "kind": "CURE",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 15,
+    "dayType": "CALENDAR",
+    "anchor": "NOTICE",
+    "statement": "A material breach of the Guidelines that is reasonably capable of cure is a Cause Event only if not cured within 15 days of written notice from TP Re.",
+    "quote": "(iii) a material breach by Third Point of the Guidelines or any other material breach of this Agreement, which, in either case, if such breach is reasonably capable of being cured, is not cured within 15 days of written notice thereof from TP Re"
+   }
+  ]
  }
 }

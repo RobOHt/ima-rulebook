@@ -2,7 +2,7 @@
  "docId": "GL-11",
  "model": "claude-sonnet-5-5",
  "cacheKey": "c921320f8103d5c9eb77a0576a00283b2a203d98f1d6efebb61bcff3e675d26e",
- "cached": false,
+ "cached": true,
  "costUsd": 0.017263,
  "durationMs": 4482,
  "inputTokens": 11423,

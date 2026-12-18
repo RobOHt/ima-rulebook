@@ -2,7 +2,7 @@
  "docId": "WA-02",
  "model": "claude-sonnet-5-5",
  "cacheKey": "a797736ad84d5c5c3d00917c164d7769fa86fce2af126214882d01ebcacb1795",
- "cached": false,
+ "cached": true,
  "costUsd": 0.10255149999999999,
  "durationMs": 20341,
  "inputTokens": 23737,

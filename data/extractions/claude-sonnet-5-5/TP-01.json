@@ -1,137 +1,41 @@
 {
  "docId": "TP-01",
  "model": "claude-sonnet-5-5",
- "cacheKey": "654859a995f528d1ba28a20e65148dfb4c425300003ec84ff8b5db82ac714ae6",
+ "cacheKey": "c2c817587c1ba1d1d82aedf93642ec9d35467845513f81634e7494c09a0aabf5",
  "cached": false,
- "costUsd": 0.0648582,
- "durationMs": 13679,
- "inputTokens": 18042,
- "outputTokens": 2833,
- "excerptChars": 21920,
- "whole": false,
+ "costUsd": 0.2042772,
+ "durationMs": 17044,
+ "inputTokens": 50639,
+ "outputTokens": 3410,
+ "excerptChars": 123330,
+ "whole": true,
  "ranges": [
   [
    0,
-   4000
-  ],
-  [
-   9755,
-   9796
-  ],
-  [
-   19984,
-   20456
-  ],
-  [
-   20458,
-   20598
-  ],
-  [
-   27523,
-   28261
-  ],
-  [
-   28294,
-   28783
-  ],
-  [
-   29642,
-   30068
-  ],
-  [
-   31163,
-   31519
-  ],
-  [
-   65082,
-   66915
-  ],
-  [
-   75634,
-   76296
-  ],
-  [
-   79055,
-   82066
-  ],
-  [
-   83085,
-   84331
-  ],
-  [
-   84664,
-   87475
-  ],
-  [
-   88527,
-   88777
-  ],
-  [
-   89131,
-   89414
-  ],
-  [
-   90443,
-   90470
-  ],
-  [
-   90472,
-   90513
-  ],
-  [
-   90515,
-   90651
-  ],
-  [
-   91144,
-   91616
-  ],
-  [
-   91658,
-   92008
-  ],
-  [
-   93210,
-   94081
-  ],
-  [
-   114964,
-   115430
-  ],
-  [
-   117665,
-   118722
-  ],
-  [
-   118727,
-   119137
-  ],
-  [
-   119313,
-   120170
+   123330
   ]
  ],
  "output": {
   "document": {
    "kind": "BASE",
-   "title": "JOINT VENTURE AND INVESTMENT MANAGEMENT AGREEMENT",
+   "title": "Joint Venture and Investment Management Agreement",
    "datedAsOf": "2011-12-22",
    "effectiveFrom": "2011-12-22",
    "effectiveQuote": "“Effective Date” means December 22, 2011.",
    "effectiveTo": null,
    "effectiveToQuote": null,
    "guidelineEffect": "REPLACES_ALL",
-   "guidelineEffectQuote": "each and every such prior agreement is terminated and replaced in its entirety by the rights created by this Agreement and the Transaction Documents",
+   "guidelineEffectQuote": "Third Point hereby agrees to follow the investment guidelines of TP Re attached hereto as Exhibit A (the “Guidelines”).",
    "priorInstruments": null
   },
   "rules": [
    {
-    "title": "Minimum composition in liquid public securities",
+    "title": "Minimum 60% in liquid public/OECD securities, ABS, cash, gold",
     "kind": "BUCKET",
     "accountScope": null,
     "subject": "OTHER",
     "subjects": [],
-    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income country governments, asset-backed securities, cash, cash equivalents, gold and other precious metals",
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income governments, asset-backed securities, cash, cash equivalents and gold and other precious metals",
     "groupBy": null,
     "universe": null,
     "exempt": [],
@@ -159,14 +63,14 @@
     "ambiguity": null
    },
    {
-    "title": "No illiquid venture capital or private equity without consent",
+    "title": "No illiquid venture capital/private equity without consent",
     "kind": "ELIGIBILITY",
     "accountScope": null,
     "subject": null,
     "subjects": [
      "PRIVATE_OR_RESTRICTED"
     ],
-    "subjectDetail": "Illiquid investments traditionally considered venture capital or private equity, absent prior written consent of the Investment Committee",
+    "subjectDetail": "Illiquid investments traditionally considered venture capital or private equity; permitted with prior written consent of the Investment Committee",
     "groupBy": null,
     "universe": null,
     "exempt": [],
@@ -201,7 +105,7 @@
     "subjects": [
      "INVESTMENT_FUNDS"
     ],
-    "subjectDetail": "Third party managed funds or other investment vehicles, absent Investment Committee consent",
+    "subjectDetail": "Third party managed funds or other investment vehicles; permitted with Investment Committee consent",
     "groupBy": null,
     "universe": null,
     "exempt": [],
@@ -229,7 +133,42 @@
     "ambiguity": null
    },
    {
-    "title": "Single investment concentration",
+    "title": "No investment in Third Point Funds",
+    "kind": "ELIGIBILITY",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [
+     "AFFILIATED_FUNDS"
+    ],
+    "subjectDetail": "Third Point Funds; unless consented to by the Investment Committee",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": "PROHIBIT",
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "UNSTATED",
+    "quote": "For the avoidance of doubt, the Joint Venture will not make an investment in a Third Point Fund (including, without limitation, unless consented to by the Investment Committee, in Third Point Offshore Limited traded on the London Stock Exchange).",
+    "thresholdQuote": null,
+    "ambiguity": null
+   },
+   {
+    "title": "Single investment concentration 15%",
     "kind": "CONCENTRATION",
     "accountScope": null,
     "subject": null,
@@ -261,11 +200,11 @@
     "statement": null,
     "timing": "UNSTATED",
     "quote": "Concentration of Investments: Other than cash, cash equivalents and United States government obligations, no single investment in the investment portfolio will constitute more than 15% of the portfolio.",
-    "thresholdQuote": "more than 15%",
+    "thresholdQuote": "more than 15% of the portfolio",
     "ambiguity": null
    },
    {
-    "title": "Net exposure limit",
+    "title": "Net exposure limit 1.5x",
     "kind": "LEVERAGE",
     "accountScope": null,
     "subject": null,
@@ -294,7 +233,7 @@
     "statement": null,
     "timing": "CONTINUOUS",
     "quote": "Net Exposure Limits: The investment portfolio may not employ greater than 1.5 times net exposure for more than 10 trading days in any 30-trading day period.",
-    "thresholdQuote": "1.5 times net exposure",
+    "thresholdQuote": "greater than 1.5 times net exposure",
     "ambiguity": null
    },
    {
@@ -336,10 +275,19 @@
     "kind": "CURE",
     "appliesTo": "ALL_GUIDELINES",
     "days": 15,
-    "dayType": "CALENDAR",
+    "dayType": "UNSTATED",
     "anchor": "NOTICE",
-    "statement": "Guideline breaches by Third Point not cured within 15 days of receiving notice from a Participant trigger indemnification.",
+    "statement": "Third Point's breaches of the Guidelines trigger indemnity unless cured within 15 days of notice of the breach.",
     "quote": "breaches of the Guidelines by Third Point in connection with its duties under this Agreement which breaches are not cured within 15 days of the date on which Third Point receives a notice of such breach from a Participant"
+   },
+   {
+    "kind": "APPROVAL",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "Non-Parallel Investments for the Joint Venture require Investment Committee approval.",
+    "quote": "Third Point shall have the ability to request that the Investment Committee approve any Non-Parallel Investment, and upon such approval, will have the authority to make such Non-Parallel Investment for the Joint Venture."
    }
   ]
  }

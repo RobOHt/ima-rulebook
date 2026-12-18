@@ -1,7 +1,7 @@
 {
  "docId": "TP-08",
  "kind": "AMENDED_AND_RESTATED",
- "title": "Amended and Restated Investment Management Agreement",
+ "title": "AMENDED AND RESTATED INVESTMENT MANAGEMENT AGREEMENT",
  "datedAsOf": "2022-02-23",
  "effectiveFrom": "2022-02-23",
  "effectiveTo": null,
@@ -12,13 +12,13 @@
   "exact": "dated as of February 23, 2022"
  },
  "guidelineEffect": "REPLACES_ALL",
- "priorInstruments": "Investment Management Agreement dated as of August 6, 2020 between Third Point LLC and Third Point Reinsurance Ltd.; Term Sheet dated December 31, 2021",
+ "priorInstruments": "Investment Management Agreement dated as of August 6, 2020 between Third Point LLC and Third Point Reinsurance Ltd. (the Original Agreement)",
  "rules": [
   {
    "docId": "TP-08",
    "key": "BUCKET/BELOW_INVESTMENT_GRADE_OR_UNRATED/MAX",
    "accountScope": null,
-   "title": "Below investment-grade or unrated bonds cap",
+   "title": "Max below investment-grade or unrated bonds",
    "spec": {
     "kind": "BUCKET",
     "subject": "BELOW_INVESTMENT_GRADE_OR_UNRATED",
@@ -31,7 +31,7 @@
      "unit": "PERCENT"
     }
    },
-   "timing": "UNSTATED",
+   "timing": "AT_PURCHASE",
    "span": {
     "docId": "TP-08",
     "start": 103653,
@@ -50,7 +50,7 @@
    "docId": "TP-08",
    "key": "CONCENTRATION/ISSUER/MAX",
    "accountScope": null,
-   "title": "Single issuer limit",
+   "title": "Max single issuer",
    "spec": {
     "kind": "CONCENTRATION",
     "groupBy": "ISSUER",
@@ -65,7 +65,7 @@
     },
     "approvalAbove": null
    },
-   "timing": "UNSTATED",
+   "timing": "AT_PURCHASE",
    "span": {
     "docId": "TP-08",
     "start": 103791,
@@ -87,9 +87,9 @@
    "title": "Capital charge target",
    "spec": {
     "kind": "QUALITATIVE",
-    "statement": "Manager will seek investments so the portfolio's credit and duration produce an S&P Model capital charge of 10-15%, including credit and market risk."
+    "statement": "Manager will seek investments so the portfolio's credit and duration produce an S&P Model capital charge of 10-15%, inclusive of credit and market risk."
    },
-   "timing": "UNSTATED",
+   "timing": "AT_PURCHASE",
    "span": {
     "docId": "TP-08",
     "start": 103342,
@@ -113,7 +113,7 @@
     "kind": "QUALITATIVE",
     "statement": "Manager must manage the portfolio subject to the Company's overall industry and single issuer limitations to the extent communicated by the CIO."
    },
-   "timing": "UNSTATED",
+   "timing": "AT_PURCHASE",
    "span": {
     "docId": "TP-08",
     "start": 103901,
@@ -121,33 +121,93 @@
     "exact": "The Investment Manager will manage the TPOC Portfolio subject to the Company’s overall portfolio industry limitations and single issuer limitations, solely to the extent such limitations are communicated to the Investment Manager by the CIO."
    },
    "thresholdSpan": null,
-   "flags": [
-    "AMBIGUITY_NOTED"
-   ]
+   "flags": []
+  },
+  {
+   "docId": "TP-08",
+   "key": "QUALITATIVE/no-credit-facility-leverage-without-approval",
+   "accountScope": null,
+   "title": "No credit facility leverage without approval",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Manager may not use subscription-based or asset-based credit facilities or similar leverage mechanisms without Company's prior approval."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-08",
+    "start": 105662,
+    "end": 105938,
+    "exact": "The Investment Manager will not otherwise cause the TPOC Portfolio to utilize any subscription-based credit facilities, asset-based credit facilities secured by the assets of the Company or other similar mechanisms to create leverage without the prior approval of the Company."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-08",
+   "key": "QUALITATIVE/no-investment-in-different-part-of-capital-struc",
+   "accountScope": null,
+   "title": "No investment in different part of capital structure as Other TP Account",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Without Company's prior written approval, the portfolio may not invest in a portfolio company if an Other TP Account already owns or is concurrently making an investment in a different part of its capital structure."
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "TP-08",
+    "start": 89367,
+    "end": 89673,
+    "exact": "without the prior written approval of the Company, the Investment Manager shall not cause the TPOC Portfolio to make an investment in a portfolio company if an Other TP Account already owns, or is concurrently making, an investment in a different part of the capital structure of the same portfolio company"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-08",
+   "key": "QUALITATIVE/cross-trades-require-approval",
+   "accountScope": null,
+   "title": "Cross trades require approval",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Purchases from or sales to Other TP Accounts require Company's prior written approval for each transaction."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-08",
+    "start": 93155,
+    "end": 93322,
+    "exact": "the TPOC Portfolio may, with the prior written approval of the Company in respect of each transaction, purchase securities from or sell securities to Other TP Accounts"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-08",
+   "key": "QUALITATIVE/securities-lending-parameters",
+   "accountScope": null,
+   "title": "Securities lending parameters",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Securities lending only in accordance with general parameters mutually agreed by Manager and Company."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-08",
+    "start": 17573,
+    "end": 17909,
+    "exact": "provided that the Investment Manager shall only engage in securities lending with respect to securities held in the TPOC Portfolio in accordance with appropriate general securities lending parameters (which may include approved and/or prohibited counterparties) established by mutual agreement of the Investment Manager and the Company."
+   },
+   "thresholdSpan": null,
+   "flags": []
   }
  ],
  "provisions": [
-  {
-   "kind": "CURE",
-   "appliesTo": "ALL_GUIDELINES",
-   "days": 3,
-   "dayType": "BUSINESS",
-   "anchor": "UNSTATED",
-   "statement": "On learning of non-compliance, Manager consults the CIO and implements agreed remedial actions promptly, within 3 Business Days.",
-   "span": {
-    "docId": "TP-08",
-    "start": 21603,
-    "end": 21778,
-    "exact": "Following any such consultation, the Investment Manager shall implement any such remedial actions agreed upon with the CIO promptly (and, in any case, within 3 Business Days)."
-   }
-  },
   {
    "kind": "NOTIFY",
    "appliesTo": "ALL_GUIDELINES",
    "days": null,
    "dayType": null,
    "anchor": "DISCOVERY",
-   "statement": "Upon actual knowledge of non-compliance (e.g., from market movements), Manager promptly consults the CIO on remedial actions.",
+   "statement": "On actual knowledge of non-compliance, Manager promptly consults the CIO on remedial actions.",
    "span": {
     "docId": "TP-08",
     "start": 21312,
@@ -156,17 +216,45 @@
    }
   },
   {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 3,
+   "dayType": "BUSINESS",
+   "anchor": "UNSTATED",
+   "statement": "Remedial actions agreed with the CIO must be implemented promptly and within 3 Business Days.",
+   "span": {
+    "docId": "TP-08",
+    "start": 21603,
+    "end": 21778,
+    "exact": "Following any such consultation, the Investment Manager shall implement any such remedial actions agreed upon with the CIO promptly (and, in any case, within 3 Business Days)."
+   }
+  },
+  {
    "kind": "MEASUREMENT_BASIS",
    "appliesTo": "ALL_GUIDELINES",
    "days": null,
    "dayType": null,
    "anchor": null,
-   "statement": "Until capital contributions reach $475 million, NAV is deemed to equal $475 million for percentage limits.",
+   "statement": "Until Capital Contributions reach $475 million, NAV for percentage limits is deemed to be $475 million.",
    "span": {
     "docId": "TP-08",
-    "start": 21779,
+    "start": 21828,
     "end": 22154,
-    "exact": "Notwithstanding anything herein to the contrary, prior to the date on which the Company has made Capital Contributions to the TPOC Portfolio equal to at least $475 million, the NAV of the TPOC Portfolio for purposes of determining the Investment Manager’s compliance with any percentage limitations set forth in the Investment Guidelines will be deemed to equal $475 million."
+    "exact": "prior to the date on which the Company has made Capital Contributions to the TPOC Portfolio equal to at least $475 million, the NAV of the TPOC Portfolio for purposes of determining the Investment Manager’s compliance with any percentage limitations set forth in the Investment Guidelines will be deemed to equal $475 million."
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Compliance valued by Manager under the IM Valuation Policy.",
+   "span": {
+    "docId": "TP-08",
+    "start": 20563,
+    "end": 20846,
+    "exact": "for purposes of determining the TPOC Portfolio’s compliance with the Investment Guidelines, the assets and liabilities of the TPOC Portfolio shall be valued by the Investment Manager in accordance with the Investment Manager’s valuation policies and procedures for the TPOC Portfolio"
    }
   },
   {
@@ -175,12 +263,26 @@
    "days": 30,
    "dayType": "CALENDAR",
    "anchor": "OCCURRENCE",
-   "statement": "Within 30 days after each calendar quarter-end, Manager certifies by e-mail whether the portfolio complied with the guidelines.",
+   "statement": "Manager certifies quarterly by e-mail within 30 days of quarter-end whether the portfolio complied with the guidelines.",
    "span": {
     "docId": "TP-08",
     "start": 22160,
     "end": 22380,
     "exact": "Within 30 days following the end of each calendar quarter, the Investment Manager shall certify to the Company by e-mail whether the TPOC Portfolio was in compliance with the Investment Guidelines as of such quarter-end."
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Investments violating the Investment Principles need prior CIO approval; principles tested at time of investment.",
+   "span": {
+    "docId": "TP-08",
+    "start": 103118,
+    "end": 103339,
+    "exact": "The Investment Manager shall not make any investments that would cause the TPOC Portfolio to be in violation of any of the following principles (determined at the time of investment) without the prior approval of the CIO:"
    }
   }
  ],

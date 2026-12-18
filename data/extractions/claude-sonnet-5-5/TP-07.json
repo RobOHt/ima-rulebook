@@ -1,170 +1,18 @@
 {
  "docId": "TP-07",
  "model": "claude-sonnet-5-5",
- "cacheKey": "70ed9055709d975b7c67d5dfe9bf0f9aba45dc8b8966f40e91a0d397b5e348cd",
+ "cacheKey": "70f2227f5fc8547df16a3b38ca9a3d92e384a1d09e88ad2e32626225d2a2f484",
  "cached": false,
- "costUsd": 0.0705656,
- "durationMs": 12460,
- "inputTokens": 20391,
- "outputTokens": 2440,
- "excerptChars": 28308,
- "whole": false,
+ "costUsd": 0.2799973,
+ "durationMs": 15868,
+ "inputTokens": 70114,
+ "outputTokens": 2997,
+ "excerptChars": 179210,
+ "whole": true,
  "ranges": [
   [
    0,
-   4343
-  ],
-  [
-   4795,
-   4971
-  ],
-  [
-   4973,
-   5172
-  ],
-  [
-   5174,
-   5372
-  ],
-  [
-   5709,
-   5902
-  ],
-  [
-   5904,
-   6094
-  ],
-  [
-   7821,
-   8054
-  ],
-  [
-   8615,
-   8881
-  ],
-  [
-   16568,
-   16671
-  ],
-  [
-   18983,
-   19077
-  ],
-  [
-   19999,
-   20143
-  ],
-  [
-   21974,
-   22083
-  ],
-  [
-   22358,
-   22599
-  ],
-  [
-   22808,
-   23011
-  ],
-  [
-   30794,
-   30926
-  ],
-  [
-   30928,
-   31205
-  ],
-  [
-   32336,
-   32431
-  ],
-  [
-   35835,
-   35913
-  ],
-  [
-   35915,
-   36010
-  ],
-  [
-   36798,
-   37128
-  ],
-  [
-   37907,
-   38488
-  ],
-  [
-   38577,
-   38831
-  ],
-  [
-   45366,
-   45536
-  ],
-  [
-   46864,
-   50158
-  ],
-  [
-   52417,
-   53791
-  ],
-  [
-   74628,
-   75542
-  ],
-  [
-   92794,
-   94294
-  ],
-  [
-   98843,
-   102488
-  ],
-  [
-   110651,
-   110875
-  ],
-  [
-   119219,
-   120091
-  ],
-  [
-   138651,
-   140068
-  ],
-  [
-   140070,
-   141570
-  ],
-  [
-   146498,
-   146876
-  ],
-  [
-   162141,
-   163499
-  ],
-  [
-   163501,
-   163932
-  ],
-  [
-   169084,
-   169499
-  ],
-  [
-   169812,
-   169897
-  ],
-  [
-   170323,
-   170408
-  ],
-  [
-   172825,
-   174196
+   179210
   ]
  ],
  "output": {
@@ -173,12 +21,12 @@
    "title": "Fourth Amended and Restated Exempted Limited Partnership Agreement of Third Point Enhanced LP",
    "datedAsOf": "2022-02-23",
    "effectiveFrom": "2022-02-23",
-   "effectiveQuote": "is executed and delivered as a deed on February 23, 2022",
+   "effectiveQuote": "is executed and delivered as a deed on February 23, 2022 by and among the undersigned Persons and shall hereafter govern the Partnership",
    "effectiveTo": null,
    "effectiveToQuote": null,
    "guidelineEffect": "REPLACES_ALL",
    "guidelineEffectQuote": "the parties hereto hereby agree to amend and restate the Third Amended and Restated Agreement, which is replaced and superseded in its entirety by this Agreement",
-   "priorInstruments": "Third Amended and Restated Agreement (and earlier original, first and second amended and restated agreements)"
+   "priorInstruments": "Third Amended and Restated Exempted Limited Partnership Agreement of Third Point Enhanced LP (and earlier original, first and second amended and restated agreements)"
   },
   "rules": [
    {
@@ -215,7 +63,7 @@
     "ambiguity": null
    },
    {
-    "title": "Concentration to any one issuer",
+    "title": "Single issuer concentration",
     "kind": "CONCENTRATION",
     "accountScope": null,
     "subject": null,
@@ -229,7 +77,7 @@
     ],
     "n": null,
     "denominator": "NET_ASSETS",
-    "denominatorDetail": "of the investment portfolio’s Net Assets",
+    "denominatorDetail": "of the investment portfolio's Net Assets (15% multiplied by the \"leverage factor\")",
     "cmp": "LTE",
     "value": "15",
     "unit": "PERCENT",
@@ -246,12 +94,12 @@
     "windowDayType": null,
     "statement": null,
     "timing": "UNSTATED",
-    "quote": "Other than cash, cash equivalents and United States government obligations, the Partnership’s total exposure to any one issuer or entity shall constitute no more than 15% (multiplied by the “leverage factor”) of the investment portfolio’s Net Assets.",
-    "thresholdQuote": "no more than 15%",
-    "ambiguity": "Limit is 15% multiplied by a 'leverage factor' not defined in the excerpt."
+    "quote": "Concentration of Investments: Other than cash, cash equivalents and United States government obligations, the Partnership’s total exposure to any one issuer or entity shall constitute no more than 15% (multiplied by the “leverage factor”) of the investment portfolio’s Net Assets.",
+    "thresholdQuote": "no more than 15% (multiplied by the “leverage factor”)",
+    "ambiguity": "The 15% limit is multiplied by the leverage factor, so the effective percentage depends on the factor in force."
    },
    {
-    "title": "Net Exposure Limit",
+    "title": "Net exposure limit",
     "kind": "LEVERAGE",
     "accountScope": null,
     "subject": null,
@@ -278,7 +126,7 @@
     "windowOutOfDays": 30,
     "windowDayType": "TRADING",
     "statement": null,
-    "timing": "UNSTATED",
+    "timing": "CONTINUOUS",
     "quote": "Net Exposure Limits: The net position (long positions less short positions) may not exceed 2 times net asset value for more than 10 trading days in any 30-trading day period.",
     "thresholdQuote": "2 times net asset value",
     "ambiguity": null
@@ -286,13 +134,22 @@
   ],
   "provisions": [
    {
+    "kind": "CURE",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 5,
+    "dayType": "BUSINESS",
+    "anchor": "DISCOVERY",
+    "statement": "On knowing of a Guidelines violation, the GP must use commercially reasonable efforts to cure within five Business Days if only highly liquid securities must be disposed of, or by the first month-end at least 3 Business Days after awareness if less liquid securities are involved; no breach during these periods.",
+    "quote": "the General Partner shall use commercially reasonable efforts to engage in such transactions as the General Partner deems necessary to ensure the Partnership’s investments become consistent with the Guidelines no later than (i) if such transactions require the disposition of only highly-liquid securities (as reasonably determined by the General Partner), five Business Days after the date that the General Partner becomes aware that the Partnership is not compliant with the Guidelines or (ii) if such transactions require the disposition of securities that are not highly-liquid (as reasonably determined by the General Partner), the first month-end date of a calendar month falling at least 3 Business Days after the date that the General Partner becomes aware that the Partnership is not compliant with the Guidelines"
+   },
+   {
     "kind": "NOTIFY",
-    "appliesTo": "Concentration to any one issuer",
+    "appliesTo": "ALL_GUIDELINES",
     "days": null,
     "dayType": null,
-    "anchor": null,
-    "statement": "If the issuer limit is exceeded, the General Partner must promptly notify the CIO in writing and use commercially reasonable efforts to lower concentration if the CIO requests.",
-    "quote": "To the extent that the Partnership exceeds such 15% limitation (as multiplied by the “leverage factor”), the General Partner shall promptly notify the Chief Investment Officer in writing and if the Chief Investment Officer requests that such concentration be lowered, the General Partner shall use commercially reasonable efforts to lower concentration at the earliest practicable time."
+    "anchor": "DISCOVERY",
+    "statement": "The GP must notify the Company on actual knowledge of a violation or reasonable likelihood of violation of the Guidelines, except for potential violations based on anticipated performance of Securities.",
+    "quote": "The General Partner shall notify the Company when it has actual knowledge of a violation or a reasonable likelihood of a violation of the Guidelines; provided that such notification shall not be required in connection with potential violations of the Guidelines based on anticipated performance of Securities."
    },
    {
     "kind": "APPROVAL",
@@ -300,26 +157,26 @@
     "days": null,
     "dayType": null,
     "anchor": null,
-    "statement": "The Chief Investment Officer may, in exigent circumstances, permit variation from the Guidelines upon written request of the Investment Manager.",
+    "statement": "On written request of the Investment Manager, the Chief Investment Officer may permit variations from the Guidelines in exigent circumstances.",
     "quote": "provided that, upon written request of the Investment Manager, the Chief Investment Officer may, in exigent circumstances, permit any variation from the Guidelines."
    },
    {
-    "kind": "CURE",
+    "kind": "NOTIFY",
+    "appliesTo": "Single issuer concentration",
+    "days": null,
+    "dayType": null,
+    "anchor": "OCCURRENCE",
+    "statement": "If the 15% limit is exceeded, the GP must promptly notify the CIO in writing and use commercially reasonable efforts to lower concentration if the CIO so requests.",
+    "quote": "To the extent that the Partnership exceeds such 15% limitation (as multiplied by the “leverage factor”), the General Partner shall promptly notify the Chief Investment Officer in writing and if the Chief Investment Officer requests that such concentration be lowered, the General Partner shall use commercially reasonable efforts to lower concentration at the earliest practicable time."
+   },
+   {
+    "kind": "REPORT",
     "appliesTo": "ALL_GUIDELINES",
     "days": 5,
     "dayType": "BUSINESS",
-    "anchor": "DISCOVERY",
-    "statement": "On a violation, the General Partner must cure within five Business Days if only highly-liquid securities need disposition, otherwise by the first month-end at least 3 Business Days after awareness.",
-    "quote": "five Business Days after the date that the General Partner becomes aware that the Partnership is not compliant with the Guidelines"
-   },
-   {
-    "kind": "NOTIFY",
-    "appliesTo": "ALL_GUIDELINES",
-    "days": null,
-    "dayType": null,
-    "anchor": "DISCOVERY",
-    "statement": "The General Partner must notify the Company when it has actual knowledge of a violation or reasonable likelihood of violation, except for violations based on anticipated performance of Securities.",
-    "quote": "The General Partner shall notify the Company when it has actual knowledge of a violation or a reasonable likelihood of a violation of the Guidelines; provided that such notification shall not be required in connection with potential violations of the Guidelines based on anticipated performance of Securities."
+    "anchor": "OCCURRENCE",
+    "statement": "Within 5 Business Days after each calendar quarter-end the GP must confirm compliance with the Guidelines to the Company.",
+    "quote": "No later than 5 Business Days after each calendar quarter-end, the General Partner shall provide, and shall cause the Investment Manager to provide, a statement to the Company confirming that (i) the General Partner and the Investment Manager have complied with the terms of this Agreement (including the Guidelines) and the Investment Management Agreement, respectively"
    }
   ]
  }

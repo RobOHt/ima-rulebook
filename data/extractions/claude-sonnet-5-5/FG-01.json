@@ -2,7 +2,7 @@
  "docId": "FG-01",
  "model": "claude-sonnet-5-5",
  "cacheKey": "56f4fad87499afc4cffd056ae19771d0ce93a36b7c172a9f74fdcb44408fe686",
- "cached": false,
+ "cached": true,
  "costUsd": 0.1960577,
  "durationMs": 53950,
  "inputTokens": 27766,

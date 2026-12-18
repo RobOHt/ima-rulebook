@@ -12,7 +12,7 @@
   "exact": "dated as of April 30, 2018 and effective as of January 1, 2018"
  },
  "guidelineEffect": "REPLACES_ALL",
- "priorInstruments": "Investment Management Agreement of March 18, 2014, as amended and restated as of March 24, 2014",
+ "priorInstruments": "Original Investment Management Agreement of March 18, 2014, as amended and restated as of March 24, 2014 (the Amended Agreement)",
  "rules": [
   {
    "docId": "WA-01",
@@ -56,7 +56,7 @@
    "docId": "WA-01",
    "key": "TOP_N/ISSUER/4",
    "accountScope": null,
-   "title": "Largest four issuers",
+   "title": "Top four issuers",
    "spec": {
     "kind": "TOP_N_CONCENTRATION",
     "groupBy": "ISSUER",
@@ -78,11 +78,76 @@
    },
    "thresholdSpan": {
     "docId": "WA-01",
-    "start": 52906,
+    "start": 52923,
     "end": 52936,
-    "exact": "not aggregate to more than 30%"
+    "exact": "more than 30%"
    },
    "flags": []
+  },
+  {
+   "docId": "WA-01",
+   "key": "OWNERSHIP/EQUITY",
+   "accountScope": null,
+   "title": "Equity ownership approval",
+   "spec": {
+    "kind": "OWNERSHIP",
+    "subject": "EQUITY",
+    "limit": {
+     "cmp": "LTE",
+     "value": "18.5",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "WA-01",
+    "start": 54417,
+    "end": 54607,
+    "exact": "Equity investments resulting in ownership exceeding 18.5% of the outstanding equity securities of an issuer, measured at the time of investment, will require prior approval from the Company."
+   },
+   "thresholdSpan": {
+    "docId": "WA-01",
+    "start": 54459,
+    "end": 54474,
+    "exact": "exceeding 18.5%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "WA-01",
+   "key": "BUCKET/EQUITY/MAX",
+   "accountScope": null,
+   "title": "Equity share of long market value",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "EQUITY",
+    "subjectDetail": null,
+    "denominator": "LONG_EXPOSURE",
+    "denominatorDetail": "Long Market Value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "WA-01",
+    "start": 54608,
+    "end": 54709,
+    "exact": "It is not expected that the equity investments will represent more than 10% of the Long Market Value."
+   },
+   "thresholdSpan": {
+    "docId": "WA-01",
+    "start": 54670,
+    "end": 54683,
+    "exact": "more than 10%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
   }
  ],
  "provisions": [
@@ -90,9 +155,9 @@
    "kind": "CURE",
    "appliesTo": "ALL_GUIDELINES",
    "days": 90,
-   "dayType": "UNSTATED",
+   "dayType": "CALENDAR",
    "anchor": "DISCOVERY",
-   "statement": "Material intentional breaches of the guidelines not cured within 90 days of the earlier of the manager becoming aware or receiving notice remove the liability protection.",
+   "statement": "Material intentional breaches of the guidelines not cured within 90 days of awareness or notice remove exculpation.",
    "span": {
     "docId": "WA-01",
     "start": 13419,
@@ -101,26 +166,26 @@
    }
   },
   {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 30,
+   "dayType": "BUSINESS",
+   "anchor": "DISCOVERY",
+   "statement": "An intentional guideline breach with material adverse effect is a termination event if not cured within 30 Business Days of awareness or notice.",
+   "span": {
+    "docId": "WA-01",
+    "start": 38103,
+    "end": 38398,
+    "exact": "the Investment Manager shall have failed to cure such breach within 30 Business Days of the earlier of (x) the date on which the management of the Investment Manager becomes aware of any such breach and (y) the date on which the Investment Manager receives notice of such breach from the Company"
+   }
+  },
+  {
    "kind": "APPROVAL",
    "appliesTo": "ALL_GUIDELINES",
    "days": null,
    "dayType": null,
    "anchor": null,
-   "statement": "Guidelines may be amended only by written agreement of the Investment Manager, AUL and the Company (Board approved).",
-   "span": {
-    "docId": "WA-01",
-    "start": 8893,
-    "end": 9057,
-    "exact": "The HPS Investment Guidelines may only be amended upon the written agreement of the Investment Manager, AUL and the Company (as approved by the Board of Directors)."
-   }
-  },
-  {
-   "kind": "EXCEPTION_PROCESS",
-   "appliesTo": "ALL_GUIDELINES",
-   "days": null,
-   "dayType": null,
-   "anchor": null,
-   "statement": "No guideline breach is deemed to occur if actions were agreed by amendment, approved in writing by the CEO or CRO, or taken on Company instructions.",
+   "statement": "No breach is deemed to occur if the guidelines were amended in writing, the action was approved in writing by the CEO or CRO, or it followed Company instructions.",
    "span": {
     "docId": "WA-01",
     "start": 13831,
@@ -129,17 +194,17 @@
    }
   },
   {
-   "kind": "MEASUREMENT_BASIS",
-   "appliesTo": "Single issuer concentration",
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
    "days": null,
    "dayType": null,
    "anchor": null,
-   "statement": "Concentration limits are determined at the time of the applicable investment.",
+   "statement": "The guidelines can be amended only by written agreement of the Manager, AUL and the Company.",
    "span": {
     "docId": "WA-01",
-    "start": 52959,
-    "end": 53032,
-    "exact": "Each such determination is made at the time of the applicable investment."
+    "start": 8893,
+    "end": 9057,
+    "exact": "The HPS Investment Guidelines may only be amended upon the written agreement of the Investment Manager, AUL and the Company (as approved by the Board of Directors)."
    }
   },
   {
@@ -147,13 +212,41 @@
    "appliesTo": "ALL_GUIDELINES",
    "days": 15,
    "dayType": "BUSINESS",
-   "anchor": "UNSTATED",
-   "statement": "If leverage exceeds or is planned to exceed 80% of NAV for longer than fifteen Business Days, manager and Company notify the rating agency with a remediation plan.",
+   "anchor": "OCCURRENCE",
+   "statement": "If leverage exceeds or is planned to exceed 80% of NAV for longer than fifteen Business Days, the Manager and Company must notify the rating agency.",
    "span": {
     "docId": "WA-01",
     "start": 53620,
     "end": 54042,
     "exact": "If leverage exceeds, or is planned to exceed, 80% of Net Asset Value (i.e., $1.80 of Long Market Value for $1 of Net Asset Value) for any longer than fifteen Business Days, the Investment Manager, together with the Company, will timely notify the rating agency set forth on Exhibit C of such condition and of the Company’s remediation plan with respect thereto to update the agency on the then current investment strategy."
+   }
+  },
+  {
+   "kind": "REPORT",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "The Manager provides monthly risk and performance reports and quarterly reviews.",
+   "span": {
+    "docId": "WA-01",
+    "start": 54723,
+    "end": 54854,
+    "exact": "The Investment Manager will provide monthly risk and performance reports to the Company regarding the investment performance of the"
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "Single issuer concentration",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Concentration limits are tested at the time of investment.",
+   "span": {
+    "docId": "WA-01",
+    "start": 52959,
+    "end": 53032,
+    "exact": "Each such determination is made at the time of the applicable investment."
    }
   }
  ],

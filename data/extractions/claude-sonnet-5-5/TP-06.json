@@ -2,7 +2,7 @@
  "docId": "TP-06",
  "model": "claude-sonnet-5-5",
  "cacheKey": "7752ab8f2e30e1a2e9cb9322fc8064b0c7a3ec3380780a37bc71fe79883800fd",
- "cached": false,
+ "cached": true,
  "costUsd": 0.0761431,
  "durationMs": 4941,
  "inputTokens": 25943,

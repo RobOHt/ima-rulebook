@@ -7,22 +7,22 @@
  "effectiveTo": null,
  "effectSpan": {
   "docId": "GL-09",
-  "start": 6052,
-  "end": 6112,
-  "exact": "dated August 30, 2018, and effective as of September 1, 2018"
+  "start": 204,
+  "end": 260,
+  "exact": "Dated August 30, 2018, effective as of September 1, 2018"
  },
  "guidelineEffect": "REPLACES_ALL",
- "priorInstruments": "Restates the prior limited partnership agreement of Solasglas Investments, LP; terminates the Third Amended and Restated Venture Agreement of September 30, 2016 via the Joint Venture Termination Agreement",
+ "priorInstruments": "Initial exempted limited partnership agreement dated August 17, 2018 (amended and restated); Third Amended and Restated Venture Agreement of September 30, 2016 terminated",
  "rules": [
   {
    "docId": "GL-09",
    "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN@greenlight-re",
    "accountScope": "Greenlight Re",
-   "title": "Greenlight Re composition: minimum public securities, cash, gold",
+   "title": "Greenlight Re - Composition minimum",
    "spec": {
     "kind": "BUCKET",
     "subject": "OTHER",
-    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income governments, cash, cash equivalents and gold",
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income country governments, cash, cash equivalents and gold",
     "denominator": "ACCOUNT_VALUE",
     "denominatorDetail": "of the assets in its Investment Portfolio",
     "limit": {
@@ -50,7 +50,7 @@
    "docId": "GL-09",
    "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX@greenlight-re",
    "accountScope": "Greenlight Re",
-   "title": "Greenlight Re private equity maximum",
+   "title": "Greenlight Re - Private equity cap",
    "spec": {
     "kind": "BUCKET",
     "subject": "PRIVATE_OR_RESTRICTED",
@@ -82,15 +82,14 @@
    "docId": "GL-09",
    "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@greenlight-re",
    "accountScope": "Greenlight Re",
-   "title": "Greenlight Re single investment concentration",
+   "title": "Greenlight Re - Single investment concentration",
    "spec": {
     "kind": "CONCENTRATION",
     "groupBy": "SINGLE_INVESTMENT",
     "universe": "ALL_INVESTMENTS",
     "exempt": [
      "CASH_AND_EQUIVALENTS",
-     "US_GOVERNMENT_AND_AGENCY",
-     "OTHER"
+     "US_GOVERNMENT_AND_AGENCY"
     ],
     "denominator": "ACCOUNT_VALUE",
     "denominatorDetail": "of the Investment Portfolio",
@@ -122,12 +121,12 @@
    "docId": "GL-09",
    "key": "LEVERAGE/BORROWINGS/MAX@greenlight-re",
    "accountScope": "Greenlight Re",
-   "title": "Greenlight Re leverage extended periods",
+   "title": "Greenlight Re - Borrowing limit",
    "spec": {
     "kind": "LEVERAGE",
     "measure": "BORROWINGS",
     "denominator": "ACCOUNT_VALUE",
-    "denominatorDetail": "Investment Portfolio",
+    "denominatorDetail": "Greenlight Re's Investment Portfolio",
     "limit": {
      "cmp": "LTE",
      "value": "15",
@@ -154,12 +153,12 @@
    "docId": "GL-09",
    "key": "LEVERAGE/BORROWINGS/WITHIN_30/MAX@greenlight-re",
    "accountScope": "Greenlight Re",
-   "title": "Greenlight Re leverage short periods",
+   "title": "Greenlight Re - Short-term borrowing limit",
    "spec": {
     "kind": "LEVERAGE",
     "measure": "BORROWINGS",
     "denominator": "ACCOUNT_VALUE",
-    "denominatorDetail": "Investment Portfolio",
+    "denominatorDetail": "Greenlight Re's Investment Portfolio",
     "limit": {
      "cmp": "LTE",
      "value": "30",
@@ -188,12 +187,20 @@
   },
   {
    "docId": "GL-09",
-   "key": "QUALITATIVE/greenlight-re-hedge-exclusion-cap@greenlight-re",
+   "key": "LEVERAGE/BORROWINGS/MAX@greenlight-re#2",
    "accountScope": "Greenlight Re",
-   "title": "Greenlight Re hedge exclusion cap",
+   "title": "Greenlight Re - Hedge exclusion from leverage cap",
    "spec": {
-    "kind": "QUALITATIVE",
-    "statement": "Secondary hedging investments may be excluded from leverage only with Greenlight Re CFO approval, and no more than 10% of indebtedness may be so excluded."
+    "kind": "LEVERAGE",
+    "measure": "BORROWINGS",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    },
+    "window": null
    },
    "timing": "UNSTATED",
    "span": {
@@ -208,17 +215,20 @@
     "end": 179524,
     "exact": "no more than 10%"
    },
-   "flags": []
+   "flags": [
+    "AMBIGUITY_NOTED",
+    "DUPLICATE_KEY"
+   ]
   },
   {
    "docId": "GL-09",
    "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN@gril",
    "accountScope": "GRIL",
-   "title": "GRIL composition: minimum public securities, cash, gold",
+   "title": "GRIL - Composition minimum",
    "spec": {
     "kind": "BUCKET",
     "subject": "OTHER",
-    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income governments, cash, cash equivalents and gold",
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income country governments, cash, cash equivalents and gold",
     "denominator": "ACCOUNT_VALUE",
     "denominatorDetail": "of the assets in its Investment Portfolio",
     "limit": {
@@ -246,7 +256,7 @@
    "docId": "GL-09",
    "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX@gril",
    "accountScope": "GRIL",
-   "title": "GRIL private equity maximum",
+   "title": "GRIL - Private equity cap",
    "spec": {
     "kind": "BUCKET",
     "subject": "PRIVATE_OR_RESTRICTED",
@@ -278,7 +288,7 @@
    "docId": "GL-09",
    "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@gril",
    "accountScope": "GRIL",
-   "title": "GRIL single investment concentration",
+   "title": "GRIL - Single investment concentration",
    "spec": {
     "kind": "CONCENTRATION",
     "groupBy": "SINGLE_INVESTMENT",
@@ -315,7 +325,7 @@
    "docId": "GL-09",
    "key": "TOP_N/SINGLE_INVESTMENT/10@gril",
    "accountScope": "GRIL",
-   "title": "GRIL top 10 concentration",
+   "title": "GRIL - Top 10 concentration",
    "spec": {
     "kind": "TOP_N_CONCENTRATION",
     "groupBy": "SINGLE_INVESTMENT",
@@ -345,12 +355,12 @@
   },
   {
    "docId": "GL-09",
-   "key": "MIN_DISTINCT/SINGLE_INVESTMENT@gril",
+   "key": "MIN_DISTINCT/ISSUE@gril",
    "accountScope": "GRIL",
-   "title": "GRIL minimum 50 securities",
+   "title": "GRIL - Minimum 50 securities",
    "spec": {
     "kind": "MIN_DISTINCT",
-    "groupBy": "SINGLE_INVESTMENT",
+    "groupBy": "ISSUE",
     "limit": {
      "cmp": "GTE",
      "value": "50",
@@ -374,28 +384,9 @@
   },
   {
    "docId": "GL-09",
-   "key": "QUALITATIVE/gril-liquidity@gril",
-   "accountScope": "GRIL",
-   "title": "GRIL liquidity",
-   "spec": {
-    "kind": "QUALITATIVE",
-    "statement": "Assets must be invested so GRIL has a reasonable expectation of meeting its liabilities as they fall due."
-   },
-   "timing": "UNSTATED",
-   "span": {
-    "docId": "GL-09",
-    "start": 180675,
-    "end": 180824,
-    "exact": "Liquidity: Assets will be invested in such fashion that GRIL has a reasonable expectation that it can meet any of its liabilities as they become due."
-   },
-   "thresholdSpan": null,
-   "flags": []
-  },
-  {
-   "docId": "GL-09",
    "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES@gril",
    "accountScope": "GRIL",
-   "title": "GRIL credit default swap sales prohibited",
+   "title": "GRIL - No sale of credit default swaps",
    "spec": {
     "kind": "ELIGIBILITY",
     "mode": "PROHIBIT",
@@ -418,12 +409,12 @@
    "docId": "GL-09",
    "key": "LEVERAGE/BORROWINGS/MAX@gril",
    "accountScope": "GRIL",
-   "title": "GRIL leverage extended periods",
+   "title": "GRIL - Borrowing limit",
    "spec": {
     "kind": "LEVERAGE",
     "measure": "BORROWINGS",
     "denominator": "ACCOUNT_VALUE",
-    "denominatorDetail": "Investment Portfolio",
+    "denominatorDetail": "GRIL's Investment Portfolio",
     "limit": {
      "cmp": "LTE",
      "value": "5",
@@ -448,14 +439,14 @@
   },
   {
    "docId": "GL-09",
-   "key": "LEVERAGE/NET_EXPOSURE/WITHIN_30/MAX@gril",
+   "key": "LEVERAGE/BORROWINGS/WITHIN_30/MAX@gril",
    "accountScope": "GRIL",
-   "title": "GRIL leverage short periods",
+   "title": "GRIL - Short-term net margin leverage",
    "spec": {
     "kind": "LEVERAGE",
-    "measure": "NET_EXPOSURE",
-    "denominator": "ACCOUNT_VALUE",
-    "denominatorDetail": "Investment Portfolio",
+    "measure": "BORROWINGS",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
     "limit": {
      "cmp": "LTE",
      "value": "20",
@@ -480,19 +471,45 @@
     "end": 181526,
     "exact": "up to 20%"
    },
-   "flags": [
-    "AMBIGUITY_NOTED"
-   ]
+   "flags": []
   }
  ],
  "provisions": [
   {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 15,
+   "dayType": "UNSTATED",
+   "anchor": "DISCOVERY",
+   "statement": "A material breach of the Guidelines is Greenlight Re Cause if not cured within fifteen days of the earlier of awareness or written notice.",
+   "span": {
+    "docId": "GL-09",
+    "start": 18075,
+    "end": 18478,
+    "exact": "a material breach by the General Partner or the Investment Advisor of the Greenlight Re Guidelines, if such breach is not cured within fifteen days following the earlier of (i) the date that the General Partner or the Investment Advisor becomes aware of such breach and (ii) the date on which the General Partner or the Investment Advisor receives written notification of such breach from Greenlight Re;"
+   }
+  },
+  {
    "kind": "APPROVAL",
-   "appliesTo": "Greenlight Re leverage extended periods",
+   "appliesTo": "ALL_GUIDELINES",
    "days": null,
    "dayType": null,
    "anchor": null,
-   "statement": "Excluding secondary hedging investments from leverage calculations requires approval from Greenlight Re's CFO.",
+   "statement": "The General Partner may not effect transactions violating a Limited Partner's Guidelines except as approved in writing by Greenlight Re or GRIL.",
+   "span": {
+    "docId": "GL-09",
+    "start": 84952,
+    "end": 85210,
+    "exact": "The General Partner shall not, except as otherwise approved by Greenlight Re or GRIL in writing, effect any investment transactions which would cause the Assets included in a Limited Partner’s Investment Portfolio to violate such Limited Partner’s Guidelines"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Greenlight Re - Hedge exclusion from leverage cap",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Excluding secondary hedging investments from leverage requires approval of Greenlight Re's CFO.",
    "span": {
     "docId": "GL-09",
     "start": 179371,
@@ -503,15 +520,15 @@
   {
    "kind": "REPORT",
    "appliesTo": "ALL_GUIDELINES",
-   "days": null,
-   "dayType": null,
-   "anchor": null,
-   "statement": "Greenlight Re requires the Investment Advisor to re-evaluate positions and provide monthly portfolio reports.",
+   "days": 30,
+   "dayType": "UNSTATED",
+   "anchor": "NOTICE",
+   "statement": "On request (not more than quarterly), the General Partner must certify compliance with the Guidelines within 30 days.",
    "span": {
     "docId": "GL-09",
-    "start": 178474,
-    "end": 178756,
-    "exact": "Greenlight Re will require the Investment Advisor to re-evaluate each position in its Investment Portfolio and to monitor changes in intrinsic value and trading value and provide monthly reports on its Investment Portfolio to Greenlight Re as Greenlight Re may reasonably determine."
+    "start": 154374,
+    "end": 154730,
+    "exact": "Within 30 days after receiving a written request for such certification from a Limited Partner, which shall not be requested more than once during any quarter, the General Partner shall deliver to the Limited Partners a written certification that the General Partner and the Investment Advisor have complied in all material respects with (i) the Guidelines"
    }
   }
  ],

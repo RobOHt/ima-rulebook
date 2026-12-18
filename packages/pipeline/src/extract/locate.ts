@@ -64,7 +64,7 @@ function mergeRanges(ranges: Array<[number, number]>): Array<[number, number]> {
   return merged;
 }
 
-export function locate(text: string, budget = 60_000): Excerpt {
+export function locate(text: string, budget = 250_000): Excerpt {
   if (text.length <= budget) return { text, ranges: [[0, text.length]], whole: true };
 
   const lines = splitLines(text);

@@ -1,148 +1,36 @@
 {
  "docId": "GL-05",
  "model": "claude-sonnet-5-5",
- "cacheKey": "a5755c54b66499e826e2add7e44e5431e4f6959ea59182d461cc2ebcc225c5a8",
+ "cacheKey": "6767cb98f66ca30dd8638c2c8998da322e7bf48344804fd76e6ecd6e4dabd93e",
  "cached": false,
- "costUsd": 0.1273797,
- "durationMs": 37067,
- "inputTokens": 21063,
- "outputTokens": 7846,
- "excerptChars": 31480,
- "whole": false,
+ "costUsd": 0.22551780000000002,
+ "durationMs": 35958,
+ "inputTokens": 46285,
+ "outputTokens": 7319,
+ "excerptChars": 110392,
+ "whole": true,
  "ranges": [
   [
    0,
-   4000
-  ],
-  [
-   7457,
-   7496
-  ],
-  [
-   9639,
-   10712
-  ],
-  [
-   10790,
-   11933
-  ],
-  [
-   12809,
-   13919
-  ],
-  [
-   13924,
-   14060
-  ],
-  [
-   15708,
-   16653
-  ],
-  [
-   19457,
-   19520
-  ],
-  [
-   22525,
-   23080
-  ],
-  [
-   23106,
-   24123
-  ],
-  [
-   26255,
-   26543
-  ],
-  [
-   27197,
-   27552
-  ],
-  [
-   32862,
-   34227
-  ],
-  [
-   54418,
-   56229
-  ],
-  [
-   61788,
-   68960
-  ],
-  [
-   74307,
-   76282
-  ],
-  [
-   76644,
-   76937
-  ],
-  [
-   82563,
-   82590
-  ],
-  [
-   82607,
-   82641
-  ],
-  [
-   82643,
-   82758
-  ],
-  [
-   82915,
-   83410
-  ],
-  [
-   83445,
-   83779
-  ],
-  [
-   84975,
-   85766
-  ],
-  [
-   85903,
-   87650
-  ],
-  [
-   103234,
-   103630
-  ],
-  [
-   104580,
-   105257
-  ],
-  [
-   105508,
-   106082
-  ],
-  [
-   106095,
-   107817
-  ],
-  [
-   108023,
-   108700
+   110392
   ]
  ],
  "output": {
   "document": {
    "kind": "AMENDED_AND_RESTATED",
-   "title": "Amended and Restated Agreement among Greenlight Reinsurance, Ltd., Greenlight Reinsurance Ireland, Ltd., Greenlight Capital Re, Ltd. and DME Advisors, LP",
+   "title": "Amended and Restated Agreement by and among Greenlight Reinsurance, Ltd., Greenlight Reinsurance Ireland, Ltd., Greenlight Capital Re, Ltd. (for limited purposes) and DME Advisors, LP",
    "datedAsOf": "2010-08-31",
    "effectiveFrom": "2010-08-31",
    "effectiveQuote": "“Effective Date” means August 31, 2010.",
    "effectiveTo": null,
    "effectiveToQuote": null,
    "guidelineEffect": "REPLACES_ALL",
-   "guidelineEffectQuote": "the parties to the Original Agreement desire to amend and restate the Original Agreement to have GRIL join as a Participant (as defined below);",
-   "priorInstruments": "Agreement of January 1, 2008 among Greenlight Re, DME and Greenlight Capital Re, as amended by Amendment No. 1 dated as of February 20, 2009 (the Original Agreement)"
+   "guidelineEffectQuote": "each of the parties hereto agrees that each and every such prior agreement is terminated and replaced in its entirety by the rights created by this Agreement.",
+   "priorInstruments": "Original joint venture agreement of January 1, 2008, as amended by Amendment No. 1 dated February 20, 2009"
   },
   "rules": [
    {
-    "title": "Greenlight Re: composition of investments minimum",
+    "title": "Greenlight Re: Publicly traded/OECD/cash/gold minimum",
     "kind": "BUCKET",
     "accountScope": "Greenlight Re",
     "subject": "OTHER",
@@ -170,12 +58,12 @@
     "windowDayType": null,
     "statement": null,
     "timing": "UNSTATED",
-    "quote": "At least 80% of the assets in the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, cash, cash equivalents and gold.",
+    "quote": "Composition of Investments: At least 80% of the assets in the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, cash, cash equivalents and gold.",
     "thresholdQuote": "At least 80%",
     "ambiguity": null
    },
    {
-    "title": "Greenlight Re: private equity maximum",
+    "title": "Greenlight Re: Private equity maximum",
     "kind": "BUCKET",
     "accountScope": "Greenlight Re",
     "subject": "PRIVATE_OR_RESTRICTED",
@@ -208,7 +96,7 @@
     "ambiguity": null
    },
    {
-    "title": "Greenlight Re: single investment concentration",
+    "title": "Greenlight Re: Single investment concentration",
     "kind": "CONCENTRATION",
     "accountScope": "Greenlight Re",
     "subject": null,
@@ -239,12 +127,12 @@
     "windowDayType": null,
     "statement": null,
     "timing": "UNSTATED",
-    "quote": "Other than cash, cash equivalents and United States government obligations, no single investment in the investment portfolio will constitute more than 20% of the portfolio.",
+    "quote": "Concentration of Investments: Other than cash, cash equivalents and United States government obligations, no single investment in the investment portfolio will constitute more than 20% of the portfolio.",
     "thresholdQuote": "more than 20% of the portfolio",
     "ambiguity": null
    },
    {
-    "title": "Greenlight Re: borrowings for extended periods",
+    "title": "Greenlight Re: Borrowing for extended periods",
     "kind": "LEVERAGE",
     "accountScope": "Greenlight Re",
     "subject": null,
@@ -254,8 +142,8 @@
     "universe": null,
     "exempt": [],
     "n": null,
-    "denominator": null,
-    "denominatorDetail": null,
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "investment portfolio",
     "cmp": "LTE",
     "value": "5",
     "unit": "PERCENT",
@@ -272,12 +160,12 @@
     "windowDayType": null,
     "statement": null,
     "timing": "CONTINUOUS",
-    "quote": "The investment portfolio may not employ greater than 5% indebtedness for borrowed money, including net margin balances, for extended time periods.",
+    "quote": "Leverage: The investment portfolio may not employ greater than 5% indebtedness for borrowed money, including net margin balances, for extended time periods.",
     "thresholdQuote": "greater than 5%",
-    "ambiguity": "Base of the percentage is not stated."
+    "ambiguity": "Percentage base not stated; 'extended time periods' undefined."
    },
    {
-    "title": "Greenlight Re: net margin leverage short periods",
+    "title": "Greenlight Re: Short-term net margin leverage",
     "kind": "LEVERAGE",
     "accountScope": "Greenlight Re",
     "subject": null,
@@ -287,7 +175,7 @@
     "universe": null,
     "exempt": [],
     "n": null,
-    "denominator": null,
+    "denominator": "UNSTATED",
     "denominatorDetail": null,
     "cmp": "LTE",
     "value": "20",
@@ -299,18 +187,18 @@
     "ratingUnrated": null,
     "averageMethod": null,
     "metric": null,
-    "leverageMeasure": "BORROWINGS",
+    "leverageMeasure": "NET_EXPOSURE",
     "windowMaxDays": 30,
     "windowOutOfDays": null,
     "windowDayType": "UNSTATED",
     "statement": null,
-    "timing": "UNSTATED",
+    "timing": "CONTINUOUS",
     "quote": "DME may use, in the normal course of business, an aggregate of up to 20% net margin leverage for periods of less than 30 days.",
-    "thresholdQuote": "up to 20% net margin leverage",
-    "ambiguity": "Base of the percentage is not stated."
+    "thresholdQuote": "up to 20%",
+    "ambiguity": "Day type not stated; leverage measured as net margin."
    },
    {
-    "title": "GRIL: composition of investments minimum",
+    "title": "GRIL: Publicly traded/OECD/cash/gold minimum",
     "kind": "BUCKET",
     "accountScope": "GRIL",
     "subject": "OTHER",
@@ -338,12 +226,12 @@
     "windowDayType": null,
     "statement": null,
     "timing": "UNSTATED",
-    "quote": "At least 80% of the assets in the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, cash, cash equivalents and gold.",
+    "quote": "Composition of Investments: At least 80% of the assets in the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, cash, cash equivalents and gold.",
     "thresholdQuote": "At least 80%",
     "ambiguity": null
    },
    {
-    "title": "GRIL: private equity maximum",
+    "title": "GRIL: Private equity maximum",
     "kind": "BUCKET",
     "accountScope": "GRIL",
     "subject": "PRIVATE_OR_RESTRICTED",
@@ -376,7 +264,7 @@
     "ambiguity": null
    },
    {
-    "title": "GRIL: single investment concentration",
+    "title": "GRIL: Single investment concentration",
     "kind": "CONCENTRATION",
     "accountScope": "GRIL",
     "subject": null,
@@ -407,12 +295,12 @@
     "windowDayType": null,
     "statement": null,
     "timing": "UNSTATED",
-    "quote": "(1) no single investment in the investment portfolio will constitute more than 10% of the portfolio,",
+    "quote": "Other than cash or cash equivalents and United States government obligations, (1) no single investment in the investment portfolio will constitute more than 10% of the portfolio,",
     "thresholdQuote": "more than 10% of the portfolio",
     "ambiguity": null
    },
    {
-    "title": "GRIL: ten largest investments",
+    "title": "GRIL: Top 10 investments",
     "kind": "TOP_N_CONCENTRATION",
     "accountScope": "GRIL",
     "subject": null,
@@ -444,11 +332,11 @@
     "statement": null,
     "timing": "UNSTATED",
     "quote": "(2) the 10 largest investments shall not constitute greater than 50% of the total investment portfolio,",
-    "thresholdQuote": "greater than 50% of the total investment portfolio",
+    "thresholdQuote": "greater than 50%",
     "ambiguity": null
    },
    {
-    "title": "GRIL: minimum 50 securities",
+    "title": "GRIL: Minimum 50 securities",
     "kind": "MIN_DISTINCT",
     "accountScope": "GRIL",
     "subject": null,
@@ -456,10 +344,7 @@
     "subjectDetail": "debt or equity securities of publicly traded companies (or their subsidiaries)",
     "groupBy": "SINGLE_INVESTMENT",
     "universe": "ALL_INVESTMENTS",
-    "exempt": [
-     "CASH_AND_EQUIVALENTS",
-     "US_GOVERNMENT_AND_AGENCY"
-    ],
+    "exempt": [],
     "n": 50,
     "denominator": null,
     "denominatorDetail": null,
@@ -484,9 +369,75 @@
     "ambiguity": null
    },
    {
-    "title": "GRIL: liquidity",
-    "kind": "QUALITATIVE",
+    "title": "GRIL: Borrowing for extended periods",
+    "kind": "LEVERAGE",
     "accountScope": "GRIL",
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "investment portfolio",
+    "cmp": "LTE",
+    "value": "5",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": "BORROWINGS",
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "CONTINUOUS",
+    "quote": "Leverage: The investment portfolio may not employ greater than 5% indebtedness for borrowed money, including net margin balances, for extended time periods.",
+    "thresholdQuote": "greater than 5%",
+    "ambiguity": "Percentage base not stated; 'extended time periods' undefined."
+   },
+   {
+    "title": "GRIL: Short-term net margin leverage",
+    "kind": "LEVERAGE",
+    "accountScope": "GRIL",
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "cmp": "LTE",
+    "value": "20",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": "NET_EXPOSURE",
+    "windowMaxDays": 30,
+    "windowOutOfDays": null,
+    "windowDayType": "UNSTATED",
+    "statement": null,
+    "timing": "CONTINUOUS",
+    "quote": "DME may use, in the normal course of business, an aggregate of up to 20% net margin leverage for periods of less than 30 days.",
+    "thresholdQuote": "up to 20%",
+    "ambiguity": "Day type not stated; leverage measured as net margin."
+   },
+   {
+    "title": "Avoid US trade or business / US real property interests",
+    "kind": "QUALITATIVE",
+    "accountScope": null,
     "subject": null,
     "subjects": [],
     "subjectDetail": null,
@@ -510,16 +461,16 @@
     "windowMaxDays": null,
     "windowOutOfDays": null,
     "windowDayType": null,
-    "statement": "Assets must be invested so that GRIL reasonably expects to meet its liabilities as they become due.",
+    "statement": "DME must use commercially reasonable efforts to avoid activities or investments that would cause Greenlight Re or GRIL to be treated as engaged in a U.S. trade or business, including assets not qualifying for the trading safe harbor or that are US real property interests.",
     "timing": "UNSTATED",
-    "quote": "Assets will be invested in such fashion that GRIL has a reasonable expectation that it can meet any of its liabilities as they become due.",
+    "quote": "Notwithstanding anything to the contrary in this Agreement, DME shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause Greenlight Re or GRIL to be treated as engaged in a U.S. trade or business for U.S. federal income tax purposes, including investing in any asset that (i) does not qualify for the trading safe harbor provided in Section 864(b)(2) of the Code and the Treasury Regulations promulgated thereunder, or (ii) would be considered a United States real property interest for purposes of Section 897 of the Code.",
     "thresholdQuote": null,
     "ambiguity": null
    },
    {
-    "title": "GRIL: borrowings for extended periods",
-    "kind": "LEVERAGE",
-    "accountScope": "GRIL",
+    "title": "Principal transactions require Board consent",
+    "kind": "QUALITATIVE",
+    "accountScope": null,
     "subject": null,
     "subjects": [],
     "subjectDetail": null,
@@ -529,9 +480,9 @@
     "n": null,
     "denominator": null,
     "denominatorDetail": null,
-    "cmp": "LTE",
-    "value": "5",
-    "unit": "PERCENT",
+    "cmp": null,
+    "value": null,
+    "unit": null,
     "approvalAbove": null,
     "eligibilityMode": null,
     "ratingMinimum": null,
@@ -539,20 +490,20 @@
     "ratingUnrated": null,
     "averageMethod": null,
     "metric": null,
-    "leverageMeasure": "BORROWINGS",
+    "leverageMeasure": null,
     "windowMaxDays": null,
     "windowOutOfDays": null,
     "windowDayType": null,
-    "statement": null,
-    "timing": "CONTINUOUS",
-    "quote": "The investment portfolio may not employ greater than 5% indebtedness for borrowed money, including net margin balances, for extended time periods.",
-    "thresholdQuote": "greater than 5%",
-    "ambiguity": "Base of the percentage is not stated."
+    "statement": "DME may not buy assets from or sell assets to DME or its managed accounts without the applicable Board's prior written consent, though after-the-fact ratification cures failure to obtain it.",
+    "timing": "UNSTATED",
+    "quote": "provided, however, that DME shall not, without the prior written consent of the applicable Board, purchase pursuant to this Agreement any Asset from, or sell pursuant to this Agreement, any Asset to, DME or any Managed Account which DME or an Affiliate is the investment advisor to or is otherwise a beneficial owner of;",
+    "thresholdQuote": null,
+    "ambiguity": null
    },
    {
-    "title": "GRIL: net margin leverage short periods",
-    "kind": "LEVERAGE",
-    "accountScope": "GRIL",
+    "title": "Pledge limited to percentage interest",
+    "kind": "QUALITATIVE",
+    "accountScope": null,
     "subject": null,
     "subjects": [],
     "subjectDetail": null,
@@ -562,9 +513,9 @@
     "n": null,
     "denominator": null,
     "denominatorDetail": null,
-    "cmp": "LTE",
-    "value": "20",
-    "unit": "PERCENT",
+    "cmp": null,
+    "value": null,
+    "unit": null,
     "approvalAbove": null,
     "eligibilityMode": null,
     "ratingMinimum": null,
@@ -572,15 +523,15 @@
     "ratingUnrated": null,
     "averageMethod": null,
     "metric": null,
-    "leverageMeasure": "BORROWINGS",
-    "windowMaxDays": 30,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
     "windowOutOfDays": null,
-    "windowDayType": "UNSTATED",
-    "statement": null,
+    "windowDayType": null,
+    "statement": "Greenlight Re and GRIL may not pledge more than their percentage interest in any Assets.",
     "timing": "UNSTATED",
-    "quote": "DME may use, in the normal course of business, an aggregate of up to 20% net margin leverage for periods of less than 30 days.",
-    "thresholdQuote": "up to 20% net margin leverage",
-    "ambiguity": "Base of the percentage is not stated."
+    "quote": "Each of Greenlight Re and GRIL agrees not to pledge more than its percentage interest in any Assets.",
+    "thresholdQuote": null,
+    "ambiguity": null
    }
   ],
   "provisions": [
@@ -590,26 +541,8 @@
     "days": 15,
     "dayType": "UNSTATED",
     "anchor": "DISCOVERY",
-    "statement": "A breach of the applicable Guidelines by DME gives rise to liability if not cured within 15 days of the earlier of DME becoming aware of it or receiving written notice.",
-    "quote": "(iii) for breaches of the applicable Guidelines by DME which are not cured within 15 days of the earlier of (x) the date on which DME becomes aware of such breach, and (y) the date on which DME receives a written notice of such breach from a Participant or an authorized representative of a Participant;"
-   },
-   {
-    "kind": "CURE",
-    "appliesTo": "ALL_GUIDELINES",
-    "days": 15,
-    "dayType": "UNSTATED",
-    "anchor": "DISCOVERY",
-    "statement": "A material breach of the Greenlight Re Guidelines is Greenlight Re Cause only if not cured within 15 days of the earlier of DME's awareness or written notification.",
+    "statement": "A material breach of the Guidelines is a termination cause only if not cured within 15 days of the earlier of DME becoming aware or receiving written notice.",
     "quote": "(iii) a material breach by DME of the Greenlight Re Guidelines, if such breach is not cured within fifteen (15) days following the earlier of (a) the date that DME becomes aware of such breach and (b) the date on which DME receives written notification of such breach from Greenlight Re"
-   },
-   {
-    "kind": "CURE",
-    "appliesTo": "ALL_GUIDELINES",
-    "days": 15,
-    "dayType": "UNSTATED",
-    "anchor": "DISCOVERY",
-    "statement": "A material breach of the GRIL Guidelines is GRIL Cause only if not cured within 15 days of the earlier of DME's awareness or written notification.",
-    "quote": "(iii) a material breach by DME of the GRIL Guidelines, if such breach is not cured within fifteen (15) days following the earlier of (a) the date that DME becomes aware of such breach and (b) the date on which DME receives written notification of such breach from GRIL"
    },
    {
     "kind": "APPROVAL",
@@ -617,17 +550,17 @@
     "days": null,
     "dayType": null,
     "anchor": null,
-    "statement": "DME may effect transactions inconsistent with the Guidelines only if Greenlight Re or GRIL approves in writing.",
+    "statement": "DME may not make transactions inconsistent with the Guidelines except as approved in writing by Greenlight Re or GRIL.",
     "quote": "DME shall not, except as otherwise approved by Greenlight Re or GRIL in writing, effect any investment transactions for the accounts of such Participant that are inconsistent with the Guidelines applicable to such Participant"
    },
    {
-    "kind": "REPORT",
+    "kind": "MEASUREMENT_BASIS",
     "appliesTo": "ALL_GUIDELINES",
     "days": null,
     "dayType": null,
     "anchor": null,
-    "statement": "Greenlight Re requires DME to re-evaluate each position and provide monthly portfolio reports.",
-    "quote": "Monitoring: Greenlight Re will require DME to re-evaluate each position in the investment portfolio and to monitor changes in intrinsic value and trading value and provide monthly reports on the investment portfolio to Greenlight Re as Greenlight Re may reasonably determine."
+    "statement": "Each Participant's Guidelines apply only to Assets in which it has an interest and only to the extent of its interest.",
+    "quote": "solely with respect to Assets in which Greenlight Re has an interest, and only to the extent of Greenlight Re’s interest in each such Asset"
    },
    {
     "kind": "REPORT",
@@ -635,8 +568,8 @@
     "days": null,
     "dayType": null,
     "anchor": null,
-    "statement": "GRIL requires DME to re-evaluate each position and provide monthly portfolio reports.",
-    "quote": "Monitoring: GRIL will require DME to re-evaluate each position in the investment portfolio and to monitor changes in intrinsic value and trading value and provide monthly reports on the investment portfolio to GRIL as GRIL may reasonably determine."
+    "statement": "DME must re-evaluate positions and provide monthly portfolio reports to Greenlight Re as it may reasonably determine.",
+    "quote": "Greenlight Re will require DME to re-evaluate each position in the investment portfolio and to monitor changes in intrinsic value and trading value and provide monthly reports on the investment portfolio to Greenlight Re as Greenlight Re may reasonably determine."
    }
   ]
  }

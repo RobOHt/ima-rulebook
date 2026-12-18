@@ -1,7 +1,7 @@
 {
  "docId": "GL-14",
  "kind": "AMENDED_AND_RESTATED",
- "title": "SOLASGLAS INVESTMENTS, LP Second Amended and Restated Exempted Limited Partnership Agreement",
+ "title": "Solasglas Investments, LP Second Amended and Restated Exempted Limited Partnership Agreement",
  "datedAsOf": "2021-01-07",
  "effectiveFrom": "2021-01-01",
  "effectiveTo": null,
@@ -12,17 +12,17 @@
   "exact": "Dated January 7, 2021, effective as of January 1, 2021"
  },
  "guidelineEffect": "REPLACES_ALL",
- "priorInstruments": "A&R Agreement of September 1, 2018 (amending the Initial Agreement), as amended by Amendment No. 1 and letter agreements",
+ "priorInstruments": "A&R Agreement of Sept 1, 2018 (amending the Initial Agreement), as amended by Amendment No. 1 and letter agreements",
  "rules": [
   {
    "docId": "GL-14",
-   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN@greenlight-re",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-of-publicly-traded-com/MIN@greenlight-re",
    "accountScope": "Greenlight Re",
-   "title": "Greenlight Re composition: 80% in public securities, cash, gold",
+   "title": "Greenlight Re composition: 80% in public/OECD securities, cash, gold",
    "spec": {
     "kind": "BUCKET",
     "subject": "OTHER",
-    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income country governments, cash, cash equivalents and gold",
+    "subjectDetail": "Debt or equity securities of publicly traded companies and OECD high income governments, cash, cash equivalents and gold",
     "denominator": "ACCOUNT_VALUE",
     "denominatorDetail": "of the assets in its Investment Portfolio",
     "limit": {
@@ -34,9 +34,9 @@
    "timing": "UNSTATED",
    "span": {
     "docId": "GL-14",
-    "start": 179312,
+    "start": 179283,
     "end": 179662,
-    "exact": "At least 80% of the assets in its Investment Portfolio (as defined in the Limited Partnership Agreement) will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of the Organization of Economic Co-operation and Development high income countries, cash, cash equivalents and gold."
+    "exact": "•Composition of Investments: At least 80% of the assets in its Investment Portfolio (as defined in the Limited Partnership Agreement) will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of the Organization of Economic Co-operation and Development high income countries, cash, cash equivalents and gold."
    },
    "thresholdSpan": {
     "docId": "GL-14",
@@ -103,14 +103,14 @@
    "timing": "UNSTATED",
    "span": {
     "docId": "GL-14",
-    "start": 179830,
+    "start": 179799,
     "end": 180019,
-    "exact": "Other than cash, cash equivalents and United States government obligations and gold, no single investment in its Investment Portfolio will constitute more than 10% of Greenlight Re Surplus."
+    "exact": "•Concentration of Investments: Other than cash, cash equivalents and United States government obligations and gold, no single investment in its Investment Portfolio will constitute more than 10% of Greenlight Re Surplus."
    },
    "thresholdSpan": {
     "docId": "GL-14",
-    "start": 179980,
-    "end": 179993,
+    "start": 179666,
+    "end": 179679,
     "exact": "more than 10%"
    },
    "flags": [
@@ -125,8 +125,8 @@
    "spec": {
     "kind": "LEVERAGE",
     "measure": "GROSS_EXPOSURE",
-    "denominator": "OTHER",
-    "denominatorDetail": "its Investment Portfolio",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of its Investment Portfolio",
     "limit": {
      "cmp": "LTE",
      "value": "110",
@@ -151,306 +151,34 @@
   },
   {
    "docId": "GL-14",
-   "key": "QUALITATIVE/greenlight-re-leverage-exclusion-cap-10-of-gross@greenlight-re",
+   "key": "QUALITATIVE/greenlight-re-no-new-long-investments-when-over-@greenlight-re",
    "accountScope": "Greenlight Re",
-   "title": "Greenlight Re leverage exclusion cap 10% of gross exposure",
+   "title": "Greenlight Re no new long investments when over 100%",
    "spec": {
     "kind": "QUALITATIVE",
-    "statement": "Secondary hedging investments may be excluded from leverage only with Greenlight Re CFO approval, and no more than 10% of gross exposure may be excluded."
-   },
-   "timing": "UNSTATED",
-   "span": {
-    "docId": "GL-14",
-    "start": 181344,
-    "end": 181529,
-    "exact": "Such authority is limited such that no more than 10% of gross exposure may be excluded from leverage calculations and may be netted from the primary investment for concentration limits."
-   },
-   "thresholdSpan": {
-    "docId": "GL-14",
-    "start": 181380,
-    "end": 181414,
-    "exact": "no more than 10% of gross exposure"
-   },
-   "flags": []
-  },
-  {
-   "docId": "GL-14",
-   "key": "QUALITATIVE/greenlight-re-investment-portfolio-cap",
-   "accountScope": null,
-   "title": "Greenlight Re Investment Portfolio cap",
-   "spec": {
-    "kind": "QUALITATIVE",
-    "statement": "Each Partner's Investment Portfolio may not exceed its surplus multiplied by the Investment Cap, with excess designated as Designated Securities."
-   },
-   "timing": "UNSTATED",
-   "span": {
-    "docId": "GL-14",
-    "start": 87758,
-    "end": 88092,
-    "exact": "The Investment Portfolio of each Partner will not exceed the product of (a) such Partner’s surplus (Greenlight Re Surplus or GRIL Surplus, as the case may be) multiplied by (b) the Investment Cap, and the General Partner will designate any portion of a Partner’s Investment Portfolio as Designated Securities to effectuate such limit."
-   },
-   "thresholdSpan": null,
-   "flags": [
-    "AMBIGUITY_NOTED"
-   ]
-  },
-  {
-   "docId": "GL-14",
-   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN@gril",
-   "accountScope": "GRIL",
-   "title": "GRIL composition: 80% in public securities, cash, gold",
-   "spec": {
-    "kind": "BUCKET",
-    "subject": "OTHER",
-    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income country governments, cash, cash equivalents and gold",
-    "denominator": "ACCOUNT_VALUE",
-    "denominatorDetail": "of the assets in its Investment Portfolio",
-    "limit": {
-     "cmp": "GTE",
-     "value": "80",
-     "unit": "PERCENT"
-    }
-   },
-   "timing": "UNSTATED",
-   "span": {
-    "docId": "GL-14",
-    "start": 179312,
-    "end": 179662,
-    "exact": "At least 80% of the assets in its Investment Portfolio (as defined in the Limited Partnership Agreement) will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of the Organization of Economic Co-operation and Development high income countries, cash, cash equivalents and gold."
-   },
-   "thresholdSpan": {
-    "docId": "GL-14",
-    "start": 179312,
-    "end": 179324,
-    "exact": "At least 80%"
-   },
-   "flags": []
-  },
-  {
-   "docId": "GL-14",
-   "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX@gril",
-   "accountScope": "GRIL",
-   "title": "GRIL private equity cap",
-   "spec": {
-    "kind": "BUCKET",
-    "subject": "PRIVATE_OR_RESTRICTED",
-    "subjectDetail": "private equity securities",
-    "denominator": "CLIENT_SURPLUS",
-    "denominatorDetail": "of GRIL Surplus",
-    "limit": {
-     "cmp": "LTE",
-     "value": "10",
-     "unit": "PERCENT"
-    }
-   },
-   "timing": "UNSTATED",
-   "span": {
-    "docId": "GL-14",
-    "start": 181986,
-    "end": 182111,
-    "exact": "No more than 10% of GRIL Surplus (as defined in the Limited Partnership Agreement) will be held in private equity securities."
-   },
-   "thresholdSpan": {
-    "docId": "GL-14",
-    "start": 181986,
-    "end": 182002,
-    "exact": "No more than 10%"
-   },
-   "flags": []
-  },
-  {
-   "docId": "GL-14",
-   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@gril",
-   "accountScope": "GRIL",
-   "title": "GRIL single investment concentration",
-   "spec": {
-    "kind": "CONCENTRATION",
-    "groupBy": "SINGLE_INVESTMENT",
-    "universe": "ALL_INVESTMENTS",
-    "exempt": [
-     "CASH_AND_EQUIVALENTS",
-     "US_GOVERNMENT_AND_AGENCY"
-    ],
-    "denominator": "CLIENT_SURPLUS",
-    "denominatorDetail": "of GRIL Surplus",
-    "limit": {
-     "cmp": "LTE",
-     "value": "7.5",
-     "unit": "PERCENT"
-    },
-    "approvalAbove": null
-   },
-   "timing": "UNSTATED",
-   "span": {
-    "docId": "GL-14",
-    "start": 182144,
-    "end": 182572,
-    "exact": "Other than cash or cash equivalents and United States government obligations, (1) no single investment in its Investment Portfolio will constitute more than 7.5% of GRIL Surplus, (2) the 10 largest investments shall not constitute greater than 40% of GRIL Surplus, and (3) its Investment Portfolio shall at all times be comprised of a minimum of 50 debt or equity securities of publicly traded companies (or their subsidiaries)."
-   },
-   "thresholdSpan": {
-    "docId": "GL-14",
-    "start": 182291,
-    "end": 182321,
-    "exact": "more than 7.5% of GRIL Surplus"
-   },
-   "flags": []
-  },
-  {
-   "docId": "GL-14",
-   "key": "TOP_N/SINGLE_INVESTMENT/10@gril",
-   "accountScope": "GRIL",
-   "title": "GRIL top 10 investments",
-   "spec": {
-    "kind": "TOP_N_CONCENTRATION",
-    "groupBy": "SINGLE_INVESTMENT",
-    "n": 10,
-    "denominator": "CLIENT_SURPLUS",
-    "denominatorDetail": "of GRIL Surplus",
-    "limit": {
-     "cmp": "LTE",
-     "value": "40",
-     "unit": "PERCENT"
-    }
-   },
-   "timing": "UNSTATED",
-   "span": {
-    "docId": "GL-14",
-    "start": 182144,
-    "end": 182572,
-    "exact": "Other than cash or cash equivalents and United States government obligations, (1) no single investment in its Investment Portfolio will constitute more than 7.5% of GRIL Surplus, (2) the 10 largest investments shall not constitute greater than 40% of GRIL Surplus, and (3) its Investment Portfolio shall at all times be comprised of a minimum of 50 debt or equity securities of publicly traded companies (or their subsidiaries)."
-   },
-   "thresholdSpan": {
-    "docId": "GL-14",
-    "start": 182375,
-    "end": 182407,
-    "exact": "greater than 40% of GRIL Surplus"
-   },
-   "flags": []
-  },
-  {
-   "docId": "GL-14",
-   "key": "MIN_DISTINCT/ISSUE@gril",
-   "accountScope": "GRIL",
-   "title": "GRIL minimum 50 securities",
-   "spec": {
-    "kind": "MIN_DISTINCT",
-    "groupBy": "ISSUE",
-    "limit": {
-     "cmp": "GTE",
-     "value": "50",
-     "unit": "COUNT"
-    }
+    "statement": "No new investments increasing net long exposure may be made when Greenlight Re's pro rata share of Assets (excluding cash equivalents) exceeds its Investment Portfolio."
    },
    "timing": "CONTINUOUS",
    "span": {
     "docId": "GL-14",
-    "start": 182144,
-    "end": 182572,
-    "exact": "Other than cash or cash equivalents and United States government obligations, (1) no single investment in its Investment Portfolio will constitute more than 7.5% of GRIL Surplus, (2) the 10 largest investments shall not constitute greater than 40% of GRIL Surplus, and (3) its Investment Portfolio shall at all times be comprised of a minimum of 50 debt or equity securities of publicly traded companies (or their subsidiaries)."
-   },
-   "thresholdSpan": {
-    "docId": "GL-14",
-    "start": 182477,
-    "end": 182492,
-    "exact": "a minimum of 50"
-   },
-   "flags": []
-  },
-  {
-   "docId": "GL-14",
-   "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES@gril",
-   "accountScope": "GRIL",
-   "title": "GRIL credit default swap sales prohibited",
-   "spec": {
-    "kind": "ELIGIBILITY",
-    "mode": "PROHIBIT",
-    "subjects": [
-     "DERIVATIVES"
-    ],
-    "subjectDetail": "sale of credit default swaps"
-   },
-   "timing": "UNSTATED",
-   "span": {
-    "docId": "GL-14",
-    "start": 183116,
-    "end": 183163,
-    "exact": "The sale of credit default swaps is prohibited."
+    "start": 180585,
+    "end": 180766,
+    "exact": "•Leverage: No new investments to increase net long exposure shall be made when Greenlight Re’s pro rata share of Assets (excluding cash equivalents) exceed its Investment Portfolio."
    },
    "thresholdSpan": null,
    "flags": []
-  },
-  {
-   "docId": "GL-14",
-   "key": "LEVERAGE/GROSS_EXPOSURE/MAX@gril",
-   "accountScope": "GRIL",
-   "title": "GRIL leverage cap 110%",
-   "spec": {
-    "kind": "LEVERAGE",
-    "measure": "GROSS_EXPOSURE",
-    "denominator": "OTHER",
-    "denominatorDetail": "its Investment Portfolio",
-    "limit": {
-     "cmp": "LTE",
-     "value": "110",
-     "unit": "PERCENT"
-    },
-    "window": null
-   },
-   "timing": "CONTINUOUS",
-   "span": {
-    "docId": "GL-14",
-    "start": 183338,
-    "end": 183461,
-    "exact": "In any event, GRIL’s pro rata share of Assets (excluding cash equivalents) may not exceed 110% of its Investment Portfolio."
-   },
-   "thresholdSpan": {
-    "docId": "GL-14",
-    "start": 183428,
-    "end": 183460,
-    "exact": "110% of its Investment Portfolio"
-   },
-   "flags": []
   }
  ],
- "provisions": [
-  {
-   "kind": "APPROVAL",
-   "appliesTo": "ALL_GUIDELINES",
-   "days": null,
-   "dayType": null,
-   "anchor": null,
-   "statement": "The General Partner may effect transactions violating a Limited Partner's Guidelines only if approved in writing by Greenlight Re or GRIL.",
-   "span": {
-    "docId": "GL-14",
-    "start": 87057,
-    "end": 87315,
-    "exact": "The General Partner shall not, except as otherwise approved by Greenlight Re or GRIL in writing, effect any investment transactions which would cause the Assets included in a Limited Partner’s Investment Portfolio to violate such Limited Partner’s Guidelines"
-   }
-  },
-  {
-   "kind": "EXCEPTION_PROCESS",
-   "appliesTo": "ALL_GUIDELINES",
-   "days": null,
-   "dayType": null,
-   "anchor": null,
-   "statement": "The General Partner may designate investments as Designated Securities to comply with Guidelines.",
-   "span": {
-    "docId": "GL-14",
-    "start": 87600,
-    "end": 87757,
-    "exact": "The General Partner may designate certain investments as Designated Securities in order to comply with the applicable Guidelines and investment restrictions."
-   }
-  }
- ],
+ "provisions": [],
  "disqualified": [
   {
-   "title": "Greenlight Re no new long exposure above Investment Portfolio",
-   "kind": "LEVERAGE",
-   "reason": "NUMBER_NOT_IN_QUOTE",
-   "detail": "value 100 not in quoted words",
+   "title": "Greenlight Re excluded secondary hedge investments cap",
+   "kind": "ABSOLUTE_AMOUNT",
+   "reason": "INCOMPLETE_SPEC",
+   "detail": "missing limit (cmp null, value null, unit null)",
    "candidate": {
-    "title": "Greenlight Re no new long exposure above Investment Portfolio",
-    "kind": "LEVERAGE",
+    "title": "Greenlight Re excluded secondary hedge investments cap",
+    "kind": "ABSOLUTE_AMOUNT",
     "accountScope": "Greenlight Re",
     "subject": null,
     "subjects": [],
@@ -459,11 +187,11 @@
     "universe": null,
     "exempt": [],
     "n": null,
-    "denominator": "OTHER",
-    "denominatorDetail": "its Investment Portfolio",
-    "cmp": "LTE",
-    "value": "100",
-    "unit": "PERCENT",
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
     "approvalAbove": null,
     "eligibilityMode": null,
     "ratingMinimum": null,
@@ -471,54 +199,15 @@
     "ratingUnrated": null,
     "averageMethod": null,
     "metric": null,
-    "leverageMeasure": "LONG_EXPOSURE",
+    "leverageMeasure": null,
     "windowMaxDays": null,
     "windowOutOfDays": null,
     "windowDayType": null,
     "statement": null,
-    "timing": "AT_PURCHASE",
-    "quote": "No new investments to increase net long exposure shall be made when Greenlight Re’s pro rata share of Assets (excluding cash equivalents) exceed its Investment Portfolio.",
-    "thresholdQuote": "exceed its Investment Portfolio",
-    "ambiguity": "Limit is implied at 100% of Investment Portfolio for new investments."
-   }
-  },
-  {
-   "title": "GRIL no new long exposure above Investment Portfolio",
-   "kind": "LEVERAGE",
-   "reason": "NUMBER_NOT_IN_QUOTE",
-   "detail": "value 100 not in quoted words",
-   "candidate": {
-    "title": "GRIL no new long exposure above Investment Portfolio",
-    "kind": "LEVERAGE",
-    "accountScope": "GRIL",
-    "subject": null,
-    "subjects": [],
-    "subjectDetail": null,
-    "groupBy": null,
-    "universe": null,
-    "exempt": [],
-    "n": null,
-    "denominator": "OTHER",
-    "denominatorDetail": "its Investment Portfolio",
-    "cmp": "LTE",
-    "value": "100",
-    "unit": "PERCENT",
-    "approvalAbove": null,
-    "eligibilityMode": null,
-    "ratingMinimum": null,
-    "ratingCombine": null,
-    "ratingUnrated": null,
-    "averageMethod": null,
-    "metric": null,
-    "leverageMeasure": "LONG_EXPOSURE",
-    "windowMaxDays": null,
-    "windowOutOfDays": null,
-    "windowDayType": null,
-    "statement": null,
-    "timing": "AT_PURCHASE",
-    "quote": "No new investments to increase net long exposure shall be made when GRIL’s pro rata share of Assets (excluding cash equivalents) exceed its Investment Portfolio.",
-    "thresholdQuote": "exceed its Investment Portfolio",
-    "ambiguity": "Limit is implied at 100% of Investment Portfolio for new investments."
+    "timing": "UNSTATED",
+    "quote": "x",
+    "thresholdQuote": null,
+    "ambiguity": null
    }
   }
  ],

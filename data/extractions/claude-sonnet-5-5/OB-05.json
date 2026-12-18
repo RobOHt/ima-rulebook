@@ -2,7 +2,7 @@
  "docId": "OB-05",
  "model": "claude-sonnet-5-5",
  "cacheKey": "1832b1ca951c4d7f4331f478a88d2629f4a25e583fd0abe57ebc0e569aa929f1",
- "cached": false,
+ "cached": true,
  "costUsd": 0.0827343,
  "durationMs": 18352,
  "inputTokens": 19984,

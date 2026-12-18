@@ -11,22 +11,56 @@
   "end": 273,
   "exact": "effective as of October 1, 2019 (the “Effective Date”)"
  },
- "guidelineEffect": "NO_GUIDELINE_CHANGE",
- "priorInstruments": "Amended and Restated Master Sub-Advisory Agreement dated as of April 1, 2014 (Prior Agreement)",
- "rules": [],
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Amended and Restated Master Sub-Advisory Agreement dated as of April 1, 2014 (the Prior Agreement)",
+ "rules": [
+  {
+   "docId": "AT-05",
+   "key": "QUALITATIVE/derivative-transactions-require-investment-manag",
+   "accountScope": null,
+   "title": "Derivative transactions require Investment Manager prior written consent",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Sub-Advisors may not enter into any derivative transactions, including for hedging, without the Investment Manager's prior written consent unless an Addendum allows it."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "AT-05",
+    "start": 14589,
+    "end": 15096,
+    "exact": "Unless otherwise allowed by an Addendum with respect to a particular Company, none of the Sub-Advisors shall enter into, whether in the name, and on behalf, of any Company or otherwise, any over-the-counter, exchange-traded and other derivative transactions (including any and all contracts or agreements related thereto and including for purposes of hedging) in respect of any Accounts without the prior written consent of the Investment Manager (which written consent may be conveyed via electronic mail)."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
  "provisions": [
   {
    "kind": "REPORT",
    "appliesTo": "ALL_GUIDELINES",
-   "days": 25,
+   "days": 15,
    "dayType": "CALENDAR",
    "anchor": "OCCURRENCE",
-   "statement": "Each Sub Advisor must give the Investment Manager a monthly exception report on securities whose Index status changed by upgrade, within 25 days of month end.",
+   "statement": "Sub-Advisors must provide a monthly compliance report within 15 days of month end showing compliance with the Agreement, Mandates and concentration limits.",
    "span": {
     "docId": "AT-05",
-    "start": 61478,
-    "end": 61830,
-    "exact": "Within 25 days of the end of each calendar month, each Sub Advisor shall provide the Investment Manager with an exception report (“Exception Report”) detailing specific securities owned in the portfolio with relevant characteristics (e.g. paramount, ratings, etc.) that had their Index status affected during the month by upgrade (departing the Index)."
+    "start": 63957,
+    "end": 64221,
+    "exact": "Within 15 days of the end of each month, Sub-Advisors shall provide a compliance report showing compliance with this Agreement and the Mandates, and to the extent of any express limitations or concentration limits, showing compliance with each of such limitations."
+   }
+  },
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Sub-Advisor must promptly notify the Investment Manager of events materially adversely affecting its ability to manage an Account.",
+   "span": {
+    "docId": "AT-05",
+    "start": 15507,
+    "end": 15806,
+    "exact": "Each Sub-Advisor shall promptly notify the Investment Manager upon its actual knowledge of the occurrence of any event which in the reasonable opinion of such Sub-Advisor would have a materially adverse impact on the ability of such Sub-Advisor to manage any Account sub-advised by such Sub-Advisor."
    }
   }
  ],

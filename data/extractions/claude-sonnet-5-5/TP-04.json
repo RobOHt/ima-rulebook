@@ -1,142 +1,18 @@
 {
  "docId": "TP-04",
  "model": "claude-sonnet-5-5",
- "cacheKey": "efd974afcc855b5f9858a9d00feac7f6881a081f7ade3ba050fd84294893013a",
+ "cacheKey": "606d4483466f99704e4b67d39f9c4703a1a008a0f35c5a15074b700fa7e2e371",
  "cached": false,
- "costUsd": 0.0839719,
- "durationMs": 11799,
- "inputTokens": 23830,
- "outputTokens": 2371,
- "excerptChars": 38000,
- "whole": false,
+ "costUsd": 0.3049615,
+ "durationMs": 17570,
+ "inputTokens": 75310,
+ "outputTokens": 3363,
+ "excerptChars": 192763,
+ "whole": true,
  "ranges": [
   [
    0,
-   4000
-  ],
-  [
-   4007,
-   4469
-  ],
-  [
-   4481,
-   5483
-  ],
-  [
-   5485,
-   5811
-  ],
-  [
-   5813,
-   6444
-  ],
-  [
-   6446,
-   6709
-  ],
-  [
-   7567,
-   7848
-  ],
-  [
-   8174,
-   8350
-  ],
-  [
-   8352,
-   8624
-  ],
-  [
-   8626,
-   8841
-  ],
-  [
-   8843,
-   9033
-  ],
-  [
-   10820,
-   11053
-  ],
-  [
-   18602,
-   18674
-  ],
-  [
-   21248,
-   21342
-  ],
-  [
-   24350,
-   24711
-  ],
-  [
-   34992,
-   35076
-  ],
-  [
-   36462,
-   36842
-  ],
-  [
-   43818,
-   44049
-  ],
-  [
-   44108,
-   51036
-  ],
-  [
-   54827,
-   57583
-  ],
-  [
-   72224,
-   72537
-  ],
-  [
-   98872,
-   100372
-  ],
-  [
-   103013,
-   108663
-  ],
-  [
-   115683,
-   115907
-  ],
-  [
-   124546,
-   125418
-  ],
-  [
-   143907,
-   148868
-  ],
-  [
-   160094,
-   160472
-  ],
-  [
-   175311,
-   176675
-  ],
-  [
-   176677,
-   177536
-  ],
-  [
-   182632,
-   183047
-  ],
-  [
-   183049,
-   183365
-  ],
-  [
-   185967,
-   187550
+   192763
   ]
  ],
  "output": {
@@ -145,21 +21,21 @@
    "title": "Second Amended and Restated Exempted Limited Partnership Agreement of Third Point Enhanced LP",
    "datedAsOf": "2019-02-28",
    "effectiveFrom": "2019-01-01",
-   "effectiveQuote": "is executed and delivered as a deed on February 28, 2019, effective as of January 1, 2019 (the “Effective Date”)",
+   "effectiveQuote": "effective as of January 1, 2019 (the “Effective Date”)",
    "effectiveTo": null,
    "effectiveToQuote": null,
    "guidelineEffect": "REPLACES_ALL",
    "guidelineEffectQuote": "the parties hereto hereby agree to amend and restate the First Amended and Restated Agreement, which is replaced and superseded in its entirety by this Agreement",
-   "priorInstruments": "First Amended and Restated Exempted Limited Partnership Agreement of Third Point Enhanced LP (July 31, 2018, effective August 31, 2018)"
+   "priorInstruments": "First Amended and Restated Exempted Limited Partnership Agreement (effective Aug 31, 2018), amending the Original Agreement of June 25, 2018"
   },
   "rules": [
    {
-    "title": "Composition of Investments minimum",
+    "title": "Minimum holding in eligible publicly traded securities, ABS, cash, gold",
     "kind": "BUCKET",
     "accountScope": null,
     "subject": "OTHER",
     "subjects": [],
-    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income governments, asset-backed securities, cash, cash equivalents and gold and other precious metals",
     "groupBy": null,
     "universe": null,
     "exempt": [],
@@ -187,7 +63,7 @@
     "ambiguity": null
    },
    {
-    "title": "Concentration of Investments - single issuer",
+    "title": "Single issuer concentration",
     "kind": "CONCENTRATION",
     "accountScope": null,
     "subject": null,
@@ -201,7 +77,7 @@
     ],
     "n": null,
     "denominator": "NET_ASSETS",
-    "denominatorDetail": "of the investment portfolio’s Net Assets",
+    "denominatorDetail": "of the investment portfolio’s Net Assets (15% multiplied by the Exposure Multiplier)",
     "cmp": "LTE",
     "value": "15",
     "unit": "PERCENT",
@@ -220,10 +96,10 @@
     "timing": "UNSTATED",
     "quote": "Concentration of Investments: Other than cash, cash equivalents and United States government obligations, the Partnership’s total exposure to any one issuer or entity shall constitute no more than 15% (multiplied by the Exposure Multiplier) of the investment portfolio’s Net Assets.",
     "thresholdQuote": "no more than 15% (multiplied by the Exposure Multiplier)",
-    "ambiguity": "The 15% limit is multiplied by an Exposure Multiplier whose value is not given in the text provided."
+    "ambiguity": "The 15% limit is scaled by the Exposure Multiplier, so the effective cap varies."
    },
    {
-    "title": "Net Exposure Limit",
+    "title": "Net exposure limit",
     "kind": "LEVERAGE",
     "accountScope": null,
     "subject": null,
@@ -287,17 +163,77 @@
     "quote": "Liquidity: The portfolio of the Partnership shall be invested in such fashion that TP Re has a reasonable expectation that it can meet any of its liabilities as they become due.",
     "thresholdQuote": null,
     "ambiguity": null
+   },
+   {
+    "title": "Pari passu with Offshore Master Fund",
+    "kind": "QUALITATIVE",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "The Partnership shall generally acquire and dispose of investments pari passu with the Offshore Master Fund, with leverage factor targets of 1.5x for liquid securities and 1x for illiquid and ABS securities; increases above target need Board consent.",
+    "timing": "UNSTATED",
+    "quote": "Subject to the following provisions, the Partnership shall generally acquire and dispose of investments on a pari passu basis with the Offshore Master Fund, however with increased exposure to investments through the use of additional leverage.",
+    "thresholdQuote": null,
+    "ambiguity": null
    }
   ],
   "provisions": [
    {
-    "kind": "NOTIFY",
-    "appliesTo": "Concentration of Investments - single issuer",
+    "kind": "APPROVAL",
+    "appliesTo": "ALL_GUIDELINES",
     "days": null,
     "dayType": null,
-    "anchor": "UNSTATED",
-    "statement": "If the 15% limit is exceeded, the General Partner must promptly notify the Board in writing and, if the Board requests, use commercially reasonable efforts to lower concentration at the earliest practicable time.",
+    "anchor": null,
+    "statement": "Senior management of TP Re may, in exigent circumstances and on written request of the Investment Manager, permit variation from the Guidelines.",
+    "quote": "provided that, upon written request of the Investment Manager, the senior management of TP Re may, in exigent circumstances, permit any variation from the Guidelines."
+   },
+   {
+    "kind": "NOTIFY",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": "DISCOVERY",
+    "statement": "General Partner uses commercially reasonable efforts to notify TP Re on actual knowledge of a violation or likely violation of the Guidelines, except for potential violations based on anticipated performance of Securities.",
+    "quote": "The General Partner shall use commercially reasonable efforts to notify TP Re when it has actual knowledge of a violation or a reasonable likelihood of a violation of the Guidelines; provided that notification shall not be required in connection with potential violations of the Guidelines based on anticipated performance of Securities."
+   },
+   {
+    "kind": "NOTIFY",
+    "appliesTo": "Single issuer concentration",
+    "days": null,
+    "dayType": null,
+    "anchor": "OCCURRENCE",
+    "statement": "If the 15% limit is exceeded, the General Partner must promptly notify the Board and, if requested, use commercially reasonable efforts to lower concentration.",
     "quote": "To the extent that the Partnership exceeds such 15% limitation (as multiplied by the Exposure Multiplier), the General Partner shall promptly notify the Board in writing and if the Board requests that such concentration be lowered, the General Partner shall use commercially reasonable efforts to lower concentration at the earliest practicable time."
+   },
+   {
+    "kind": "APPROVAL",
+    "appliesTo": "Pari passu with Offshore Master Fund",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "Leverage factor may be increased above targets, or decreased below them, only with prior written Board consent.",
+    "quote": "provided that the General Partner (i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Board; and (ii) may decrease the leverage factor below such aforementioned targets but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Board."
    }
   ]
  }

@@ -1,0 +1,82 @@
+{
+ "cacheKey": "8752739a95b2c743f50079a1d5dd15e957268fac86acb86211df7e3a4caac673",
+ "model": "claude-sonnet-5-5",
+ "label": "AT-05/claude-sonnet-5-5",
+ "systemSha256": "e60ad9aca94ac8f380717c5463060527031fbd3d73e229f06279dd115d098c62",
+ "promptSha256": "85aad73b5b90c3c2ad4f21cff2584a07debc2b74a48bc3d5857cd47e7989504d",
+ "schemaSha256": "3c83be9121f5615935e34e5b234f141e7554850f0ec255683f47f07183983b1d",
+ "createdAt": "2026-12-18T03:59:00.860Z",
+ "output": {
+  "document": {
+   "kind": "AMENDED_AND_RESTATED",
+   "title": "Second Amended and Restated Master Sub-Advisory Agreement",
+   "datedAsOf": null,
+   "effectiveFrom": "2019-10-01",
+   "effectiveQuote": "effective as of October 1, 2019 (the “Effective Date”)",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "the Investment Manager and the Sub-Advisors desire to amend and restate the Prior Agreement",
+   "priorInstruments": "Amended and Restated Master Sub-Advisory Agreement dated as of April 1, 2014 (the Prior Agreement)"
+  },
+  "rules": [
+   {
+    "title": "Derivative transactions require Investment Manager prior written consent",
+    "kind": "QUALITATIVE",
+    "accountScope": null,
+    "subject": "DERIVATIVES",
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "Sub-Advisors may not enter into any derivative transactions, including for hedging, without the Investment Manager's prior written consent unless an Addendum allows it.",
+    "timing": "UNSTATED",
+    "quote": "Unless otherwise allowed by an Addendum with respect to a particular Company, none of the Sub-Advisors shall enter into, whether in the name, and on behalf, of any Company or otherwise, any over-the-counter, exchange-traded and other derivative transactions (including any and all contracts or agreements related thereto and including for purposes of hedging) in respect of any Accounts without the prior written consent of the Investment Manager (which written consent may be conveyed via electronic mail).",
+    "thresholdQuote": null,
+    "ambiguity": null
+   }
+  ],
+  "provisions": [
+   {
+    "kind": "REPORT",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 15,
+    "dayType": "CALENDAR",
+    "anchor": "OCCURRENCE",
+    "statement": "Sub-Advisors must provide a monthly compliance report within 15 days of month end showing compliance with the Agreement, Mandates and concentration limits.",
+    "quote": "Within 15 days of the end of each month, Sub-Advisors shall provide a compliance report showing compliance with this Agreement and the Mandates, and to the extent of any express limitations or concentration limits, showing compliance with each of such limitations."
+   },
+   {
+    "kind": "NOTIFY",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "Sub-Advisor must promptly notify the Investment Manager of events materially adversely affecting its ability to manage an Account.",
+    "quote": "Each Sub-Advisor shall promptly notify the Investment Manager upon its actual knowledge of the occurrence of any event which in the reasonable opinion of such Sub-Advisor would have a materially adverse impact on the ability of such Sub-Advisor to manage any Account sub-advised by such Sub-Advisor."
+   }
+  ]
+ },
+ "costUsd": 0.1140009,
+ "durationMs": 7632,
+ "inputTokens": 33887,
+ "outputTokens": 1250
+}

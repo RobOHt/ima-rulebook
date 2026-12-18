@@ -1,203 +1,47 @@
 {
  "docId": "GL-17",
  "model": "claude-sonnet-5-5",
- "cacheKey": "86b2b540b8372f60a41cdb9d1ccd35a2ed354bbc8216e7739ec08ec532f4b1f9",
+ "cacheKey": "94e079e24ada35f0c7bcb6a540da3583a3c0ffd5ff5df13767ee6866bc4bdfce",
  "cached": false,
- "costUsd": 0.1424023,
- "durationMs": 41724,
- "inputTokens": 22466,
- "outputTokens": 8773,
- "excerptChars": 33163,
- "whole": false,
+ "costUsd": 0.3419792,
+ "durationMs": 41445,
+ "inputTokens": 71524,
+ "outputTokens": 8617,
+ "excerptChars": 184234,
+ "whole": true,
  "ranges": [
   [
    0,
-   4000
-  ],
-  [
-   4797,
-   4838
-  ],
-  [
-   4840,
-   4866
-  ],
-  [
-   5731,
-   6195
-  ],
-  [
-   6628,
-   6857
-  ],
-  [
-   6859,
-   7113
-  ],
-  [
-   13757,
-   13954
-  ],
-  [
-   21933,
-   22116
-  ],
-  [
-   24182,
-   24679
-  ],
-  [
-   24779,
-   25832
-  ],
-  [
-   25834,
-   25963
-  ],
-  [
-   27715,
-   28697
-  ],
-  [
-   32861,
-   33251
-  ],
-  [
-   35613,
-   35681
-  ],
-  [
-   39170,
-   40014
-  ],
-  [
-   43469,
-   46615
-  ],
-  [
-   84223,
-   88360
-  ],
-  [
-   117083,
-   117299
-  ],
-  [
-   119112,
-   119256
-  ],
-  [
-   121505,
-   121754
-  ],
-  [
-   125138,
-   125915
-  ],
-  [
-   129137,
-   130254
-  ],
-  [
-   142974,
-   145355
-  ],
-  [
-   145980,
-   146007
-  ],
-  [
-   146216,
-   146468
-  ],
-  [
-   146857,
-   147586
-  ],
-  [
-   147805,
-   148329
-  ],
-  [
-   148331,
-   148505
-  ],
-  [
-   148511,
-   148893
-  ],
-  [
-   148930,
-   149384
-  ],
-  [
-   150616,
-   151494
-  ],
-  [
-   152258,
-   152633
-  ],
-  [
-   167102,
-   167621
-  ],
-  [
-   171802,
-   172657
-  ],
-  [
-   173600,
-   174214
-  ],
-  [
-   177207,
-   177859
-  ],
-  [
-   179092,
-   179856
-  ],
-  [
-   180123,
-   181371
-  ],
-  [
-   181424,
-   182659
-  ],
-  [
-   182929,
-   184126
+   184234
   ]
  ],
  "output": {
   "document": {
    "kind": "AMENDED_AND_RESTATED",
-   "title": "Solasglas Investments, LP Second Amended and Restated Exempted Limited Partnership Agreement",
+   "title": "Second Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP",
    "datedAsOf": "2021-01-07",
    "effectiveFrom": "2021-01-01",
    "effectiveQuote": "Dated January 7, 2021, effective as of January 1, 2021",
    "effectiveTo": null,
    "effectiveToQuote": null,
    "guidelineEffect": "REPLACES_ALL",
-   "guidelineEffectQuote": "SECOND AMENDED AND RESTATED EXEMPTED LIMITED PARTNERSHIP AGREEMENT (the “Agreement”) of Solasglas Investments, LP, dated January 7, 2021",
-   "priorInstruments": "Initial Agreement, A&R Agreement of September 1, 2018, Amendment No. 1 and letter agreements (2019-2020)"
+   "guidelineEffectQuote": "Each of the General Partner and the Limited Partners now wish to further amend and restate the amended A&R Agreement, as amended by the Amendments, as provided herein.",
+   "priorInstruments": "Initial Agreement (Aug 17, 2018), A&R Agreement (Sept 1, 2018), Amendment No. 1 and letter agreements of 2019-2020"
   },
   "rules": [
    {
-    "title": "Greenlight Re composition of investments",
+    "title": "Greenlight Re: 80% in public securities, cash, gold",
     "kind": "BUCKET",
     "accountScope": "Greenlight Re",
     "subject": "OTHER",
     "subjects": [],
-    "subjectDetail": "Debt or equity securities (incl. swaps) of publicly traded companies and OECD high income governments, cash, cash equivalents and gold",
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income governments, cash, cash equivalents and gold",
     "groupBy": null,
     "universe": null,
     "exempt": [],
     "n": null,
     "denominator": "ACCOUNT_VALUE",
-    "denominatorDetail": "the assets in its Investment Portfolio",
+    "denominatorDetail": "of the assets in its Investment Portfolio",
     "cmp": "GTE",
     "value": "80",
     "unit": "PERCENT",
@@ -219,7 +63,7 @@
     "ambiguity": null
    },
    {
-    "title": "Greenlight Re private equity cap",
+    "title": "Greenlight Re: private equity securities max 10% of Surplus",
     "kind": "BUCKET",
     "accountScope": "Greenlight Re",
     "subject": "PRIVATE_OR_RESTRICTED",
@@ -230,7 +74,7 @@
     "exempt": [],
     "n": null,
     "denominator": "CLIENT_SURPLUS",
-    "denominatorDetail": "Greenlight Re Surplus",
+    "denominatorDetail": "of Greenlight Re Surplus",
     "cmp": "LTE",
     "value": "10",
     "unit": "PERCENT",
@@ -252,7 +96,7 @@
     "ambiguity": null
    },
    {
-    "title": "Greenlight Re single investment concentration",
+    "title": "Greenlight Re: single investment max 10% of Surplus",
     "kind": "CONCENTRATION",
     "accountScope": "Greenlight Re",
     "subject": null,
@@ -262,12 +106,11 @@
     "universe": "ALL_INVESTMENTS",
     "exempt": [
      "CASH_AND_EQUIVALENTS",
-     "US_GOVERNMENT_AND_AGENCY",
-     "OTHER"
+     "US_GOVERNMENT_AND_AGENCY"
     ],
     "n": null,
     "denominator": "CLIENT_SURPLUS",
-    "denominatorDetail": "Greenlight Re Surplus",
+    "denominatorDetail": "of Greenlight Re Surplus",
     "cmp": "LTE",
     "value": "10",
     "unit": "PERCENT",
@@ -285,11 +128,11 @@
     "statement": null,
     "timing": "UNSTATED",
     "quote": "Other than cash, cash equivalents and United States government obligations and gold, no single investment in its Investment Portfolio will constitute more than 10% of Greenlight Re Surplus.",
-    "thresholdQuote": "more than 10% of Greenlight Re Surplus",
-    "ambiguity": "Exemption also includes gold (OTHER)."
+    "thresholdQuote": "more than 10%",
+    "ambiguity": "Gold is also exempt but has no vocabulary value."
    },
    {
-    "title": "Greenlight Re leverage",
+    "title": "Greenlight Re: leverage 110% of Investment Portfolio",
     "kind": "LEVERAGE",
     "accountScope": "Greenlight Re",
     "subject": null,
@@ -297,10 +140,12 @@
     "subjectDetail": null,
     "groupBy": null,
     "universe": null,
-    "exempt": [],
+    "exempt": [
+     "CASH_AND_EQUIVALENTS"
+    ],
     "n": null,
     "denominator": "ACCOUNT_VALUE",
-    "denominatorDetail": "its Investment Portfolio",
+    "denominatorDetail": "of its Investment Portfolio",
     "cmp": "LTE",
     "value": "110",
     "unit": "PERCENT",
@@ -322,40 +167,7 @@
     "ambiguity": null
    },
    {
-    "title": "Greenlight Re no new long exposure above Investment Portfolio",
-    "kind": "QUALITATIVE",
-    "accountScope": "Greenlight Re",
-    "subject": null,
-    "subjects": [],
-    "subjectDetail": null,
-    "groupBy": null,
-    "universe": null,
-    "exempt": [],
-    "n": null,
-    "denominator": null,
-    "denominatorDetail": null,
-    "cmp": null,
-    "value": null,
-    "unit": null,
-    "approvalAbove": null,
-    "eligibilityMode": null,
-    "ratingMinimum": null,
-    "ratingCombine": null,
-    "ratingUnrated": null,
-    "averageMethod": null,
-    "metric": null,
-    "leverageMeasure": null,
-    "windowMaxDays": null,
-    "windowOutOfDays": null,
-    "windowDayType": null,
-    "statement": "No new investments increasing net long exposure may be made when Greenlight Re's pro rata share of Assets (excluding cash equivalents) exceeds its Investment Portfolio.",
-    "timing": "UNSTATED",
-    "quote": "No new investments to increase net long exposure shall be made when Greenlight Re’s pro rata share of Assets (excluding cash equivalents) exceed its Investment Portfolio.",
-    "thresholdQuote": null,
-    "ambiguity": null
-   },
-   {
-    "title": "Greenlight Re hedge exclusion cap",
+    "title": "Greenlight Re: hedge exclusion from leverage capped at 10% of gross exposure",
     "kind": "QUALITATIVE",
     "accountScope": "Greenlight Re",
     "subject": null,
@@ -388,51 +200,18 @@
     "ambiguity": null
    },
    {
-    "title": "Investment Portfolio cap by Investment Cap",
-    "kind": "QUALITATIVE",
-    "accountScope": null,
-    "subject": null,
-    "subjects": [],
-    "subjectDetail": null,
-    "groupBy": null,
-    "universe": null,
-    "exempt": [],
-    "n": null,
-    "denominator": null,
-    "denominatorDetail": null,
-    "cmp": null,
-    "value": null,
-    "unit": null,
-    "approvalAbove": null,
-    "eligibilityMode": null,
-    "ratingMinimum": null,
-    "ratingCombine": null,
-    "ratingUnrated": null,
-    "averageMethod": null,
-    "metric": null,
-    "leverageMeasure": null,
-    "windowMaxDays": null,
-    "windowOutOfDays": null,
-    "windowDayType": null,
-    "statement": "Each Partner's Investment Portfolio may not exceed its surplus multiplied by the Investment Cap, with excess designated as Designated Securities.",
-    "timing": "UNSTATED",
-    "quote": "The Investment Portfolio of each Partner will not exceed the product of (a) such Partner’s surplus (Greenlight Re Surplus or GRIL Surplus, as the case may be) multiplied by (b) the Investment Cap, and the General Partner will designate any portion of a Partner’s Investment Portfolio as Designated Securities to effectuate such limit.",
-    "thresholdQuote": null,
-    "ambiguity": "Investment Cap value is defined elsewhere (not in the excerpt)."
-   },
-   {
-    "title": "GRIL composition of investments",
+    "title": "GRIL: 80% in public securities, cash, gold",
     "kind": "BUCKET",
     "accountScope": "GRIL",
     "subject": "OTHER",
     "subjects": [],
-    "subjectDetail": "Debt or equity securities (incl. swaps) of publicly traded companies and OECD high income governments, cash, cash equivalents and gold",
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income governments, cash, cash equivalents and gold",
     "groupBy": null,
     "universe": null,
     "exempt": [],
     "n": null,
     "denominator": "ACCOUNT_VALUE",
-    "denominatorDetail": "the assets in its Investment Portfolio",
+    "denominatorDetail": "of the assets in its Investment Portfolio",
     "cmp": "GTE",
     "value": "80",
     "unit": "PERCENT",
@@ -454,7 +233,7 @@
     "ambiguity": null
    },
    {
-    "title": "GRIL private equity cap",
+    "title": "GRIL: private equity securities max 10% of Surplus",
     "kind": "BUCKET",
     "accountScope": "GRIL",
     "subject": "PRIVATE_OR_RESTRICTED",
@@ -465,7 +244,7 @@
     "exempt": [],
     "n": null,
     "denominator": "CLIENT_SURPLUS",
-    "denominatorDetail": "GRIL Surplus",
+    "denominatorDetail": "of GRIL Surplus",
     "cmp": "LTE",
     "value": "10",
     "unit": "PERCENT",
@@ -487,7 +266,7 @@
     "ambiguity": null
    },
    {
-    "title": "GRIL single investment concentration",
+    "title": "GRIL: single investment max 10% of Surplus",
     "kind": "CONCENTRATION",
     "accountScope": "GRIL",
     "subject": null,
@@ -501,7 +280,7 @@
     ],
     "n": null,
     "denominator": "CLIENT_SURPLUS",
-    "denominatorDetail": "GRIL Surplus",
+    "denominatorDetail": "of GRIL Surplus",
     "cmp": "LTE",
     "value": "10",
     "unit": "PERCENT",
@@ -523,7 +302,7 @@
     "ambiguity": null
    },
    {
-    "title": "GRIL top 10 investments",
+    "title": "GRIL: 10 largest investments max 50% of Surplus",
     "kind": "TOP_N_CONCENTRATION",
     "accountScope": "GRIL",
     "subject": null,
@@ -537,7 +316,7 @@
     ],
     "n": 10,
     "denominator": "CLIENT_SURPLUS",
-    "denominatorDetail": "GRIL Surplus",
+    "denominatorDetail": "of GRIL Surplus",
     "cmp": "LTE",
     "value": "50",
     "unit": "PERCENT",
@@ -559,7 +338,7 @@
     "ambiguity": null
    },
    {
-    "title": "GRIL minimum 50 securities",
+    "title": "GRIL: minimum 50 public securities",
     "kind": "MIN_DISTINCT",
     "accountScope": "GRIL",
     "subject": null,
@@ -592,40 +371,7 @@
     "ambiguity": null
    },
    {
-    "title": "GRIL liquidity",
-    "kind": "QUALITATIVE",
-    "accountScope": "GRIL",
-    "subject": null,
-    "subjects": [],
-    "subjectDetail": null,
-    "groupBy": null,
-    "universe": null,
-    "exempt": [],
-    "n": null,
-    "denominator": null,
-    "denominatorDetail": null,
-    "cmp": null,
-    "value": null,
-    "unit": null,
-    "approvalAbove": null,
-    "eligibilityMode": null,
-    "ratingMinimum": null,
-    "ratingCombine": null,
-    "ratingUnrated": null,
-    "averageMethod": null,
-    "metric": null,
-    "leverageMeasure": null,
-    "windowMaxDays": null,
-    "windowOutOfDays": null,
-    "windowDayType": null,
-    "statement": "Assets must be invested so GRIL reasonably expects it can meet its liabilities as they become due.",
-    "timing": "UNSTATED",
-    "quote": "Assets will be invested in such fashion that GRIL has a reasonable expectation that it can meet any of its liabilities as they become due.",
-    "thresholdQuote": null,
-    "ambiguity": null
-   },
-   {
-    "title": "GRIL credit default swap sales prohibited",
+    "title": "GRIL: no sale of credit default swaps",
     "kind": "ELIGIBILITY",
     "accountScope": "GRIL",
     "subject": null,
@@ -660,7 +406,7 @@
     "ambiguity": null
    },
    {
-    "title": "GRIL leverage",
+    "title": "GRIL: leverage 110% of Investment Portfolio",
     "kind": "LEVERAGE",
     "accountScope": "GRIL",
     "subject": null,
@@ -668,10 +414,12 @@
     "subjectDetail": null,
     "groupBy": null,
     "universe": null,
-    "exempt": [],
+    "exempt": [
+     "CASH_AND_EQUIVALENTS"
+    ],
     "n": null,
     "denominator": "ACCOUNT_VALUE",
-    "denominatorDetail": "its Investment Portfolio",
+    "denominatorDetail": "of its Investment Portfolio",
     "cmp": "LTE",
     "value": "110",
     "unit": "PERCENT",
@@ -693,7 +441,7 @@
     "ambiguity": null
    },
    {
-    "title": "GRIL no new long exposure above Investment Portfolio",
+    "title": "GRIL: hedge exclusion from leverage capped at 10% of gross exposure",
     "kind": "QUALITATIVE",
     "accountScope": "GRIL",
     "subject": null,
@@ -719,40 +467,157 @@
     "windowMaxDays": null,
     "windowOutOfDays": null,
     "windowDayType": null,
-    "statement": "No new investments increasing net long exposure may be made when GRIL's pro rata share of Assets (excluding cash equivalents) exceeds its Investment Portfolio.",
+    "statement": "Secondary risk-reducing investments may be excluded from leverage only with GRIL CFO approval, and no more than 10% of gross exposure may be excluded.",
     "timing": "UNSTATED",
-    "quote": "No new investments to increase net long exposure shall be made when GRIL’s pro rata share of Assets (excluding cash equivalents) exceed its Investment Portfolio.",
+    "quote": "Such authority is limited such that no more than 10% of gross exposure may be excluded from leverage calculations and may be netted from the primary investment for concentration limits.",
+    "thresholdQuote": "no more than 10% of gross exposure",
+    "ambiguity": null
+   },
+   {
+    "title": "Investment Portfolio cap at 0.50 times surplus",
+    "kind": "ABSOLUTE_AMOUNT",
+    "accountScope": null,
+    "subject": "ALL_INVESTMENTS",
+    "subjects": [],
+    "subjectDetail": "Investment Portfolio of each Partner limited to 0.50 times its surplus",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "such Partner’s surplus (Greenlight Re Surplus or GRIL Surplus)",
+    "cmp": "LTE",
+    "value": "50",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "UNSTATED",
+    "quote": "The Investment Portfolio of each Partner will not exceed the product of (a) such Partner’s surplus (Greenlight Re Surplus or GRIL Surplus, as the case may be) multiplied by (b) the Investment Cap, and the General Partner will designate any portion of a Partner’s Investment Portfolio as Designated Securities to effectuate such limit.",
+    "thresholdQuote": "0.50 (the “Investment Cap”)",
+    "ambiguity": "Unit is a share of surplus not USD; Investment Cap defined as 0.50 in definition of Additional Investment Ratio."
+   },
+   {
+    "title": "No transactions with GP/affiliates without Board consent",
+    "kind": "QUALITATIVE",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "The Partnership may not buy assets from or sell to the General Partner or its managed accounts, or enter principal transactions, without prior written Board consent (ratifiable after the fact).",
+    "timing": "UNSTATED",
+    "quote": "provided, however, that the Partnership shall not, without the prior written consent of the applicable Board, either (i) purchase any Asset from the General Partner, or sell any Asset to, the General Partner or any Managed Account which the General Partner or an Affiliate is the investment advisor to or is otherwise a beneficial owner of or (ii) enter into any transaction that would constitute a “principal transaction” under the Advisers Act;",
+    "thresholdQuote": null,
+    "ambiguity": null
+   },
+   {
+    "title": "Avoid US trade or business",
+    "kind": "QUALITATIVE",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "The General Partner must use commercially reasonable efforts to avoid activity causing Greenlight Re or GRIL to be engaged in a U.S. trade or business, including assets outside the Section 864(b)(2) safe harbor or US real property interests.",
+    "timing": "UNSTATED",
+    "quote": "Notwithstanding anything to the contrary in this Agreement, the General Partner shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause Greenlight Re or GRIL to be treated as engaged in a U.S. trade or business for U.S. federal income tax purposes, including investing in any asset that (i) does not qualify for the trading safe harbor provided in Section 864(b)(2) of the Code and the Treasury Regulations",
     "thresholdQuote": null,
     "ambiguity": null
    }
   ],
   "provisions": [
    {
+    "kind": "CURE",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 15,
+    "dayType": "CALENDAR",
+    "anchor": "DISCOVERY",
+    "statement": "A material Guidelines breach is Greenlight Re Cause unless cured within fifteen days of the earlier of awareness or written notice.",
+    "quote": "a material breach by the General Partner or the Investment Advisor of the Greenlight Re Guidelines, if such breach is not cured within fifteen days following the earlier of (i) the date that the General Partner or the Investment Advisor becomes aware of such breach and (ii) the date on which the General Partner or the Investment Advisor receives written notification of such breach from Greenlight Re; or"
+   },
+   {
+    "kind": "CURE",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 15,
+    "dayType": "CALENDAR",
+    "anchor": "DISCOVERY",
+    "statement": "Guideline breaches uncured within 15 days of awareness or written notice lose exculpation.",
+    "quote": "(y) a breach of the applicable Guidelines by the General Partner or the Investment Advisor, which breach is not cured within 15 days of the earlier of (A) the date on which the General Partner becomes aware of such breach, and (B) the date on which the General Partner receives a written notice of such breach from the applicable Limited Partner or an authorized representative of such Limited Partner; or (z) breaches of Section 5.2 hereof, in each case, as"
+   },
+   {
     "kind": "APPROVAL",
     "appliesTo": "ALL_GUIDELINES",
     "days": null,
     "dayType": null,
     "anchor": null,
-    "statement": "The General Partner may effect transactions violating a Limited Partner's Guidelines only if approved in writing by Greenlight Re or GRIL.",
+    "statement": "The General Partner may effect transactions violating Guidelines only if approved in writing by Greenlight Re or GRIL.",
     "quote": "The General Partner shall not, except as otherwise approved by Greenlight Re or GRIL in writing, effect any investment transactions which would cause the Assets included in a Limited Partner’s Investment Portfolio to violate such Limited Partner’s Guidelines"
    },
    {
-    "kind": "EXCEPTION_PROCESS",
+    "kind": "REPORT",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 30,
+    "dayType": "CALENDAR",
+    "anchor": "NOTICE",
+    "statement": "On a Limited Partner's request (at most quarterly), the General Partner certifies Guidelines compliance within 30 days.",
+    "quote": "Within 30 days after receiving a written request for such certification from a Limited Partner, which shall not be requested more than once during any quarter, the General Partner shall deliver to the Limited Partners a written certification that the General Partner and the Investment Advisor have complied in all material respects with (i) the Guidelines"
+   },
+   {
+    "kind": "MEASUREMENT_BASIS",
     "appliesTo": "ALL_GUIDELINES",
     "days": null,
     "dayType": null,
     "anchor": null,
-    "statement": "The General Partner may designate investments as Designated Securities to comply with the Guidelines.",
-    "quote": "The General Partner may designate certain investments as Designated Securities in order to comply with the applicable Guidelines and investment restrictions."
-   },
-   {
-    "kind": "APPROVAL",
-    "appliesTo": "GRIL leverage",
-    "days": null,
-    "dayType": null,
-    "anchor": null,
-    "statement": "Excluding secondary hedging investments from leverage requires GRIL CFO approval.",
-    "quote": "then the investment advisor may exclude the secondary investment from the calculation of leverage provided that the Investment Advisor receives approval from GRIL’s Chief Financial Officer."
+    "statement": "Transactions are accounted for on trade date.",
+    "quote": "investment and trading transactions shall be accounted for on the trade date."
    }
   ]
  }

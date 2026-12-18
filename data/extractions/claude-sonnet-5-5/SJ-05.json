@@ -2,7 +2,7 @@
  "docId": "SJ-05",
  "model": "claude-sonnet-5-5",
  "cacheKey": "1daf494dc23114fb476d1fcb081412075c044fe8ab703442d3cf051061a6a278",
- "cached": false,
+ "cached": true,
  "costUsd": 0.05677279999999999,
  "durationMs": 18847,
  "inputTokens": 12998,
