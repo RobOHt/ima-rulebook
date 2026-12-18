@@ -1,6 +1,6 @@
 {
  "model": "claude-sonnet-5-5",
- "scoredAt": "2026-12-18T04:25:22.760Z",
+ "scoredAt": "2026-12-18T05:06:25.498Z",
  "documents": 51,
  "detection": {
   "gold": 470,
@@ -11,8 +11,8 @@
   "keyRecall": 0.853
  },
  "strict": {
-  "recall": 0.662,
-  "precision": 0.834
+  "recall": 0.664,
+  "precision": 0.836
  },
  "byKind": {
   "ABSOLUTE_AMOUNT": {
@@ -31,7 +31,7 @@
    "gold": 146,
    "recall": 0.911,
    "precision": 0.992,
-   "strictRecall": 0.788
+   "strictRecall": 0.795
   },
   "CONCENTRATION": {
    "gold": 86,
@@ -41,7 +41,7 @@
   },
   "ELIGIBILITY": {
    "gold": 63,
-   "recall": 0.762,
+   "recall": 0.746,
    "precision": 1,
    "strictRecall": 0.54
   },
@@ -71,7 +71,7 @@
   },
   "QUALITATIVE": {
    "gold": 105,
-   "recall": 0.343,
+   "recall": 0.352,
    "precision": 0.912,
    "strictRecall": 0.333
   },
@@ -90,7 +90,7 @@
  },
  "slots": {
   "kind": {
-   "accuracy": 0.94,
+   "accuracy": 0.937,
    "n": 366
   },
   "subject": {
@@ -98,7 +98,7 @@
    "n": 366
   },
   "value": {
-   "accuracy": 0.964,
+   "accuracy": 0.968,
    "n": 279
   },
   "cmp": {
@@ -106,7 +106,7 @@
    "n": 279
   },
   "unit": {
-   "accuracy": 0.964,
+   "accuracy": 0.968,
    "n": 279
   },
   "denominator": {
@@ -117,8 +117,12 @@
    "accuracy": 0.859,
    "n": 85
   },
+  "scope": {
+   "accuracy": 0.896,
+   "n": 366
+  },
   "key": {
-   "accuracy": 0.637,
+   "accuracy": 0.634,
    "n": 366
   }
  },
@@ -145,8 +149,8 @@
   "exact": 0.353,
   "knownAtProbes": 88,
   "knownAtExact": 0.364,
-  "ruleRecall": 0.78,
-  "rulePrecision": 0.882,
+  "ruleRecall": 0.782,
+  "rulePrecision": 0.885,
   "byAgreement": {
    "st-joe__fcm": {
     "probes": 30,
@@ -206,15 +210,15 @@
     "precision": 0.984
    },
    "strict": {
-    "recall": 0.672,
-    "precision": 0.845
+    "recall": 0.674,
+    "precision": 0.848
    },
    "effectiveFrom": 0.923,
    "asOf": {
     "probes": 172,
     "exact": 0.413,
-    "ruleRecall": 0.796,
-    "rulePrecision": 0.883
+    "ruleRecall": 0.799,
+    "rulePrecision": 0.886
    }
   },
   "holdout": {
@@ -270,6 +274,7 @@
       "unit": true,
       "denominator": false,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -293,6 +298,7 @@
       "unit": true,
       "denominator": false,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -316,6 +322,7 @@
       "unit": true,
       "denominator": false,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -339,6 +346,7 @@
       "unit": true,
       "denominator": false,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -362,6 +370,7 @@
       "unit": true,
       "denominator": false,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -385,6 +394,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -408,6 +418,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -431,6 +442,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -517,6 +529,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -540,6 +553,7 @@
       "unit": true,
       "denominator": false,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -563,6 +577,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -586,6 +601,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -609,6 +625,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -632,6 +649,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -655,6 +673,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -678,6 +697,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -701,6 +721,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -724,6 +745,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -747,6 +769,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -770,6 +793,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -793,6 +817,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -816,6 +841,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -903,6 +929,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -926,6 +953,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -971,6 +999,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -1016,6 +1045,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1039,6 +1069,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1062,6 +1093,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1085,6 +1117,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1108,6 +1141,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1131,6 +1165,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1154,6 +1189,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1177,6 +1213,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1200,6 +1237,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1223,6 +1261,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1246,6 +1285,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1269,6 +1309,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1292,6 +1333,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1315,6 +1357,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1338,6 +1381,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1361,6 +1405,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1384,6 +1429,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1407,6 +1453,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1430,6 +1477,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1453,6 +1501,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1476,6 +1525,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1499,6 +1549,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1522,6 +1573,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1545,6 +1597,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1568,6 +1621,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1591,6 +1645,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -1614,6 +1669,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -1637,6 +1693,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -1660,6 +1717,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -1683,6 +1741,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -1706,6 +1765,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -1729,6 +1789,7 @@
       "unit": false,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -1885,6 +1946,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1908,6 +1970,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1931,6 +1994,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1954,6 +2018,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -1977,6 +2042,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2000,6 +2066,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2023,6 +2090,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2046,6 +2114,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2069,6 +2138,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2092,6 +2162,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2115,6 +2186,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2138,6 +2210,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2161,6 +2234,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2184,6 +2258,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2207,6 +2282,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2230,6 +2306,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2253,6 +2330,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2276,6 +2354,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2299,6 +2378,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2322,6 +2402,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2345,6 +2426,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2368,6 +2450,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2391,6 +2474,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2414,6 +2498,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2437,6 +2522,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2446,29 +2532,6 @@
      "foundSpan": [
       51610,
       51694
-     ]
-    },
-    {
-     "goldKey": "ELIGIBILITY/ALLOW_ONLY",
-     "foundKey": "ELIGIBILITY/ALLOW_ONLY",
-     "strict": false,
-     "slots": {
-      "kind": true,
-      "subject": false,
-      "value": null,
-      "cmp": null,
-      "unit": null,
-      "denominator": null,
-      "timing": null,
-      "key": true
-     },
-     "goldSpan": [
-      44358,
-      44577
-     ],
-     "foundSpan": [
-      50710,
-      50758
      ]
     },
     {
@@ -2483,6 +2546,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2506,6 +2570,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2529,6 +2594,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2552,6 +2618,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2575,6 +2642,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2598,6 +2666,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2621,6 +2690,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2644,6 +2714,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2667,6 +2738,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2690,6 +2762,7 @@
       "unit": false,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -2699,6 +2772,30 @@
      "foundSpan": [
       49897,
       49970
+     ]
+    },
+    {
+     "goldKey": "QUALITATIVE/derivatives-for-hedging-only",
+     "foundKey": "ELIGIBILITY/ALLOW_ONLY",
+     "strict": false,
+     "slots": {
+      "kind": false,
+      "subject": false,
+      "value": null,
+      "cmp": null,
+      "unit": null,
+      "denominator": null,
+      "timing": null,
+      "scope": true,
+      "key": false
+     },
+     "goldSpan": [
+      50710,
+      50758
+     ],
+     "foundSpan": [
+      50710,
+      50758
      ]
     }
    ],
@@ -2711,6 +2808,16 @@
      "span": [
       26541,
       27136
+     ]
+    },
+    {
+     "key": "ELIGIBILITY/ALLOW_ONLY",
+     "kind": "ELIGIBILITY",
+     "importance": "KEY",
+     "title": "Eligible investments under Iowa Code Section 511.8",
+     "span": [
+      44358,
+      44577
      ]
     },
     {
@@ -2741,16 +2848,6 @@
      "span": [
       49765,
       49896
-     ]
-    },
-    {
-     "key": "QUALITATIVE/derivatives-for-hedging-only",
-     "kind": "QUALITATIVE",
-     "importance": "KEY",
-     "title": "Derivatives for hedging only",
-     "span": [
-      50710,
-      50758
      ]
     },
     {
@@ -2796,6 +2893,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2819,6 +2917,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2842,6 +2941,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2865,6 +2965,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2888,6 +2989,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2911,6 +3013,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2934,6 +3037,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2957,6 +3061,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -2980,6 +3085,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3003,6 +3109,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3026,6 +3133,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3049,6 +3157,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3072,6 +3181,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3095,6 +3205,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3118,6 +3229,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3141,6 +3253,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3164,6 +3277,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3187,6 +3301,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3210,6 +3325,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3233,6 +3349,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3256,6 +3373,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3279,6 +3397,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3302,6 +3421,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3325,6 +3445,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3348,6 +3469,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3371,6 +3493,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3394,6 +3517,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3417,6 +3541,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3440,6 +3565,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3463,6 +3589,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3486,6 +3613,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3509,6 +3637,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3532,6 +3661,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3555,6 +3685,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3578,6 +3709,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3601,6 +3733,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3624,6 +3757,7 @@
       "unit": false,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3741,6 +3875,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3764,6 +3899,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3787,6 +3923,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3810,6 +3947,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3819,29 +3957,6 @@
      "foundSpan": [
       42585,
       42866
-     ]
-    },
-    {
-     "goldKey": "ELIGIBILITY/ALLOW_ONLY",
-     "foundKey": "QUALITATIVE/iowa-code-511-8-compliance",
-     "strict": false,
-     "slots": {
-      "kind": false,
-      "subject": false,
-      "value": null,
-      "cmp": null,
-      "unit": null,
-      "denominator": null,
-      "timing": null,
-      "key": false
-     },
-     "goldSpan": [
-      41569,
-      41699
-     ],
-     "foundSpan": [
-      41569,
-      41699
      ]
     },
     {
@@ -3856,6 +3971,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -3865,6 +3981,30 @@
      "foundSpan": [
       43074,
       43245
+     ]
+    },
+    {
+     "goldKey": "ELIGIBILITY/ALLOW_ONLY",
+     "foundKey": "QUALITATIVE/iowa-code-511-8-compliance",
+     "strict": false,
+     "slots": {
+      "kind": false,
+      "subject": false,
+      "value": null,
+      "cmp": null,
+      "unit": null,
+      "denominator": null,
+      "timing": null,
+      "scope": true,
+      "key": false
+     },
+     "goldSpan": [
+      41569,
+      41699
+     ],
+     "foundSpan": [
+      41569,
+      41699
      ]
     }
    ],
@@ -3932,6 +4072,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3955,6 +4096,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -3978,6 +4120,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4001,6 +4144,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4024,6 +4168,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4047,6 +4192,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4113,6 +4259,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4136,6 +4283,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4159,6 +4307,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4182,6 +4331,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4205,6 +4355,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4228,6 +4379,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4305,6 +4457,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4328,6 +4481,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4351,6 +4505,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4374,6 +4529,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4397,6 +4553,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4420,6 +4577,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4443,6 +4601,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4466,6 +4625,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4489,6 +4649,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -4512,6 +4673,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4535,6 +4697,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4558,6 +4721,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4581,6 +4745,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4666,6 +4831,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -4689,6 +4855,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -4712,6 +4879,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -4735,6 +4903,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -4758,6 +4927,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -4781,6 +4951,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -4826,6 +4997,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4849,6 +5021,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4872,6 +5045,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4895,6 +5069,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4918,6 +5093,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4941,6 +5117,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4964,6 +5141,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -4987,6 +5165,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5010,6 +5189,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5033,6 +5213,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5056,6 +5237,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5079,6 +5261,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5102,6 +5285,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5125,6 +5309,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5148,6 +5333,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5203,6 +5389,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5226,6 +5413,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5249,6 +5437,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5272,6 +5461,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5295,6 +5485,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5318,6 +5509,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5341,6 +5533,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5364,6 +5557,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5387,6 +5581,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5410,6 +5605,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5433,6 +5629,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5456,6 +5653,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5479,6 +5677,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5502,6 +5701,7 @@
       "unit": false,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5578,6 +5778,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5601,6 +5802,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5624,6 +5826,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5647,6 +5850,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5670,6 +5874,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5693,6 +5898,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5716,6 +5922,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5739,6 +5946,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5762,6 +5970,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5785,6 +5994,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5808,6 +6018,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5831,6 +6042,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5854,6 +6066,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -5877,6 +6090,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -5984,6 +6198,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -6040,6 +6255,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -6096,6 +6312,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6141,6 +6358,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6164,6 +6382,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6187,6 +6406,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6210,6 +6430,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6233,6 +6454,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6439,6 +6661,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6475,15 +6698,16 @@
     {
      "goldKey": "BUCKET/ALL_INVESTMENTS/MAX",
      "foundKey": "BUCKET/ALL_INVESTMENTS/MAX",
-     "strict": false,
+     "strict": true,
      "slots": {
       "kind": true,
       "subject": true,
-      "value": false,
+      "value": true,
       "cmp": true,
-      "unit": false,
+      "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6529,6 +6753,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6552,6 +6777,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6575,6 +6801,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6598,6 +6825,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6621,6 +6849,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6644,6 +6873,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6667,6 +6897,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6690,6 +6921,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6713,6 +6945,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -6736,6 +6969,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6759,6 +6993,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6782,6 +7017,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6805,6 +7041,7 @@
       "unit": false,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6828,6 +7065,7 @@
       "unit": false,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -6851,6 +7089,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -6977,6 +7216,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7000,6 +7240,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7023,6 +7264,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7046,6 +7288,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7069,6 +7312,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7092,6 +7336,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7115,6 +7360,7 @@
       "unit": true,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7138,6 +7384,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7161,6 +7408,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7184,6 +7432,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7207,6 +7456,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7230,6 +7480,7 @@
       "unit": false,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7253,6 +7504,7 @@
       "unit": false,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7389,6 +7641,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7412,6 +7665,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7435,6 +7689,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7458,6 +7713,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7481,6 +7737,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7504,6 +7761,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7527,6 +7785,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7550,6 +7809,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7573,6 +7833,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7650,6 +7911,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7673,6 +7935,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7696,6 +7959,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7719,6 +7983,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7742,6 +8007,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7765,6 +8031,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7788,6 +8055,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7811,6 +8079,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -7834,6 +8103,7 @@
       "unit": false,
       "denominator": false,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -7931,6 +8201,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7954,6 +8225,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -7977,6 +8249,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8000,6 +8273,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8023,6 +8297,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8046,6 +8321,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8069,6 +8345,7 @@
       "unit": true,
       "denominator": true,
       "timing": false,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -8092,6 +8369,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -8178,6 +8456,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8201,6 +8480,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8224,6 +8504,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8247,6 +8528,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8270,6 +8552,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8293,6 +8576,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8316,6 +8600,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8339,6 +8624,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -8395,6 +8681,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8418,6 +8705,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8441,6 +8729,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8464,6 +8753,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8487,6 +8777,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8510,6 +8801,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8555,6 +8847,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8578,6 +8871,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8601,6 +8895,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8624,6 +8919,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8647,6 +8943,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8670,6 +8967,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -8715,6 +9013,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8738,6 +9037,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8761,6 +9061,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8784,6 +9085,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8807,6 +9109,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8830,6 +9133,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8886,6 +9190,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8909,6 +9214,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8932,6 +9238,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8955,6 +9262,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -8978,6 +9286,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9001,6 +9310,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9024,6 +9334,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9047,6 +9358,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9070,6 +9382,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -9115,6 +9428,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9138,6 +9452,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9161,6 +9476,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9184,6 +9500,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9207,6 +9524,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9230,6 +9548,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9253,6 +9572,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9276,6 +9596,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9299,6 +9620,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -9344,6 +9666,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9410,6 +9733,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9433,6 +9757,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9456,6 +9781,7 @@
       "unit": true,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9479,6 +9805,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9502,6 +9829,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9525,6 +9853,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9548,6 +9877,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -9614,6 +9944,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9637,6 +9968,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9660,6 +9992,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9683,6 +10016,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9706,6 +10040,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9729,6 +10064,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -9752,6 +10088,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -9818,6 +10155,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9841,6 +10179,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9864,6 +10203,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9887,6 +10227,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -9910,6 +10251,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -9976,6 +10318,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -9999,6 +10342,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10022,6 +10366,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10045,6 +10390,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -10068,6 +10414,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -10134,6 +10481,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10157,6 +10505,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10180,6 +10529,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10277,6 +10627,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10300,6 +10651,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10323,6 +10675,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10399,6 +10752,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -10422,6 +10776,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -10445,6 +10800,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -10468,6 +10824,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -10491,6 +10848,7 @@
       "unit": null,
       "denominator": null,
       "timing": true,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -10514,6 +10872,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -10537,6 +10896,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": false,
       "key": false
      },
      "goldSpan": [
@@ -10592,6 +10952,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10615,6 +10976,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10638,6 +11000,7 @@
       "unit": true,
       "denominator": null,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10734,6 +11097,7 @@
       "unit": true,
       "denominator": true,
       "timing": true,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10757,6 +11121,7 @@
       "unit": null,
       "denominator": null,
       "timing": false,
+      "scope": true,
       "key": true
      },
      "goldSpan": [
@@ -10780,6 +11145,7 @@
       "unit": true,
       "denominator": true,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -10803,6 +11169,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -10826,6 +11193,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -10849,6 +11217,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -10872,6 +11241,7 @@
       "unit": null,
       "denominator": null,
       "timing": null,
+      "scope": true,
       "key": false
      },
      "goldSpan": [
@@ -13197,7 +13567,7 @@
    "goldCount": 14,
    "foundCount": 12,
    "missing": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13217,7 +13587,7 @@
    "goldCount": 14,
    "foundCount": 12,
    "missing": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13237,7 +13607,7 @@
    "goldCount": 14,
    "foundCount": 12,
    "missing": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13314,7 +13684,6 @@
    "goldCount": 14,
    "foundCount": 13,
    "missing": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13322,7 +13691,6 @@
    ],
    "extra": [
     "ABSOLUTE_AMOUNT|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -13335,7 +13703,6 @@
    "goldCount": 14,
    "foundCount": 13,
    "missing": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13343,7 +13710,6 @@
    ],
    "extra": [
     "ABSOLUTE_AMOUNT|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -13356,7 +13722,6 @@
    "goldCount": 14,
    "foundCount": 13,
    "missing": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13364,7 +13729,6 @@
    ],
    "extra": [
     "ABSOLUTE_AMOUNT|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -13377,8 +13741,8 @@
    "goldCount": 15,
    "foundCount": 11,
    "missing": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|ALL_INVESTMENTS|MAX:LTE:110:PERCENT",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13397,8 +13761,8 @@
    "goldCount": 15,
    "foundCount": 11,
    "missing": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|ALL_INVESTMENTS|MAX:LTE:110:PERCENT",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13763,7 +14127,7 @@
    "goldCount": 13,
    "foundCount": 4,
    "missing": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MIN:GTE:80:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:10:PERCENT",
@@ -13808,7 +14172,6 @@
    "goldCount": 13,
    "foundCount": 5,
    "missing": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MIN:GTE:80:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:10:PERCENT",
@@ -13820,7 +14183,6 @@
     "TOP_N_CONCENTRATION|SINGLE_INVESTMENT|MAX:LTE:40:PERCENT"
    ],
    "extra": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
   },
@@ -13832,7 +14194,7 @@
    "goldCount": 13,
    "foundCount": 4,
    "missing": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MIN:GTE:80:PERCENT",
     "BUCKET|PRIVATE_OR_RESTRICTED|MAX:LTE:10:PERCENT",
@@ -13855,7 +14217,7 @@
    "goldCount": 14,
    "foundCount": 12,
    "missing": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.5:MULTIPLE",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13875,7 +14237,6 @@
    "goldCount": 14,
    "foundCount": 13,
    "missing": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",
@@ -13883,7 +14244,6 @@
    ],
    "extra": [
     "ABSOLUTE_AMOUNT|ALL_INVESTMENTS|MAX:LTE:50:PERCENT",
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT",
     "LEVERAGE|GROSS_EXPOSURE|MAX:LTE:110:PERCENT"
    ]
@@ -13896,8 +14256,8 @@
    "goldCount": 15,
    "foundCount": 11,
    "missing": [
-    "BUCKET|ALL_INVESTMENTS|MAX:LTE:0.7:MULTIPLE",
     "BUCKET|ALL_INVESTMENTS|MAX:LTE:110:PERCENT",
+    "BUCKET|ALL_INVESTMENTS|MAX:LTE:70:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "BUCKET|OTHER|MAX:LTE:10:PERCENT",
     "LEVERAGE|LONG_EXPOSURE|MAX:LTE:110:PERCENT",

@@ -67,16 +67,42 @@ const subjectOf = (spec: RuleSpec): string => {
 const denominatorOf = (spec: RuleSpec): string | null => ("denominator" in spec ? spec.denominator : null);
 const sameNumber = (a: string, b: string): boolean => Math.abs(Number(a) - Number(b)) < 1e-9;
 
+/** A limit with MULTIPLE expressed as PERCENT (0.7 times surplus is 70% of surplus), so equal limits compare equal. */
+function normalizedLimit(spec: RuleSpec): { cmp: string; value: number; unit: string } | null {
+  const limit = limitOf(spec);
+  if (limit === null) return null;
+  return limit.unit === "MULTIPLE"
+    ? { cmp: limit.cmp, value: Math.round(Number(limit.value) * 100 * 1e6) / 1e6, unit: "PERCENT" }
+    : { cmp: limit.cmp, value: Number(limit.value), unit: limit.unit };
+}
+
 /** A rule's terms without free text, for comparing rulebooks whose keys may differ in slugs or suffixes. */
 export function signature(spec: RuleSpec): string {
-  const limit = limitOf(spec);
-  const bound = limit === null ? "" : `${side(limit.cmp as "LT")}:${limit.cmp}:${Number(limit.value)}:${limit.unit}`;
+  const limit = normalizedLimit(spec);
+  const bound = limit === null ? "" : `${side(limit.cmp as "LT")}:${limit.cmp}:${limit.value}:${limit.unit}`;
   return `${spec.kind}|${subjectOf(spec)}|${bound}`;
 }
 
+/** A quote that ends in a colon introduces a list; for pairing, it reaches over the list that follows. */
+const LEAD_IN_REACH = 600;
+function reach(span: Span): Span {
+  return span.exact.trimEnd().endsWith(":") ? { ...span, end: span.end + LEAD_IN_REACH } : span;
+}
+
 function overlap(a: Span, b: Span): number {
-  const inter = Math.max(0, Math.min(a.end, b.end) - Math.max(a.start, b.start));
+  const x = reach(a);
+  const y = reach(b);
+  const inter = Math.max(0, Math.min(x.end, y.end) - Math.max(x.start, y.start));
   return inter / Math.max(1, Math.min(a.end - a.start, b.end - b.start));
+}
+
+/** Account scopes compared loosely: case, punctuation and legal suffixes do not matter. */
+function sameScope(a: string | null, b: string | null): boolean {
+  const norm = (s: string | null): string =>
+    (s ?? "").toLowerCase().replace(/\b(ltd|limited|llc|l\.?l\.?c|inc|l\.?p|lp|company|co)\b\.?/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  const x = norm(a);
+  const y = norm(b);
+  return x === y || (x.length > 0 && y.length > 0 && (x.includes(y) || y.includes(x)));
 }
 
 interface GoldWithSpan extends GoldRule {
@@ -91,53 +117,67 @@ interface Pair {
 }
 
 function slotsOf(gold: GoldWithSpan, found: StatedRule): Record<string, boolean | null> {
-  const gl = limitOf(gold.spec);
-  const fl = limitOf(found.spec);
+  const gl = normalizedLimit(gold.spec);
+  const fl = normalizedLimit(found.spec);
   const gd = denominatorOf(gold.spec);
   const fd = denominatorOf(found.spec);
   return {
     kind: gold.spec.kind === found.spec.kind,
     subject: gold.spec.kind === found.spec.kind ? subjectOf(gold.spec) === subjectOf(found.spec) : false,
-    value: gl === null ? null : fl !== null && sameNumber(gl.value, fl.value),
+    value: gl === null ? null : fl !== null && Math.abs(gl.value - fl.value) < 1e-9,
     cmp: gl === null ? null : fl !== null && gl.cmp === fl.cmp,
     unit: gl === null ? null : fl !== null && gl.unit === fl.unit,
     denominator: gd === null || gd === "UNSTATED" ? null : fd === gd,
     timing: gold.timing === "UNSTATED" ? null : found.timing === gold.timing,
+    scope: sameScope(gold.accountScope, found.accountScope),
     key: gold.key.replace(/#\d+$/, "") === found.key.replace(/#\d+$/, ""),
   };
 }
 
+/**
+ * Pair extracted rules with key rules in two passes. First by place in the text: candidates whose
+ * quotes overlap (a lead in quote reaches over its list), scored by agreement of key, kind, number
+ * and subject. Then, among rules still unpaired, by key alone, so that a generic key such as
+ * ELIGIBILITY/ALLOW_ONLY can never pull a rule away from the clause it actually quotes.
+ */
 function matchDocument(gold: readonly GoldWithSpan[], found: readonly StatedRule[]): { pairs: Pair[]; missed: GoldWithSpan[]; extra: StatedRule[] } {
-  const candidates: Array<{ g: number; f: number; score: number }> = [];
-  gold.forEach((g, gi) => {
-    found.forEach((f, fi) => {
-      const sameKey = g.key.replace(/#\d+$/, "") === f.key.replace(/#\d+$/, "");
-      const lap = overlap(g.span, f.span);
-      if (!sameKey && lap === 0) return;
-      const gl = limitOf(g.spec);
-      const fl = limitOf(f.spec);
-      const sameValue = gl !== null && fl !== null && sameNumber(gl.value, fl.value);
-      const sameKind = g.spec.kind === f.spec.kind;
-      // A shared quote alone is not enough when both rules carry numbers that disagree and kinds differ.
-      if (!sameKey && !sameKind && gl !== null && fl !== null && !sameValue) return;
-      const score = (sameKey ? 4 : 0) + (sameKind ? 3 : 0) + (sameValue ? 2 : 0) + (subjectOf(g.spec) === subjectOf(f.spec) ? 1 : 0) + lap;
-      candidates.push({ g: gi, f: fi, score });
-    });
-  });
-  candidates.sort((a, b) => b.score - a.score);
   const usedG = new Set<number>();
   const usedF = new Set<number>();
   const pairs: Pair[] = [];
-  for (const c of candidates) {
-    if (usedG.has(c.g) || usedF.has(c.f)) continue;
-    usedG.add(c.g);
-    usedF.add(c.f);
-    const g = gold[c.g] as GoldWithSpan;
-    const f = found[c.f] as StatedRule;
-    const slots = slotsOf(g, f);
-    const strict = slots.kind === true && slots.subject === true && slots.value !== false && slots.cmp !== false && slots.unit !== false;
-    pairs.push({ gold: g, found: f, strict, slots });
-  }
+
+  const assign = (byPlace: boolean): void => {
+    const candidates: Array<{ g: number; f: number; score: number }> = [];
+    gold.forEach((g, gi) => {
+      if (usedG.has(gi)) return;
+      found.forEach((f, fi) => {
+        if (usedF.has(fi)) return;
+        const sameKey = g.key.replace(/#\d+$/, "") === f.key.replace(/#\d+$/, "");
+        const lap = overlap(g.span, f.span);
+        if (byPlace ? lap === 0 : !sameKey) return;
+        const gl = normalizedLimit(g.spec);
+        const fl = normalizedLimit(f.spec);
+        const sameValue = gl !== null && fl !== null && Math.abs(gl.value - fl.value) < 1e-9;
+        const sameKind = g.spec.kind === f.spec.kind;
+        // A shared quote alone is not enough when both rules carry numbers that disagree and kinds differ.
+        if (!sameKey && !sameKind && gl !== null && fl !== null && !sameValue) return;
+        const score = (sameKey ? 4 : 0) + (sameKind ? 3 : 0) + (sameValue ? 2 : 0) + (subjectOf(g.spec) === subjectOf(f.spec) ? 1 : 0) + (sameScope(g.accountScope, f.accountScope) ? 0.5 : 0) + lap;
+        candidates.push({ g: gi, f: fi, score });
+      });
+    });
+    candidates.sort((a, b) => b.score - a.score);
+    for (const c of candidates) {
+      if (usedG.has(c.g) || usedF.has(c.f)) continue;
+      usedG.add(c.g);
+      usedF.add(c.f);
+      const g = gold[c.g] as GoldWithSpan;
+      const f = found[c.f] as StatedRule;
+      const slots = slotsOf(g, f);
+      const strict = slots.kind === true && slots.subject === true && slots.value !== false && slots.cmp !== false && slots.unit !== false;
+      pairs.push({ gold: g, found: f, strict, slots });
+    }
+  };
+  assign(true);
+  assign(false);
   return {
     pairs,
     missed: gold.filter((_, i) => !usedG.has(i)),
@@ -293,7 +333,7 @@ function main(): void {
       return [kind, { gold: tp + fn, recall: rate(tp, tp + fn), precision: rate(tpFound, tpFound + fp), strictRecall: rate(strict, tp + fn) }];
     }),
   );
-  const slotNames = ["kind", "subject", "value", "cmp", "unit", "denominator", "timing", "key"];
+  const slotNames = ["kind", "subject", "value", "cmp", "unit", "denominator", "timing", "scope", "key"];
   const slots = Object.fromEntries(
     slotNames.map((name) => {
       const applicable = allPairs.map((p) => p.slots[name]).filter((v): v is boolean => v !== null && v !== undefined);
