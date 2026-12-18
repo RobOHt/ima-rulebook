@@ -1,0 +1,763 @@
+{
+  "relationship": "athene__apollo-aem",
+  "documents": [
+    {
+      "docId": "AT-01",
+      "kind": "AMENDED_AND_RESTATED",
+      "effectiveFrom": "2014-04-01",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This Amended and Restated Master Sub-Advisory Agreement (this “Agreement”), effective as of April 1, 2014 (the “Effective Date”)",
+      "rules": [
+        {
+          "key": "QUALITATIVE/primarily-emerging-markets",
+          "title": "Primarily emerging markets",
+          "accountScope": null,
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "AEM must invest primarily in emerging markets: Central and Eastern Europe, the Middle East and Africa, Latin America and Asia."
+          },
+          "timing": "UNSTATED",
+          "quote": "AEM will invest primarily in the following emerging markets: Central and Eastern Europe, the Middle East and Africa, Latin America and Asia.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Schedule 3 (AEM Investment Guidelines). No number; the incurrence statement covers only the percentages."
+        },
+        {
+          "key": "CONCENTRATION/REGION/MAX",
+          "title": "Single region limit",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "REGION",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [],
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "of Net Asset Value of the assets being managed by AEM on behalf of the Investment Manager (“NAV”)",
+            "limit": {
+              "cmp": "LTE",
+              "value": "50",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Regions: No more than 50% of Net Asset Value of the assets being managed by AEM on behalf of the Investment Manager (“NAV”) in any one region as defined by the JPMorgan Corporate Emerging Market Bond Indices.",
+          "thresholdQuote": "No more than 50%",
+          "importance": "KEY",
+          "notes": "Regions as defined by the JPMorgan CEMBI. All Schedule 3 percentages are \"soft\" limits measured at the time of acquisition only (incurrence basis), so AT_PURCHASE. Compliance was not required during the ramp-up period ending January 31, 2015."
+        },
+        {
+          "key": "CONCENTRATION/COUNTRY/MAX",
+          "title": "Single country limit",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "COUNTRY",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [],
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "of NAV",
+            "limit": {
+              "cmp": "LTE",
+              "value": "25",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Countries: No more than 25% of NAV in any one country.",
+          "thresholdQuote": "No more than 25% of NAV",
+          "importance": "KEY",
+          "notes": "Country is where the issuer's principal place of business is located."
+        },
+        {
+          "key": "CONCENTRATION/SECTOR/MAX",
+          "title": "Single sector limit",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "SECTOR",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [
+              "SECTOR_FINANCIALS"
+            ],
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "of NAV",
+            "limit": {
+              "cmp": "LTE",
+              "value": "25",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Exposure to a single sector (as defined in the JPMorgan Corporate Emerging Market Bond Indices) and sovereigns: 25% of NAV",
+          "thresholdQuote": "and sovereigns: 25% of NAV",
+          "importance": "KEY",
+          "notes": "Sectors as defined by the JPMorgan CEMBI. Financials are exempt by implication: the next bullet allows them 40%."
+        },
+        {
+          "key": "BUCKET/OTHER:sovereign-issuers/MAX",
+          "title": "Sovereigns maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "sovereign issuers",
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "of NAV",
+            "limit": {
+              "cmp": "LTE",
+              "value": "25",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Exposure to a single sector (as defined in the JPMorgan Corporate Emerging Market Bond Indices) and sovereigns: 25% of NAV",
+          "thresholdQuote": "and sovereigns: 25% of NAV",
+          "importance": "KEY",
+          "notes": "The bullet extends the 25% limit to sovereigns, which are not a CEMBI (corporate) sector. Whether read as a separate cap or as sovereigns counting as one sector, sovereign exposure is capped at 25% of NAV."
+        },
+        {
+          "key": "BUCKET/SECTOR_FINANCIALS/MAX",
+          "title": "Financials maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "SECTOR_FINANCIALS",
+            "subjectDetail": "financials sector overall",
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "of NAV",
+            "limit": {
+              "cmp": "LTE",
+              "value": "40",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Sector for Financials: 40% of NAV overall, banks: 30% of NAV, and other subsectors: 12.5% of NAV",
+          "thresholdQuote": "40% of NAV overall",
+          "importance": "KEY",
+          "notes": "The bullet sets three limits on one key: financials 40% (this rule), banks 30% (#2), other financial subsectors 12.5% (#3)."
+        },
+        {
+          "key": "BUCKET/SECTOR_FINANCIALS/MAX#2",
+          "title": "Banks maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "SECTOR_FINANCIALS",
+            "subjectDetail": "banks",
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "of NAV",
+            "limit": {
+              "cmp": "LTE",
+              "value": "30",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Sector for Financials: 40% of NAV overall, banks: 30% of NAV, and other subsectors: 12.5% of NAV",
+          "thresholdQuote": "banks: 30% of NAV",
+          "importance": "KEY",
+          "notes": "Banks are a narrower category than SECTOR_FINANCIALS, recorded in subjectDetail."
+        },
+        {
+          "key": "BUCKET/SECTOR_FINANCIALS/MAX#3",
+          "title": "Other financial subsectors maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "SECTOR_FINANCIALS",
+            "subjectDetail": "other (non-bank) financial subsectors",
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "of NAV",
+            "limit": {
+              "cmp": "LTE",
+              "value": "12.5",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Sector for Financials: 40% of NAV overall, banks: 30% of NAV, and other subsectors: 12.5% of NAV",
+          "thresholdQuote": "other subsectors: 12.5% of NAV",
+          "importance": "KEY",
+          "notes": "Ambiguous between a 12.5% cap on the non-bank subsectors together and a 12.5% cap on each such subsector (CONCENTRATION INDUSTRY); read in parallel with the banks sublimit as an aggregate cap."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Single issuer limit",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [],
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "of NAV",
+            "limit": {
+              "cmp": "LTE",
+              "value": "5",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Issuer Concentration: No more than 5% of NAV in any one issuer.",
+          "thresholdQuote": "No more than 5% of NAV",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "RATING_FLOOR/FIXED_INCOME",
+          "title": "Investment grade minimum",
+          "accountScope": null,
+          "spec": {
+            "kind": "RATING_FLOOR",
+            "appliesTo": "FIXED_INCOME",
+            "minimum": "BBB-",
+            "policy": {
+              "combine": "SECOND_LOWEST",
+              "unrated": "UNSTATED"
+            }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Credit Ratings. AEM will not invest in debt securities, measured at the time of acquisition, rated lower than Investment Grade.",
+          "thresholdQuote": "rated lower than Investment Grade",
+          "importance": "KEY",
+          "notes": "Investment Grade: SVO Class 1 or 2 if SVO-rated, and investment grade by the one NRSRO, the lower of two, or the second lowest of three or more (SECOND_LOWEST). Unrated debt is not addressed (the ban is on debt \"rated lower than\" investment grade)."
+        },
+        {
+          "key": "ELIGIBILITY/ALLOW_ONLY",
+          "title": "Approved Issuers List",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "ALLOW_ONLY",
+            "subjects": [
+              "OTHER"
+            ],
+            "subjectDetail": "securities of issuers on the Approved Issuers List (Schedule 4), including sovereign bonds of the listed countries"
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "the issuers in such transactions are included among the pre-approved list of issuers set forth in Schedule 4 attached hereto (as amended or supplemented from time to time by written agreement of the Investment Manager and AEM, the “Approved Issuers List”).",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Condition of AEM's discretion: trades in issuers not on the list need the Investment Manager's written consent \"to the extent practicable\", the same as trades breaching the guidelines. Tested on the issuers of each transaction."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES",
+          "title": "No derivatives without Investment Manager consent",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "DERIVATIVES"
+            ],
+            "subjectDetail": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Unless otherwise allowed by an Addendum with respect to a particular Company, none of the Sub-Advisors shall enter into, whether in the name, and on behalf, of any Company or otherwise, any over-the-counter, exchange-traded and other derivative transactions (including any and all contracts or agreements related thereto) in respect of any Accounts without the prior written consent of the Investment Manager (which written consent may be conveyed via electronic mail).",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Section 2(h) body text; applies to all Sub-Advisors including AEM, unless an Addendum allows otherwise or the Investment Manager consents in writing."
+        }
+      ],
+      "notes": "Restates the October 2, 2013 Original Master Sub-Advisory Agreement among Athene Asset Management and the Apollo sub-advisors and adds AEM; it is the earliest document in the corpus chain. AEM's rules (Schedule 3) are left unscoped because AEM's accounts are this relationship's mandate. Schedule 3 is a grace-period schedule: AEM need not comply during the ramp-up period ending January 31, 2015, and all percentages are soft, incurrence-only limits (AEM may maintain or improve a position after acquisition). Not rules: Section 2(a) (non-discretionary model: trades need the Investment Manager's consent, subject to 2(k)), Section 2(i) (no ECI withholding claims or Form W8-ECI filings, a tax filing covenant), account opening, delegation and custody terms, Section 17(f) cross trades with prior approval, Schedule 3 amendment mechanics, and the Schedule 5 exception report, upgrade transfer procedure and reporting."
+    },
+    {
+      "docId": "AT-02",
+      "kind": "AMENDMENT",
+      "effectiveFrom": "2015-11-24",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This Master Sub-Advisory Agreement Addendum One is made this 24th day of November, 2015 (this “Addendum”)",
+      "rules": [
+        {
+          "key": "ABSOLUTE_AMOUNT/ALL_INVESTMENTS",
+          "title": "AEM Allocation cap",
+          "accountScope": null,
+          "spec": {
+            "kind": "ABSOLUTE_AMOUNT",
+            "subject": "ALL_INVESTMENTS",
+            "subjectDetail": "market value of the allocation to the AEM Accounts",
+            "limit": {
+              "cmp": "LTE",
+              "value": "1000000000",
+              "unit": "USD"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "The allocation to the AEM Accounts shall not exceed a market value of $1,000,000,000 (such maximum amount, the “AEM Allocation”) unless otherwise agreed upon in writing between the Investment Manager and AEM, which such written agreement may be in the form of an email.",
+          "thresholdQuote": "shall not exceed a market value of $1,000,000,000",
+          "importance": "KEY",
+          "notes": "A mandate size cap that can be raised by written (email) agreement. The capped amount is also the base of every percentage below."
+        },
+        {
+          "key": "ELIGIBILITY/ALLOW_ONLY",
+          "title": "Eligible assets",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "ALLOW_ONLY",
+            "subjects": [
+              "FIXED_INCOME"
+            ],
+            "subjectDetail": "debt securities of corporate or sovereign issuers listed on the Approved Issuers List"
+          },
+          "timing": "CONTINUOUS",
+          "quote": "Eligible Assets: 100% of the AEM Allocation shall be invested in the debt securities of corporate or sovereign issuers listed on the Approved Issuers List.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Now an outright eligibility rule rather than only a condition of discretion; percentages are measured at acquisition and on a continuous basis."
+        },
+        {
+          "key": "BUCKET/EMERGING_MARKETS/MIN",
+          "title": "Emerging market or tax jurisdiction issuers only",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "EMERGING_MARKETS",
+            "subjectDetail": "issuers organized in an Emerging Market Country (MSCI EM countries plus Morocco, Israel, Hong Kong and Singapore) or a Tax Jurisdiction (Cayman Islands, Ireland, Bermuda, Bahamas, British Virgin Islands, Jersey, Liechtenstein, Luxembourg, Netherlands)",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the invested assets in the AEM Accounts",
+            "limit": {
+              "cmp": "GTE",
+              "value": "100",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "CONTINUOUS",
+          "quote": "Eligible Countries: 100% of the invested assets in the AEM Accounts shall be invested in issuers organized in an Emerging Market Country or a Tax Jurisdiction (each as defined below).",
+          "thresholdQuote": "100% of the invested assets",
+          "importance": "KEY",
+          "notes": "A 100% minimum binds (it is above 0). An ELIGIBILITY form (only emerging market or tax jurisdiction issuers) is an equivalent reading; the list of countries can be changed by email."
+        },
+        {
+          "key": "CONCENTRATION/REGION/MAX",
+          "title": "Single region limit",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "REGION",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [],
+            "denominator": "FIXED_ALLOCATION",
+            "denominatorDetail": "of the AEM Allocation",
+            "limit": {
+              "cmp": "LTE",
+              "value": "50",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "CONTINUOUS",
+          "quote": "Regions: No more than 50% of the AEM Allocation may be invested in any one “region” as defined by the MSCIEM.",
+          "thresholdQuote": "No more than 50% of the AEM Allocation",
+          "importance": "KEY",
+          "notes": "Regions now as defined by MSCI EM. The base is the AEM Allocation, a stated maximum amount, hence FIXED_ALLOCATION."
+        },
+        {
+          "key": "CONCENTRATION/COUNTRY/MAX",
+          "title": "Single country limit",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "COUNTRY",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [],
+            "denominator": "FIXED_ALLOCATION",
+            "denominatorDetail": "of the AEM Allocation",
+            "limit": {
+              "cmp": "LTE",
+              "value": "25",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "CONTINUOUS",
+          "quote": "No more than 25% of the AEM Allocation may be invested in issuers organized in the same country.",
+          "thresholdQuote": "25% of the AEM Allocation may be invested in issuers organized in the same country",
+          "importance": "KEY",
+          "notes": "Country is now the issuer's place of organization (was principal place of business)."
+        },
+        {
+          "key": "BUCKET/OTHER:issuers-organized-in-the-tax-jurisdictions/MAX",
+          "title": "Tax Jurisdictions maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "issuers organized in the Tax Jurisdictions",
+            "denominator": "FIXED_ALLOCATION",
+            "denominatorDetail": "of the AEM Allocation",
+            "limit": {
+              "cmp": "LTE",
+              "value": "25",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "CONTINUOUS",
+          "quote": "No more than 25% of the AEM Allocation may be invested in issuers organized in the Tax Jurisdictions on an aggregate basis.",
+          "thresholdQuote": "25% of the AEM Allocation may be invested in issuers organized in the Tax Jurisdictions",
+          "importance": "KEY",
+          "notes": "Aggregate cap across the nine listed Tax Jurisdictions."
+        },
+        {
+          "key": "CONCENTRATION/SECTOR/MAX",
+          "title": "Single sector limit",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "SECTOR",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [
+              "SECTOR_FINANCIALS"
+            ],
+            "denominator": "FIXED_ALLOCATION",
+            "denominatorDetail": "of the AEM Allocation",
+            "limit": {
+              "cmp": "LTE",
+              "value": "25",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "CONTINUOUS",
+          "quote": "Sectors: Exposure to a single “sector” (as defined in the applicable Bloomberg Industry Classification System (“BICS”)): No more than 25% of the AEM Allocation, except as set forth below with respect to the “financial” sector.",
+          "thresholdQuote": "No more than 25% of the AEM Allocation, except",
+          "importance": "KEY",
+          "notes": "Sectors now as defined by BICS; financials exempt (40% below). The separate sovereign cap of AT-01 is not restated."
+        },
+        {
+          "key": "BUCKET/SECTOR_FINANCIALS/MAX",
+          "title": "Financials maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "SECTOR_FINANCIALS",
+            "subjectDetail": "financial sector (BICS)",
+            "denominator": "FIXED_ALLOCATION",
+            "denominatorDetail": "of the AEM Allocation",
+            "limit": {
+              "cmp": "LTE",
+              "value": "40",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "CONTINUOUS",
+          "quote": "Exposure to “financial” sector (as defined in the applicable BICS): No more than 40% of the AEM Allocation.",
+          "thresholdQuote": "No more than 40% of the AEM Allocation",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "BUCKET/SECTOR_FINANCIALS/MAX#2",
+          "title": "Banks maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "SECTOR_FINANCIALS",
+            "subjectDetail": "banks (the banking subsectors of the financial sector)",
+            "denominator": "FIXED_ALLOCATION",
+            "denominatorDetail": "of the AEM Allocation",
+            "limit": {
+              "cmp": "LTE",
+              "value": "30",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "CONTINUOUS",
+          "quote": "Sublimit for the “banking” subsectors of the “financial sector” (as defined in the applicable BICS): No more than 30% of the AEM Allocation.",
+          "thresholdQuote": "No more than 30% of the AEM Allocation",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "BUCKET/SECTOR_FINANCIALS/MAX#3",
+          "title": "Other financial subsectors maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "SECTOR_FINANCIALS",
+            "subjectDetail": "other (non-bank) financial subsectors",
+            "denominator": "FIXED_ALLOCATION",
+            "denominatorDetail": "of the AEM Allocation",
+            "limit": {
+              "cmp": "LTE",
+              "value": "12.5",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "CONTINUOUS",
+          "quote": "Sublimit for other subsectors of the “financial” sectors: No more than 12.5% of the AEM Allocation.",
+          "thresholdQuote": "No more than 12.5% of the AEM Allocation",
+          "importance": "KEY",
+          "notes": "Read as an aggregate sublimit, parallel to the banking sublimit; a per-subsector cap is the alternative reading."
+        },
+        {
+          "key": "BUCKET/BELOW_INVESTMENT_GRADE/MAX",
+          "title": "HY Securities maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "BELOW_INVESTMENT_GRADE",
+            "subjectDetail": "HY Securities: debt rated below Investment Grade but not less than BB-",
+            "denominator": "FIXED_ALLOCATION",
+            "denominatorDetail": "of the AEM Allocation",
+            "limit": {
+              "cmp": "LTE",
+              "value": "15",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "CONTINUOUS",
+          "quote": "No more than 15% of the AEM Allocation may be invested HY Securities (as defined below).",
+          "thresholdQuote": "No more than 15% of the AEM Allocation",
+          "importance": "KEY",
+          "notes": "New: AT-01 allowed investment grade debt only."
+        },
+        {
+          "key": "RATING_FLOOR/FIXED_INCOME",
+          "title": "Minimum rating BB-",
+          "accountScope": null,
+          "spec": {
+            "kind": "RATING_FLOOR",
+            "appliesTo": "FIXED_INCOME",
+            "minimum": "BB-",
+            "policy": {
+              "combine": "SECOND_LOWEST",
+              "unrated": "UNSTATED"
+            }
+          },
+          "timing": "CONTINUOUS",
+          "quote": "Ratings Limits: Up to 100% of the AEM allocation shall be invested in debt securities rated Investment Grade (as defined below), except as set forth below with respect to HY Securities (defined below).",
+          "thresholdQuote": "not less than “BB-”",
+          "importance": "KEY",
+          "notes": "Holdings must be Investment Grade or HY Securities, so the floor drops from BBB- to BB-. BB- and Investment Grade use the one / lower of two / second lowest of three or more NRSRO rule. Ratings are \"determined at the time of acquisition but shall be monitored on a continuous basis\", with rating changes cured within 45 business days, so CONTINUOUS. Unrated debt is not addressed explicitly."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Single issuer limit, investment grade",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "INVESTMENT_GRADE",
+            "exempt": [],
+            "denominator": "FIXED_ALLOCATION",
+            "denominatorDetail": "of the AEM Allocation",
+            "limit": {
+              "cmp": "LTE",
+              "value": "5",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "CONTINUOUS",
+          "quote": "No more than 5% of the AEM Allocation may be invested in Investment Grade securities of a single issuer.",
+          "thresholdQuote": "No more than 5% of the AEM Allocation",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX#2",
+          "title": "Single issuer limit, HY",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "BELOW_INVESTMENT_GRADE",
+            "exempt": [],
+            "denominator": "FIXED_ALLOCATION",
+            "denominatorDetail": "of the AEM Allocation",
+            "limit": {
+              "cmp": "LTE",
+              "value": "3",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "CONTINUOUS",
+          "quote": "No more than 3% of the AEM Allocation may be invested in HY Securities of a single issuer.",
+          "thresholdQuote": "No more than 3% of the AEM Allocation",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:securities-of-issuers-subject-to-interest-withho",
+          "title": "No issuers subject to interest withholding tax without gross-up",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "OTHER"
+            ],
+            "subjectDetail": "securities of issuers subject to interest withholding tax for treaty-eligible U.S. tax residents, unless the issuer grosses up"
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "AEM shall only purchase securities on behalf of the AEM Accounts if the issuer (i) is organized in a jurisdiction which, at the time of acquisition of an investment, does not require withholding tax on interest paid to a U.S. tax resident that qualifies for benefits under an applicable tax treaty either pursuant to the domestic laws of the country or pursuant to the relevant tax treaty or (ii) provides for a gross up of any withholding taxes.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Tax Considerations: a purchase condition tested \"at the time of acquisition\"."
+        }
+      ],
+      "notes": "Addendum One between the Investment Manager and AEM, \"made this 24th day of November, 2015\" (no separate effective date). Section 1 deletes Schedule 3 and replaces it in its entirety with Exhibit A: REPLACES_ALL for the AEM guidelines (the master agreement's body terms, such as the Section 2(h) derivatives restriction, are not restated and continue). Percentages are now of the AEM Allocation and measured at acquisition and on a continuous basis. Not rules: the discretion conditions and Investment Manager consent process, amendment by email, the 5 business day breach notice and 45 business day passive breach cure, and the monthly Compliance Statement."
+    },
+    {
+      "docId": "AT-03",
+      "kind": "AMENDMENT",
+      "effectiveFrom": "2017-06-08",
+      "effectiveTo": null,
+      "guidelineEffect": "NO_GUIDELINE_CHANGE",
+      "effectiveQuote": "This Master Sub-Advisory Agreement Addendum Two is made this 8th day of June, 2017 (this “Addendum”)",
+      "rules": [],
+      "notes": "Replaces Schedule 2.1 (management fee schedule), with the new fees taking effect January 1, 2017. No investment restriction changes; the footnotes about affiliate-managed CLOs and Apollo funds concern fees only."
+    },
+    {
+      "docId": "AT-04",
+      "kind": "AMENDMENT",
+      "effectiveFrom": "2018-06-29",
+      "effectiveTo": null,
+      "guidelineEffect": "AMENDS_LISTED",
+      "effectiveQuote": "This Master Sub-Advisory Agreement Addendum Three is made this 29th day of June, 2018 (this “Addendum”)",
+      "rules": [
+        {
+          "key": "QUALITATIVE/hybrid-value-managed-account-follows-aa-direct-g@hybrid-value-managed-account",
+          "title": "Hybrid Value Managed Account follows AA Direct guidelines",
+          "accountScope": "Hybrid Value Managed Account",
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Investments of the Hybrid Value Managed Account must follow investment guidelines consistent with those in the governing documents of AA Direct, L.P. (not filed)."
+          },
+          "timing": "UNSTATED",
+          "quote": "The Investment Guidelines related to the Hybrid Value Managed Account shall be consistent with those contained in the governing documents of AA Direct.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Guidelines by reference to documents outside the corpus; ACM, not AEM, advises this account."
+        },
+        {
+          "key": "QUALITATIVE/pro-rata-co-investment-with-the-hv-fund@hybrid-value-managed-account",
+          "title": "Pro rata co-investment with the HV Fund",
+          "accountScope": "Hybrid Value Managed Account",
+          "spec": {
+            "kind": "QUALITATIVE",
+            "statement": "Each investment the Accounts make in respect of the Apollo Hybrid Value Fund must also be made through the Hybrid Value Managed Account, pro rata to the capital clients of the Investment Manager have in each."
+          },
+          "timing": "UNSTATED",
+          "quote": "Furthermore, each investment made by the Accounts in respect of the HV Fund, shall also be made by the Accounts with respect to the Hybrid Value Managed Account on pro rata based on the amount of capital in the HV Fund and the Hybrid Value Managed Account by clients of the Investment Manager.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": null
+        }
+      ],
+      "notes": "Addendum Three, \"made this 29th day of June, 2018\". Adds Schedule 3-1 (guidelines for the Hybrid Value Managed Account, invested through AA Direct, L.P. and advised by ACM) and fee Schedules 2-1 (replaced) and 2-5 (new). It does not touch AEM's guidelines, so AMENDS_LISTED. The Investment Manager is now Athene Asset Management LLC."
+    },
+    {
+      "docId": "AT-05",
+      "kind": "AMENDED_AND_RESTATED",
+      "effectiveFrom": "2019-10-01",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This Second Amended and Restated Master Sub-Advisory Agreement (this “Agreement”), effective as of October 1, 2019 (the “Effective Date”)",
+      "rules": [
+        {
+          "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES",
+          "title": "No derivatives without Investment Manager consent",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "DERIVATIVES"
+            ],
+            "subjectDetail": null
+          },
+          "timing": "UNSTATED",
+          "quote": "Unless otherwise allowed by an Addendum with respect to a particular Company, none of the Sub-Advisors shall enter into, whether in the name, and on behalf, of any Company or otherwise, any over-the-counter, exchange-traded and other derivative transactions (including any and all contracts or agreements related thereto and including for purposes of hedging) in respect of any Accounts without the prior written consent of the Investment Manager (which written consent may be conveyed via electronic mail).",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Section 2(j); now expressly covers hedging derivatives."
+        }
+      ],
+      "notes": "Second amended and restated master agreement, effective as of October 1, 2019 (fees recalculated from January 1, 2019; the filed copy's signature lines are blank). It restates the whole agreement without the AEM Investment Guidelines (old Schedule 3), the Approved Issuers List (Schedule 4) or Schedule 3-1: sub-advisors now act under \"Mandates\" set and changed by the Investment Manager in writing, including by email, which are not filed. REPLACES_ALL, so every AT-02 and AT-04 rule ends here. Not rules: Section 2(k) tax filing covenant, Section 17(f) cross trades with approval, and the new Schedule 3 exception report, upgrade transfer procedure and compliance reporting."
+    }
+  ],
+  "auditLog": [
+    {
+      "docId": "AT-01",
+      "change": "Draft's discretion_condition item recorded as ELIGIBILITY ALLOW_ONLY (issuers on the Approved Issuers List), KEY, AT_PURCHASE."
+    },
+    {
+      "docId": "AT-01",
+      "change": "Draft's sector_limit item 'single sector and sovereigns 25%' split into CONCENTRATION SECTOR LTE 25 (financials exempt) and BUCKET OTHER sovereign issuers LTE 25."
+    },
+    {
+      "docId": "AT-01",
+      "change": "Draft's financials item split into three BUCKET SECTOR_FINANCIALS rules on one key: 40% overall, banks 30% (#2), other subsectors 12.5% (#3, read as aggregate)."
+    },
+    {
+      "docId": "AT-01",
+      "change": "Draft's min_rating_at_purchase and rating_methodology items merged into one RATING_FLOOR (FIXED_INCOME, BBB-, SECOND_LOWEST, unrated UNSTATED, AT_PURCHASE)."
+    },
+    {
+      "docId": "AT-01",
+      "change": "Denominator NET_ASSETS (NAV of the assets AEM manages); all percentage limits AT_PURCHASE from the soft, incurrence-only statement; ramp-up to January 31, 2015 recorded in notes."
+    },
+    {
+      "docId": "AT-01",
+      "change": "Draft's guidelines_amendment_mechanics, upgrade_transfer and exception_reporting items dropped: amendment process, transfer procedure and reporting, not restrictions."
+    },
+    {
+      "docId": "AT-01",
+      "change": "Added two restrictions the draft omitted: the Section 2(h) prohibition on derivative transactions without the Investment Manager's written consent (KEY) and the 'invest primarily in emerging markets' statement (MINOR QUALITATIVE)."
+    },
+    {
+      "docId": "AT-02",
+      "change": "effectiveFrom 2015-11-24 from \"made this 24th day of November, 2015\" (draft: no separate effective date). Draft's schedule_replacement item expressed as REPLACES_ALL."
+    },
+    {
+      "docId": "AT-02",
+      "change": "Draft's mandate_size_cap kept as ABSOLUTE_AMOUNT ALL_INVESTMENTS LTE $1,000,000,000; percentages use denominator FIXED_ALLOCATION (the AEM Allocation is a stated maximum amount); timing CONTINUOUS."
+    },
+    {
+      "docId": "AT-02",
+      "change": "Draft's permitted_instruments item recorded as ELIGIBILITY ALLOW_ONLY [FIXED_INCOME]; draft's country_eligibility item recorded as BUCKET EMERGING_MARKETS GTE 100 of invested assets."
+    },
+    {
+      "docId": "AT-02",
+      "change": "Draft's second country_limit (Tax Jurisdictions 25% aggregate) recorded as BUCKET OTHER; sector items recorded as CONCENTRATION SECTOR (financials exempt) plus three BUCKET SECTOR_FINANCIALS rules."
+    },
+    {
+      "docId": "AT-02",
+      "change": "Draft's below_ig_limit kept as BUCKET BELOW_INVESTMENT_GRADE LTE 15; added the implied RATING_FLOOR FIXED_INCOME BB- (holdings must be Investment Grade or HY Securities), which replaces AT-01's BBB- floor on the same key."
+    },
+    {
+      "docId": "AT-02",
+      "change": "Draft's single_issuer item split into two rules on one key: investment grade 5% and HY 3% (#2), distinguished by universe."
+    },
+    {
+      "docId": "AT-02",
+      "change": "Draft's tax_eligibility item recorded as ELIGIBILITY PROHIBIT OTHER, AT_PURCHASE; draft's rating_methodology folded into the rating floor policy; guidelines_amendment_mechanics dropped."
+    },
+    {
+      "docId": "AT-03",
+      "change": "effectiveFrom 2017-06-08 from the 'made this' date; no rules and NO_GUIDELINE_CHANGE, as in the draft."
+    },
+    {
+      "docId": "AT-04",
+      "change": "effectiveFrom 2018-06-29 from the 'made this' date; draft's guidelines_by_reference item recorded as two MINOR QUALITATIVE rules scoped to the Hybrid Value Managed Account (AA Direct guidelines; pro rata co-investment with the HV Fund); guidelineEffect AMENDS_LISTED."
+    },
+    {
+      "docId": "AT-05",
+      "change": "Draft's schedule_replacement item expressed as REPLACES_ALL with no AEM guidelines; draft's upgrade_transfer and exception_reporting items dropped (procedure and reporting)."
+    },
+    {
+      "docId": "AT-05",
+      "change": "Added the Section 2(j) prohibition on derivative transactions (now including hedging) without the Investment Manager's written consent, which the draft omitted."
+    }
+  ]
+}

@@ -90,6 +90,22 @@ describe("temporary instruments", () => {
     expect(cash("2020-01-01")).toEqual(["25"]);
   });
 
+  // Invariant: when a second temporary instrument replaces the first (Greenlight's December 2019
+  // letter replacing the June letter), the first never comes back, and the standing rule governs once
+  // the second ends. Defect caught: the first letter's floor reopening with no end date.
+  it("restores the standing rule, not the first letter, after a replacing letter ends", () => {
+    const { versions: chained } = compile(
+      [...documents, doc("LETTER2", "2019-12-27", "2020-02-27", "ADDS_TEMPORARY", "2020-06-30")],
+      [...rules, bucket("LETTER2", "CASH_AND_EQUIVALENTS", "GTE", "40")],
+    );
+    const at = (date: string) => rulebookAsOf(chained, "A", date).map((v) => `${limitOf(v)}:${v.docId}`);
+    expect(at("2019-12-26")).toEqual(["50:LETTER"]);
+    expect(at("2019-12-27")).toEqual(["40:LETTER2"]);
+    expect(at("2020-01-15")).toEqual(["40:LETTER2"]);
+    expect(at("2020-06-30")).toEqual(["40:LETTER2"]);
+    expect(at("2020-07-01")).toEqual(["25:BASE"]);
+  });
+
   // Invariant: a full restatement during a temporary period cancels the displaced rule's return.
   // Defect caught: the old floor reappearing after the letter ends although a restatement dropped it.
   it("does not restore a rule that a later restatement dropped", () => {

@@ -1,0 +1,262 @@
+{
+  "relationship": "watford-re__hps",
+  "documents": [
+    {
+      "docId": "WA-01",
+      "kind": "AMENDED_AND_RESTATED",
+      "effectiveFrom": "2018-01-01",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This Second Amended and Restated Investment Management Agreement (this “Agreement”), dated as of April 30, 2018 and effective as of January 1, 2018",
+      "rules": [
+        {
+          "key": "QUALITATIVE/primarily-corporate-debt",
+          "title": "Primarily corporate debt",
+          "accountScope": null,
+          "spec": { "kind": "QUALITATIVE", "statement": "The HPS Managed Assets must be invested primarily in corporate debt instruments, including bank loans and high yield bonds." },
+          "timing": "UNSTATED",
+          "quote": "The HPS Managed Assets will primarily be invested in corporate debt instruments, including bank loans and high yield bonds.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Composition requirement with no number. The rest of the paragraph is permissive (mezzanine debt, equities, CDS, structured credit, other derivatives, hedges and short positions may be included) and states no restriction."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Single issuer limit",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": ["CASH_AND_EQUIVALENTS"],
+            "denominator": "LONG_EXPOSURE",
+            "denominatorDetail": "of the aggregate value of the long investments of the Company (the “Long Market Value”)",
+            "limit": { "cmp": "LTE", "value": "7.5", "unit": "PERCENT" },
+            "approvalAbove": null
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Other than cash and cash equivalents, investment positions with a single issuer will comprise no more than 7.5% of the aggregate value of the long investments of the Company (valued using the methodologies set forth in Section 11(a) of the Investment Management Agreement, the “Long Market Value”).",
+          "thresholdQuote": "no more than 7.5%",
+          "importance": "KEY",
+          "notes": "\"Each such determination is made at the time of the applicable investment.\" Hedging positions (including index positions) are not subject to the limit, and capital structure arbitrage positions in one issuer count as separate investments; neither carve-out has a vocabulary value."
+        },
+        {
+          "key": "TOP_N/ISSUER/4",
+          "title": "Largest four issuer positions",
+          "accountScope": null,
+          "spec": {
+            "kind": "TOP_N_CONCENTRATION",
+            "groupBy": "ISSUER",
+            "n": 4,
+            "denominator": "LONG_EXPOSURE",
+            "denominatorDetail": "of Long Market Value",
+            "limit": { "cmp": "LTE", "value": "30", "unit": "PERCENT" }
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "For the avoidance of doubt, the largest four investment positions with single issuers will not aggregate to more than 30% of Long Market Value.",
+          "thresholdQuote": "not aggregate to more than 30%",
+          "importance": "KEY",
+          "notes": "\"will not aggregate to more than\" is LTE. Tested at the time of investment like the single issuer limit."
+        },
+        {
+          "key": "LEVERAGE/BORROWINGS/WITHIN_15/MAX",
+          "title": "Leverage above 80% of NAV for more than fifteen Business Days",
+          "accountScope": null,
+          "spec": {
+            "kind": "LEVERAGE",
+            "measure": "BORROWINGS",
+            "denominator": "NET_ASSETS",
+            "denominatorDetail": "of Net Asset Value",
+            "limit": { "cmp": "LTE", "value": "80", "unit": "PERCENT" },
+            "window": { "maxDays": 15, "outOfDays": 15, "dayType": "BUSINESS" }
+          },
+          "timing": "CONTINUOUS",
+          "quote": "If leverage exceeds, or is planned to exceed, 80% of Net Asset Value (i.e., $1.80 of Long Market Value for $1 of Net Asset Value) for any longer than fifteen Business Days, the Investment Manager, together with the Company, will timely notify the rating agency set forth on Exhibit C of such condition and of the Company’s remediation plan with respect thereto to update the agency on the then current investment strategy.",
+          "thresholdQuote": "80% of Net Asset Value",
+          "importance": "KEY",
+          "notes": "Soft limit: leverage above 80% of NAV for more than fifteen Business Days requires notifying the rating agency (A.M. Best, Exhibit C) with a remediation plan, rather than being prohibited outright. Leverage covers total return swaps, derivatives, borrowed money, margin and inherently leveraged instruments; BORROWINGS is the closest measure, and the parenthesis gives the equivalent LONG_EXPOSURE reading of 1.8 times NAV. The fifteen-day window implies continuous measurement."
+        },
+        {
+          "key": "OWNERSHIP/EQUITY",
+          "title": "Equity ownership of an issuer",
+          "accountScope": null,
+          "spec": { "kind": "OWNERSHIP", "subject": "EQUITY", "limit": { "cmp": "LTE", "value": "18.5", "unit": "PERCENT" } },
+          "timing": "AT_PURCHASE",
+          "quote": "Equity investments resulting in ownership exceeding 18.5% of the outstanding equity securities of an issuer, measured at the time of investment, will require prior approval from the Company.",
+          "thresholdQuote": "exceeding 18.5% of the outstanding equity securities of an issuer",
+          "importance": "KEY",
+          "notes": "Above 18.5% needs the Company's prior approval; no higher cap is stated, and OWNERSHIP has no approvalAbove field. The next sentence (\"It is not expected that the equity investments will represent more than 10% of the Long Market Value\") is an expectation, not a limit, and is not a rule."
+        },
+        {
+          "key": "QUALITATIVE/no-u-s-trade-or-business-or-adverse-tax-conseque",
+          "title": "No U.S. trade or business or adverse tax consequences",
+          "accountScope": null,
+          "spec": { "kind": "QUALITATIVE", "statement": "The Investment Manager may not intentionally or recklessly take any action that would cause the Company to be engaged in a U.S. trade or business, to be subject to net income tax in the U.S. or elsewhere, or to suffer other material adverse tax consequences (safe harbour: compliance with the agreed tax guidelines or counsel's advice)." },
+          "timing": "UNSTATED",
+          "quote": "The Investment Manager shall not intentionally or with reckless disregard take any action with respect to the Investable Assets which would cause the Company to be engaged, or deemed to be engaged, in a United States trade or business for United States federal income tax purposes or to be subject to United States federal income tax on a net income basis or income tax on a net income basis in any other jurisdiction, or otherwise result in material adverse tax consequences to the Company",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Exhibit A Tax Considerations."
+        },
+        {
+          "key": "QUALITATIVE/no-principal-transactions-with-affiliates-withou",
+          "title": "No principal transactions with affiliates without consent",
+          "accountScope": null,
+          "spec": { "kind": "QUALITATIVE", "statement": "The Investment Manager may not effect a principal transaction for the account with itself or an affiliate unless the Company has consented." },
+          "timing": "UNSTATED",
+          "quote": "The Investment Manager will not effect a principal transaction for the HPS Investment Account with the Investment Manager or any affiliate of the Investment Manager unless the Company has consented to such transaction.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Section 7(c) body text: a prohibition on what the manager may do with the account (consent-based)."
+        }
+      ],
+      "notes": "Second amended and restated agreement for the Company's non-investment grade accounts, \"dated as of April 30, 2018 and effective as of January 1, 2018\"; the January 1, 2018 date is used. Section 14(a) separately calls the 2014 private placement closing the \"Effective Date\" of the original agreement, which governs the term but not this restatement. Initial term to December 31, 2025 with automatic five-year renewals, so effectiveTo is null. Earlier versions (March 18 and March 24, 2014) are not in the corpus. Not rules: the rating agency consultation and direction rights in Sections 3(b) and 3(c), the Section 3(a) amendment mechanics, the expectation that equity stays under 10% of Long Market Value, the Monitoring paragraph, Section 26 (trust assets follow their own trust agreements' guidelines, which are not stated here) and the cure periods in Sections 5(b) and 14(b)."
+    },
+    {
+      "docId": "WA-02",
+      "kind": "BASE",
+      "effectiveFrom": "2018-12-07",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This Investment Management Agreement (this “Agreement”), dated as of December 7, 2018",
+      "rules": [
+        {
+          "key": "QUALITATIVE/primarily-investment-grade-structured-credit",
+          "title": "Primarily investment-grade structured credit",
+          "accountScope": null,
+          "spec": { "kind": "QUALITATIVE", "statement": "The account must be invested primarily in investment-grade structured credit instruments and other asset classes agreed in writing by the Investment Manager and the Company." },
+          "timing": "UNSTATED",
+          "quote": "The HPS Investment Account will primarily be invested in investment-grade, structured credit instruments and other asset classes as agreed upon in writing by the Investment Manager and the Company.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Composition requirement with no number."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:assets-denominated-in-currencies-other-than-u-s-",
+          "title": "Only U.S. dollar, euro or sterling assets",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["OTHER"], "subjectDetail": "assets denominated in currencies other than U.S. dollars, euros or pounds sterling" },
+          "timing": "UNSTATED",
+          "quote": "The assets in the HPS Investment Account may be denominated in U.S. dollars, euros, or pounds sterling.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Worded as a permission, read as the list of allowed currencies. NON_BASE_CURRENCY does not fit because euro and sterling assets are allowed."
+        },
+        {
+          "key": "RATING_FLOOR/ALL_INVESTMENTS",
+          "title": "Minimum rating Baa3/BBB-",
+          "accountScope": null,
+          "spec": {
+            "kind": "RATING_FLOOR",
+            "appliesTo": "ALL_INVESTMENTS",
+            "minimum": "BBB-",
+            "policy": { "combine": "LOWEST", "unrated": "TREAT_AS_FAILING" }
+          },
+          "timing": "CONTINUOUS",
+          "quote": "All investments must carry a minimum rating by a Nationally-Recognized Statistical Rating Organization (NRSRO) of Baa3/BBB-.",
+          "thresholdQuote": "Baa3/BBB-",
+          "importance": "KEY",
+          "notes": "Split ratings: \"categorized at the lowest rating\" (LOWEST). An investment must carry an NRSRO rating, so unrated fails. Holdings downgraded below the minimum must be replaced within 30 Business Days (a cure provision), which makes the floor a standing requirement rather than a purchase test."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:structured-credit-instruments-originated-or-issu",
+          "title": "No structured credit originated or issued by HPS or affiliates",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["OTHER"], "subjectDetail": "structured credit instruments originated or issued by the Investment Manager or an affiliate of the Investment Manager" },
+          "timing": "UNSTATED",
+          "quote": "The HPS Investment Account may not be invested in structured credit instruments originated or issued by the Investment Manager or an affiliate of the Investment Manager.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "OTHER rather than STRUCTURED_SECURITIES (structured credit is the account's main asset class) or AFFILIATED_FUNDS (these are instruments, not funds)."
+        },
+        {
+          "key": "CONCENTRATION/ISSUER/MAX",
+          "title": "Single issuer limit",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUER",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": ["CASH_AND_EQUIVALENTS"],
+            "denominator": "OTHER",
+            "denominatorDetail": "of the aggregate value of the investments of the Company (the “Market Value”)",
+            "limit": { "cmp": "LTE", "value": "7.5", "unit": "PERCENT" },
+            "approvalAbove": null
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "Other than cash and cash equivalents, and following the initial ramp-up period, investment positions with a single issuer will comprise no more than 7.5% of the aggregate value of the investments of the Company (valued using the methodologies set forth in Section 10(a) of the Agreement, the “Market Value”).",
+          "thresholdQuote": "no more than 7.5%",
+          "importance": "KEY",
+          "notes": "Applies only after the undefined \"initial ramp-up period\"; tested at the time of investment. The base is the Company's investments, not this account, hence OTHER (ACCOUNT_VALUE is defensible if \"investments of the Company\" is read as this account). Vehicles with different issuers but the same manager or sponsor count as separate issuers."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:residential-mortgage-related-securities",
+          "title": "No residential mortgage-related securities without consent",
+          "accountScope": null,
+          "spec": { "kind": "ELIGIBILITY", "mode": "PROHIBIT", "subjects": ["OTHER"], "subjectDetail": "residential mortgage-related securities" },
+          "timing": "UNSTATED",
+          "quote": "The HPS Investment Account may not be invested in residential mortgage-related securities without the prior consent of the Company for each such proposed investment.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Prohibited unless the Company consents to each investment. OTHER rather than STRUCTURED_SECURITIES, which would read as banning the account's main asset class."
+        },
+        {
+          "key": "BUCKET/OTHER:commercial-mortgage-related-securities/MAX",
+          "title": "Commercial mortgage-related securities maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "commercial mortgage-related securities",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the Market Value of the HPS Investment Account",
+            "limit": { "cmp": "LTE", "value": "25", "unit": "PERCENT" }
+          },
+          "timing": "UNSTATED",
+          "quote": "Following the initial ramp-up period, commercial mortgage-related securities will comprise no more than 25% of the Market Value of the HPS Investment Account.",
+          "thresholdQuote": "no more than 25%",
+          "importance": "KEY",
+          "notes": "Applies after the initial ramp-up period. The time-of-investment sentence belongs to the concentration paragraph, not this one."
+        },
+        {
+          "key": "QUALITATIVE/no-u-s-trade-or-business-or-adverse-tax-conseque",
+          "title": "No U.S. trade or business or adverse tax consequences",
+          "accountScope": null,
+          "spec": { "kind": "QUALITATIVE", "statement": "The Investment Manager may not intentionally or recklessly take any action that would cause the Company to be engaged in a U.S. trade or business, to be subject to net income tax in the U.S. or elsewhere, or to suffer other material adverse tax consequences (safe harbour: compliance with the agreed tax guidelines or counsel's advice)." },
+          "timing": "UNSTATED",
+          "quote": "The Investment Manager shall not intentionally or with reckless disregard take any action with respect to the assets in the HPS Investment Account which would cause the Company to be engaged, or deemed to be engaged, in a United States trade or business for United States federal income tax purposes or to be subject to United States federal income tax on a net income basis or income tax on a net income basis in any other jurisdiction, or otherwise result in material adverse tax consequences to the Company",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Exhibit A Tax Considerations."
+        },
+        {
+          "key": "QUALITATIVE/no-principal-transactions-with-affiliates-withou",
+          "title": "No principal transactions with affiliates without consent",
+          "accountScope": null,
+          "spec": { "kind": "QUALITATIVE", "statement": "The Investment Manager may not effect a principal transaction for the account with itself or an affiliate unless the Company has consented." },
+          "timing": "UNSTATED",
+          "quote": "The Investment Manager will not effect a principal transaction for the HPS Investment Account with the Investment Manager or any affiliate of the Investment Manager unless the Company has consented to such transaction.",
+          "thresholdQuote": null,
+          "importance": "MINOR",
+          "notes": "Section 7(c) body text."
+        }
+      ],
+      "notes": "A separate agreement for an investment-grade HPS Investment Account of the same client, \"dated as of December 7, 2018\"; Section 13(a) says it commences on the date hereof and continues until terminated, so effectiveTo is null. It runs alongside WA-01 (which governs the non-investment grade accounts) and does not replace it: termination of WA-01 is listed as an Investment Manager Termination Event. A compiler applying REPLACES_ALL across the relationship would wrongly end WA-01's rules. Not rules: the downgrade cure (replace within 30 Business Days), Section 2(f) (no delegation to unaffiliated sub-advisors without consent, a service term), the Company's contribution and withdrawal terms (Sections 1(b) and 9) and the Monitoring paragraph."
+    }
+  ],
+  "auditLog": [
+    { "docId": "WA-01", "change": "Draft's composition item kept only as a MINOR QUALITATIVE rule (\"primarily\" corporate debt); the permissive parts of the paragraph state no restriction." },
+    { "docId": "WA-01", "change": "Draft's single issuer item: denominator LONG_EXPOSURE (Long Market Value), cash exempt, AT_PURCHASE; draft's hedging carve_out item folded into notes rather than a separate rule." },
+    { "docId": "WA-01", "change": "Draft's top_n_concentration item recorded as TOP_N_CONCENTRATION ISSUER n=4 LTE 30 of Long Market Value, AT_PURCHASE." },
+    { "docId": "WA-01", "change": "Draft's leverage_notification item recorded as a LEVERAGE rule (BORROWINGS LTE 80% of NAV, window 15 Business Days, CONTINUOUS) because the rating agency notice and remediation plan make 80% a monitored limit; noted as a soft limit." },
+    { "docId": "WA-01", "change": "Draft's equity_limit item reduced to OWNERSHIP EQUITY LTE 18.5 at the time of investment; the 10% equity expectation is not a limit and gets no rule." },
+    { "docId": "WA-01", "change": "Draft's guidelines_amendment_mechanics (Section 3(a)) and rating_agency_trigger (Section 3(c)) items dropped: not restrictions on holdings or trading." },
+    { "docId": "WA-01", "change": "Added two restrictions the draft omitted: the Exhibit A tax restriction (no U.S. trade or business) and the Section 7(c) ban on principal transactions with affiliates without consent, both MINOR QUALITATIVE." },
+    { "docId": "WA-02", "change": "effectiveFrom 2018-12-07 from the dated-as-of preamble (Section 13(a): commences on the date hereof); the draft gave the date only as dated." },
+    { "docId": "WA-02", "change": "Draft's currency_limit item recorded as ELIGIBILITY PROHIBIT OTHER (assets in currencies other than USD, EUR, GBP)." },
+    { "docId": "WA-02", "change": "Draft's min_rating and rating_methodology items merged into one RATING_FLOOR (ALL_INVESTMENTS, BBB-, combine LOWEST, unrated TREAT_AS_FAILING, CONTINUOUS)." },
+    { "docId": "WA-02", "change": "Draft's single issuer item: denominator OTHER (\"aggregate value of the investments of the Company\"), cash exempt, AT_PURCHASE." },
+    { "docId": "WA-02", "change": "Draft's residential mortgage and affiliate structured credit prohibitions and the 25% commercial mortgage cap recorded with subject OTHER (not STRUCTURED_SECURITIES)." },
+    { "docId": "WA-02", "change": "Draft's guidelines_amendment_mechanics item (Section 3) dropped; added the Exhibit A tax restriction and the Section 7(c) principal transaction restriction (MINOR QUALITATIVE), which the draft omitted." }
+  ]
+}

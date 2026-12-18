@@ -1,0 +1,839 @@
+{
+  "relationship": "onebeacon__prospector-partners",
+  "documents": [
+    {
+      "docId": "OB-01",
+      "kind": "BASE",
+      "effectiveFrom": "2006-11-14",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This Agreement shall become effective on the date first written above.",
+      "rules": [
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:purchasing-securities-on-margin",
+          "title": "No purchases on margin",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "OTHER"
+            ],
+            "subjectDetail": "purchasing securities on margin"
+          },
+          "timing": "UNSTATED",
+          "quote": "The Adviser may not purchase securities on margin, sell short, or enter into derivative transactions in the Investment Account without the written consent of OneBeacon Insurance Group, Ltd.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Prohibited unless OneBeacon consents in writing. The bullet bans three activities; split one PROHIBIT rule per subject with the same quote."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/SHORT_POSITIONS",
+          "title": "No short sales",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "SHORT_POSITIONS"
+            ],
+            "subjectDetail": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The Adviser may not purchase securities on margin, sell short, or enter into derivative transactions in the Investment Account without the written consent of OneBeacon Insurance Group, Ltd.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Unless OneBeacon consents in writing."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES",
+          "title": "No derivative transactions",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "DERIVATIVES"
+            ],
+            "subjectDetail": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The Adviser may not purchase securities on margin, sell short, or enter into derivative transactions in the Investment Account without the written consent of OneBeacon Insurance Group, Ltd.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Unless OneBeacon consents in writing."
+        },
+        {
+          "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX",
+          "title": "Rule 144A securities maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "PRIVATE_OR_RESTRICTED",
+            "subjectDetail": "Rule 144A securities, which must be judged by the Adviser to be liquid",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the market value of the Account",
+            "limit": {
+              "cmp": "LTE",
+              "value": "20",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "The Adviser may purchase Rule 144A securities provided such securities are judged by the Adviser to be liquid and do not in the aggregate exceed 20% of the market value of the Account.",
+          "thresholdQuote": "do not in the aggregate exceed 20%",
+          "importance": "KEY",
+          "notes": "The cap is a condition attached to the permission to buy 144A securities, but no test time is named, so UNSTATED (AT_PURCHASE is a defensible reading). The liquidity condition is part of the same permission."
+        },
+        {
+          "key": "BUCKET/OTHER:securities-of-companies-with-market-capitalizati/MIN",
+          "title": "Companies of $100 million market capitalization or more minimum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "securities of companies with market capitalization of $100 million or greater",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the Investment Account",
+            "limit": {
+              "cmp": "GTE",
+              "value": "95",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "At least 95% of the Investment Account will consist of securities of companies having a market capitalization of $100 million or greater.",
+          "thresholdQuote": "At least 95%",
+          "importance": "KEY",
+          "notes": "Equivalently, at most 5% in companies below $100 million market capitalization."
+        },
+        {
+          "key": "ELIGIBILITY/ALLOW_ONLY",
+          "title": "Eligible securities",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "ALLOW_ONLY",
+            "subjects": [
+              "COMMON_EQUITY",
+              "PREFERRED_EQUITY",
+              "CONVERTIBLES",
+              "OTHER"
+            ],
+            "subjectDetail": "domestic and non-domestic common stocks, securities convertible into common stocks, preferred stocks, warrants and rights to subscribe to common stocks, listed on registered exchanges or actively traded over the counter"
+          },
+          "timing": "UNSTATED",
+          "quote": "The Investment Account may include domestic and non-domestic securities (common stocks, securities that are convertible into common stocks, preferred stocks, warrants and rights to subscribe to common stocks) that are listed on registered exchanges or actively traded in the over-the-counter market.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Worded \"may include\", but it is the schedule's list of eligible securities (OB-03 adds bonds to it, which only matters if the list is exclusive). Rule 144A securities and securities convertible into publicly traded securities are separately permitted by the preceding bullet. OTHER stands for warrants and rights."
+        },
+        {
+          "key": "BUCKET/FOREIGN_ISSUERS/MAX",
+          "title": "Non-U.S. issuers maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "FOREIGN_ISSUERS",
+            "subjectDetail": "issuers of securities located in countries other than the United States, including emerging market countries",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the market value of the Investment Account",
+            "limit": {
+              "cmp": "LTE",
+              "value": "40",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Issuers of securities located in countries other than the United States, including emerging market countries, shall not exceed 40% of the market value of the Investment Account.",
+          "thresholdQuote": "shall not exceed 40%",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "CONCENTRATION/ISSUE/MAX",
+          "title": "Single equity limit at purchase",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUE",
+            "universe": "EQUITY",
+            "exempt": [],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the Investment Account",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The maximum total investment of any one equity shall be limited to 10% of the Investment Account at the time of purchase, and 25% of the market value of the Investment Account.",
+          "thresholdQuote": "limited to 10% of the Investment Account at the time of purchase",
+          "importance": "KEY",
+          "notes": "\"any one equity\" read as one equity security (ISSUE); ISSUER (a company usually has one stock) and SINGLE_INVESTMENT (one position) are defensible alternatives. The sentence sets two limits: 10% at purchase and a 25% market value cap (#2)."
+        },
+        {
+          "key": "CONCENTRATION/ISSUE/MAX#2",
+          "title": "Single equity limit at market value",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUE",
+            "universe": "EQUITY",
+            "exempt": [],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the market value of the Investment Account",
+            "limit": {
+              "cmp": "LTE",
+              "value": "25",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The maximum total investment of any one equity shall be limited to 10% of the Investment Account at the time of purchase, and 25% of the market value of the Investment Account.",
+          "thresholdQuote": "25% of the market value of the Investment Account",
+          "importance": "KEY",
+          "notes": "No time qualifier on the 25% cap; OB-05 later adds \"at any time thereafter\"."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:securities-of-white-mountains-insurance-group-lt",
+          "title": "No securities of White Mountains or its affiliates",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "OTHER"
+            ],
+            "subjectDetail": "securities of White Mountains Insurance Group, Ltd. or any of its affiliated companies"
+          },
+          "timing": "UNSTATED",
+          "quote": "Notwithstanding the foregoing, in no event shall the Adviser acquire securities of White Mountains Insurance Group, Ltd. or any of its affiliated companies.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Framed on acquisition (\"shall ... acquire\") but no test time is stated, so UNSTATED. White Mountains was OneBeacon's parent, so OneBeacon itself is an affiliate."
+        }
+      ],
+      "notes": "Section 20 makes the agreement effective on the date first written above, \"dated as of November 14, 2006\". Section 18 gives an initial term to the third anniversary, renewable by OneBeacon for up to two one-year terms; effectiveTo is left null because the end depends on renewals and the agreement was still being amended in 2007 and replaced only by the March 1, 2011 agreement (OB-03). Not rules: the $30,000,000 Minimum Account Amount (a funding and withdrawal condition on the client), \"The Adviser must remain a registered adviser\", the 5% ownership bullet (a duty to notify OneBeacon, not a limit), the measurement sentence (percentages measured on assets under the Adviser's control, which supports ACCOUNT_VALUE) and the Exceptions paragraph (exception process)."
+    },
+    {
+      "docId": "OB-02",
+      "kind": "AMENDMENT",
+      "effectiveFrom": "2007-10-22",
+      "effectiveTo": null,
+      "guidelineEffect": "NO_GUIDELINE_CHANGE",
+      "effectiveQuote": "AMENDED OCTOBER 22, 2007",
+      "rules": [],
+      "notes": "Filed form of amendment: \"dated as of [ ]\" is blank and the signature blocks are unsigned, so execution is not shown. Its own Schedule A is headed \"... DATED NOVEMBER 14, 2006 AND AMENDED OCTOBER 22, 2007\", which gives the amendment date; that date is used (null would be defensible for an unexecuted form). It rewrites the confidentiality paragraph (Section 9) and replaces Schedules A and D (client lists), adding four subsidiaries. The Client covenant not to trade on Confidential Information binds the client, not the manager. No investment restriction changes."
+    },
+    {
+      "docId": "OB-03",
+      "kind": "BASE",
+      "effectiveFrom": "2011-03-01",
+      "effectiveTo": "2014-12-31",
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This Agreement shall become effective on the date first written above.",
+      "rules": [
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:purchasing-securities-on-margin",
+          "title": "No purchases on margin",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "OTHER"
+            ],
+            "subjectDetail": "purchasing securities on margin"
+          },
+          "timing": "UNSTATED",
+          "quote": "The Adviser may not purchase securities on margin, sell short, or enter into derivative transactions in the Investment Account without the written consent of OneBeacon Insurance Group, Ltd.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Unless OneBeacon consents in writing; split one rule per subject."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/SHORT_POSITIONS",
+          "title": "No short sales",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "SHORT_POSITIONS"
+            ],
+            "subjectDetail": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The Adviser may not purchase securities on margin, sell short, or enter into derivative transactions in the Investment Account without the written consent of OneBeacon Insurance Group, Ltd.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES",
+          "title": "No derivative transactions",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "DERIVATIVES"
+            ],
+            "subjectDetail": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The Adviser may not purchase securities on margin, sell short, or enter into derivative transactions in the Investment Account without the written consent of OneBeacon Insurance Group, Ltd.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX",
+          "title": "Rule 144A securities maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "PRIVATE_OR_RESTRICTED",
+            "subjectDetail": "Rule 144A securities, which must be judged by the Adviser to be liquid",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the market value of the Account",
+            "limit": {
+              "cmp": "LTE",
+              "value": "20",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "The Adviser may purchase Rule 144A securities provided such securities are judged by the Adviser to be liquid and do not in the aggregate exceed 20% of the market value of the Account.",
+          "thresholdQuote": "do not in the aggregate exceed 20%",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "BUCKET/OTHER:securities-of-companies-with-market-capitalizati/MIN",
+          "title": "Companies of $100 million market capitalization or more minimum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "securities of companies with market capitalization of $100 million or greater",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the Investment Account",
+            "limit": {
+              "cmp": "GTE",
+              "value": "95",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "At least 95% of the Investment Account will consist of securities of companies having a market capitalization of $100 million or greater.",
+          "thresholdQuote": "At least 95%",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "ELIGIBILITY/ALLOW_ONLY",
+          "title": "Eligible securities",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "ALLOW_ONLY",
+            "subjects": [
+              "COMMON_EQUITY",
+              "PREFERRED_EQUITY",
+              "CONVERTIBLES",
+              "FIXED_INCOME",
+              "OTHER"
+            ],
+            "subjectDetail": "domestic and non-domestic common stocks, securities convertible into common stocks, preferred stocks, bonds, warrants and rights to subscribe to common stocks, listed on registered exchanges or actively traded over the counter"
+          },
+          "timing": "UNSTATED",
+          "quote": "The Investment Account may include domestic and non-domestic securities (common stocks, securities that are convertible into common stocks, preferred stocks, bonds, warrants and rights to subscribe to common stocks) that are listed on registered exchanges or actively traded in the over-the-counter market.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Bonds added to the eligible list (FIXED_INCOME)."
+        },
+        {
+          "key": "BUCKET/FOREIGN_ISSUERS/MAX",
+          "title": "Non-U.S. issuers maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "FOREIGN_ISSUERS",
+            "subjectDetail": "issuers of securities located in countries other than the United States, including emerging market countries",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the market value of the Investment Account",
+            "limit": {
+              "cmp": "LTE",
+              "value": "40",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Issuers of securities located in countries other than the United States, including emerging market countries, shall not exceed 40% of the market value of the Investment Account.",
+          "thresholdQuote": "shall not exceed 40%",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "CONCENTRATION/ISSUE/MAX",
+          "title": "Single equity limit at purchase",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUE",
+            "universe": "EQUITY",
+            "exempt": [],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the Investment Account",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The maximum total investment of any one equity shall be limited to 10% of the Investment Account at the time of purchase, and 25% of the market value of the Investment Account.",
+          "thresholdQuote": "limited to 10% of the Investment Account at the time of purchase",
+          "importance": "KEY",
+          "notes": "Unchanged from OB-01; still limited to \"any one equity\" although bonds are now eligible."
+        },
+        {
+          "key": "CONCENTRATION/ISSUE/MAX#2",
+          "title": "Single equity limit at market value",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUE",
+            "universe": "EQUITY",
+            "exempt": [],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the market value of the Investment Account",
+            "limit": {
+              "cmp": "LTE",
+              "value": "25",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The maximum total investment of any one equity shall be limited to 10% of the Investment Account at the time of purchase, and 25% of the market value of the Investment Account.",
+          "thresholdQuote": "25% of the market value of the Investment Account",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "BUCKET/DISTRESSED_DEBT/MAX@entities-not-subject-to-insurance-regulations",
+          "title": "Distressed debt maximum",
+          "accountScope": "entities not subject to insurance regulations",
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "DISTRESSED_DEBT",
+            "subjectDetail": "distressed debt, including securities of troubled companies that have defaulted, are in bankruptcy, or are on the verge of default",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the market value of the Investment Account",
+            "limit": {
+              "cmp": "LTE",
+              "value": "15",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "For entities not subject to insurance regulations, the Adviser may purchase distressed debt, which includes, but is not limited to, securities of troubled companies that have defaulted, are in bankruptcy, or are on the verge of default. The maximum total investment in distressed debt shall be limited to 15% of the market value of the Investment Account.",
+          "thresholdQuote": "limited to 15% of the market value of the Investment Account",
+          "importance": "KEY",
+          "notes": "New. Applies to the accounts of the Schedule A subsidiaries marked * (\"not subject to insurance regulations\")."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/DISTRESSED_DEBT@entities-subject-to-insurance-regulations",
+          "title": "No distressed debt for insurance-regulated entities",
+          "accountScope": "entities subject to insurance regulations",
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "DISTRESSED_DEBT"
+            ],
+            "subjectDetail": null
+          },
+          "timing": "UNSTATED",
+          "quote": "For entities not subject to insurance regulations, the Adviser may purchase distressed debt, which includes, but is not limited to, securities of troubled companies that have defaulted, are in bankruptcy, or are on the verge of default. The maximum total investment in distressed debt shall be limited to 15% of the market value of the Investment Account.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "The permission to buy distressed debt is given only for entities not subject to insurance regulations, so the accounts of the regulated subsidiaries (Schedule A entries without *) may not buy it. Without this rule bonds in default would pass the eligible list for regulated accounts."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:securities-of-white-mountains-insurance-group-lt",
+          "title": "No securities of White Mountains, OneBeacon or their affiliates",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "OTHER"
+            ],
+            "subjectDetail": "securities of White Mountains Insurance Group, Ltd., One Beacon Insurance Group, Ltd. or any of its affiliated companies"
+          },
+          "timing": "UNSTATED",
+          "quote": "Notwithstanding the foregoing, in no event shall the Adviser acquire securities of White Mountains Insurance Group, Ltd., One Beacon Insurance Group, Ltd. or any of its affiliated companies.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Now names One Beacon Insurance Group explicitly (it was already a White Mountains affiliate)."
+        }
+      ],
+      "notes": "A new agreement between the same parties for the same accounts, \"dated as of March 1, 2011\"; Section 20 makes it effective on the date first written above. Section 18: \"This Agreement shall continue in force from the date hereof until December 31, 2014\", extendible by OneBeacon for a fourth and fifth year; effectiveTo is that stated end, which OB-05 confirms by taking effect retroactively as of December 31, 2014. Schedule A marks the subsidiaries not subject to insurance regulations with *. Not rules: Minimum Account Amount, the registered adviser requirement, the 5% ownership notice, the measurement sentence and the Exceptions paragraph."
+    },
+    {
+      "docId": "OB-04",
+      "kind": "AMENDMENT",
+      "effectiveFrom": "2011-12-31",
+      "effectiveTo": null,
+      "guidelineEffect": "NO_GUIDELINE_CHANGE",
+      "effectiveQuote": "The effective date of this Amendment shall be December 31, 2011.",
+      "rules": [],
+      "notes": "Entered into as of December 22, 2011, with a stated effective date of December 31, 2011. Amends the March 1, 2011 agreement (OB-03) by restating Schedule A (client subsidiaries) and Schedule D (fee clients) only. Schedule A now also marks OneBeacon Services, LLC as not subject to insurance regulations, which widens where OB-03's distressed debt allowance applies, but no restriction is restated or changed."
+    },
+    {
+      "docId": "OB-05",
+      "kind": "AMENDED_AND_RESTATED",
+      "effectiveFrom": "2014-12-31",
+      "effectiveTo": null,
+      "guidelineEffect": "REPLACES_ALL",
+      "effectiveQuote": "This Agreement shall be retroactively effective as of December 31, 2014.",
+      "rules": [
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:purchasing-securities-on-margin",
+          "title": "No purchases on margin",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "OTHER"
+            ],
+            "subjectDetail": "purchasing securities on margin"
+          },
+          "timing": "UNSTATED",
+          "quote": "The Adviser may not purchase securities on margin, sell short, or enter into derivative transactions in the Investment Account without the written consent of OneBeacon Insurance Group, Ltd.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "Unless OneBeacon consents in writing; split one rule per subject."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/SHORT_POSITIONS",
+          "title": "No short sales",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "SHORT_POSITIONS"
+            ],
+            "subjectDetail": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The Adviser may not purchase securities on margin, sell short, or enter into derivative transactions in the Investment Account without the written consent of OneBeacon Insurance Group, Ltd.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES",
+          "title": "No derivative transactions",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "DERIVATIVES"
+            ],
+            "subjectDetail": null
+          },
+          "timing": "UNSTATED",
+          "quote": "The Adviser may not purchase securities on margin, sell short, or enter into derivative transactions in the Investment Account without the written consent of OneBeacon Insurance Group, Ltd.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX",
+          "title": "Rule 144A securities maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "PRIVATE_OR_RESTRICTED",
+            "subjectDetail": "Rule 144A securities, which must be judged by the Adviser to be liquid",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the market value of the Account",
+            "limit": {
+              "cmp": "LTE",
+              "value": "20",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "The Adviser may purchase Rule 144A securities provided such securities are judged by the Adviser to be liquid and do not in the aggregate exceed 20% of the market value of the Account.",
+          "thresholdQuote": "do not in the aggregate exceed 20%",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "BUCKET/OTHER:securities-of-companies-with-market-capitalizati/MIN",
+          "title": "Companies of $100 million market capitalization or more minimum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "OTHER",
+            "subjectDetail": "securities of companies with market capitalization of $100 million or greater",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the Investment Account",
+            "limit": {
+              "cmp": "GTE",
+              "value": "95",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "At least 95% of the Investment Account will consist of securities of companies having a market capitalization of $100 million or greater.",
+          "thresholdQuote": "At least 95%",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "ELIGIBILITY/ALLOW_ONLY",
+          "title": "Eligible securities",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "ALLOW_ONLY",
+            "subjects": [
+              "COMMON_EQUITY",
+              "PREFERRED_EQUITY",
+              "CONVERTIBLES",
+              "FIXED_INCOME",
+              "OTHER"
+            ],
+            "subjectDetail": "domestic and non-domestic common stocks, securities convertible into common stocks, preferred stocks, bonds, warrants and rights to subscribe to common stocks, listed on registered exchanges or actively traded over the counter"
+          },
+          "timing": "UNSTATED",
+          "quote": "The Investment Account may include domestic and non-domestic securities (common stocks, securities that are convertible into common stocks, preferred stocks, bonds, warrants and rights to subscribe to common stocks) that are listed on registered exchanges or actively traded in the over-the-counter market.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "BUCKET/FOREIGN_ISSUERS/MAX",
+          "title": "Non-U.S. issuers maximum",
+          "accountScope": null,
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "FOREIGN_ISSUERS",
+            "subjectDetail": "issuers of securities located in countries other than the United States, including emerging market countries",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the market value of the Investment Account",
+            "limit": {
+              "cmp": "LTE",
+              "value": "40",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "Issuers of securities located in countries other than the United States, including emerging market countries, shall not exceed 40% of the market value of the Investment Account.",
+          "thresholdQuote": "shall not exceed 40%",
+          "importance": "KEY",
+          "notes": null
+        },
+        {
+          "key": "CONCENTRATION/ISSUE/MAX",
+          "title": "Single security limit at purchase",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUE",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [
+              "US_TREASURIES"
+            ],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the market value of the Investment Account",
+            "limit": {
+              "cmp": "LTE",
+              "value": "10",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "AT_PURCHASE",
+          "quote": "The maximum total investment of any one security s\n\n10\n\nhall be limited to 10% of the market value of the Investment Account at the time of purchase, and 25% of the market value of the Investment Account at any time thereafter. The aforementioned limit does not apply to securities issued by the U.S. Treasury.",
+          "thresholdQuote": "10% of the market value of the Investment Account at the time of purchase",
+          "importance": "KEY",
+          "notes": "\"equity\" becomes \"security\", so the limit now covers bonds too (universe ALL_INVESTMENTS); U.S. Treasury securities exempt. The filed text splits \"shall\" with a page number (\"s 10 hall\")."
+        },
+        {
+          "key": "CONCENTRATION/ISSUE/MAX#2",
+          "title": "Single security limit at any time",
+          "accountScope": null,
+          "spec": {
+            "kind": "CONCENTRATION",
+            "groupBy": "ISSUE",
+            "universe": "ALL_INVESTMENTS",
+            "exempt": [
+              "US_TREASURIES"
+            ],
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the market value of the Investment Account",
+            "limit": {
+              "cmp": "LTE",
+              "value": "25",
+              "unit": "PERCENT"
+            },
+            "approvalAbove": null
+          },
+          "timing": "CONTINUOUS",
+          "quote": "The maximum total investment of any one security s\n\n10\n\nhall be limited to 10% of the market value of the Investment Account at the time of purchase, and 25% of the market value of the Investment Account at any time thereafter. The aforementioned limit does not apply to securities issued by the U.S. Treasury.",
+          "thresholdQuote": "25% of the market value of the Investment Account at any time thereafter",
+          "importance": "KEY",
+          "notes": "\"at any time thereafter\" makes the 25% cap continuous."
+        },
+        {
+          "key": "BUCKET/DISTRESSED_DEBT/MAX@entities-not-subject-to-insurance-regulations",
+          "title": "Distressed debt maximum",
+          "accountScope": "entities not subject to insurance regulations",
+          "spec": {
+            "kind": "BUCKET",
+            "subject": "DISTRESSED_DEBT",
+            "subjectDetail": "distressed debt, including securities of troubled companies that have defaulted, are in bankruptcy, or are on the verge of default",
+            "denominator": "ACCOUNT_VALUE",
+            "denominatorDetail": "of the market value of the Investment Account",
+            "limit": {
+              "cmp": "LTE",
+              "value": "15",
+              "unit": "PERCENT"
+            }
+          },
+          "timing": "UNSTATED",
+          "quote": "For entities not subject to insurance regulations, the Adviser may purchase distressed debt, which includes, but is not limited to, securities of troubled companies that have defaulted, are in bankruptcy, or are on the verge of default. The maximum total investment in distressed debt shall be limited to 15% of the market value of the Investment Account.",
+          "thresholdQuote": "limited to 15% of the market value of the Investment Account",
+          "importance": "KEY",
+          "notes": "Schedule A marks Mill Shares Holdings (Bermuda), Ltd. and OneBeacon Services, LLC as not subject to insurance regulations."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/DISTRESSED_DEBT@entities-subject-to-insurance-regulations",
+          "title": "No distressed debt for insurance-regulated entities",
+          "accountScope": "entities subject to insurance regulations",
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "DISTRESSED_DEBT"
+            ],
+            "subjectDetail": null
+          },
+          "timing": "UNSTATED",
+          "quote": "For entities not subject to insurance regulations, the Adviser may purchase distressed debt, which includes, but is not limited to, securities of troubled companies that have defaulted, are in bankruptcy, or are on the verge of default. The maximum total investment in distressed debt shall be limited to 15% of the market value of the Investment Account.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": "As in OB-03: distressed debt is permitted only for the non-regulated entities."
+        },
+        {
+          "key": "ELIGIBILITY/PROHIBIT/OTHER:securities-of-white-mountains-insurance-group-lt",
+          "title": "No securities of White Mountains, OneBeacon or their affiliates",
+          "accountScope": null,
+          "spec": {
+            "kind": "ELIGIBILITY",
+            "mode": "PROHIBIT",
+            "subjects": [
+              "OTHER"
+            ],
+            "subjectDetail": "securities of White Mountains Insurance Group, Ltd., One Beacon Insurance Group, Ltd. or any of its affiliated companies"
+          },
+          "timing": "UNSTATED",
+          "quote": "Notwithstanding the foregoing, in no event shall the Adviser acquire securities of White Mountains Insurance Group, Ltd., One Beacon Insurance Group, Ltd. or any of its affiliated companies.",
+          "thresholdQuote": null,
+          "importance": "KEY",
+          "notes": null
+        }
+      ],
+      "notes": "Amended and restated agreement \"dated as of February 25, 2015\" but Section 20 says it \"shall be retroactively effective as of December 31, 2014\", which is used; it follows OB-03's stated term end with no gap. Restates the whole agreement and Schedule B: REPLACES_ALL. Termination is now on 30 days notice with no fixed term. The benchmark changes to unnamed \"broad and mutually agreed upon market indices\" (not a restriction). Not rules: Minimum Account Amount, the registered adviser requirement, the 5% ownership notice, the measurement sentence and the Exceptions paragraph."
+    }
+  ],
+  "auditLog": [
+    {
+      "docId": "OB-01",
+      "change": "Draft said there is no separate effective-date clause; Section 20 (\"This Agreement shall become effective on the date first written above\") is one. effectiveFrom 2006-11-14."
+    },
+    {
+      "docId": "OB-01",
+      "change": "Draft's minimum_account_size item ($30,000,000 Minimum Account Amount) dropped: it conditions the client's funding and withdrawals, not what the manager may hold or do."
+    },
+    {
+      "docId": "OB-01",
+      "change": "Draft's prohibited_techniques item split into three PROHIBIT rules: OTHER (purchasing securities on margin), SHORT_POSITIONS, DERIVATIVES."
+    },
+    {
+      "docId": "OB-01",
+      "change": "Draft's single_issuer_concentration item split into two rules on one key (CONCENTRATION/ISSUE/MAX and #2): 10% AT_PURCHASE and 25% of market value with timing UNSTATED; groupBy ISSUE for \"any one equity\"."
+    },
+    {
+      "docId": "OB-01",
+      "change": "Draft's ownership_notification item (5% of a company's shares) dropped: a duty to notify, not a limit."
+    },
+    {
+      "docId": "OB-01",
+      "change": "Draft's measurement_basis and exception_governance items dropped (provisions, not restrictions)."
+    },
+    {
+      "docId": "OB-01",
+      "change": "Added the eligible-securities list (bullet 4) as ELIGIBILITY ALLOW_ONLY, which the draft omitted for OB-01 although it records the OB-03 version as permitted instruments."
+    },
+    {
+      "docId": "OB-01",
+      "change": "Draft's liquidity (Rule 144A 20%) and market_cap_min (95%) items expressed as BUCKET PRIVATE_OR_RESTRICTED LTE 20 and BUCKET OTHER GTE 95; draft's country_limit (non-US 40%) as BUCKET FOREIGN_ISSUERS LTE 40, not a per-country concentration."
+    },
+    {
+      "docId": "OB-02",
+      "change": "effectiveFrom set to 2007-10-22 from the document's own Schedule A heading (\"AMENDED OCTOBER 22, 2007\"); the draft treated the blank-dated form as having no date. No rules, NO_GUIDELINE_CHANGE, as in the draft."
+    },
+    {
+      "docId": "OB-03",
+      "change": "effectiveFrom 2011-03-01 from Section 20 (date first written above) and effectiveTo 2014-12-31 from Section 18's stated term; the draft gave neither as fields."
+    },
+    {
+      "docId": "OB-03",
+      "change": "Added the margin, short sale and derivatives prohibitions (bullet 1), which the draft omitted for OB-03."
+    },
+    {
+      "docId": "OB-03",
+      "change": "Distressed debt item expressed as two scoped rules: BUCKET DISTRESSED_DEBT LTE 15 for entities not subject to insurance regulations and an implied PROHIBIT DISTRESSED_DEBT for entities subject to insurance regulations (added)."
+    },
+    {
+      "docId": "OB-03",
+      "change": "Draft's permitted_instruments 'bonds added' item expressed as the full ALLOW_ONLY list including FIXED_INCOME."
+    },
+    {
+      "docId": "OB-04",
+      "change": "Draft's account_scope item (Schedules A and D restated) is not a rule; guidelineEffect NO_GUIDELINE_CHANGE with effectiveFrom 2011-12-31."
+    },
+    {
+      "docId": "OB-05",
+      "change": "Draft said there is no separate effective-date clause; Section 20 makes the agreement \"retroactively effective as of December 31, 2014\". effectiveFrom 2014-12-31, not the February 25, 2015 dated-as-of date."
+    },
+    {
+      "docId": "OB-05",
+      "change": "Draft's minimum_account_size item dropped (client funding condition)."
+    },
+    {
+      "docId": "OB-05",
+      "change": "Added every restriction the restated Schedule B states that the draft did not list: margin, short sale and derivatives prohibitions, Rule 144A 20%, 95% market capitalization minimum, eligible-securities list, non-US 40% and the White Mountains/OneBeacon prohibition."
+    },
+    {
+      "docId": "OB-05",
+      "change": "Draft's carve_out item (U.S. Treasury securities) folded into exempt [US_TREASURIES] of the single security rules rather than a separate rule; the 25% cap is CONTINUOUS (\"at any time thereafter\")."
+    }
+  ]
+}

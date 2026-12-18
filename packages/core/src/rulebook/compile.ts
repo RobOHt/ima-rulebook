@@ -42,71 +42,56 @@ const byEffective = (a: CompileDocument, b: CompileDocument): number =>
 
 const endOf = (doc: CompileDocument): IsoDate => (doc.effectiveTo === null ? OPEN_DATE : addDays(doc.effectiveTo, 1));
 
-/** Valid time history for one agreement from the instruments in `known`, under that knowledge. */
+/**
+ * Valid time history for one agreement from the instruments in `known`, under that knowledge.
+ *
+ * Two layers. Standing rules come from base agreements, restatements and amendments, and each
+ * stays in force until an instrument replaces it or its own stated period ends. Temporary rules
+ * come from instruments with a stated period (side letters, waivers); they overlay the standing
+ * rule with the same key for their period only, a later temporary instrument on the same key
+ * replaces an earlier one from its own start, and wherever no overlay applies the standing rule
+ * governs. A restatement ends overlays as well as standing rules.
+ */
 export function validTimeline(known: readonly CompileDocument[], rulesByDoc: ReadonlyMap<string, readonly StatedRule[]>): ValidRow[] {
-  const closed: ValidRow[] = [];
-  const open = new Map<string, ValidRow>();
-  let resumptions: Array<{ at: IsoDate; row: ValidRow }> = [];
+  const standingClosed: ValidRow[] = [];
+  const standing = new Map<string, ValidRow>();
+  let overlays: ValidRow[] = [];
 
-  const closeAt = (row: ValidRow, at: IsoDate): void => {
+  const close = (row: ValidRow, at: IsoDate): void => {
     const validTo = at < row.validTo ? at : row.validTo;
-    if (row.validFrom < validTo) closed.push({ ...row, validTo });
+    if (row.validFrom < validTo) standingClosed.push({ ...row, validTo });
   };
-
-  // Bring the timeline forward to `at`: rows whose own period ended expire, and rules that a
-  // temporary instrument displaced come back when that instrument's period ends.
-  const advanceTo = (at: IsoDate): void => {
-    const due = resumptions.filter((r) => r.at <= at).sort((a, b) => a.at.localeCompare(b.at));
-    resumptions = resumptions.filter((r) => r.at > at);
-    for (const resumption of due) {
-      for (const [key, row] of open) {
-        if (row.validTo <= resumption.at) {
-          closed.push(row);
-          open.delete(key);
-        }
-      }
-      if (!open.has(resumption.row.key)) {
-        open.set(resumption.row.key, { ...resumption.row, validFrom: resumption.at, validTo: OPEN_DATE, changeReason: "EXPIRY" });
-      }
-    }
-    for (const [key, row] of open) {
-      if (row.validTo <= at) {
-        closed.push(row);
-        open.delete(key);
-      }
-    }
+  const truncateOverlays = (at: IsoDate, key?: string): void => {
+    overlays = overlays.flatMap((o) => {
+      if ((key !== undefined && o.key !== key) || o.validTo <= at) return [o];
+      return o.validFrom < at ? [{ ...o, validTo: at }] : [];
+    });
   };
 
   for (const doc of known.filter((d) => d.effectiveFrom !== null).sort(byEffective)) {
     const at = doc.effectiveFrom as IsoDate;
     const end = endOf(doc);
-    advanceTo(at);
     const rules = rulesByDoc.get(doc.id) ?? [];
     switch (doc.effect) {
       case "NO_GUIDELINE_CHANGE":
         break;
       case "REPLACES_ALL":
-        for (const row of open.values()) closeAt(row, at);
-        open.clear();
-        resumptions = [];
-        for (const rule of rules) open.set(rule.key, { key: rule.key, rule, docId: doc.id, validFrom: at, validTo: end, changeReason: "RESTATEMENT" });
+        for (const row of standing.values()) close(row, at);
+        standing.clear();
+        truncateOverlays(at);
+        for (const rule of rules) standing.set(rule.key, { key: rule.key, rule, docId: doc.id, validFrom: at, validTo: end, changeReason: "RESTATEMENT" });
         break;
       case "AMENDS_LISTED":
         for (const rule of rules) {
-          const previous = open.get(rule.key);
-          if (previous !== undefined) closeAt(previous, at);
-          resumptions = resumptions.filter((r) => r.row.key !== rule.key);
-          open.set(rule.key, { key: rule.key, rule, docId: doc.id, validFrom: at, validTo: end, changeReason: "AMENDMENT" });
+          const previous = standing.get(rule.key);
+          if (previous !== undefined) close(previous, at);
+          standing.set(rule.key, { key: rule.key, rule, docId: doc.id, validFrom: at, validTo: end, changeReason: "AMENDMENT" });
         }
         break;
       case "ADDS_TEMPORARY":
         for (const rule of rules) {
-          const previous = open.get(rule.key);
-          if (previous !== undefined) {
-            closeAt(previous, at);
-            if (end !== OPEN_DATE) resumptions.push({ at: end, row: previous });
-          }
-          open.set(rule.key, { key: rule.key, rule, docId: doc.id, validFrom: at, validTo: end, changeReason: "TEMPORARY" });
+          truncateOverlays(at, rule.key);
+          overlays.push({ key: rule.key, rule, docId: doc.id, validFrom: at, validTo: end, changeReason: "TEMPORARY" });
         }
         break;
       default: {
@@ -115,10 +100,20 @@ export function validTimeline(known: readonly CompileDocument[], rulesByDoc: Rea
       }
     }
   }
+  for (const row of standing.values()) standingClosed.push(row);
 
-  advanceTo("9999-12-30");
-  for (const row of open.values()) closed.push(row);
-  return closed
+  // Carve each key's overlay periods out of its standing rows.
+  const rows: ValidRow[] = [...overlays];
+  for (const row of standingClosed) {
+    const cuts = overlays.filter((o) => o.key === row.key && o.validFrom < row.validTo && row.validFrom < o.validTo).sort((a, b) => a.validFrom.localeCompare(b.validFrom));
+    let from = row.validFrom;
+    for (const cut of cuts) {
+      if (from < cut.validFrom) rows.push({ ...row, validFrom: from, validTo: cut.validFrom, changeReason: from === row.validFrom ? row.changeReason : "EXPIRY" });
+      if (cut.validTo > from) from = cut.validTo;
+    }
+    if (from < row.validTo) rows.push({ ...row, validFrom: from, changeReason: from === row.validFrom ? row.changeReason : "EXPIRY" });
+  }
+  return rows
     .filter((r) => r.validFrom < r.validTo)
     .sort((a, b) => a.key.localeCompare(b.key) || a.validFrom.localeCompare(b.validFrom));
 }
