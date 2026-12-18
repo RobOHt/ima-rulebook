@@ -1,0 +1,35 @@
+{
+ "docId": "AT-03",
+ "model": "claude-haiku-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "a6a269df89c55de38c444844a02a3a6eedb13c932ea1d79e9744ff75d452cd6b",
+ "cached": false,
+ "costUsd": 0.0046214,
+ "durationMs": 7198,
+ "inputTokens": 16751,
+ "outputTokens": 1420,
+ "excerptChars": 10732,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   10732
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "MASTER SUB-ADVISORY AGREEMENT ADDENDUM TWO",
+   "datedAsOf": "2017-06-08",
+   "effectiveFrom": "2017-06-08",
+   "effectiveQuote": "This Master Sub-Advisory Agreement Addendum Two is made this 8th day of June, 2017",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": null,
+   "priorInstruments": "Amends the Amended and Restated Master Sub-Advisory Agreement effective as of April 1, 2014 between the Investment Manager and the Sub-Advisors, by replacing its Schedule 2.1 (management fee schedule) in its entirety with Exhibit A. The addendum changes fees only and states no investment restriction."
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "docId": "GL-13",
+ "kind": "SIDE_LETTER",
+ "title": "Letter agreement dated August 5, 2020 (Solasglas Investments, LP / Greenlight Re and GRIL)",
+ "datedAsOf": "2020-08-05",
+ "effectiveFrom": "2020-07-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "GL-13",
+  "start": 1148,
+  "end": 1261,
+  "exact": "from July 1, 2020 until such date on which neither Greenlight Re nor GRIL is a limited partner in the Partnership"
+ },
+ "guidelineEffect": "AMENDS_LISTED",
+ "priorInstruments": "Amended and restated exempted limited partnership agreement of Solasglas Investments, LP dated August 30, 2018 and effective September 1, 2018, as amended on February 26, 2019, June 18, 2019 and December 27, 2019 (the Partnership Agreement); this letter overrides it on the stated points only.",
+ "rules": [
+  {
+   "docId": "GL-13",
+   "key": "BUCKET/ALL_INVESTMENTS/MAX",
+   "accountScope": null,
+   "title": "Deployed GLRE Investment Portfolio not to exceed 50% of GLRE Surplus",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "ALL_INVESTMENTS",
+    "subjectDetail": "Gross long exposure (delta adjusted for derivative instruments) held in the Partnership for the benefit of Greenlight Re and GRIL",
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "GLRE Surplus, defined as the shareholders' equity of Greenlight Capital Re as reported in its most recent quarterly U.S. GAAP financial statements, adjusted monthly for Net Profits and Net Losses",
+    "limit": {
+     "cmp": "LTE",
+     "value": "50",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-13",
+    "start": 1316,
+    "end": 1456,
+    "exact": "(a)the Deployed GLRE Investment Portfolio (as defined below) shall not exceed an amount equal to 50% of the GLRE Surplus (as defined below);"
+   },
+   "thresholdSpan": {
+    "docId": "GL-13",
+    "start": 1394,
+    "end": 1436,
+    "exact": "an amount equal to 50% of the GLRE Surplus"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "CURE",
+   "appliesTo": "Deployed GLRE Investment Portfolio not to exceed 50% of GLRE Surplus",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "If the cap is exceeded, the General Partner and Investment Advisor must use commercially reasonable efforts to promptly liquidate Excess Assets into Non-Risk Assets as needed to comply; no fixed period is stated.",
+   "span": {
+    "docId": "GL-13",
+    "start": 1570,
+    "end": 1824,
+    "exact": "the General Partner and the Investment Advisor will use their respective commercially reasonable efforts to promptly liquidate positions in Excess Assets to Non-Risk Assets (as defined below) as may be necessary to comply with the preceding paragraph (a)"
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

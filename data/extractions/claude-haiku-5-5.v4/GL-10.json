@@ -1,0 +1,35 @@
+{
+ "docId": "GL-10",
+ "model": "claude-haiku-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "140adaa4af842accb44955cafdc4ad2aae13c9c1f82ddd26c51db92d77eea4e0",
+ "cached": false,
+ "costUsd": 0.00176367,
+ "durationMs": 4995,
+ "inputTokens": 15254,
+ "outputTokens": 994,
+ "excerptChars": 7203,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   7203
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Amendment No. 1 to the Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP",
+   "datedAsOf": "2019-02-26",
+   "effectiveFrom": "2018-09-01",
+   "effectiveQuote": "effective as of September 1, 2018",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": null,
+   "priorInstruments": "Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP dated August 30, 2018 (the Partnership Agreement), amended as to the Carryforward Account, Performance Allocation and related definitions and Section 3.3"
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

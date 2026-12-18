@@ -1,0 +1,73 @@
+{
+ "cacheKey": "77b1f58b34ddf81517ff1eac0e0bb6ff3115fd50f7b2483b85d55e1a5a93e8a3",
+ "model": "claude-haiku-5-5",
+ "label": "TP-06/claude-haiku-5-5.v4",
+ "systemSha256": "f242c936451d30f847688b906793609067d650b26964b544998c48e18727b081",
+ "promptSha256": "d62f41d90aa40b2d2ae9c91eb1c7a21c25ac2ce4883503e3edc26da17de62e08",
+ "schemaSha256": "3c83be9121f5615935e34e5b234f141e7554850f0ec255683f47f07183983b1d",
+ "createdAt": "2026-12-18T14:23:10.957Z",
+ "output": {
+  "document": {
+   "kind": "BASE",
+   "title": "INVESTMENT MANAGEMENT AGREEMENT",
+   "datedAsOf": "2020-08-06",
+   "effectiveFrom": null,
+   "effectiveQuote": "effective as of the Effective Date (as defined in the Partnership Agreement (as defined below))",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": null,
+   "priorInstruments": null
+  },
+  "rules": [
+   {
+    "title": "No discretionary authority over Sub-Advisory Portfolio",
+    "kind": "QUALITATIVE",
+    "accountScope": null,
+    "ambiguity": "The Effective Date is defined only in the Partnership Agreement, which is not part of this text, so no effective date is stated here. Schedule 1 (Investment Guidelines) is blank in this copy ('1.' only), so no investment guidelines are stated in the document.",
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": "Sub-Advisory Portfolio (assets allocated to Sub-Advisors)",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "The Investment Manager has no discretionary authority over the Sub-Advisory Portfolio; its discretionary authority is limited to the Non-Sub-Advisory Portfolio.",
+    "timing": "UNSTATED",
+    "quote": "shall have exclusive and discretionary authority solely in respect of the Non-Sub-Advisory Portfolio (subject to the Investment Guidelines) and shall not have any discretionary authority in respect of the Sub-Advisory Portfolio",
+    "thresholdQuote": null
+   }
+  ],
+  "provisions": [
+   {
+    "kind": "CURE",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 15,
+    "dayType": "BUSINESS",
+    "anchor": "NOTICE",
+    "statement": "Following a change in Applicable Investment Law that makes the Investment Guidelines non-conforming, the Investment Manager must bring the Non-Sub-Advisory Portfolio into compliance with the revised Investment Guidelines as soon as practicable and no later than 15 Business Days after receiving them.",
+    "quote": "the Investment Manager shall take any actions necessary to bring the Non-Sub-Advisory Portfolio in compliance with the revised Investment Guidelines as soon as practicable but in any event no later than 15 Business Days after receiving the revised Investment Guidelines"
+   }
+  ]
+ },
+ "costUsd": 0.00809697,
+ "durationMs": 23635,
+ "inputTokens": 28142,
+ "outputTokens": 5937
+}

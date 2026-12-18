@@ -1,0 +1,79 @@
+{
+ "docId": "GL-13",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "01fca5fa8c8b2807cac4f11e70c0629124dec8ffd958d1f9fef005b7b3290419",
+ "cached": false,
+ "costUsd": 0.0153002,
+ "durationMs": 7430,
+ "inputTokens": 14043,
+ "outputTokens": 1109,
+ "excerptChars": 3660,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   3660
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "SIDE_LETTER",
+   "title": "Letter agreement dated August 5, 2020 (Solasglas Investments, LP)",
+   "datedAsOf": "2020-08-05",
+   "effectiveFrom": "2020-07-01",
+   "effectiveQuote": "from July 1, 2020 until such date on which neither Greenlight Re nor GRIL is a limited partner in the Partnership",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "AMENDS_LISTED",
+   "guidelineEffectQuote": "notwithstanding anything to the contrary contained in the Partnership Agreement",
+   "priorInstruments": "Amended and restated exempted limited partnership agreement of Solasglas Investments, LP dated August 30, 2018, as amended"
+  },
+  "rules": [
+   {
+    "title": "Deployed GLRE Investment Portfolio cap at 50% of GLRE Surplus",
+    "kind": "BUCKET",
+    "accountScope": null,
+    "subject": "ALL_INVESTMENTS",
+    "subjects": [],
+    "subjectDetail": "Deployed GLRE Investment Portfolio: gross long exposure (delta adjusted for derivatives) held in the Partnership for Greenlight Re and GRIL",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "GLRE Surplus: shareholders' equity of Greenlight Capital Re, per most recent quarterly U.S. GAAP financial statements adjusted monthly for Net Profits and Net Losses",
+    "cmp": "LTE",
+    "value": "50",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "CONTINUOUS",
+    "quote": "the Deployed GLRE Investment Portfolio (as defined below) shall not exceed an amount equal to 50% of the GLRE Surplus (as defined below)",
+    "thresholdQuote": "50% of the GLRE Surplus",
+    "ambiguity": null
+   }
+  ],
+  "provisions": [
+   {
+    "kind": "CURE",
+    "appliesTo": "Deployed GLRE Investment Portfolio cap at 50% of GLRE Surplus",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "If the portfolio exceeds 50% of GLRE Surplus, the General Partner and Investment Advisor will use commercially reasonable efforts to promptly liquidate Excess Assets into Non-Risk Assets as needed to comply.",
+    "quote": "the General Partner and the Investment Advisor will use their respective commercially reasonable efforts to promptly liquidate positions in Excess Assets to Non-Risk Assets (as defined below) as may be necessary to comply with the preceding paragraph (a)"
+   }
+  ]
+ }
+}

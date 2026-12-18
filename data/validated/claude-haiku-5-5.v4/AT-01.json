@@ -1,0 +1,575 @@
+{
+ "docId": "AT-01",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Amended and Restated Master Sub-Advisory Agreement",
+ "datedAsOf": null,
+ "effectiveFrom": "2014-04-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "AT-01",
+  "start": 190,
+  "end": 219,
+  "exact": "effective as of April 1, 2014"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Master Sub-Advisory Agreement dated as of October 2, 2013 (the Original Master Sub-Advisory Agreement), which this document amends and restates; AEM joins as a Sub-Advisor",
+ "rules": [
+  {
+   "docId": "AT-01",
+   "key": "CONCENTRATION/REGION/MAX@aem",
+   "accountScope": "AEM",
+   "title": "AEM region concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "REGION",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "Net Asset Value of the assets being managed by AEM on behalf of the Investment Manager (“NAV”)",
+    "limit": {
+     "cmp": "LTE",
+     "value": "50",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71140,
+    "end": 71348,
+    "exact": "Regions: No more than 50% of Net Asset Value of the assets being managed by AEM on behalf of the Investment Manager (“NAV”) in any one region as defined by the JPMorgan Corporate Emerging Market Bond Indices."
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71149,
+    "end": 71184,
+    "exact": "No more than 50% of Net Asset Value"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "AT-01",
+   "key": "CONCENTRATION/COUNTRY/MAX@aem",
+   "accountScope": "AEM",
+   "title": "AEM country concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "COUNTRY",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "NAV",
+    "limit": {
+     "cmp": "LTE",
+     "value": "25",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71354,
+    "end": 71408,
+    "exact": "Countries: No more than 25% of NAV in any one country."
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71365,
+    "end": 71388,
+    "exact": "No more than 25% of NAV"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "AT-01",
+   "key": "CONCENTRATION/SECTOR/MAX@aem",
+   "accountScope": "AEM",
+   "title": "AEM single sector and sovereign concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SECTOR",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "NAV",
+    "limit": {
+     "cmp": "LTE",
+     "value": "25",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71559,
+    "end": 71681,
+    "exact": "Exposure to a single sector (as defined in the JPMorgan Corporate Emerging Market Bond Indices) and sovereigns: 25% of NAV"
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71671,
+    "end": 71681,
+    "exact": "25% of NAV"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "AT-01",
+   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem",
+   "accountScope": "AEM",
+   "title": "AEM financial sector cap",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "SECTOR_FINANCIALS",
+    "subjectDetail": "Financials sector overall",
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "NAV",
+    "limit": {
+     "cmp": "LTE",
+     "value": "40",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71687,
+    "end": 71783,
+    "exact": "Sector for Financials: 40% of NAV overall, banks: 30% of NAV, and other subsectors: 12.5% of NAV"
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71710,
+    "end": 71728,
+    "exact": "40% of NAV overall"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem#2",
+   "accountScope": "AEM",
+   "title": "AEM banks subsector cap",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "SECTOR_FINANCIALS",
+    "subjectDetail": "banks (subsector of Financials)",
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "NAV",
+    "limit": {
+     "cmp": "LTE",
+     "value": "30",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71687,
+    "end": 71783,
+    "exact": "Sector for Financials: 40% of NAV overall, banks: 30% of NAV, and other subsectors: 12.5% of NAV"
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71730,
+    "end": 71747,
+    "exact": "banks: 30% of NAV"
+   },
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "AT-01",
+   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem#3",
+   "accountScope": "AEM",
+   "title": "AEM other financial subsectors cap",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "SECTOR_FINANCIALS",
+    "subjectDetail": "other subsectors (other than banks) within Financials",
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "NAV",
+    "limit": {
+     "cmp": "LTE",
+     "value": "12.5",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71687,
+    "end": 71783,
+    "exact": "Sector for Financials: 40% of NAV overall, banks: 30% of NAV, and other subsectors: 12.5% of NAV"
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71753,
+    "end": 71783,
+    "exact": "other subsectors: 12.5% of NAV"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED",
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "AT-01",
+   "key": "CONCENTRATION/ISSUER/MAX@aem",
+   "accountScope": "AEM",
+   "title": "AEM issuer concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "NAV",
+    "limit": {
+     "cmp": "LTE",
+     "value": "5",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71789,
+    "end": 71852,
+    "exact": "Issuer Concentration: No more than 5% of NAV in any one issuer."
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71811,
+    "end": 71833,
+    "exact": "No more than 5% of NAV"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "ELIGIBILITY/PROHIBIT/BELOW_INVESTMENT_GRADE@aem",
+   "accountScope": "AEM",
+   "title": "AEM below investment grade debt prohibition",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "BELOW_INVESTMENT_GRADE"
+    ],
+    "subjectDetail": "debt securities rated lower than Investment Grade at acquisition"
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71870,
+    "end": 71981,
+    "exact": "AEM will not invest in debt securities, measured at the time of acquisition, rated lower than Investment Grade."
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "AT-01",
+   "key": "QUALITATIVE/aem-discretionary-trading-limited-to-approved-is@aem",
+   "accountScope": "AEM",
+   "title": "AEM discretionary trading limited to approved issuers",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "AEM may execute transactions without Investment Manager consent only where the issuer is on the Approved Issuers List in Schedule 4 and the trade complies with the Investment Guidelines."
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 68844,
+    "end": 68968,
+    "exact": "the issuers in such transactions are included among the pre-approved list of issuers set forth in Schedule 4 attached hereto"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "QUALITATIVE/aem-emerging-markets-focus@aem",
+   "accountScope": "AEM",
+   "title": "AEM emerging markets focus",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "AEM will invest primarily in emerging markets in Central and Eastern Europe, the Middle East and Africa, Latin America and Asia."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "AT-01",
+    "start": 70994,
+    "end": 71134,
+    "exact": "AEM will invest primarily in the following emerging markets: Central and Eastern Europe, the Middle East and Africa, Latin America and Asia."
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "AT-01",
+   "key": "QUALITATIVE/trades-require-prior-investment-manager-consent",
+   "accountScope": null,
+   "title": "Trades require prior Investment Manager consent",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Sub-Advisors may execute or facilitate transactions in an Account only with the prior consent of the Investment Manager."
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 6599,
+    "end": 6764,
+    "exact": "the Sub-Advisors may only execute (or facilitate execution of) transactions in an Account pursuant to this Agreement with the prior consent of the Investment Manager"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "ELIGIBILITY/PROHIBIT/OTHER:opening-or-closing-accounts-on-a-company-s-behal",
+   "accountScope": null,
+   "title": "No opening or closing accounts without consent",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "OTHER"
+    ],
+    "subjectDetail": "opening or closing accounts on a Company's behalf"
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 9490,
+    "end": 9626,
+    "exact": "Without the prior written consent of the Investment Manager, the Sub-Advisor shall not open or close any accounts on a Company’s behalf."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "QUALITATIVE/conversion-or-transfer-of-assets-requires-consen",
+   "accountScope": null,
+   "title": "Conversion or transfer of assets requires consent",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Any exercise of authority that would convert or transfer an asset of an Account requires the Investment Manager's prior verbal or written consent."
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 10632,
+    "end": 10804,
+    "exact": "any exercise of such authority which would result in a conversion or transfer of an asset shall be subject to the prior verbal or written consent of the Investment Manager."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "QUALITATIVE/exercise-of-rights-requires-consent",
+   "accountScope": null,
+   "title": "Exercise of rights requires consent",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Sub-Advisors may exercise rights, options, warrants, conversion and redemption privileges, or tender securities only after receiving the Investment Manager's prior verbal or written consent."
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 9797,
+    "end": 10093,
+    "exact": "Upon receipt of the Investment Manager’s prior verbal or written consent, each Sub-Advisor shall be authorized to exercise rights, options, warrants, conversion privileges, and redemption privileges, and to tender securities pursuant to a tender offer, in each case, with respect to such Account."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES",
+   "accountScope": null,
+   "title": "Derivatives require prior written consent",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "DERIVATIVES"
+    ],
+    "subjectDetail": "OTC, exchange-traded and other derivative transactions"
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 12749,
+    "end": 13079,
+    "exact": "none of the Sub-Advisors shall enter into, whether in the name, and on behalf, of any Company or otherwise, any over-the-counter, exchange-traded and other derivative transactions (including any and all contracts or agreements related thereto) in respect of any Accounts without the prior written consent of the Investment Manager"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "ELIGIBILITY/PROHIBIT/OTHER:claims-for-exemption-from-u-s-withholding-tax-on",
+   "accountScope": null,
+   "title": "No U.S. withholding exemption claims on effectively connected income",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "OTHER"
+    ],
+    "subjectDetail": "claims for exemption from U.S. withholding tax on the basis of effectively connected income, and Form W8-ECI filings for Companies"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "AT-01",
+    "start": 13146,
+    "end": 13545,
+    "exact": "None of the Sub-Advisors shall make a claim for exemption from U.S. withholding tax to the U.S. Internal Revenue Service on the basis that income of any Company is effectively connected with the conduct of a trade or business in the United States, nor shall any Sub-Advisor file a U.S. Internal Revenue Service Form W8-ECI (or any successor form) on behalf of any Company with any withholding agent."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "QUALITATIVE/transfer-of-upgraded-securities-to-investment-gr",
+   "accountScope": null,
+   "title": "Transfer of upgraded securities to investment grade sub-advisor",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Securities upgraded to investment grade public credit that leave the Sub-Advisor's Index must be transferred to the applicable investment grade public credit Sub-Advisor on the first business day of the following month."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "AT-01",
+    "start": 84566,
+    "end": 84836,
+    "exact": "Upgrades highlighted on the Exception Report, (securities moving from the Sub-Advisor’s Index to investment grade public credit) shall be transferred to the applicable investment grade public credit Sub-Advisor on the 1st business day of the month following the upgrade."
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Sub-Advisors may execute transactions only with the Investment Manager's prior consent, which may be verbal or written unless the Agreement requires writing.",
+   "span": {
+    "docId": "AT-01",
+    "start": 6599,
+    "end": 6764,
+    "exact": "the Sub-Advisors may only execute (or facilitate execution of) transactions in an Account pursuant to this Agreement with the prior consent of the Investment Manager"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 2,
+   "dayType": "BUSINESS",
+   "anchor": "OCCURRENCE",
+   "statement": "Verbal consent for a trade is deemed given if the Investment Manager does not object in writing before the earlier of close of business on the second business day after the trade date and the settlement date.",
+   "span": {
+    "docId": "AT-01",
+    "start": 7754,
+    "end": 8080,
+    "exact": "the Investment Manager’s consent with respect to such trade shall be deemed evidenced by the absence of the Investment Manager’s objection to such trade in writing (including by electronic mail) prior to the earlier of (i) the close of business on the second business day following the trade date and (ii) the settlement date."
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "AEM discretionary trading limited to approved issuers",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "AEM must seek the Investment Manager's written consent, to the extent practicable, before executing non-compliant transactions or transactions outside the Approved Issuers List, and the Investment Manager decides in its sole discretion.",
+   "span": {
+    "docId": "AT-01",
+    "start": 69494,
+    "end": 69898,
+    "exact": "AEM shall be required to seek the written consent of the Investment Manager, to the extent practicable, prior to executing any transactions that do not comply with the Investment Guidelines or are not included among the pre-approved classes of transactions on the Approved Issuers List, and the Investment Manager shall approve, decline or ratify such transactions, as applicable, in its sole discretion."
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Derivatives require prior written consent",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Derivative transactions may be entered into only with the Investment Manager's prior written consent, which may be conveyed by electronic mail, unless an Addendum allows otherwise.",
+   "span": {
+    "docId": "AT-01",
+    "start": 13020,
+    "end": 13139,
+    "exact": "without the prior written consent of the Investment Manager (which written consent may be conveyed via electronic mail)"
+   }
+  },
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "AEM is not required to comply with the Investment Guidelines during a ramp-up period ending January 31, 2015, though it must use reasonable efforts to comply.",
+   "span": {
+    "docId": "AT-01",
+    "start": 70341,
+    "end": 70637,
+    "exact": "AEM shall use its reasonable efforts to comply with these Investment Guidelines during the initial ramp-up period commencing on the date of this Addendum and ending on January 31, 2015, but AEM shall not be required to be in compliance with these Investment Guidelines during such ramp-up period."
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "The Schedule 3 percentage limits are soft limits measured at acquisition of an asset only, based on market value, on an incurrence basis.",
+   "span": {
+    "docId": "AT-01",
+    "start": 70638,
+    "end": 70851,
+    "exact": "All percentages set forth below are intended as “soft” limits and shall be measured at the time of acquisition of an asset only, based on market value, and therefore should be measured on an incurrence basis only."
+   }
+  },
+  {
+   "kind": "PASSIVE_BREACH_EXCLUSION",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "AEM may maintain or improve its position with respect to the Schedule 3 limits after acquisition of an asset.",
+   "span": {
+    "docId": "AT-01",
+    "start": 70852,
+    "end": 70980,
+    "exact": "AEM shall be entitled to maintain or improve its position with respect to such limits after the time of acquisition of an asset."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

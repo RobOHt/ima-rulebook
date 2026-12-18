@@ -1,0 +1,55 @@
+{
+ "docId": "GL-15",
+ "kind": "AMENDMENT",
+ "title": "Amendment No. 1 to the Second Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP",
+ "datedAsOf": "2022-12-15",
+ "effectiveFrom": "2023-01-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "GL-15",
+  "start": 480,
+  "end": 511,
+  "exact": "effective as of January 1, 2023"
+ },
+ "guidelineEffect": "AMENDS_LISTED",
+ "priorInstruments": "Second Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP dated January 7, 2021 and effective as of January 1, 2021, as amended by this instrument's restatement of the Additional Investment Ratio definition",
+ "rules": [
+  {
+   "docId": "GL-15",
+   "key": "BUCKET/ALL_INVESTMENTS/MAX",
+   "accountScope": null,
+   "title": "Investment Cap of 0.60 times GLRE Surplus",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "ALL_INVESTMENTS",
+    "subjectDetail": null,
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "GLRE Surplus",
+    "limit": {
+     "cmp": "LTE",
+     "value": "0.60",
+     "unit": "MULTIPLE"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-15",
+    "start": 1287,
+    "end": 1385,
+    "exact": "the numerator is the product of (a) 0.60 (the “Investment Cap”) multiplied by (b) the GLRE Surplus"
+   },
+   "thresholdSpan": {
+    "docId": "GL-15",
+    "start": 1323,
+    "end": 1350,
+    "exact": "0.60 (the “Investment Cap”)"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  }
+ ],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

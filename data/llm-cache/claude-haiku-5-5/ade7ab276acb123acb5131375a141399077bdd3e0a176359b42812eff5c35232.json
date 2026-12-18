@@ -1,0 +1,29 @@
+{
+ "cacheKey": "ade7ab276acb123acb5131375a141399077bdd3e0a176359b42812eff5c35232",
+ "model": "claude-haiku-5-5",
+ "label": "TP-04/claude-haiku-5-5.v4",
+ "systemSha256": "f242c936451d30f847688b906793609067d650b26964b544998c48e18727b081",
+ "promptSha256": "45f3ba1d9ecec79a98c7882739d61e40822774f4dc5b1d8875cdc4b7864b08ae",
+ "schemaSha256": "3c83be9121f5615935e34e5b234f141e7554850f0ec255683f47f07183983b1d",
+ "createdAt": "2026-12-18T14:23:24.379Z",
+ "output": {
+  "document": {
+   "kind": "AMENDED_AND_RESTATED",
+   "title": "SECOND AMENDED AND RESTATED EXEMPTED LIMITED PARTNERSHIP AGREEMENT OF THIRD POINT ENHANCED LP",
+   "datedAsOf": "2019-02-28",
+   "effectiveFrom": "2019-01-01",
+   "effectiveQuote": "effective as of January 1, 2019 (the “Effective Date”)",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "which is replaced and superseded in its entirety by this Agreement",
+   "priorInstruments": "Amends and restates in its entirety the First Amended and Restated Agreement, which itself amended and restated the Original Agreement dated June 25, 2018."
+  },
+  "rules": [],
+  "provisions": []
+ },
+ "costUsd": 0.02802867,
+ "durationMs": 62781,
+ "inputTokens": 77501,
+ "outputTokens": 16181
+}

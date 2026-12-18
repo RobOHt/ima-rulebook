@@ -22,6 +22,10 @@
             "Corporate Services account"
           ]
         }
+      ],
+      "wholeMandateNames": [
+        "St. Joe Investment Portfolio",
+        "Investment Account"
       ]
     },
     {
@@ -41,6 +45,10 @@
             "Corporate Services account"
           ]
         }
+      ],
+      "wholeMandateNames": [
+        "St. Joe Investment Portfolio",
+        "Investment Account"
       ]
     },
     {
@@ -64,7 +72,8 @@
           "scope": "entities not subject to insurance regulations",
           "aliases": []
         }
-      ]
+      ],
+      "wholeMandateNames": []
     },
     {
       "id": "watford__hps-2018-ar",
@@ -74,7 +83,10 @@
         "WA-01"
       ],
       "reason": "Governs the account under the 2014 agreement as restated effective January 1, 2018.",
-      "accounts": []
+      "accounts": [],
+      "wholeMandateNames": [
+        "HPS Investment Account"
+      ]
     },
     {
       "id": "watford__hps-investment-account",
@@ -84,7 +96,10 @@
         "WA-02"
       ],
       "reason": "A separate IMA dated December 7, 2018 for 'the HPS Investment Account', with its own Exhibit A guidelines; it does not amend WA-01.",
-      "accounts": []
+      "accounts": [],
+      "wholeMandateNames": [
+        "HPS Investment Account"
+      ]
     },
     {
       "id": "athene__aem",
@@ -105,6 +120,11 @@
             "HV Managed Account"
           ]
         }
+      ],
+      "wholeMandateNames": [
+        "AEM",
+        "AEM Accounts",
+        "AEM Allocation"
       ]
     },
     {
@@ -119,7 +139,8 @@
         "FG-05"
       ],
       "reason": "One IMA, its restatements and an omnibus amendment.",
-      "accounts": []
+      "accounts": [],
+      "wholeMandateNames": []
     },
     {
       "id": "greenlight__dme",
@@ -162,7 +183,8 @@
             "Greenlight Reinsurance Ireland"
           ]
         }
-      ]
+      ],
+      "wholeMandateNames": []
     },
     {
       "id": "third-point__partnership",
@@ -177,7 +199,8 @@
         "TP-07"
       ],
       "reason": "The joint venture and investment management agreement and the exempted limited partnership agreements that restate it.",
-      "accounts": []
+      "accounts": [],
+      "wholeMandateNames": []
     },
     {
       "id": "third-point__tpoc",
@@ -195,8 +218,10 @@
             "TPOC"
           ]
         }
-      ]
+      ],
+      "wholeMandateNames": []
     }
   ],
-  "_accounts": "Each agreement's accounts or entities with their own guidelines, by the short name the texts define and the legal names they use. In production this is the OMS account master. Extracted scopes resolve against it; a scope naming several accounts becomes one rule per account; anything else is flagged."
+  "_accounts": "Each agreement's accounts or entities with their own guidelines, by the short name the texts define and the legal names they use. In production this is the OMS account master. Extracted scopes resolve against it; a scope naming several accounts becomes one rule per account; anything else is flagged.",
+  "_wholeMandateNames": "Defined terms that name the whole managed account rather than one of its sub accounts; a rule scoped to one of them applies to the whole mandate."
 }

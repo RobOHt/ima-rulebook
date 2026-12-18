@@ -1,0 +1,35 @@
+{
+ "docId": "AT-02",
+ "model": "claude-haiku-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "fb8d8d8a40212597aceb62d6c13062cadcb775143189c340eb90a51109ed09f6",
+ "cached": false,
+ "costUsd": 0.0113166,
+ "durationMs": 55381,
+ "inputTokens": 17295,
+ "outputTokens": 14485,
+ "excerptChars": 12877,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   12877
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Master Sub-Advisory Agreement Addendum One",
+   "datedAsOf": "2015-11-24",
+   "effectiveFrom": "2015-11-24",
+   "effectiveQuote": "as of the date and year first above written",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "AMENDS_LISTED",
+   "guidelineEffectQuote": "Schedule 3 of the Master Sub-Advisory Agreement is hereby deleted and replaced in its entirety with the attached Exhibit A hereto.",
+   "priorInstruments": "Amended and Restated Master Sub-Advisory Agreement effective as of April 1, 2014, including its Schedule 3 Investment Guidelines (for the AEM Accounts)"
+  },
+  "provisions": [],
+  "rules": []
+ }
+}

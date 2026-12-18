@@ -1,0 +1,29 @@
+{
+ "cacheKey": "0301d6180ad66ecbab21cb39c136a00f0fa0c179f52af0226de98328d0962ea1",
+ "model": "claude-haiku-5-5",
+ "label": "SJ-08/claude-haiku-5-5.v4",
+ "systemSha256": "f242c936451d30f847688b906793609067d650b26964b544998c48e18727b081",
+ "promptSha256": "e047adefa9c03d2fba03106b273a98b3afa06207884b7fdc41bd9ee88922cdbd",
+ "schemaSha256": "3c83be9121f5615935e34e5b234f141e7554850f0ec255683f47f07183983b1d",
+ "createdAt": "2026-12-18T14:22:08.112Z",
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "AMENDMENT TO INVESTMENT MANAGEMENT AGREEMENT",
+   "datedAsOf": "2025-07-14",
+   "effectiveFrom": "2025-07-14",
+   "effectiveQuote": "Dated as of: July 14, 2025",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": null,
+   "priorInstruments": "Amends the Investment Management Agreement between Fairholme Capital Management, L.L.C. and the client (referred to as the Agreement), changing only Section 8(a) on liability and adding a no-waiver-of-rights statement."
+  },
+  "rules": [],
+  "provisions": []
+ },
+ "costUsd": 0.00133697,
+ "durationMs": 4554,
+ "inputTokens": 14040,
+ "outputTokens": 876
+}

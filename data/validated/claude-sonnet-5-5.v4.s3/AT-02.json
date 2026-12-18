@@ -1,0 +1,586 @@
+{
+ "docId": "AT-02",
+ "kind": "AMENDMENT",
+ "title": "Master Sub-Advisory Agreement Addendum One",
+ "datedAsOf": "2015-11-24",
+ "effectiveFrom": "2015-11-24",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "AT-02",
+  "start": 106,
+  "end": 193,
+  "exact": "This Master Sub-Advisory Agreement Addendum One is made this 24th day of November, 2015"
+ },
+ "guidelineEffect": "AMENDS_LISTED",
+ "priorInstruments": "Schedule 3 (Investment Guidelines) of the Amended and Restated Master Sub-Advisory Agreement effective April 1, 2014",
+ "rules": [
+  {
+   "docId": "AT-02",
+   "key": "ABSOLUTE_AMOUNT/ALL_INVESTMENTS@aem-accounts",
+   "accountScope": "AEM Accounts",
+   "title": "AEM Allocation cap",
+   "spec": {
+    "kind": "ABSOLUTE_AMOUNT",
+    "subject": "ALL_INVESTMENTS",
+    "subjectDetail": "Allocation to the AEM Accounts at market value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "1000000000",
+     "unit": "USD"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "AT-02",
+    "start": 6156,
+    "end": 6240,
+    "exact": "The allocation to the AEM Accounts shall not exceed a market value of $1,000,000,000"
+   },
+   "thresholdSpan": {
+    "docId": "AT-02",
+    "start": 6226,
+    "end": 6240,
+    "exact": "$1,000,000,000"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-02",
+   "key": "ELIGIBILITY/ALLOW_ONLY@aem-accounts",
+   "accountScope": "AEM Accounts",
+   "title": "Eligible assets",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "ALLOW_ONLY",
+    "subjects": [
+     "FIXED_INCOME"
+    ],
+    "subjectDetail": "Debt securities of corporate or sovereign issuers listed on the Approved Issuers List"
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "AT-02",
+    "start": 6651,
+    "end": 6806,
+    "exact": "Eligible Assets: 100% of the AEM Allocation shall be invested in the debt securities of corporate or sovereign issuers listed on the Approved Issuers List."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "AT-02",
+   "key": "ELIGIBILITY/ALLOW_ONLY@aem-accounts#2",
+   "accountScope": "AEM Accounts",
+   "title": "Eligible countries",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "ALLOW_ONLY",
+    "subjects": [
+     "EMERGING_MARKETS"
+    ],
+    "subjectDetail": "Issuers organized in an Emerging Market Country or a Tax Jurisdiction as defined"
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "AT-02",
+    "start": 6812,
+    "end": 6995,
+    "exact": "Eligible Countries: 100% of the invested assets in the AEM Accounts shall be invested in issuers organized in an Emerging Market Country or a Tax Jurisdiction (each as defined below)."
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "AT-02",
+   "key": "CONCENTRATION/REGION/MAX@aem-accounts",
+   "accountScope": "AEM Accounts",
+   "title": "Region limit",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "REGION",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "FIXED_ALLOCATION",
+    "denominatorDetail": "AEM Allocation",
+    "limit": {
+     "cmp": "LTE",
+     "value": "50",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "AT-02",
+    "start": 7528,
+    "end": 7637,
+    "exact": "Regions: No more than 50% of the AEM Allocation may be invested in any one “region” as defined by the MSCIEM."
+   },
+   "thresholdSpan": {
+    "docId": "AT-02",
+    "start": 7537,
+    "end": 7553,
+    "exact": "No more than 50%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-02",
+   "key": "CONCENTRATION/COUNTRY/MAX@aem-accounts",
+   "accountScope": "AEM Accounts",
+   "title": "Single country limit",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "COUNTRY",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "FIXED_ALLOCATION",
+    "denominatorDetail": "AEM Allocation",
+    "limit": {
+     "cmp": "LTE",
+     "value": "25",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "AT-02",
+    "start": 7666,
+    "end": 7762,
+    "exact": "No more than 25% of the AEM Allocation may be invested in issuers organized in the same country."
+   },
+   "thresholdSpan": {
+    "docId": "AT-02",
+    "start": 7666,
+    "end": 7682,
+    "exact": "No more than 25%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-02",
+   "key": "BUCKET/OTHER:issuers-organized-in-the-tax-jurisdictions-on-an/MAX@aem-accounts",
+   "accountScope": "AEM Accounts",
+   "title": "Tax Jurisdictions aggregate limit",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "Issuers organized in the Tax Jurisdictions on an aggregate basis",
+    "denominator": "FIXED_ALLOCATION",
+    "denominatorDetail": "AEM Allocation",
+    "limit": {
+     "cmp": "LTE",
+     "value": "25",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "AT-02",
+    "start": 7768,
+    "end": 7891,
+    "exact": "No more than 25% of the AEM Allocation may be invested in issuers organized in the Tax Jurisdictions on an aggregate basis."
+   },
+   "thresholdSpan": {
+    "docId": "AT-02",
+    "start": 7768,
+    "end": 7784,
+    "exact": "No more than 25%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-02",
+   "key": "CONCENTRATION/SECTOR/MAX@aem-accounts",
+   "accountScope": "AEM Accounts",
+   "title": "Single sector limit",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SECTOR",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "FIXED_ALLOCATION",
+    "denominatorDetail": "AEM Allocation",
+    "limit": {
+     "cmp": "LTE",
+     "value": "25",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "AT-02",
+    "start": 7897,
+    "end": 8123,
+    "exact": "Sectors: Exposure to a single “sector” (as defined in the applicable Bloomberg Industry Classification System (“BICS”)): No more than 25% of the AEM Allocation, except as set forth below with respect to the “financial” sector."
+   },
+   "thresholdSpan": {
+    "docId": "AT-02",
+    "start": 8018,
+    "end": 8034,
+    "exact": "No more than 25%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "AT-02",
+   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem-accounts",
+   "accountScope": "AEM Accounts",
+   "title": "Financial sector limit",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "SECTOR_FINANCIALS",
+    "subjectDetail": null,
+    "denominator": "FIXED_ALLOCATION",
+    "denominatorDetail": "AEM Allocation",
+    "limit": {
+     "cmp": "LTE",
+     "value": "40",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "AT-02",
+    "start": 8129,
+    "end": 8236,
+    "exact": "Exposure to “financial” sector (as defined in the applicable BICS): No more than 40% of the AEM Allocation."
+   },
+   "thresholdSpan": {
+    "docId": "AT-02",
+    "start": 8197,
+    "end": 8213,
+    "exact": "No more than 40%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-02",
+   "key": "BUCKET/OTHER:banking-subsectors-of-the-financial-sector/MAX@aem-accounts",
+   "accountScope": "AEM Accounts",
+   "title": "Banking subsector sublimit",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "Banking subsectors of the financial sector",
+    "denominator": "FIXED_ALLOCATION",
+    "denominatorDetail": "AEM Allocation",
+    "limit": {
+     "cmp": "LTE",
+     "value": "30",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "AT-02",
+    "start": 8242,
+    "end": 8382,
+    "exact": "Sublimit for the “banking” subsectors of the “financial sector” (as defined in the applicable BICS): No more than 30% of the AEM Allocation."
+   },
+   "thresholdSpan": {
+    "docId": "AT-02",
+    "start": 8343,
+    "end": 8359,
+    "exact": "No more than 30%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-02",
+   "key": "CONCENTRATION/INDUSTRY/MAX@aem-accounts",
+   "accountScope": "AEM Accounts",
+   "title": "Other financial subsectors sublimit",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "INDUSTRY",
+    "universe": "SECTOR_FINANCIALS",
+    "exempt": [],
+    "denominator": "FIXED_ALLOCATION",
+    "denominatorDetail": "AEM Allocation",
+    "limit": {
+     "cmp": "LTE",
+     "value": "12.5",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "AT-02",
+    "start": 8388,
+    "end": 8487,
+    "exact": "Sublimit for other subsectors of the “financial” sectors: No more than 12.5% of the AEM Allocation."
+   },
+   "thresholdSpan": {
+    "docId": "AT-02",
+    "start": 8446,
+    "end": 8464,
+    "exact": "No more than 12.5%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "AT-02",
+   "key": "BUCKET/BELOW_INVESTMENT_GRADE/MAX@aem-accounts",
+   "accountScope": "AEM Accounts",
+   "title": "HY Securities limit",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "BELOW_INVESTMENT_GRADE",
+    "subjectDetail": "HY Securities (below Investment Grade but not less than BB-)",
+    "denominator": "FIXED_ALLOCATION",
+    "denominatorDetail": "AEM Allocation",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "AT-02",
+    "start": 8700,
+    "end": 8788,
+    "exact": "No more than 15% of the AEM Allocation may be invested HY Securities (as defined below)."
+   },
+   "thresholdSpan": {
+    "docId": "AT-02",
+    "start": 8700,
+    "end": 8716,
+    "exact": "No more than 15%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-02",
+   "key": "CONCENTRATION/ISSUER/MAX@aem-accounts",
+   "accountScope": "AEM Accounts",
+   "title": "Single issuer limit Investment Grade",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "INVESTMENT_GRADE",
+    "exempt": [],
+    "denominator": "FIXED_ALLOCATION",
+    "denominatorDetail": "AEM Allocation",
+    "limit": {
+     "cmp": "LTE",
+     "value": "5",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "AT-02",
+    "start": 8820,
+    "end": 8924,
+    "exact": "No more than 5% of the AEM Allocation may be invested in Investment Grade securities of a single issuer."
+   },
+   "thresholdSpan": {
+    "docId": "AT-02",
+    "start": 8820,
+    "end": 8835,
+    "exact": "No more than 5%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-02",
+   "key": "CONCENTRATION/ISSUER/MAX@aem-accounts#2",
+   "accountScope": "AEM Accounts",
+   "title": "Single issuer limit HY",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "BELOW_INVESTMENT_GRADE",
+    "exempt": [],
+    "denominator": "FIXED_ALLOCATION",
+    "denominatorDetail": "AEM Allocation",
+    "limit": {
+     "cmp": "LTE",
+     "value": "3",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "AT-02",
+    "start": 8930,
+    "end": 9020,
+    "exact": "No more than 3% of the AEM Allocation may be invested in HY Securities of a single issuer."
+   },
+   "thresholdSpan": {
+    "docId": "AT-02",
+    "start": 8930,
+    "end": 8945,
+    "exact": "No more than 3%"
+   },
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "AT-02",
+   "key": "RATING_FLOOR/FIXED_INCOME@aem-accounts",
+   "accountScope": "AEM Accounts",
+   "title": "HY minimum rating BB-",
+   "spec": {
+    "kind": "RATING_FLOOR",
+    "appliesTo": "FIXED_INCOME",
+    "minimum": "BB-",
+    "policy": {
+     "combine": "SECOND_LOWEST",
+     "unrated": "UNSTATED"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-02",
+    "start": 9600,
+    "end": 9700,
+    "exact": "“HY Securities” means debt securities that are rated below Investment Grade but not less than “BB-”."
+   },
+   "thresholdSpan": {
+    "docId": "AT-02",
+    "start": 9680,
+    "end": 9699,
+    "exact": "not less than “BB-”"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "AT-02",
+   "key": "QUALITATIVE/tax-considerations-withholding@aem-accounts",
+   "accountScope": "AEM Accounts",
+   "title": "Tax considerations withholding",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Securities may be bought only if the issuer's jurisdiction imposes no withholding tax on interest to qualifying U.S. tax residents or the issuer provides a gross up of withholding taxes."
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-02",
+    "start": 10337,
+    "end": 10783,
+    "exact": "AEM shall only purchase securities on behalf of the AEM Accounts if the issuer (i) is organized in a jurisdiction which, at the time of acquisition of an investment, does not require withholding tax on interest paid to a U.S. tax resident that qualifies for benefits under an applicable tax treaty either pursuant to the domestic laws of the country or pursuant to the relevant tax treaty or (ii) provides for a gross up of any withholding taxes."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 5,
+   "dayType": "BUSINESS",
+   "anchor": "DISCOVERY",
+   "statement": "AEM must give written notice within five business days of knowing of an acquisition that does not comply with the guidelines or Approved Issuers List.",
+   "span": {
+    "docId": "AT-02",
+    "start": 10797,
+    "end": 11104,
+    "exact": "AEM shall provide written notice, which such written notice may be in the form of email, to the Investment Manager within five (5) business days of its knowledge of the acquisition or establishment of an investment or position that does not comply with the Investment Guidelines and/or Approved Issuers List"
+   }
+  },
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 45,
+   "dayType": "BUSINESS",
+   "anchor": "DISCOVERY",
+   "statement": "For passive noncompliance, AEM uses commercially reasonable efforts to dispose of or transfer the security within 45 business days of knowledge unless a shorter period is requested or the breach is waived.",
+   "span": {
+    "docId": "AT-02",
+    "start": 11740,
+    "end": 12044,
+    "exact": "AEM shall use commercially reasonable efforts to dispose of such security, or transfer such security within 45 business days of its knowledge of such noncompliance unless a shorter period is requested by the Investment Manager to AEM or such non-compliance is waived in writing by the Investment Manager."
+   }
+  },
+  {
+   "kind": "PASSIVE_BREACH_EXCLUSION",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Noncompliance from market value, maturity, rating or other changes after purchase not due to AEM's volitional acts is handled by the cure process rather than treated as a violation.",
+   "span": {
+    "docId": "AT-02",
+    "start": 11431,
+    "end": 11738,
+    "exact": "to the extent the portfolio becomes noncompliant with the Investment Guidelines due to changes in the market values, maturities, amortization rates, credit ratings or other characteristics of the securities or other instruments after purchase or because of other causes not due to the volitional acts of AEM"
+   }
+  },
+  {
+   "kind": "REPORT",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 10,
+   "dayType": "BUSINESS",
+   "anchor": "OCCURRENCE",
+   "statement": "Monthly Compliance Statement due within ten business days of month end.",
+   "span": {
+    "docId": "AT-02",
+    "start": 12167,
+    "end": 12319,
+    "exact": "within ten (10) business days of the end of each calendar month, AEM shall also provide to the Investment Manager a statement (a “Compliance Statement”)"
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Percentages are on a market value basis of the AEM Allocation, measured at acquisition and continuously.",
+   "span": {
+    "docId": "AT-02",
+    "start": 6426,
+    "end": 6614,
+    "exact": "All percentages set forth below shall be calculated on a market value basis as percentages of the AEM Allocation and shall be measured at the time of acquisition and on a continuous basis."
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Credit ratings are determined at acquisition but monitored continuously.",
+   "span": {
+    "docId": "AT-02",
+    "start": 10123,
+    "end": 10315,
+    "exact": "All credit ratings are determined at the time of acquisition but shall be monitored on a continuous basis in accordance with the compliance requirements set forth in the Investment Guidelines."
+   }
+  },
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "AEM must obtain the Investment Manager's written consent before trades not complying with the guidelines or not on the Approved Issuers List; the Investment Manager approves, declines or ratifies in its sole discretion.",
+   "span": {
+    "docId": "AT-02",
+    "start": 5143,
+    "end": 5519,
+    "exact": "AEM shall be required to seek the written consent of the Investment Manager prior to executing any transactions that do not comply with the Investment Guidelines or are not included among the pre-approved classes of transactions on the Approved Issuers List, and the Investment Manager shall approve, decline or ratify such transactions, as applicable, in its sole discretion."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

@@ -1,0 +1,20 @@
+{
+ "docId": "GL-02",
+ "kind": "AMENDMENT",
+ "title": "TERMINATION AGREEMENT",
+ "datedAsOf": "2008-01-01",
+ "effectiveFrom": "2008-01-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "GL-02",
+  "start": 1177,
+  "end": 1226,
+  "exact": "terminate effective 12:01 a.m. on January 1, 2008"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Terminates the Second Amended and Restated Investment Advisory Agreement dated as of January 1, 2007 among Greenlight Reinsurance, Ltd., DME Advisors, LP and Greenlight Capital Re, Ltd.",
+ "rules": [],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

@@ -12,6 +12,7 @@ export interface AgreementInfo {
   documents: string[];
   reason: string;
   accounts?: Array<{ scope: string; aliases: string[] }>;
+  wholeMandateNames?: string[];
 }
 
 export function loadAgreements(): AgreementInfo[] {

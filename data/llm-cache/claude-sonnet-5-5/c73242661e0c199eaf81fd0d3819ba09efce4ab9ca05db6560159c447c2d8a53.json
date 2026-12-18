@@ -1,0 +1,29 @@
+{
+ "cacheKey": "c73242661e0c199eaf81fd0d3819ba09efce4ab9ca05db6560159c447c2d8a53",
+ "model": "claude-sonnet-5-5",
+ "label": "FG-04/claude-sonnet-5-5.v4.s2",
+ "systemSha256": "f242c936451d30f847688b906793609067d650b26964b544998c48e18727b081",
+ "promptSha256": "7191073d706aea7b728f8d77f0119569d35128bdd0514d17fdb0ec17cd1c3149",
+ "schemaSha256": "3c83be9121f5615935e34e5b234f141e7554850f0ec255683f47f07183983b1d",
+ "createdAt": "2026-12-18T14:20:25.392Z",
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Amendment to Amended and Restated Investment Management Agreements; IMA Omnibus Termination Side Letter and Existing SMA Fee Agreement",
+   "datedAsOf": "2023-03-10",
+   "effectiveFrom": "2023-03-10",
+   "effectiveQuote": "March 10, 2023",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": null,
+   "priorInstruments": "Amends and restates the Prior Amendment dated September 24, 2021, and amends the Investment Management Agreements, the IMA Omnibus Termination Side Letter dated June 1, 2020, and the Existing SMA Fee Agreement dated June 1, 2020"
+  },
+  "rules": [],
+  "provisions": []
+ },
+ "costUsd": 0.014058200000000002,
+ "durationMs": 5752,
+ "inputTokens": 32100,
+ "outputTokens": 621
+}

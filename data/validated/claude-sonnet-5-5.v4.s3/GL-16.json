@@ -1,0 +1,55 @@
+{
+ "docId": "GL-16",
+ "kind": "AMENDMENT",
+ "title": "Amendment No. 2 to the Second Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP",
+ "datedAsOf": "2024-08-01",
+ "effectiveFrom": "2024-08-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "GL-16",
+  "start": 460,
+  "end": 541,
+  "exact": "is entered into on this 1st day of August 2024 and effective as of August 1, 2024"
+ },
+ "guidelineEffect": "AMENDS_LISTED",
+ "priorInstruments": "Second Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP dated January 7, 2021, as amended on December 15, 2022",
+ "rules": [
+  {
+   "docId": "GL-16",
+   "key": "BUCKET/ALL_INVESTMENTS/MAX",
+   "accountScope": null,
+   "title": "Investment Cap on portfolio relative to GLRE Surplus",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "ALL_INVESTMENTS",
+    "subjectDetail": "Additional Investment Ratio numerator: Investment Cap of 0.70 multiplied by GLRE Surplus, over the sum of the Capital Accounts of Greenlight Re and GRIL",
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "the GLRE Surplus",
+    "limit": {
+     "cmp": "LTE",
+     "value": "0.70",
+     "unit": "MULTIPLE"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-16",
+    "start": 1263,
+    "end": 1509,
+    "exact": "“Additional Investment Ratio” means a ratio where (x) the numerator is the product of (a) 0.70 (the “Investment Cap”) multiplied by (b) the GLRE Surplus, and (y) the denominator is the sum of the Capital Account of each of Greenlight Re and GRIL."
+   },
+   "thresholdSpan": {
+    "docId": "GL-16",
+    "start": 1353,
+    "end": 1415,
+    "exact": "0.70 (the “Investment Cap”) multiplied by (b) the GLRE Surplus"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  }
+ ],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

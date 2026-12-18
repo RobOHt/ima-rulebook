@@ -1,0 +1,35 @@
+{
+ "docId": "GL-02",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "d4474376efa4b6ff20d171e98f7b2af3805f5d32b2e4787c48bc37b17b68bf1d",
+ "cached": false,
+ "costUsd": 0.0079311,
+ "durationMs": 3989,
+ "inputTokens": 13898,
+ "outputTokens": 374,
+ "excerptChars": 3393,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   3393
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "TERMINATION AGREEMENT",
+   "datedAsOf": "2008-01-01",
+   "effectiveFrom": "2008-01-01",
+   "effectiveQuote": "the Investment Advisory Agreement will terminate effective 12:01 a.m. on January 1, 2008 and shall be of no further force or effect after such time and date",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "the Investment Advisory Agreement will terminate effective 12:01 a.m. on January 1, 2008 and shall be of no further force or effect after such time and date",
+   "priorInstruments": "Second Amended and Restated Investment Advisory Agreement dated as of January 1, 2007 (terminated)"
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

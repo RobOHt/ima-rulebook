@@ -1,0 +1,35 @@
+{
+ "docId": "AT-03",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "8ad980a01cb16d1a058d3f0d151306a913b745333b32108994b36c99b7e30d01",
+ "cached": false,
+ "costUsd": 0.0086415,
+ "durationMs": 4386,
+ "inputTokens": 16735,
+ "outputTokens": 386,
+ "excerptChars": 10732,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   10732
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Master Sub-Advisory Agreement Addendum Two",
+   "datedAsOf": "2017-06-08",
+   "effectiveFrom": "2017-06-08",
+   "effectiveQuote": "This Master Sub-Advisory Agreement Addendum Two is made this 8th day of June, 2017",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": "Schedule 2.1 of the Master Sub-Advisory Agreement is hereby deleted and replaced in its entirety with the attached Exhibit A hereto.",
+   "priorInstruments": "Amended and Restated Master Sub-Advisory Agreement effective April 1, 2014 (Schedule 2.1 fee schedule replaced)"
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

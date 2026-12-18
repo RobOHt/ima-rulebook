@@ -1,0 +1,35 @@
+{
+ "docId": "FG-04",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "c8e7f87d5b7eb2d553b11b6dd6ab87931027df8c1f4f4a05c9fa2ca015402bbf",
+ "cached": false,
+ "costUsd": 0.014884199999999998,
+ "durationMs": 5957,
+ "inputTokens": 32099,
+ "outputTokens": 704,
+ "excerptChars": 53851,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   53851
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Amendment to Amended and Restated Investment Management Agreements; IMA Omnibus Termination Side Letter and Existing SMA Fee Agreement",
+   "datedAsOf": "2023-03-10",
+   "effectiveFrom": "2023-03-10",
+   "effectiveQuote": "March 10, 2023",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": "Reaffirmation. The parties hereto hereby acknowledge and agree that notwithstanding the execution and delivery of this Amendment, the Investment Management Agreements, the IMA Omnibus Termination Side Letter, the Existing SMA Fee Agreement and the other documents referenced therein and herein shall remain in full force and effect",
+   "priorInstruments": "Amends the Investment Management Agreements, the IMA Omnibus Termination Side Letter and the Existing SMA Fee Agreement, and amends and restates the Prior Amendment dated September 24, 2021."
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

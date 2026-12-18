@@ -1,0 +1,54 @@
+{
+ "docId": "FG-04",
+ "model": "claude-haiku-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "7988e38610ea1edacbe68fb457d549b7e004484dfcec0377ab6010b69dede0ac",
+ "cached": false,
+ "costUsd": 0.01150828,
+ "durationMs": 30553,
+ "inputTokens": 70723,
+ "outputTokens": 7131,
+ "excerptChars": 53851,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   53851
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Amendment to Amended and Restated Investment Management Agreements; IMA Omnibus Termination Side Letter and Existing SMA Fee Agreement",
+   "datedAsOf": "2023-03-10",
+   "effectiveFrom": "2023-03-10",
+   "effectiveQuote": "will commence on the date first written above",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": null,
+   "priorInstruments": "Amends and restates in its entirety the Amendment dated September 24, 2021 (Prior Amendment); amends the Investment Management Agreements listed in Exhibit A, the IMA Omnibus Termination Side Letter dated June 1, 2020, and the Existing SMA Fee Agreement dated June 1, 2020."
+  },
+  "rules": [],
+  "provisions": [
+   {
+    "kind": "MEASUREMENT_BASIS",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "Performance for the manager termination test is measured quarterly on a five-year rolling basis beginning March 31, 2029.",
+    "quote": "shall be measured quarterly on a five (5)-year rolling basis beginning on March 31, 2029"
+   },
+   {
+    "kind": "MEASUREMENT_BASIS",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "Subject assets excluded from performance testing are capped at 7% of the statutory book value of the Subject Assets, measured as of the Fourth Amendment Effective Date.",
+    "quote": "the dollar amount, measured as of the Fourth Amendment Effective Date, equal to 7% of the statutory book value of the Subject Assets"
+   }
+  ]
+ }
+}

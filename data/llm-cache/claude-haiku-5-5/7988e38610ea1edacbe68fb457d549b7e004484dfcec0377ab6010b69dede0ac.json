@@ -1,0 +1,48 @@
+{
+ "cacheKey": "7988e38610ea1edacbe68fb457d549b7e004484dfcec0377ab6010b69dede0ac",
+ "model": "claude-haiku-5-5",
+ "label": "FG-04/claude-haiku-5-5.v4",
+ "systemSha256": "f242c936451d30f847688b906793609067d650b26964b544998c48e18727b081",
+ "promptSha256": "7191073d706aea7b728f8d77f0119569d35128bdd0514d17fdb0ec17cd1c3149",
+ "schemaSha256": "3c83be9121f5615935e34e5b234f141e7554850f0ec255683f47f07183983b1d",
+ "createdAt": "2026-12-18T14:17:44.139Z",
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Amendment to Amended and Restated Investment Management Agreements; IMA Omnibus Termination Side Letter and Existing SMA Fee Agreement",
+   "datedAsOf": "2023-03-10",
+   "effectiveFrom": "2023-03-10",
+   "effectiveQuote": "will commence on the date first written above",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": null,
+   "priorInstruments": "Amends and restates in its entirety the Amendment dated September 24, 2021 (Prior Amendment); amends the Investment Management Agreements listed in Exhibit A, the IMA Omnibus Termination Side Letter dated June 1, 2020, and the Existing SMA Fee Agreement dated June 1, 2020."
+  },
+  "rules": [],
+  "provisions": [
+   {
+    "kind": "MEASUREMENT_BASIS",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "Performance for the manager termination test is measured quarterly on a five-year rolling basis beginning March 31, 2029.",
+    "quote": "shall be measured quarterly on a five (5)-year rolling basis beginning on March 31, 2029"
+   },
+   {
+    "kind": "MEASUREMENT_BASIS",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "Subject assets excluded from performance testing are capped at 7% of the statutory book value of the Subject Assets, measured as of the Fourth Amendment Effective Date.",
+    "quote": "the dollar amount, measured as of the Fourth Amendment Effective Date, equal to 7% of the statutory book value of the Subject Assets"
+   }
+  ]
+ },
+ "costUsd": 0.01150828,
+ "durationMs": 30553,
+ "inputTokens": 70723,
+ "outputTokens": 7131
+}

@@ -1,0 +1,35 @@
+{
+ "docId": "GL-09",
+ "model": "claude-haiku-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "4740478578ad85d864c7a84456fae67eba96691aae6da25b39484bf691e60376",
+ "cached": false,
+ "costUsd": 0.029635669999999996,
+ "durationMs": 82643,
+ "inputTokens": 73124,
+ "outputTokens": 22021,
+ "excerptChars": 181788,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   181788
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDED_AND_RESTATED",
+   "title": "SOLASGLAS INVESTMENTS, LP Amended and Restated Exempted Limited Partnership Agreement",
+   "datedAsOf": "2018-08-30",
+   "effectiveFrom": "2018-09-01",
+   "effectiveQuote": "Dated August 30, 2018, effective as of September 1, 2018",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "which is replaced and superseded, in its entirety, by this Agreement",
+   "priorInstruments": "Initial exempted limited partnership agreement dated August 17, 2018 (the Initial Agreement), amended and restated in its entirety; also refers to termination of the Third Amended and Restated Agreement made as of September 30, 2016 (Venture Agreement)."
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

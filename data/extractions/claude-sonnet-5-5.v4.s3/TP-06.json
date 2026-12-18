@@ -1,0 +1,45 @@
+{
+ "docId": "TP-06",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "dafe3cfc5fa5c90f1da930dca1a6e3c45192bee6e4e4368297c2f76da368ab8c",
+ "cached": false,
+ "costUsd": 0.0168706,
+ "durationMs": 6643,
+ "inputTokens": 28115,
+ "outputTokens": 983,
+ "excerptChars": 48713,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   48713
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "BASE",
+   "title": "Investment Management Agreement",
+   "datedAsOf": "2020-08-06",
+   "effectiveFrom": "2020-08-06",
+   "effectiveQuote": "dated as of August 6, 2020 and effective as of the Effective Date (as defined in the Partnership Agreement (as defined below))",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": null,
+   "priorInstruments": null
+  },
+  "rules": [],
+  "provisions": [
+   {
+    "kind": "CURE",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 15,
+    "dayType": "BUSINESS",
+    "anchor": "NOTICE",
+    "statement": "After the Company revises the Investment Guidelines to conform to a change in Applicable Investment Law, the Investment Manager must bring the Non-Sub-Advisory Portfolio into compliance as soon as practicable and within 15 Business Days of receiving the revised guidelines.",
+    "quote": "the Investment Manager shall take any actions necessary to bring the Non-Sub-Advisory Portfolio in compliance with the revised Investment Guidelines as soon as practicable but in any event no later than 15 Business Days after receiving the revised Investment Guidelines"
+   }
+  ]
+ }
+}

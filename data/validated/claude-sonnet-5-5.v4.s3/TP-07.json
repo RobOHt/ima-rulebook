@@ -1,0 +1,256 @@
+{
+ "docId": "TP-07",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Fourth Amended and Restated Exempted Limited Partnership Agreement of Third Point Enhanced LP",
+ "datedAsOf": "2022-02-23",
+ "effectiveFrom": "2022-02-23",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "TP-07",
+  "start": 4105,
+  "end": 4241,
+  "exact": "is executed and delivered as a deed on February 23, 2022 by and among the undersigned Persons and shall hereafter govern the Partnership"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Third Amended and Restated Exempted Limited Partnership Agreement (and earlier Original, First and Second A&R agreements)",
+ "rules": [
+  {
+   "docId": "TP-07",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN",
+   "accountScope": null,
+   "title": "Composition of Investments minimum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and OECD high income country governments, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "the investment portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "60",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-07",
+    "start": 172933,
+    "end": 173306,
+    "exact": "Composition of Investments: At least 60% of the investment portfolio shall be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals."
+   },
+   "thresholdSpan": {
+    "docId": "TP-07",
+    "start": 172961,
+    "end": 172973,
+    "exact": "At least 60%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-07",
+   "key": "CONCENTRATION/ISSUER/MAX",
+   "accountScope": null,
+   "title": "Issuer concentration 15% x leverage factor",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "the investment portfolio's Net Assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-07",
+    "start": 173338,
+    "end": 173588,
+    "exact": "Other than cash, cash equivalents and United States government obligations, the Partnership’s total exposure to any one issuer or entity shall constitute no more than 15% (multiplied by the “leverage factor”) of the investment portfolio’s Net Assets."
+   },
+   "thresholdSpan": {
+    "docId": "TP-07",
+    "start": 173492,
+    "end": 173546,
+    "exact": "no more than 15% (multiplied by the “leverage factor”)"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "TP-07",
+   "key": "LEVERAGE/NET_EXPOSURE/WITHIN_10/MAX",
+   "accountScope": null,
+   "title": "Net exposure limit",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "NET_EXPOSURE",
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "net asset value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "2",
+     "unit": "MULTIPLE"
+    },
+    "window": {
+     "maxDays": 10,
+     "outOfDays": 30,
+     "dayType": "TRADING"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "TP-07",
+    "start": 174020,
+    "end": 174173,
+    "exact": "The net position (long positions less short positions) may not exceed 2 times net asset value for more than 10 trading days in any 30-trading day period."
+   },
+   "thresholdSpan": {
+    "docId": "TP-07",
+    "start": 174090,
+    "end": 174113,
+    "exact": "2 times net asset value"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-07",
+   "key": "QUALITATIVE/pari-passu-with-offshore-master-fund",
+   "accountScope": null,
+   "title": "Pari passu with Offshore Master Fund",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "The Partnership shall generally acquire and dispose of investments pari passu with the Offshore Master Fund, with increased exposure via additional leverage, subject to Non-Parallel Investment approval."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-07",
+    "start": 170495,
+    "end": 170650,
+    "exact": "Subject to the following provisions, the Partnership shall generally acquire and dispose of investments on a pari passu basis with the Offshore Master Fund"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-07",
+   "key": "QUALITATIVE/leverage-factor-floor-for-liquid-securities",
+   "accountScope": null,
+   "title": "Leverage factor floor for liquid securities",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "For liquid securities the leverage factor may not be decreased below the target below the leverage factor of Third Point Ultra Master Fund L.P. without CIO consent, and increases above targets need CIO consent."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-07",
+    "start": 171334,
+    "end": 171589,
+    "exact": "(B) with respect to liquid securities, may decrease the leverage factor below such aforementioned target but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Chief Investment Officer"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-07",
+   "key": "QUALITATIVE/avoid-us-trade-or-business-usrpi",
+   "accountScope": null,
+   "title": "Avoid US trade or business / USRPI",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "The General Partner shall use commercially reasonable efforts to avoid activities causing SiriusPoint Bermuda to be engaged in a U.S. trade or business, including assets not qualifying for the trading safe harbor or US real property interests, except via specially allocated assets."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-07",
+    "start": 97240,
+    "end": 97751,
+    "exact": "the General Partner shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause SiriusPoint Bermuda to be treated as engaged in a U.S. trade or business for U.S. federal income tax purposes, including investing in any asset that (i) does not qualify for the trading safe harbor provided in Section 864(b)(2) of the Code and the Treasury Regulations; or (ii) would be considered a United States real property interest for purposes of Section 897 of the Code."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "Issuer concentration 15% x leverage factor",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "If the 15% limit is exceeded, the GP promptly notifies the CIO in writing and uses commercially reasonable efforts to lower concentration if the CIO requests.",
+   "span": {
+    "docId": "TP-07",
+    "start": 173589,
+    "end": 173975,
+    "exact": "To the extent that the Partnership exceeds such 15% limitation (as multiplied by the “leverage factor”), the General Partner shall promptly notify the Chief Investment Officer in writing and if the Chief Investment Officer requests that such concentration be lowered, the General Partner shall use commercially reasonable efforts to lower concentration at the earliest practicable time."
+   }
+  },
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 5,
+   "dayType": "BUSINESS",
+   "anchor": "DISCOVERY",
+   "statement": "On a violation, the GP uses commercially reasonable efforts to cure within five Business Days for highly liquid securities, or by the first month-end at least 3 Business Days after awareness for other securities; no breach during the period.",
+   "span": {
+    "docId": "TP-07",
+    "start": 101268,
+    "end": 101733,
+    "exact": "five Business Days after the date that the General Partner becomes aware that the Partnership is not compliant with the Guidelines or (ii) if such transactions require the disposition of securities that are not highly-liquid (as reasonably determined by the General Partner), the first month-end date of a calendar month falling at least 3 Business Days after the date that the General Partner becomes aware that the Partnership is not compliant with the Guidelines"
+   }
+  },
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": "DISCOVERY",
+   "statement": "The GP notifies the Company on actual knowledge of a violation or reasonable likelihood of violation, except for potential violations based on anticipated performance.",
+   "span": {
+    "docId": "TP-07",
+    "start": 100489,
+    "end": 100798,
+    "exact": "The General Partner shall notify the Company when it has actual knowledge of a violation or a reasonable likelihood of a violation of the Guidelines; provided that such notification shall not be required in connection with potential violations of the Guidelines based on anticipated performance of Securities."
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "The Chief Investment Officer may, in exigent circumstances and on the Investment Manager's written request, permit variations from the Guidelines.",
+   "span": {
+    "docId": "TP-07",
+    "start": 99824,
+    "end": 99988,
+    "exact": "provided that, upon written request of the Investment Manager, the Chief Investment Officer may, in exigent circumstances, permit any variation from the Guidelines."
+   }
+  },
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Non-Parallel Investments may be made upon CIO approval.",
+   "span": {
+    "docId": "TP-07",
+    "start": 172276,
+    "end": 172507,
+    "exact": "the General Partner shall have the ability to request that the Chief Investment Officer approve any Non-Parallel Investment, and upon such approval, shall have the authority to make such Non-Parallel Investment for the Partnership."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

@@ -1,0 +1,20 @@
+{
+ "docId": "WA-02",
+ "kind": "BASE",
+ "title": "INVESTMENT MANAGEMENT AGREEMENT",
+ "datedAsOf": "2018-12-07",
+ "effectiveFrom": "2018-12-07",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "WA-02",
+  "start": 169,
+  "end": 197,
+  "exact": "dated as of December 7, 2018"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Prior agreements and understandings between the parties on the same subject matter, superseded under Section 11; no earlier instrument is named.",
+ "rules": [],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

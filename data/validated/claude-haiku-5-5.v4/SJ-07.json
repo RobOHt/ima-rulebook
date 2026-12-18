@@ -1,0 +1,62 @@
+{
+ "docId": "SJ-07",
+ "kind": "AMENDMENT",
+ "title": "First Amendment to Investment Management Agreement",
+ "datedAsOf": "2021-02-23",
+ "effectiveFrom": "2021-02-23",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "SJ-07",
+  "start": 185,
+  "end": 238,
+  "exact": "is made effective as of the 23rd day of February 2021"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Investment Management Agreement dated August 23, 2019 (the \"Agreement\"), as to its Schedule B investment guidelines",
+ "rules": [
+  {
+   "docId": "SJ-07",
+   "key": "ELIGIBILITY/ALLOW_ONLY@st-joe-investment-portfolio",
+   "accountScope": "St. Joe Investment Portfolio",
+   "title": "Purchases limited to U.S. Treasury issues and U.S. Treasury Money Market Funds",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "ALLOW_ONLY",
+    "subjects": [
+     "US_TREASURIES",
+     "CASH_AND_EQUIVALENTS"
+    ],
+    "subjectDetail": "Securities for purchase: issues of the U.S. Treasury and U.S. Treasury Money Market Funds"
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-07",
+    "start": 2920,
+    "end": 3016,
+    "exact": "Securities for purchase must be issues of the U.S. Treasury or U.S. Treasury Money Market Funds."
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "The Manager reviews its compliance with the Specific Restrictions before each securities transaction.",
+   "span": {
+    "docId": "SJ-07",
+    "start": 2797,
+    "end": 2895,
+    "exact": "The Manager will review its compliance with Specific Restrictions before a securities transaction."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

@@ -1,0 +1,35 @@
+{
+ "docId": "GL-04",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "f39a85bc64ea471e711ede0790d304fbaa7d3f40cf5c0fc74753cee0ab12ea64",
+ "cached": false,
+ "costUsd": 0.007770199999999999,
+ "durationMs": 3616,
+ "inputTokens": 13953,
+ "outputTokens": 356,
+ "excerptChars": 3548,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   3548
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Amendment No. 1",
+   "datedAsOf": "2009-02-20",
+   "effectiveFrom": "2009-02-20",
+   "effectiveQuote": "AMENDMENT NO. 1 (this “Amendment”), dated as of February 20, 2009",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": "except as amended pursuant to this Amendment, the Agreement remains in full force and effect",
+   "priorInstruments": "Agreement dated as of January 1, 2008 among Greenlight Reinsurance, Ltd., Greenlight Capital Re, Ltd. and DME Advisors, LP"
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

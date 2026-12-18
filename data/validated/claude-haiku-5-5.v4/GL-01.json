@@ -1,0 +1,278 @@
+{
+ "docId": "GL-01",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "SECOND AMENDED AND RESTATED INVESTMENT ADVISORY AGREEMENT",
+ "datedAsOf": "2007-01-01",
+ "effectiveFrom": "2007-01-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "GL-01",
+  "start": 409,
+  "end": 436,
+  "exact": "dated as of January 1, 2007"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Investment Advisory Agreement dated as of August 11, 2004 (the Original Investment Advisory Agreement) and the Amended and Restated Investment Advisory Agreement as of February 28, 2005; both superseded and replaced by this agreement.",
+ "rules": [
+  {
+   "docId": "GL-01",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN@company",
+   "accountScope": "Company",
+   "title": "Composition of investments: at least 80% in OECD publicly traded debt/equity, cash or US Government obligations",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "debt or equity securities (including swaps) of publicly traded companies and governments of OECD high income countries, plus cash, cash equivalents or United States Government obligations",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "the assets in the investment portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "80",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-01",
+    "start": 33647,
+    "end": 33964,
+    "exact": "At least 80% of the assets in the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies and governments of OECD (the Organization of Economic Co-operation and Development) high income countries and cash, cash equivalents or United States Government obligations."
+   },
+   "thresholdSpan": {
+    "docId": "GL-01",
+    "start": 33647,
+    "end": 33659,
+    "exact": "At least 80%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-01",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@company",
+   "accountScope": "Company",
+   "title": "Single investment limit of 20% of portfolio",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SINGLE_INVESTMENT",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "the portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "20",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-01",
+    "start": 33999,
+    "end": 34171,
+    "exact": "Other than cash, cash equivalents and United States government obligations, no single investment in the investment portfolio will constitute more than 20% of the portfolio."
+   },
+   "thresholdSpan": {
+    "docId": "GL-01",
+    "start": 34140,
+    "end": 34170,
+    "exact": "more than 20% of the portfolio"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "GL-01",
+   "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX@company",
+   "accountScope": "Company",
+   "title": "Private equity securities maximum 10% of portfolio",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "PRIVATE_OR_RESTRICTED",
+    "subjectDetail": "private equity securities",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "the assets in the investment portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-01",
+    "start": 34172,
+    "end": 34273,
+    "exact": "No more than 10% of the assets in the investment portfolio will be held in private equity securities."
+   },
+   "thresholdSpan": {
+    "docId": "GL-01",
+    "start": 34172,
+    "end": 34188,
+    "exact": "No more than 10%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-01",
+   "key": "QUALITATIVE/liquidity-ability-to-meet-liabilities-as-they-be@company",
+   "accountScope": "Company",
+   "title": "Liquidity: ability to meet liabilities as they become due",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Assets must be invested so that the Company has a reasonable expectation it can meet its liabilities as they become due."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-01",
+    "start": 34289,
+    "end": 34434,
+    "exact": "Assets will be invested in such fashion that the Company has a reasonable expectation that it can meet any of its liabilities as they become due."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-01",
+   "key": "LEVERAGE/BORROWINGS/MAX@company",
+   "accountScope": "Company",
+   "title": "Borrowings of 5% for extended time periods",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "BORROWINGS",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "5",
+     "unit": "PERCENT"
+    },
+    "window": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-01",
+    "start": 34846,
+    "end": 34992,
+    "exact": "The investment portfolio may not employ greater than 5% indebtedness for borrowed money, including net margin balances, for extended time periods."
+   },
+   "thresholdSpan": {
+    "docId": "GL-01",
+    "start": 34886,
+    "end": 34914,
+    "exact": "greater than 5% indebtedness"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "GL-01",
+   "key": "LEVERAGE/BORROWINGS/WITHIN_30/MAX@company",
+   "accountScope": "Company",
+   "title": "Net margin leverage up to 20% for periods under 30 days",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "BORROWINGS",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "20",
+     "unit": "PERCENT"
+    },
+    "window": {
+     "maxDays": 30,
+     "outOfDays": 30,
+     "dayType": "UNSTATED"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-01",
+    "start": 34993,
+    "end": 35138,
+    "exact": "The Investment Advisor may use, in the normal course of business, an aggregate of up to 20% net margin leverage for periods of less than 30 days."
+   },
+   "thresholdSpan": {
+    "docId": "GL-01",
+    "start": 35059,
+    "end": 35104,
+    "exact": "an aggregate of up to 20% net margin leverage"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "GL-01",
+   "key": "BUCKET/OTHER:assets-used-to-collateralize-regulation-114-trus/MAX@company",
+   "accountScope": "Company",
+   "title": "Regulation 114 trust collateral cap of 10% of investable assets",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "assets used to collateralize Regulation 114 Trusts (excluded from the Investment Account)",
+    "denominator": "OTHER",
+    "denominatorDetail": "the Company’s investable assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "20",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-01",
+    "start": 38384,
+    "end": 38551,
+    "exact": "such assets in the aggregate not to exceed 10% (20% if approved by the Board and communicated in writing to the Investment Advisor) of the Company’s investable assets."
+   },
+   "thresholdSpan": {
+    "docId": "GL-01",
+    "start": 38413,
+    "end": 38515,
+    "exact": "not to exceed 10% (20% if approved by the Board and communicated in writing to the Investment Advisor)"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 15,
+   "dayType": "UNSTATED",
+   "anchor": "DISCOVERY",
+   "statement": "A breach of the Guidelines is not treated as a Investment Advisor liability event if cured within 15 days of the earlier of the Investment Advisor becoming aware of it or receiving notice of it from the Company.",
+   "span": {
+    "docId": "GL-01",
+    "start": 14740,
+    "end": 14976,
+    "exact": "which breaches are not cured within 15 days of the earlier of (i) the date on which the Investment Advisor becomes aware of such breach, and (ii) the date on which the Investment Advisor receives a notice of such breach from the Company"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Regulation 114 trust collateral cap of 10% of investable assets",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "The Board may approve raising the Regulation 114 trust collateral cap to 20% of investable assets, communicated in writing to the Investment Advisor.",
+   "span": {
+    "docId": "GL-01",
+    "start": 38432,
+    "end": 38514,
+    "exact": "20% if approved by the Board and communicated in writing to the Investment Advisor"
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

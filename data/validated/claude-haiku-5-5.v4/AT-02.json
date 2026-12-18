@@ -1,0 +1,20 @@
+{
+ "docId": "AT-02",
+ "kind": "AMENDMENT",
+ "title": "Master Sub-Advisory Agreement Addendum One",
+ "datedAsOf": "2015-11-24",
+ "effectiveFrom": "2015-11-24",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "AT-02",
+  "start": 3244,
+  "end": 3287,
+  "exact": "as of the date and year first above written"
+ },
+ "guidelineEffect": "AMENDS_LISTED",
+ "priorInstruments": "Amended and Restated Master Sub-Advisory Agreement effective as of April 1, 2014, including its Schedule 3 Investment Guidelines (for the AEM Accounts)",
+ "rules": [],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

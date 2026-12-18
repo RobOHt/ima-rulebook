@@ -1,0 +1,35 @@
+{
+ "docId": "SJ-08",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "8b3bcea61a1fa65b9ea7ff1e38e6e8e689b177e25adef91150b5f44f7effc24d",
+ "cached": false,
+ "costUsd": 0.0073949,
+ "durationMs": 2999,
+ "inputTokens": 14010,
+ "outputTokens": 319,
+ "excerptChars": 4053,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   4053
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "AMENDMENT TO INVESTMENT MANAGEMENT AGREEMENT",
+   "datedAsOf": "2025-07-14",
+   "effectiveFrom": "2025-07-14",
+   "effectiveQuote": "Dated as of: July 14, 2025",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": null,
+   "priorInstruments": "Investment Management Agreement between Fairholme Capital Management, L.L.C. and The St. Joe Company (Section 8(a) amended)"
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

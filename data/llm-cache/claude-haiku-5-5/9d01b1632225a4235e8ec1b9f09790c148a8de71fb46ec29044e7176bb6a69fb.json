@@ -1,0 +1,29 @@
+{
+ "cacheKey": "9d01b1632225a4235e8ec1b9f09790c148a8de71fb46ec29044e7176bb6a69fb",
+ "model": "claude-haiku-5-5",
+ "label": "SJ-05/claude-haiku-5-5.v4",
+ "systemSha256": "f242c936451d30f847688b906793609067d650b26964b544998c48e18727b081",
+ "promptSha256": "ada91637a1842216e58de5e98faa3de2ea24ef654bc00098ad2093f63ce93607",
+ "schemaSha256": "3c83be9121f5615935e34e5b234f141e7554850f0ec255683f47f07183983b1d",
+ "createdAt": "2026-12-18T14:22:06.086Z",
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "FIRST AMENDMENT TO INVESTMENT MANAGEMENT AGREEMENT",
+   "datedAsOf": null,
+   "effectiveFrom": "2016-11-01",
+   "effectiveQuote": "is made effective as of the 1st day of November, 2016",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "shall, as of the date hereof, be deleted in its entirety and replaced by Schedule B attached to this First Amendment.",
+   "priorInstruments": "Investment Management Agreement dated October 9, 2015; its Schedule B is replaced in its entirety by Schedule B attached to this First Amendment"
+  },
+  "provisions": [],
+  "rules": []
+ },
+ "costUsd": 0.006031470000000001,
+ "durationMs": 35722,
+ "inputTokens": 15201,
+ "outputTokens": 9563
+}

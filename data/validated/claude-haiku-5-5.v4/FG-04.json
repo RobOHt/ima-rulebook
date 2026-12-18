@@ -1,0 +1,49 @@
+{
+ "docId": "FG-04",
+ "kind": "AMENDMENT",
+ "title": "Amendment to Amended and Restated Investment Management Agreements; IMA Omnibus Termination Side Letter and Existing SMA Fee Agreement",
+ "datedAsOf": "2023-03-10",
+ "effectiveFrom": "2023-03-10",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "FG-04",
+  "start": 3126,
+  "end": 3171,
+  "exact": "will commence on the date first written above"
+ },
+ "guidelineEffect": "NO_GUIDELINE_CHANGE",
+ "priorInstruments": "Amends and restates in its entirety the Amendment dated September 24, 2021 (Prior Amendment); amends the Investment Management Agreements listed in Exhibit A, the IMA Omnibus Termination Side Letter dated June 1, 2020, and the Existing SMA Fee Agreement dated June 1, 2020.",
+ "rules": [],
+ "provisions": [
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Performance for the manager termination test is measured quarterly on a five-year rolling basis beginning March 31, 2029.",
+   "span": {
+    "docId": "FG-04",
+    "start": 8258,
+    "end": 8346,
+    "exact": "shall be measured quarterly on a five (5)-year rolling basis beginning on March 31, 2029"
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Subject assets excluded from performance testing are capped at 7% of the statutory book value of the Subject Assets, measured as of the Fourth Amendment Effective Date.",
+   "span": {
+    "docId": "FG-04",
+    "start": 12186,
+    "end": 12318,
+    "exact": "the dollar amount, measured as of the Fourth Amendment Effective Date, equal to 7% of the statutory book value of the Subject Assets"
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

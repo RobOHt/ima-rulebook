@@ -1,0 +1,82 @@
+{
+ "docId": "SJ-07",
+ "model": "claude-haiku-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "e9c87459e75f26e74d7ae27b7cd59b712bc249b92f723aa18cdb290729b3776f",
+ "cached": false,
+ "costUsd": 0.0031915700000000003,
+ "durationMs": 17832,
+ "inputTokens": 13945,
+ "outputTokens": 4636,
+ "excerptChars": 3322,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   3322
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "First Amendment to Investment Management Agreement",
+   "datedAsOf": "2021-02-23",
+   "effectiveFrom": "2021-02-23",
+   "effectiveQuote": "is made effective as of the 23rd day of February 2021",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "shall, as of the date hereof, be deleted in its entirety and replaced by Schedule B attached to this First Amendment.",
+   "priorInstruments": "Investment Management Agreement dated August 23, 2019 (the \"Agreement\"), as to its Schedule B investment guidelines"
+  },
+  "rules": [
+   {
+    "title": "Purchases limited to U.S. Treasury issues and U.S. Treasury Money Market Funds",
+    "kind": "ELIGIBILITY",
+    "accountScope": "St. Joe Investment Portfolio",
+    "subject": null,
+    "subjects": [
+     "US_TREASURIES",
+     "CASH_AND_EQUIVALENTS"
+    ],
+    "subjectDetail": "Securities for purchase: issues of the U.S. Treasury and U.S. Treasury Money Market Funds",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": "ALLOW_ONLY",
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "Securities purchased for the St. Joe Investment Portfolio must be issues of the U.S. Treasury or U.S. Treasury Money Market Funds.",
+    "timing": "AT_PURCHASE",
+    "quote": "Securities for purchase must be issues of the U.S. Treasury or U.S. Treasury Money Market Funds.",
+    "thresholdQuote": null,
+    "ambiguity": "The text does not say whether the closed list applies only at purchase or continuously; it is treated here as a purchase-time restriction, and U.S. Treasury Money Market Funds are mapped to CASH_AND_EQUIVALENTS."
+   }
+  ],
+  "provisions": [
+   {
+    "kind": "MEASUREMENT_BASIS",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "The Manager reviews its compliance with the Specific Restrictions before each securities transaction.",
+    "quote": "The Manager will review its compliance with Specific Restrictions before a securities transaction."
+   }
+  ]
+ }
+}

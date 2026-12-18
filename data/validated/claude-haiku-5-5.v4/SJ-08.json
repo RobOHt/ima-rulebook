@@ -1,0 +1,20 @@
+{
+ "docId": "SJ-08",
+ "kind": "AMENDMENT",
+ "title": "AMENDMENT TO INVESTMENT MANAGEMENT AGREEMENT",
+ "datedAsOf": "2025-07-14",
+ "effectiveFrom": "2025-07-14",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "SJ-08",
+  "start": 4027,
+  "end": 4053,
+  "exact": "Dated as of: July 14, 2025"
+ },
+ "guidelineEffect": "NO_GUIDELINE_CHANGE",
+ "priorInstruments": "Amends the Investment Management Agreement between Fairholme Capital Management, L.L.C. and the client (referred to as the Agreement), changing only Section 8(a) on liability and adding a no-waiver-of-rights statement.",
+ "rules": [],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

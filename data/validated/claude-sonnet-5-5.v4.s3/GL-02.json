@@ -1,0 +1,20 @@
+{
+ "docId": "GL-02",
+ "kind": "AMENDMENT",
+ "title": "TERMINATION AGREEMENT",
+ "datedAsOf": "2008-01-01",
+ "effectiveFrom": "2008-01-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "GL-02",
+  "start": 1138,
+  "end": 1226,
+  "exact": "the Investment Advisory Agreement will terminate effective 12:01 a.m. on January 1, 2008"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Second Amended and Restated Investment Advisory Agreement dated as of January 1, 2007",
+ "rules": [],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

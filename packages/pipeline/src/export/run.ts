@@ -14,6 +14,7 @@ import { parseArgs } from "node:util";
 import { compile, fold, ground, type CompileDocument, type Span, type StatedRule } from "@ima/core";
 import { canonicalizeScopes } from "../build/accounts.ts";
 import { loadAgreements } from "../build/agreements.ts";
+import { applyReviews, loadReviews, type AppliedReview, type DocumentFacts } from "../build/reviews.ts";
 import type { ExtractionRecord } from "../extract/run.ts";
 import type { IngestedDocument } from "../ingest/run.ts";
 import type { ValidatedDocument } from "../validate/validate.ts";
@@ -40,20 +41,28 @@ function main(): void {
     for (const d of GoldFile.parse(JSON.parse(readFileSync(join(ROOT, "evals/gold", file), "utf8"))).documents) goldDocs.set(d.docId, d);
   }
 
-  // Extracted rules with resolved scopes, per document.
+  // Extracted rules with resolved scopes, then reviewer corrections (corpus/reviews.json), per document.
+  const reviews = loadReviews();
   const validated = new Map<string, ValidatedDocument>();
   const records = new Map<string, ExtractionRecord>();
+  const published = new Map<string, { facts: DocumentFacts; extracted: DocumentFacts; reviews: AppliedReview[] }>();
   for (const d of ingested) {
     const agreement = agreements.find((a) => a.id === agreementOf.get(d.docId));
     if (agreement === undefined) throw new Error(`${d.docId} has no agreement`);
     const raw = JSON.parse(readFileSync(join(ROOT, "data/validated", run, `${d.docId}.json`), "utf8")) as ValidatedDocument;
-    validated.set(d.docId, { ...raw, rules: canonicalizeScopes(agreement, raw.rules) });
+    const extracted: DocumentFacts = { guidelineEffect: raw.guidelineEffect, effectiveFrom: raw.effectiveFrom, effectiveTo: raw.effectiveTo };
+    const text = readFileSync(join(ROOT, d.textPath), "utf8");
+    const reviewed = applyReviews(d.docId, text, extracted, canonicalizeScopes(agreement, raw.rules), reviews);
+    validated.set(d.docId, { ...raw, rules: reviewed.rules });
+    published.set(d.docId, { facts: reviewed.facts, extracted, reviews: reviewed.applied });
     records.set(d.docId, JSON.parse(readFileSync(join(ROOT, "data/extractions", run, `${d.docId}.json`), "utf8")) as ExtractionRecord);
   }
+  const unknown = reviews.filter((r) => !ingested.some((d) => d.docId === r.docId));
+  if (unknown.length > 0) throw new Error(`reviews for unknown documents: ${unknown.map((r) => r.id).join(", ")}`);
 
   const compileDocs: CompileDocument[] = ingested.map((d) => {
-    const v = validated.get(d.docId) as ValidatedDocument;
-    return { id: d.docId, agreementId: agreementOf.get(d.docId) as string, effectiveFrom: v.effectiveFrom, effectiveTo: v.effectiveTo, filedOn: d.filedOn, effect: v.guidelineEffect };
+    const facts = (published.get(d.docId) as { facts: DocumentFacts }).facts;
+    return { id: d.docId, agreementId: agreementOf.get(d.docId) as string, effectiveFrom: facts.effectiveFrom, effectiveTo: facts.effectiveTo, filedOn: d.filedOn, effect: facts.guidelineEffect };
   });
   const stated: StatedRule[] = [...validated.values()].flatMap((v) => v.rules);
   const { versions, skipped } = compile(compileDocs, stated);
@@ -61,16 +70,19 @@ function main(): void {
   const documentMeta = (d: IngestedDocument) => {
     const v = validated.get(d.docId) as ValidatedDocument;
     const r = records.get(d.docId) as ExtractionRecord;
+    const p = published.get(d.docId) as { facts: DocumentFacts; extracted: DocumentFacts; reviews: AppliedReview[] };
     return {
       docId: d.docId,
       agreementId: agreementOf.get(d.docId) as string,
       title: d.title,
       kind: v.kind,
-      effectiveFrom: v.effectiveFrom,
-      effectiveTo: v.effectiveTo,
+      effectiveFrom: p.facts.effectiveFrom,
+      effectiveTo: p.facts.effectiveTo,
       datedAsOf: v.datedAsOf,
       filedOn: d.filedOn,
-      effect: v.guidelineEffect,
+      effect: p.facts.guidelineEffect,
+      extracted: p.extracted,
+      reviews: p.reviews,
       priorInstruments: v.priorInstruments,
       secFilingUrl: d.secFilingUrl,
       secExhibitUrl: d.secExhibitUrl,

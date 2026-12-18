@@ -1,0 +1,89 @@
+{
+ "docId": "GL-12",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Amended and restated letter agreement dated December 27, 2019",
+ "datedAsOf": "2019-12-27",
+ "effectiveFrom": "2019-12-27",
+ "effectiveTo": "2020-06-30",
+ "effectSpan": {
+  "docId": "GL-12",
+  "start": 1245,
+  "end": 1266,
+  "exact": "effective immediately"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Letter agreement dated June 18, 2019 between the Partnership's General Partner and Investment Advisor and Greenlight Re and GRIL, which this letter amends, restates and supersedes in full",
+ "rules": [
+  {
+   "docId": "GL-12",
+   "key": "BUCKET/CASH_AND_EQUIVALENTS/MIN@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "Minimum cash and cash equivalents holding - Greenlight Re",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "CASH_AND_EQUIVALENTS",
+    "subjectDetail": null,
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "Investment Portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "50",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "GL-12",
+    "start": 1488,
+    "end": 1671,
+    "exact": "during the period from June 1, 2019, until June 30, 2020 (a) not less than 50% of the Investment Portfolio of each of Greenlight Re and GRIL shall be held in cash and cash equivalents"
+   },
+   "thresholdSpan": {
+    "docId": "GL-12",
+    "start": 1549,
+    "end": 1566,
+    "exact": "not less than 50%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "GL-12",
+   "key": "BUCKET/CASH_AND_EQUIVALENTS/MIN@gril",
+   "accountScope": "GRIL",
+   "title": "Minimum cash and cash equivalents holding - GRIL",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "CASH_AND_EQUIVALENTS",
+    "subjectDetail": null,
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "Investment Portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "50",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "GL-12",
+    "start": 1488,
+    "end": 1671,
+    "exact": "during the period from June 1, 2019, until June 30, 2020 (a) not less than 50% of the Investment Portfolio of each of Greenlight Re and GRIL shall be held in cash and cash equivalents"
+   },
+   "thresholdSpan": {
+    "docId": "GL-12",
+    "start": 1549,
+    "end": 1566,
+    "exact": "not less than 50%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  }
+ ],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

@@ -1,0 +1,41 @@
+{
+  "_about": "Reviewer corrections applied on top of the final extraction before the rulebook is published, the way a compliance reviewer approves or fixes what the model proposed. Each review cites the words of the filing that justify it; the export refuses a review whose quote is not in the document or whose target rule does not exist. The evals score the extraction before review.",
+  "reviews": [
+    {
+      "id": "R-001",
+      "docId": "GL-12",
+      "reviewer": "Robin Zhong",
+      "reviewedOn": "2026-12-18",
+      "change": { "type": "DOCUMENT", "set": { "guidelineEffect": "ADDS_TEMPORARY", "effectiveTo": "2020-06-30" } },
+      "quote": "during the period from June 1, 2019, until June 30, 2020",
+      "reason": "The amended and restated letter sets the cash floor for a stated period ending June 30, 2020. It restates the earlier letter, not the partnership's guidelines, so it adds a temporary rule instead of replacing every restriction."
+    },
+    {
+      "id": "R-002",
+      "docId": "AT-02",
+      "reviewer": "Robin Zhong",
+      "reviewedOn": "2026-12-18",
+      "change": { "type": "DOCUMENT", "set": { "guidelineEffect": "REPLACES_ALL" } },
+      "quote": "Schedule 3 of the Master Sub-Advisory Agreement is hereby deleted and replaced in its entirety with the attached Exhibit A hereto.",
+      "reason": "The addendum deletes and replaces the whole guidelines schedule, so every earlier guideline ends on its effective date."
+    },
+    {
+      "id": "R-003",
+      "docId": "SJ-03",
+      "reviewer": "Robin Zhong",
+      "reviewedOn": "2026-12-18",
+      "change": { "type": "RULE", "ruleKey": "BUCKET/CASH_AND_EQUIVALENTS/MIN", "set": { "denominator": "ACCOUNT_VALUE" } },
+      "quote": "% of Investment Account*",
+      "reason": "The schedule's percentages are of the Investment Account, the same base the April 2013 agreement and the February 2014 amendment state in the same words."
+    },
+    {
+      "id": "R-004",
+      "docId": "SJ-03",
+      "reviewer": "Robin Zhong",
+      "reviewedOn": "2026-12-18",
+      "change": { "type": "RULE", "ruleKey": "CONCENTRATION/ISSUER/MAX", "set": { "denominator": "ACCOUNT_VALUE" } },
+      "quote": "% of Investment Account*",
+      "reason": "As for the cash floor in the same table, the issuer limit is a percentage of the Investment Account."
+    }
+  ]
+}

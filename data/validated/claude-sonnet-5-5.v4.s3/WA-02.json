@@ -1,0 +1,256 @@
+{
+ "docId": "WA-02",
+ "kind": "BASE",
+ "title": "Investment Management Agreement",
+ "datedAsOf": "2018-12-07",
+ "effectiveFrom": "2018-12-07",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "WA-02",
+  "start": 34301,
+  "end": 34376,
+  "exact": "the parties have executed this Agreement as of the date first written above"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": null,
+ "rules": [
+  {
+   "docId": "WA-02",
+   "key": "RATING_FLOOR/ALL_INVESTMENTS@hps-investment-account",
+   "accountScope": "HPS Investment Account",
+   "title": "Minimum rating Baa3/BBB-",
+   "spec": {
+    "kind": "RATING_FLOOR",
+    "appliesTo": "ALL_INVESTMENTS",
+    "minimum": "BBB-",
+    "policy": {
+     "combine": "LOWEST",
+     "unrated": "UNSTATED"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "WA-02",
+    "start": 34961,
+    "end": 35166,
+    "exact": "All investments must carry a minimum rating by a Nationally-Recognized Statistical Rating Organization (NRSRO) of Baa3/BBB-. Investment assets with a split rating shall be categorized at the lowest rating."
+   },
+   "thresholdSpan": {
+    "docId": "WA-02",
+    "start": 35075,
+    "end": 35084,
+    "exact": "Baa3/BBB-"
+   },
+   "flags": []
+  },
+  {
+   "docId": "WA-02",
+   "key": "ELIGIBILITY/PROHIBIT/STRUCTURED_SECURITIES@hps-investment-account",
+   "accountScope": "HPS Investment Account",
+   "title": "No structured credit issued by Manager or affiliate",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "STRUCTURED_SECURITIES"
+    ],
+    "subjectDetail": "structured credit instruments originated or issued by the Investment Manager or an affiliate"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "WA-02",
+    "start": 35336,
+    "end": 35505,
+    "exact": "The HPS Investment Account may not be invested in structured credit instruments originated or issued by the Investment Manager or an affiliate of the Investment Manager."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "WA-02",
+   "key": "CONCENTRATION/ISSUER/MAX@hps-investment-account",
+   "accountScope": "HPS Investment Account",
+   "title": "Single issuer limit 7.5%",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS"
+    ],
+    "denominator": "OTHER",
+    "denominatorDetail": "aggregate value of the investments of the Company (Market Value)",
+    "limit": {
+     "cmp": "LTE",
+     "value": "7.5",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "WA-02",
+    "start": 35537,
+    "end": 35747,
+    "exact": "Other than cash and cash equivalents, and following the initial ramp-up period, investment positions with a single issuer will comprise no more than 7.5% of the aggregate value of the investments of the Company"
+   },
+   "thresholdSpan": {
+    "docId": "WA-02",
+    "start": 35673,
+    "end": 35690,
+    "exact": "no more than 7.5%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "WA-02",
+   "key": "ELIGIBILITY/PROHIBIT/STRUCTURED_SECURITIES@hps-investment-account#2",
+   "accountScope": "HPS Investment Account",
+   "title": "No residential mortgage securities without consent",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "STRUCTURED_SECURITIES"
+    ],
+    "subjectDetail": "residential mortgage-related securities, absent Company's prior consent for each investment"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "WA-02",
+    "start": 36141,
+    "end": 36306,
+    "exact": "The HPS Investment Account may not be invested in residential mortgage-related securities without the prior consent of the Company for each such proposed investment."
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "WA-02",
+   "key": "BUCKET/STRUCTURED_SECURITIES/MAX@hps-investment-account",
+   "accountScope": "HPS Investment Account",
+   "title": "Commercial mortgage securities cap 25%",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "STRUCTURED_SECURITIES",
+    "subjectDetail": "commercial mortgage-related securities",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "Market Value of the HPS Investment Account",
+    "limit": {
+     "cmp": "LTE",
+     "value": "25",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "WA-02",
+    "start": 36307,
+    "end": 36465,
+    "exact": "Following the initial ramp-up period, commercial mortgage-related securities will comprise no more than 25% of the Market Value of the HPS Investment Account."
+   },
+   "thresholdSpan": {
+    "docId": "WA-02",
+    "start": 36398,
+    "end": 36414,
+    "exact": "no more than 25%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "WA-02",
+   "key": "QUALITATIVE/tax-avoid-us-trade-or-business@hps-investment-account",
+   "accountScope": "HPS Investment Account",
+   "title": "Tax: avoid US trade or business",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Manager shall not intentionally or recklessly take actions causing the Company to be engaged in a US trade or business or subject to net income tax, safe harbor if agreed tax guidelines are followed or counsel advice obtained."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "WA-02",
+    "start": 36737,
+    "end": 37036,
+    "exact": "The Investment Manager shall not intentionally or with reckless disregard take any action with respect to the assets in the HPS Investment Account which would cause the Company to be engaged, or deemed to be engaged, in a United States trade or business for United States federal income tax purposes"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "CURE",
+   "appliesTo": "Minimum rating Baa3/BBB-",
+   "days": 30,
+   "dayType": "BUSINESS",
+   "anchor": "UNSTATED",
+   "statement": "Downgraded assets must be replaced with qualifying assets within 30 Business Days.",
+   "span": {
+    "docId": "WA-02",
+    "start": 35167,
+    "end": 35334,
+    "exact": "Investment assets in the HPS Investment Account that are downgraded below this required minimum rating must be replaced with qualifying assets within 30 Business Days."
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "Single issuer limit 7.5%",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Single issuer limit is determined at the time of the investment; multiple issuers with same manager/sponsor count as separate issuers.",
+   "span": {
+    "docId": "WA-02",
+    "start": 35846,
+    "end": 35919,
+    "exact": "Each such determination is made at the time of the applicable investment."
+   }
+  },
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 90,
+   "dayType": "CALENDAR",
+   "anchor": "DISCOVERY",
+   "statement": "Liability exception for material intentional guideline breaches not cured within 90 days of awareness or notice; no breach if amended, pre-approved by CEO/CRO, or per Company instructions.",
+   "span": {
+    "docId": "WA-02",
+    "start": 10054,
+    "end": 10379,
+    "exact": "material intentional breaches of the HPS Investment Guidelines by the Investment Manager, which breaches are not cured within 90 days of the earlier of (A) the date on which the Investment Manager becomes aware of such breach, and (B) the date on which the Investment Manager receives a notice of such breach from the Company"
+   }
+  },
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "No breach if the Company agreed to an amendment, the CEO or CRO pre-approved in writing, or actions followed Company instructions.",
+   "span": {
+    "docId": "WA-02",
+    "start": 10466,
+    "end": 10963,
+    "exact": "no breach of the HPS Investment Guidelines shall be deemed to have occurred if (i) the Company has agreed in writing to an amendment to such HPS Investment Guidelines such that the Investment Manager’s actions under the amended HPS Investment Guidelines would not constitute a breach of such guidelines or (ii) such actions were pre-approved by the Company’s Chief Executive Officer or Chief Risk Officer in writing or (iii) such actions were taken pursuant to instructions provided by the Company"
+   }
+  },
+  {
+   "kind": "REPORT",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Manager provides monthly risk and performance reports and quarterly detailed review.",
+   "span": {
+    "docId": "WA-02",
+    "start": 36479,
+    "end": 36715,
+    "exact": "The Investment Manager will provide monthly risk and performance reports to the Company regarding the investment performance of the Investment Manager and will review risk and performance in detail with the Company on a quarterly basis."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

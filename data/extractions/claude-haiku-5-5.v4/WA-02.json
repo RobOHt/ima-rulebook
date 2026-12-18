@@ -1,0 +1,35 @@
+{
+ "docId": "WA-02",
+ "model": "claude-haiku-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "6267ee39b01e09a1f1634c5d965df4122b1b7d7952d33bdd22a81f7f03b07aa4",
+ "cached": false,
+ "costUsd": 0.01122557,
+ "durationMs": 52363,
+ "inputTokens": 25938,
+ "outputTokens": 13511,
+ "excerptChars": 42507,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   42507
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "BASE",
+   "title": "INVESTMENT MANAGEMENT AGREEMENT",
+   "datedAsOf": "2018-12-07",
+   "effectiveFrom": "2018-12-07",
+   "effectiveQuote": "dated as of December 7, 2018",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "Investment Guidelines for the HPS Investment Account attached hereto as Exhibit A",
+   "priorInstruments": "Prior agreements and understandings between the parties on the same subject matter, superseded under Section 11; no earlier instrument is named."
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

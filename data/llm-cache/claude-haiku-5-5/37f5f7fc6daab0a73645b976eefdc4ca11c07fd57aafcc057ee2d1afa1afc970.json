@@ -1,0 +1,63 @@
+{
+ "cacheKey": "37f5f7fc6daab0a73645b976eefdc4ca11c07fd57aafcc057ee2d1afa1afc970",
+ "model": "claude-haiku-5-5",
+ "label": "GL-15/claude-haiku-5-5.v4",
+ "systemSha256": "f242c936451d30f847688b906793609067d650b26964b544998c48e18727b081",
+ "promptSha256": "5707d54574ae9d8d0dd6df126a2a845fa3ae4699e514a340affe37f77387cc0c",
+ "schemaSha256": "3c83be9121f5615935e34e5b234f141e7554850f0ec255683f47f07183983b1d",
+ "createdAt": "2026-12-18T14:20:10.665Z",
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Amendment No. 1 to the Second Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP",
+   "datedAsOf": "2022-12-15",
+   "effectiveFrom": "2023-01-01",
+   "effectiveQuote": "effective as of January 1, 2023",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "AMENDS_LISTED",
+   "guidelineEffectQuote": "The definition of “Additional Investment Ratio” in the Partnership Agreement is hereby amended and restated in its entirety as follows",
+   "priorInstruments": "Second Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP dated January 7, 2021 and effective as of January 1, 2021, as amended by this instrument's restatement of the Additional Investment Ratio definition"
+  },
+  "rules": [
+   {
+    "accountScope": null,
+    "ambiguity": "This amendment restates only the Additional Investment Ratio definition; the Partnership Agreement provisions that apply the ratio or the Investment Cap as a limit are not reproduced here, so the cap's operative test and whether it is a maximum are inferred from the defined term 'Investment Cap'.",
+    "approvalAbove": null,
+    "averageMethod": null,
+    "cmp": "LTE",
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "GLRE Surplus",
+    "eligibilityMode": null,
+    "exempt": [],
+    "groupBy": null,
+    "kind": "BUCKET",
+    "leverageMeasure": null,
+    "metric": null,
+    "n": null,
+    "quote": "the numerator is the product of (a) 0.60 (the “Investment Cap”) multiplied by (b) the GLRE Surplus",
+    "ratingCombine": null,
+    "ratingMinimum": null,
+    "ratingUnrated": null,
+    "statement": "The Investment Cap is 0.60 multiplied by GLRE Surplus, serving as the numerator of the Additional Investment Ratio.",
+    "subject": "ALL_INVESTMENTS",
+    "subjectDetail": null,
+    "subjects": [],
+    "thresholdQuote": "0.60 (the “Investment Cap”)",
+    "timing": "UNSTATED",
+    "title": "Investment Cap of 0.60 times GLRE Surplus",
+    "unit": "MULTIPLE",
+    "universe": null,
+    "value": "0.60",
+    "windowDayType": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null
+   }
+  ],
+  "provisions": []
+ },
+ "costUsd": 0.0030948700000000004,
+ "durationMs": 18166,
+ "inputTokens": 13996,
+ "outputTokens": 4413
+}

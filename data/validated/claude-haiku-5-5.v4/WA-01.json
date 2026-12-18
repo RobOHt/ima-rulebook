@@ -1,0 +1,362 @@
+{
+ "docId": "WA-01",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Second Amended and Restated Investment Management Agreement (Watford Re Ltd. / HPS Investment Partners, LLC), with Exhibit A Investment Guidelines",
+ "datedAsOf": "2018-04-30",
+ "effectiveFrom": "2018-01-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "WA-01",
+  "start": 216,
+  "end": 278,
+  "exact": "dated as of April 30, 2018 and effective as of January 1, 2018"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Investment Management Agreement dated March 18, 2014 (the Original Agreement), as amended and restated March 24, 2014 (the Amended Agreement); both superseded in their entirety.",
+ "rules": [
+  {
+   "docId": "WA-01",
+   "key": "CONCENTRATION/ISSUER/MAX@hps-investment-account",
+   "accountScope": "HPS Investment Account",
+   "title": "Single issuer position limit of 7.5% of Long Market Value",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS"
+    ],
+    "denominator": "LONG_EXPOSURE",
+    "denominatorDetail": "aggregate value of the long investments of the Company (Long Market Value)",
+    "limit": {
+     "cmp": "LTE",
+     "value": "7.5",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "WA-01",
+    "start": 52516,
+    "end": 52689,
+    "exact": "Other than cash and cash equivalents, investment positions with a single issuer will comprise no more than 7.5% of the aggregate value of the long investments of the Company"
+   },
+   "thresholdSpan": {
+    "docId": "WA-01",
+    "start": 52610,
+    "end": 52627,
+    "exact": "no more than 7.5%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "WA-01",
+   "key": "TOP_N/ISSUER/4@hps-investment-account",
+   "accountScope": "HPS Investment Account",
+   "title": "Four largest single issuer positions limit of 30% of Long Market Value",
+   "spec": {
+    "kind": "TOP_N_CONCENTRATION",
+    "groupBy": "ISSUER",
+    "n": 4,
+    "denominator": "LONG_EXPOSURE",
+    "denominatorDetail": "Long Market Value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "30",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "WA-01",
+    "start": 52843,
+    "end": 52957,
+    "exact": "the largest four investment positions with single issuers will not aggregate to more than 30% of Long Market Value"
+   },
+   "thresholdSpan": {
+    "docId": "WA-01",
+    "start": 52901,
+    "end": 52936,
+    "exact": "will not aggregate to more than 30%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "WA-01",
+   "key": "OWNERSHIP/EQUITY@hps-investment-account",
+   "accountScope": "HPS Investment Account",
+   "title": "Equity ownership limit of 18.5% of issuer outstanding equity",
+   "spec": {
+    "kind": "OWNERSHIP",
+    "subject": "EQUITY",
+    "limit": {
+     "cmp": "LTE",
+     "value": "18.5",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "WA-01",
+    "start": 54417,
+    "end": 54607,
+    "exact": "Equity investments resulting in ownership exceeding 18.5% of the outstanding equity securities of an issuer, measured at the time of investment, will require prior approval from the Company."
+   },
+   "thresholdSpan": {
+    "docId": "WA-01",
+    "start": 54449,
+    "end": 54474,
+    "exact": "ownership exceeding 18.5%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "WA-01",
+   "key": "QUALITATIVE/equity-expected-allocation-not-more-than-10-of-l@hps-investment-account",
+   "accountScope": "HPS Investment Account",
+   "title": "Equity expected allocation not more than 10% of Long Market Value",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Equity investments are expected, but not required, to remain at or below 10% of Long Market Value."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "WA-01",
+    "start": 54608,
+    "end": 54709,
+    "exact": "It is not expected that the equity investments will represent more than 10% of the Long Market Value."
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "WA-01",
+   "key": "ELIGIBILITY/PROHIBIT/OTHER:actions-causing-the-company-to-be-engaged-or-dee@hps-investment-account",
+   "accountScope": "HPS Investment Account",
+   "title": "No action causing US trade or business or net income tax",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "OTHER"
+    ],
+    "subjectDetail": "actions causing the Company to be engaged or deemed engaged in a United States trade or business, or subject to net income tax (federal or other jurisdiction)"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "WA-01",
+    "start": 54991,
+    "end": 55482,
+    "exact": "The Investment Manager shall not intentionally or with reckless disregard take any action with respect to the Investable Assets which would cause the Company to be engaged, or deemed to be engaged, in a United States trade or business for United States federal income tax purposes or to be subject to United States federal income tax on a net income basis or income tax on a net income basis in any other jurisdiction, or otherwise result in material adverse tax consequences to the Company;"
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "WA-01",
+   "key": "ELIGIBILITY/PROHIBIT/OTHER:actions-that-otherwise-result-in-material-advers@hps-investment-account",
+   "accountScope": "HPS Investment Account",
+   "title": "No action causing material adverse tax consequences",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "OTHER"
+    ],
+    "subjectDetail": "actions that otherwise result in material adverse tax consequences to the Company"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "WA-01",
+    "start": 54991,
+    "end": 55482,
+    "exact": "The Investment Manager shall not intentionally or with reckless disregard take any action with respect to the Investable Assets which would cause the Company to be engaged, or deemed to be engaged, in a United States trade or business for United States federal income tax purposes or to be subject to United States federal income tax on a net income basis or income tax on a net income basis in any other jurisdiction, or otherwise result in material adverse tax consequences to the Company;"
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "Single issuer position limit of 7.5% of Long Market Value",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": null,
+   "statement": "Long Market Value is valued using the Section 11(a) valuation methodologies of the Agreement.",
+   "span": {
+    "docId": "WA-01",
+    "start": 52690,
+    "end": 52813,
+    "exact": "(valued using the methodologies set forth in Section 11(a) of the Investment Management Agreement, the “Long Market Value”)"
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "Single issuer position limit of 7.5% of Long Market Value",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": null,
+   "statement": "Each concentration determination is made at the time of the applicable investment.",
+   "span": {
+    "docId": "WA-01",
+    "start": 52959,
+    "end": 53032,
+    "exact": "Each such determination is made at the time of the applicable investment."
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "Single issuer position limit of 7.5% of Long Market Value",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": null,
+   "statement": "Capital structure arbitrage positions in one issuer are treated as separate investments for the limit.",
+   "span": {
+    "docId": "WA-01",
+    "start": 53170,
+    "end": 53328,
+    "exact": "For the avoidance of doubt, capital structure arbitrage positions in an issuer will be deemed separate investments for the purposes of calculating this limit."
+   }
+  },
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "Single issuer position limit of 7.5% of Long Market Value",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": null,
+   "statement": "Positions established primarily for hedging purposes, including index positions, are not subject to the single issuer limit.",
+   "span": {
+    "docId": "WA-01",
+    "start": 53033,
+    "end": 53169,
+    "exact": "Positions established primarily for hedging purposes (including, without limitation, index positions) will not be subject to this limit."
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Equity ownership limit of 18.5% of issuer outstanding equity",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": null,
+   "statement": "Equity investments resulting in ownership above 18.5% of an issuer's outstanding equity require prior approval from the Company.",
+   "span": {
+    "docId": "WA-01",
+    "start": 54562,
+    "end": 54607,
+    "exact": "will require prior approval from the Company."
+   }
+  },
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 15,
+   "dayType": "BUSINESS",
+   "anchor": "UNSTATED",
+   "statement": "If leverage exceeds or is planned to exceed 80% of Net Asset Value for longer than fifteen Business Days, the Investment Manager and the Company must timely notify the rating agency on Exhibit C.",
+   "span": {
+    "docId": "WA-01",
+    "start": 53620,
+    "end": 54042,
+    "exact": "If leverage exceeds, or is planned to exceed, 80% of Net Asset Value (i.e., $1.80 of Long Market Value for $1 of Net Asset Value) for any longer than fifteen Business Days, the Investment Manager, together with the Company, will timely notify the rating agency set forth on Exhibit C of such condition and of the Company’s remediation plan with respect thereto to update the agency on the then current investment strategy."
+   }
+  },
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 90,
+   "dayType": "CALENDAR",
+   "anchor": "DISCOVERY",
+   "statement": "Material intentional breaches of the guidelines are excluded from indemnity liability only if not cured within 90 days of the earlier of the Investment Manager becoming aware of the breach or receiving notice from the Company.",
+   "span": {
+    "docId": "WA-01",
+    "start": 13509,
+    "end": 13744,
+    "exact": "which breaches are not cured within 90 days of the earlier of (A) the date on which the Investment Manager becomes aware of such breach, and (B) the date on which the Investment Manager receives a notice of such breach from the Company"
+   }
+  },
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": null,
+   "statement": "No guideline breach is deemed to occur if the Company and AUL amend the guidelines in writing so the actions are compliant, if the Company's CEO or Chief Risk Officer approves the actions in writing, or if the Company instructs the actions.",
+   "span": {
+    "docId": "WA-01",
+    "start": 13831,
+    "end": 14334,
+    "exact": "no breach of the HPS Investment Guidelines shall be deemed to have occurred if (i) the Company and AUL have agreed in writing to an amendment to such HPS Investment Guidelines such that the Investment Manager’s actions under the amended HPS Investment Guidelines would not constitute a breach of such guidelines or (ii) such actions were approved by the Company’s Chief Executive Officer or Chief Risk Officer in writing or (iii) such actions were taken pursuant to instructions provided by the Company."
+   }
+  },
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 30,
+   "dayType": "BUSINESS",
+   "anchor": "DISCOVERY",
+   "statement": "An intentional guideline breach that could reasonably be expected to have a material adverse effect must be cured within 30 Business Days of the earlier of management awareness or notice from the Company, failing which a Company Termination Event may arise.",
+   "span": {
+    "docId": "WA-01",
+    "start": 38103,
+    "end": 38398,
+    "exact": "the Investment Manager shall have failed to cure such breach within 30 Business Days of the earlier of (x) the date on which the management of the Investment Manager becomes aware of any such breach and (y) the date on which the Investment Manager receives notice of such breach from the Company"
+   }
+  },
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": null,
+   "statement": "No material breach of the guidelines is deemed to occur if the Company and AUL amend the guidelines in writing so the actions comply, if the Company's CEO or Chief Risk Officer approves the breach in writing before the investment, or if the breach is pursuant to Company instructions.",
+   "span": {
+    "docId": "WA-01",
+    "start": 38485,
+    "end": 39075,
+    "exact": "no material breach of such Investment Guidelines shall be deemed to have occurred if (A) the Company and AUL have agreed in writing to an amendment to such Investment Guidelines such that the Investment Manager’s actions under the amended Investment Guidelines would not constitute a breach of such guidelines or (B) such breach is approved by the Company’s Chief Executive Officer or Chief Risk Officer in writing prior to making any investment that would otherwise constitute a breach of the HPS Investment Guidelines or (C) such breach is pursuant to instructions provided by the Company"
+   }
+  },
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": "UNSTATED",
+   "statement": "Where a Rating Agency places the Company on negative outlook or threatens a downgrade attributed to the non-investment grade investments, the Investment Manager must use commercially reasonable efforts to remedy within 12 months.",
+   "span": {
+    "docId": "WA-01",
+    "start": 10958,
+    "end": 11202,
+    "exact": "the Investment Manager shall use commercially reasonable efforts to remedy such circumstances within 12 months to cause the negative outlook or threat of a downgrade to be removed by such Rating Agency, subject to the HPS Investment Guidelines."
+   }
+  },
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "No action causing US trade or business or net income tax",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": null,
+   "statement": "The Investment Manager is deemed to satisfy the tax covenant if it complies with guidelines agreed between the Company and the Investment Manager or obtains written advice of counsel that the investment will not result in effectively connected income.",
+   "span": {
+    "docId": "WA-01",
+    "start": 55483,
+    "end": 55928,
+    "exact": "provided, however, that the Investment Manager shall be deemed to have satisfied the requirements of this paragraph if the Investment Manager complies with guidelines agreed between the Company and the Investment Manager on the date hereof, as the same may be amended in writing from time to time, or has obtained written advice from counsel that such investment or transaction will not result in any effectively connected income to the Company."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

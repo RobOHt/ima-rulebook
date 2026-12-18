@@ -1,0 +1,29 @@
+{
+ "cacheKey": "e4f80bd2d4f4cbdecd08eb27744eac621ac48397b160f4866821d12950476608",
+ "model": "claude-haiku-5-5",
+ "label": "GL-02/claude-haiku-5-5.v4",
+ "systemSha256": "f242c936451d30f847688b906793609067d650b26964b544998c48e18727b081",
+ "promptSha256": "39d9288ece688be9f90e74cbd9b9275420d58decf340a5105d986c5a8b98cd14",
+ "schemaSha256": "3c83be9121f5615935e34e5b234f141e7554850f0ec255683f47f07183983b1d",
+ "createdAt": "2026-12-18T14:18:06.642Z",
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "TERMINATION AGREEMENT",
+   "datedAsOf": "2008-01-01",
+   "effectiveFrom": "2008-01-01",
+   "effectiveQuote": "terminate effective 12:01 a.m. on January 1, 2008",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "the Investment Advisory Agreement will terminate effective 12:01 a.m. on January 1, 2008 and shall be of no further force or effect after such time and date",
+   "priorInstruments": "Terminates the Second Amended and Restated Investment Advisory Agreement dated as of January 1, 2007 among Greenlight Reinsurance, Ltd., DME Advisors, LP and Greenlight Capital Re, Ltd."
+  },
+  "rules": [],
+  "provisions": []
+ },
+ "costUsd": 0.00135847,
+ "durationMs": 4702,
+ "inputTokens": 13922,
+ "outputTokens": 988
+}

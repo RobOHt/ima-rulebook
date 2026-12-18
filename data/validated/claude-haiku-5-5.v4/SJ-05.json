@@ -1,0 +1,20 @@
+{
+ "docId": "SJ-05",
+ "kind": "AMENDMENT",
+ "title": "FIRST AMENDMENT TO INVESTMENT MANAGEMENT AGREEMENT",
+ "datedAsOf": null,
+ "effectiveFrom": "2016-11-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "SJ-05",
+  "start": 196,
+  "end": 249,
+  "exact": "is made effective as of the 1st day of November, 2016"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Investment Management Agreement dated October 9, 2015; its Schedule B is replaced in its entirety by Schedule B attached to this First Amendment",
+ "rules": [],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

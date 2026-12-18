@@ -1,0 +1,334 @@
+{
+ "docId": "SJ-04",
+ "kind": "BASE",
+ "title": "FAIRHOLME TRUST COMPANY, LLC INVESTMENT MANAGEMENT AGREEMENT",
+ "datedAsOf": "2015-10-09",
+ "effectiveFrom": "2015-10-09",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "SJ-04",
+  "start": 184,
+  "end": 238,
+  "exact": "is made and entered into this 9th day of October, 2015"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": null,
+ "rules": [
+  {
+   "docId": "SJ-04",
+   "key": "BUCKET/CASH_AND_EQUIVALENTS/MIN@account",
+   "accountScope": "Account",
+   "title": "Cash and cash equivalents minimum (investment grade)",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "CASH_AND_EQUIVALENTS",
+    "subjectDetail": "Cash & Cash Equivalents (Investment Grade)",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "% of Investment Account",
+    "limit": {
+     "cmp": "GTE",
+     "value": "50",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-04",
+    "start": 53467,
+    "end": 53524,
+    "exact": "Cash & Cash Equivalents** (Investment Grade) | 50% | 100%"
+   },
+   "thresholdSpan": {
+    "docId": "SJ-04",
+    "start": 53514,
+    "end": 53517,
+    "exact": "50%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "SJ-04",
+   "key": "CONCENTRATION/ISSUER/MAX@account",
+   "accountScope": "Account",
+   "title": "Single issuer concentration cap (excluding U.S. Government)",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "% of Investment Account",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": "10"
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-04",
+    "start": 53581,
+    "end": 53622,
+    "exact": "(excluding U.S. Government) | 0% | 15%***"
+   },
+   "thresholdSpan": {
+    "docId": "SJ-04",
+    "start": 53616,
+    "end": 53622,
+    "exact": "15%***"
+   },
+   "flags": []
+  },
+  {
+   "docId": "SJ-04",
+   "key": "ELIGIBILITY/PROHIBIT/COMMON_EQUITY@account",
+   "accountScope": "Account",
+   "title": "No investments in common equity",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "COMMON_EQUITY"
+    ],
+    "subjectDetail": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-04",
+    "start": 54078,
+    "end": 54109,
+    "exact": "No investments in common equity"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "SJ-04",
+   "key": "ELIGIBILITY/PROHIBIT/AFFILIATED_FUNDS@account",
+   "accountScope": "Account",
+   "title": "No investments in funds advised by FTC affiliates (ITC or FCM)",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "AFFILIATED_FUNDS"
+    ],
+    "subjectDetail": "shares of any fund advised by ITC or FCM; securities or other instruments held by such a fund are not restricted"
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-04",
+    "start": 54172,
+    "end": 54384,
+    "exact": "No investments in shares of any fund advised by ITC or FCM (provided that, except as otherwise required by law, there shall be no restriction on investing in securities or other instruments held by any such fund)"
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "SJ-04",
+   "key": "QUALITATIVE/all-securities-in-cash-only-account@account",
+   "accountScope": "Account",
+   "title": "All securities in cash-only account",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "All securities in the Account must be custodied in a cash-only account, which rules out margin."
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-04",
+    "start": 54115,
+    "end": 54166,
+    "exact": "All securities to be custodied in cash-only account"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "SJ-04",
+   "key": "PORTFOLIO_METRIC/AVERAGE_DURATION/MAX@account",
+   "accountScope": "Account",
+   "title": "Average duration limit for fixed coupon bonds and fixed dividend preferred",
+   "spec": {
+    "kind": "PORTFOLIO_METRIC",
+    "metric": "AVERAGE_DURATION",
+    "universe": "OTHER",
+    "limit": {
+     "cmp": "LT",
+     "value": "10",
+     "unit": "YEARS"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-04",
+    "start": 54390,
+    "end": 54589,
+    "exact": "The average duration for fixed coupon bonds or fixed dividend preferred stock must be less than ten years. This restriction excludes variable interest rate bonds and variable dividend rate preferred."
+   },
+   "thresholdSpan": {
+    "docId": "SJ-04",
+    "start": 54476,
+    "end": 54495,
+    "exact": "less than ten years"
+   },
+   "flags": []
+  },
+  {
+   "docId": "SJ-04",
+   "key": "ELIGIBILITY/ALLOW_ONLY@account",
+   "accountScope": "Account",
+   "title": "Permitted cash equivalents (closed list)",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "ALLOW_ONLY",
+    "subjects": [
+     "CASH_AND_EQUIVALENTS",
+     "US_TREASURIES"
+    ],
+    "subjectDetail": "Cash Equivalents limited to commercial paper, deposit accounts, U.S. Treasury Bills and money-market funds"
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "SJ-04",
+    "start": 53792,
+    "end": 53906,
+    "exact": "Cash Equivalents shall consist of commercial paper, deposit accounts, U.S. Treasury Bills and money- market funds."
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "SJ-04",
+   "key": "QUALITATIVE/mutual-fund-investments-under-pte-77-4-when-eris@account",
+   "accountScope": "Account",
+   "title": "Mutual fund investments under PTE 77-4 when ERISA or Code 4975 applies",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "If the Account is subject to ERISA or Code Section 4975, any investment by the Account in a mutual fund must be made in reliance on Department of Labor Prohibited Transaction Class Exemption 77-4 or a successor exemption."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "SJ-04",
+    "start": 16478,
+    "end": 16659,
+    "exact": "any investment by the Account in any mutual fund, will be made in reliance on Department of Labor Prohibited Transaction Class Exemption 77-4, as amended, or any successor exemption"
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": null,
+   "statement": "Compliance with Schedule B is determined on the trade date, using transaction price and characteristics on the trade date compared to the Investment Account value at the most recent valuation date.",
+   "span": {
+    "docId": "SJ-04",
+    "start": 54730,
+    "end": 55044,
+    "exact": "An investment's compliance with the investment guidelines and restrictions set forth in this Schedule B will be determined on the trade date, based on the transaction price and characteristics of the investment on the trade date compared to the value of the Investment Account as of the most recent valuation date."
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": null,
+   "statement": "Compliance with the Schedule B investment restrictions is determined on the date of purchase only, against the Account value at the most recent valuation date.",
+   "span": {
+    "docId": "SJ-04",
+    "start": 6355,
+    "end": 6489,
+    "exact": "An investment's compliance with the investment restrictions as set forth in Schedule B will be determined on the date of purchase only"
+   }
+  },
+  {
+   "kind": "PASSIVE_BREACH_EXCLUSION",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": null,
+   "statement": "Schedule B restrictions are not breached solely by changes in value or status of an investment after purchase.",
+   "span": {
+    "docId": "SJ-04",
+    "start": 6651,
+    "end": 6815,
+    "exact": "the investment restrictions set forth in Schedule B will not be deemed breached solely as a result of changes in value or status of an investment following purchase"
+   }
+  },
+  {
+   "kind": "PASSIVE_BREACH_EXCLUSION",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": null,
+   "statement": "Schedule B restrictions are not deemed breached by changes in value or characteristics of a security after purchase.",
+   "span": {
+    "docId": "SJ-04",
+    "start": 55045,
+    "end": 55191,
+    "exact": "Investment restrictions set forth in this Schedule B will not be deemed breached as a result of changes in value or characteristics of a security."
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Single issuer concentration cap (excluding U.S. Government)",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": null,
+   "statement": "An investment in any one issuer above 10% must be approved by at least two members of the St. Joe Board Investment Committee.",
+   "span": {
+    "docId": "SJ-04",
+    "start": 53912,
+    "end": 54037,
+    "exact": "Investment in any one issuer in excess of 10% must be approved by at least two members of St. Joe Board Investment Committee."
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": null,
+   "statement": "Any guideline or restriction exception or policy change requires written approval of the St. Joe Board Investment Committee.",
+   "span": {
+    "docId": "SJ-04",
+    "start": 54592,
+    "end": 54726,
+    "exact": "No Guideline or Restriction exception or policy change may be made without written approval of the St. Joe Board Investment Committee."
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": "UNSTATED",
+   "anchor": null,
+   "statement": "Schedule B percentages are based on the amount of St. Joe funds in the Prime Brokerage Account in Schedule A at the time of the investment.",
+   "span": {
+    "docId": "SJ-04",
+    "start": 53625,
+    "end": 53787,
+    "exact": "These percentages are based on the amount of St. Joe funds in the Prime Brokerage Account set forth in Schedule A of this Agreement at the time of the investment."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

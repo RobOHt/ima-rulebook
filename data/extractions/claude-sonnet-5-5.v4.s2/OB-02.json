@@ -1,0 +1,35 @@
+{
+ "docId": "OB-02",
+ "model": "claude-sonnet-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "0500f77b1d0da13c346f1f1e52bcda070dc3f473b4d5bd4140c245060537af0d",
+ "cached": false,
+ "costUsd": 0.0072172,
+ "durationMs": 2506,
+ "inputTokens": 15367,
+ "outputTokens": 271,
+ "excerptChars": 7593,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   7593
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Form of Amendment Number One to Investment Management Agreement",
+   "datedAsOf": null,
+   "effectiveFrom": null,
+   "effectiveQuote": null,
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": null,
+   "priorInstruments": "Investment Management Agreement dated as of November 14, 2006 (amended October 22, 2007)"
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

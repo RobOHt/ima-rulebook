@@ -1,0 +1,20 @@
+{
+ "docId": "AT-03",
+ "kind": "AMENDMENT",
+ "title": "MASTER SUB-ADVISORY AGREEMENT ADDENDUM TWO",
+ "datedAsOf": "2017-06-08",
+ "effectiveFrom": "2017-06-08",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "AT-03",
+  "start": 106,
+  "end": 188,
+  "exact": "This Master Sub-Advisory Agreement Addendum Two is made this 8th day of June, 2017"
+ },
+ "guidelineEffect": "NO_GUIDELINE_CHANGE",
+ "priorInstruments": "Amends the Amended and Restated Master Sub-Advisory Agreement effective as of April 1, 2014 between the Investment Manager and the Sub-Advisors, by replacing its Schedule 2.1 (management fee schedule) in its entirety with Exhibit A. The addendum changes fees only and states no investment restriction.",
+ "rules": [],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

@@ -1,0 +1,327 @@
+{
+ "docId": "FG-05",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "THIRD AMENDED AND RESTATED INVESTMENT MANAGEMENT AGREEMENT",
+ "datedAsOf": "2024-10-01",
+ "effectiveFrom": "2024-10-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "FG-05",
+  "start": 255,
+  "end": 286,
+  "exact": "effective as of October 1, 2024"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Second Amended and Restated Investment Management Agreement dated as of June 1, 2020 (which restated the Amended and Restated Investment Management Agreement dated as of December 31, 2019, effective as of October 1, 2019, and the original Investment Management Agreement dated as of November 30, 2017)",
+ "rules": [
+  {
+   "docId": "FG-05",
+   "key": "ELIGIBILITY/ALLOW_ONLY@account",
+   "accountScope": "Account",
+   "title": "Investments must comply with Iowa Code section 511.8",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "ALLOW_ONLY",
+    "subjects": [
+     "OTHER"
+    ],
+    "subjectDetail": "Iowa Code section 511.8 governing investments by Iowa domiciled life insurance companies"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 41569,
+    "end": 41699,
+    "exact": "The Investment Manager shall ensure that all investments made on behalf of the Company comply with Section 511.8 of the Iowa Code."
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "FG-05",
+   "key": "ELIGIBILITY/PROHIBIT/ALL_INVESTMENTS@account",
+   "accountScope": "Account",
+   "title": "No purchases above market value",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "ALL_INVESTMENTS"
+    ],
+    "subjectDetail": "purchases at prices above market value"
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "FG-05",
+    "start": 42282,
+    "end": 42344,
+    "exact": "Investments may not be purchased at prices above market value."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-05",
+   "key": "BUCKET/OTHER:barclays-sector-class-2-or-level-2-sovereign-fin/MAX@account",
+   "accountScope": "Account",
+   "title": "Barclays Sector Class 2 limit",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "Barclays Sector Class 2 or Level 2 (Sovereign, Financial, Industrial, Utility, Agencies, CMBS, ABS), tested on the consolidated portfolio within each legal entity",
+    "denominator": "ADMITTED_ASSETS",
+    "denominatorDetail": "net admitted assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "50",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 42439,
+    "end": 42583,
+    "exact": "Barclays Sector Class 2 or Level 2 – limited to 50% of net admitted assets (i.e. Sovereign, Financial, Industrial, Utility, Agencies, CMBS, ABS)"
+   },
+   "thresholdSpan": {
+    "docId": "FG-05",
+    "start": 42476,
+    "end": 42513,
+    "exact": "limited to 50% of net admitted assets"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "FG-05",
+   "key": "BUCKET/OTHER:barclays-sector-class-3-or-level-3-banking-basic/MAX@account",
+   "accountScope": "Account",
+   "title": "Barclays Sector Class 3 limit",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "Barclays Sector Class 3 or Level 3 (Banking, Basic Industry, Insurance, Electric, Treasuries, Agency CMBS), tested on the consolidated portfolio within each legal entity",
+    "denominator": "ADMITTED_ASSETS",
+    "denominatorDetail": "net admitted assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 42589,
+    "end": 42866,
+    "exact": "Barclays Sector Class 3 or Level 3 – limited to 15% of net admitted assets (i.e. Banking, Basic Industry, Insurance, Electric, Treasuries, Agency CMBS), with the exception of CLOs, which are separated from other ABS for purposes of reporting Barclays Sector Class 3 or Level 3."
+   },
+   "thresholdSpan": {
+    "docId": "FG-05",
+    "start": 42626,
+    "end": 42663,
+    "exact": "limited to 15% of net admitted assets"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "FG-05",
+   "key": "AVERAGE_QUALITY@account",
+   "accountScope": "Account",
+   "title": "Portfolio average quality floor",
+   "spec": {
+    "kind": "AVERAGE_QUALITY",
+    "minimum": "A-",
+    "method": "UNSTATED",
+    "policy": {
+     "combine": "UNSTATED",
+     "unrated": "UNSTATED"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 42881,
+    "end": 43054,
+    "exact": "The quality of the consolidated portfolio within each legal entity should be at or above A3 or A-, based on rating agency ratings or an equivalent SVO rating if appropriate."
+   },
+   "thresholdSpan": {
+    "docId": "FG-05",
+    "start": 42948,
+    "end": 42978,
+    "exact": "should be at or above A3 or A-"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "FG-05",
+   "key": "ELIGIBILITY/PROHIBIT/OTHER:securities-lending-repurchase-reverse-repurchase@account",
+   "accountScope": "Account",
+   "title": "Securities lending and repurchase transactions",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "OTHER"
+    ],
+    "subjectDetail": "securities lending, repurchase, reverse repurchase and dollar roll transactions"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 43157,
+    "end": 43566,
+    "exact": "the following types of investment shall require prior written approval from the Company: i. Securities lending, repurchase, reverse repurchase, and dollar roll transactions (as contemplated by Iowa Code §511.8 Sec 14) ii. Derivative transactions (as contemplated by Iowa Code §511.8 Sec 16) iii. Additional investments not explicitly authorized under the Iowa Code (as contemplated by Iowa Code §511.8 Sec 20)"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-05",
+   "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES@account",
+   "accountScope": "Account",
+   "title": "Derivative transactions requiring approval",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "DERIVATIVES"
+    ],
+    "subjectDetail": "derivative transactions (as contemplated by Iowa Code section 511.8 Sec 16)"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 43157,
+    "end": 43566,
+    "exact": "the following types of investment shall require prior written approval from the Company: i. Securities lending, repurchase, reverse repurchase, and dollar roll transactions (as contemplated by Iowa Code §511.8 Sec 14) ii. Derivative transactions (as contemplated by Iowa Code §511.8 Sec 16) iii. Additional investments not explicitly authorized under the Iowa Code (as contemplated by Iowa Code §511.8 Sec 20)"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-05",
+   "key": "ELIGIBILITY/PROHIBIT/OTHER:additional-investments-not-explicitly-authorized@account",
+   "accountScope": "Account",
+   "title": "Investments not authorized under Iowa Code",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "OTHER"
+    ],
+    "subjectDetail": "additional investments not explicitly authorized under the Iowa Code"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 43157,
+    "end": 43566,
+    "exact": "the following types of investment shall require prior written approval from the Company: i. Securities lending, repurchase, reverse repurchase, and dollar roll transactions (as contemplated by Iowa Code §511.8 Sec 14) ii. Derivative transactions (as contemplated by Iowa Code §511.8 Sec 16) iii. Additional investments not explicitly authorized under the Iowa Code (as contemplated by Iowa Code §511.8 Sec 20)"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-05",
+   "key": "QUALITATIVE/derivatives-per-derivative-use-plan@account",
+   "accountScope": "Account",
+   "title": "Derivatives per derivative use plan",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Asset hedging and derivative transactions must be permitted by the Investment Guidelines and made in accordance with the Company's derivative use plan adopted by its Board of Directors."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 25868,
+    "end": 26026,
+    "exact": "as are permitted pursuant to the Investment Guidelines and in accordance with the Company’s derivative use plan as adopted by the Company’s Board of Directors"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "The Investment Manager must promptly notify the Company in writing if it identifies any matter that is or is reasonably likely to result in a breach of the Agreement.",
+   "span": {
+    "docId": "FG-05",
+    "start": 18939,
+    "end": 19134,
+    "exact": "The Investment Manager will provide written notice to the Company promptly if the Investment Manager identifies any matter that is or is reasonably likely to result in a breach of this Agreement."
+   }
+  },
+  {
+   "kind": "PASSIVE_BREACH_EXCLUSION",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "No breach of the Investment Guidelines arises from failure to adhere to limits caused by changes in market value, additions to or withdrawals from the Account, portfolio rebalancing or other non-volitional acts.",
+   "span": {
+    "docId": "FG-05",
+    "start": 16584,
+    "end": 16849,
+    "exact": "to adhere to any limitations or restrictions contained in the Investment Guidelines as a result of changes in market value, additions to or withdrawals from the Account, portfolio rebalancing or other non-volitional acts of the Investment Manager or any Sub-Manager"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Securities lending and repurchase transactions",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Securities lending, repurchase, reverse repurchase and dollar roll transactions require the Company's prior written approval.",
+   "span": {
+    "docId": "FG-05",
+    "start": 43157,
+    "end": 43566,
+    "exact": "the following types of investment shall require prior written approval from the Company: i. Securities lending, repurchase, reverse repurchase, and dollar roll transactions (as contemplated by Iowa Code §511.8 Sec 14) ii. Derivative transactions (as contemplated by Iowa Code §511.8 Sec 16) iii. Additional investments not explicitly authorized under the Iowa Code (as contemplated by Iowa Code §511.8 Sec 20)"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Derivative transactions requiring approval",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Derivative transactions require the Company's prior written approval.",
+   "span": {
+    "docId": "FG-05",
+    "start": 43157,
+    "end": 43566,
+    "exact": "the following types of investment shall require prior written approval from the Company: i. Securities lending, repurchase, reverse repurchase, and dollar roll transactions (as contemplated by Iowa Code §511.8 Sec 14) ii. Derivative transactions (as contemplated by Iowa Code §511.8 Sec 16) iii. Additional investments not explicitly authorized under the Iowa Code (as contemplated by Iowa Code §511.8 Sec 20)"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Investments not authorized under Iowa Code",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Investments not explicitly authorized under the Iowa Code require the Company's prior written approval.",
+   "span": {
+    "docId": "FG-05",
+    "start": 43157,
+    "end": 43566,
+    "exact": "the following types of investment shall require prior written approval from the Company: i. Securities lending, repurchase, reverse repurchase, and dollar roll transactions (as contemplated by Iowa Code §511.8 Sec 14) ii. Derivative transactions (as contemplated by Iowa Code §511.8 Sec 16) iii. Additional investments not explicitly authorized under the Iowa Code (as contemplated by Iowa Code §511.8 Sec 20)"
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

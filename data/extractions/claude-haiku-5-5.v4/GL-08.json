@@ -1,0 +1,35 @@
+{
+ "docId": "GL-08",
+ "model": "claude-haiku-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "f543f0af0fbcb51613b24b639cc8df10eb52b0c59d552be55984b67c05361dde",
+ "cached": false,
+ "costUsd": 0.02321567,
+ "durationMs": 90744,
+ "inputTokens": 47825,
+ "outputTokens": 24360,
+ "excerptChars": 110998,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   110998
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDED_AND_RESTATED",
+   "title": "THIRD AMENDED AND RESTATED AGREEMENT",
+   "datedAsOf": "2016-09-30",
+   "effectiveFrom": "2017-01-01",
+   "effectiveQuote": "“Effective Date” means January 1, 2017.",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "each and every such prior agreement is terminated and replaced in its entirety by the rights created by this Agreement and the Investment Advisory Agreement.",
+   "priorInstruments": "Second Amended and Restated Agreement made as of January 1, 2014 among Greenlight Re, GRIL, DME and, for limited purposes, Greenlight Capital Re."
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

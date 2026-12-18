@@ -1,0 +1,206 @@
+@import "tailwindcss" source(none);
+@source "../index.html";
+@source "./";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-clause: "Iowan Old Style", "Charter", "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", "Segoe UI Mono", Menlo, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-stone-50);
+    color: var(--color-stone-900);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    font-family: var(--font-sans);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-teal-700);
+    outline-offset: 2px;
+    border-radius: 3px;
+  }
+  ::selection {
+    background-color: var(--color-teal-100);
+  }
+  summary {
+    cursor: pointer;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+/* Highlight layers in the document text. Each segment carries the layers that cover it. */
+.mark-rule {
+  background-color: color-mix(in oklab, var(--color-teal-100) 75%, transparent);
+}
+.mark-key {
+  border-top: 1px dashed var(--color-stone-500);
+  border-bottom: 1px dashed var(--color-stone-500);
+}
+.mark-key-start {
+  border-left: 1px dashed var(--color-stone-500);
+  padding-left: 1px;
+}
+.mark-key-end {
+  border-right: 1px dashed var(--color-stone-500);
+  padding-right: 1px;
+}
+.mark-focus {
+  box-shadow: inset 0 -2px 0 var(--color-teal-700);
+  background-color: color-mix(in oklab, var(--color-teal-200) 70%, transparent);
+}
+.mark-effective {
+  background-color: var(--color-amber-200);
+  box-shadow: inset 0 -2px 0 var(--color-amber-600);
+}
+.mark-threshold {
+  background-color: var(--color-amber-100);
+  color: var(--color-stone-950);
+  font-weight: 600;
+}
+
+@keyframes flash-focus {
+  0% {
+    background-color: var(--color-teal-300);
+  }
+  100% {
+    background-color: color-mix(in oklab, var(--color-teal-200) 70%, transparent);
+  }
+}
+.mark-flash {
+  animation: flash-focus 1.4s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mark-flash {
+    animation: none;
+  }
+}
+
+/* Rendered Markdown (method, connector, key audit). */
+.prose-doc {
+  color: var(--color-stone-800);
+  font-size: 0.975rem;
+  line-height: 1.7;
+}
+.prose-doc > * + * {
+  margin-top: 1rem;
+}
+.prose-doc h1 {
+  font-size: 1.875rem;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--color-stone-900);
+}
+.prose-doc h2 {
+  margin-top: 2.5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-stone-900);
+  letter-spacing: -0.01em;
+}
+.prose-doc h3 {
+  margin-top: 1.75rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--color-stone-900);
+}
+.prose-doc h4,
+.prose-doc h5,
+.prose-doc h6 {
+  margin-top: 1.25rem;
+  font-weight: 600;
+  color: var(--color-stone-900);
+}
+.prose-doc p {
+  max-width: 72ch;
+}
+.prose-doc a {
+  color: var(--color-teal-700);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.prose-doc a:hover {
+  color: var(--color-teal-900);
+}
+.prose-doc ul,
+.prose-doc ol {
+  padding-left: 1.4rem;
+  max-width: 72ch;
+}
+.prose-doc ul {
+  list-style: disc;
+}
+.prose-doc ol {
+  list-style: decimal;
+}
+.prose-doc li + li {
+  margin-top: 0.35rem;
+}
+.prose-doc li > ul,
+.prose-doc li > ol {
+  margin-top: 0.35rem;
+}
+.prose-doc code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background-color: var(--color-stone-100);
+  border: 1px solid var(--color-stone-200);
+  border-radius: 4px;
+  padding: 0.05rem 0.3rem;
+}
+.prose-doc pre {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  line-height: 1.55;
+  background-color: var(--color-stone-900);
+  color: var(--color-stone-100);
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+}
+.prose-doc pre code {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: inherit;
+}
+.prose-doc blockquote {
+  border-left: 3px solid var(--color-stone-300);
+  padding-left: 1rem;
+  color: var(--color-stone-600);
+  font-family: var(--font-clause);
+}
+.prose-doc table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+.prose-doc th,
+.prose-doc td {
+  border-bottom: 1px solid var(--color-stone-200);
+  padding: 0.45rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}
+.prose-doc th {
+  font-weight: 600;
+  color: var(--color-stone-600);
+  background-color: var(--color-stone-50);
+}
+.prose-doc hr {
+  border: 0;
+  border-top: 1px solid var(--color-stone-200);
+  margin: 2rem 0;
+}
+.prose-doc strong {
+  font-weight: 600;
+  color: var(--color-stone-900);
+}

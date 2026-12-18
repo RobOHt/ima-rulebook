@@ -8,6 +8,7 @@ const greenlight: AgreementInfo = {
     { scope: "Greenlight Re", aliases: ["Greenlight Reinsurance, Ltd."] },
     { scope: "GRIL", aliases: ["Greenlight Reinsurance Ireland, Ltd."] },
   ],
+  wholeMandateNames: ["Investment Portfolio"],
 };
 
 describe("account scope resolution", () => {
@@ -29,6 +30,12 @@ describe("account scope resolution", () => {
   it("splits a scope that names two accounts, including by legal names", () => {
     expect(resolveScope(greenlight, "each of Greenlight Re and GRIL").scopes.sort()).toEqual(["GRIL", "Greenlight Re"]);
     expect(resolveScope(greenlight, "Greenlight Reinsurance, Ltd. and Greenlight Reinsurance Ireland, Ltd.").scopes.sort()).toEqual(["GRIL", "Greenlight Re"]);
+  });
+
+  // Invariant: a name for the whole managed account means the whole mandate. Defect caught: a rule on
+  // "the Investment Portfolio" becoming a sub account that no amendment of the whole mandate replaces.
+  it("treats a whole mandate name as no sub account", () => {
+    expect(resolveScope(greenlight, "Investment Portfolio")).toEqual({ scopes: [null], flag: null });
   });
 
   // Invariant: no fabricated mapping. Defect caught: an unknown scope silently becoming a known account.

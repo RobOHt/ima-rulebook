@@ -1,0 +1,35 @@
+{
+ "docId": "OB-05",
+ "model": "claude-haiku-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "074163bd760d7a16ea45543d5b369ac2da0c922892e3c502b125d7793f87ebc8",
+ "cached": false,
+ "costUsd": 0.00923787,
+ "durationMs": 44815,
+ "inputTokens": 22183,
+ "outputTokens": 11788,
+ "excerptChars": 29357,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   29357
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDED_AND_RESTATED",
+   "title": "Prospector Partners and OneBeacon Insurance Group, Ltd. Amended and Restated Investment Management Agreement",
+   "datedAsOf": "2015-02-25",
+   "effectiveFrom": "2014-12-31",
+   "effectiveQuote": "This Agreement shall be retroactively effective as of December 31, 2014.",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "AMENDED AND RESTATED INVESTMENT MANAGEMENT AGREEMENT",
+   "priorInstruments": "Earlier investment management agreement between OneBeacon Insurance Group, Ltd. and Prospector Partners, LLC (not identified in the text), which this agreement amends and restates."
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

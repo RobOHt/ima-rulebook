@@ -1,0 +1,514 @@
+{
+ "docId": "TP-01",
+ "kind": "BASE",
+ "title": "JOINT VENTURE AND INVESTMENT MANAGEMENT AGREEMENT",
+ "datedAsOf": "2011-12-22",
+ "effectiveFrom": "2011-12-22",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "TP-01",
+  "start": 9755,
+  "end": 9796,
+  "exact": "“Effective Date” means December 22, 2011."
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": null,
+ "rules": [
+  {
+   "docId": "TP-01",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN@tp-re",
+   "accountScope": "TP Re",
+   "title": "Minimum share of portfolio in listed OECD securities, ABS, cash, cash equivalents and gold",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "debt or equity securities (including swaps) of publicly traded companies and OECD high income governments, asset-backed securities, cash, cash equivalents, gold and other precious metals",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "investment portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "60",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 117796,
+    "end": 118140,
+    "exact": "At least 60% of the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals."
+   },
+   "thresholdSpan": {
+    "docId": "TP-01",
+    "start": 117796,
+    "end": 117808,
+    "exact": "At least 60%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "TP-01",
+   "key": "ELIGIBILITY/PROHIBIT/PRIVATE_OR_RESTRICTED@tp-re",
+   "accountScope": "TP Re",
+   "title": "Venture capital and private equity investments prohibition",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "PRIVATE_OR_RESTRICTED"
+    ],
+    "subjectDetail": "illiquid investments traditionally considered venture capital or private equity investments"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 118141,
+    "end": 118365,
+    "exact": "Except with the prior written consent of the Investment Committee, none of the assets in the investment portfolio will be held in illiquid investments traditionally considered “venture capital” or private equity investments."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-01",
+   "key": "ELIGIBILITY/PROHIBIT/INVESTMENT_FUNDS@tp-re",
+   "accountScope": "TP Re",
+   "title": "Third party managed funds prohibition",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "INVESTMENT_FUNDS"
+    ],
+    "subjectDetail": "third party managed funds or other investment vehicles"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 118366,
+    "end": 118513,
+    "exact": "In addition, no investments in third party managed funds or other investment vehicles will be made without the consent of the Investment Committee."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-01",
+   "key": "ELIGIBILITY/PROHIBIT/AFFILIATED_FUNDS@tp-re",
+   "accountScope": "TP Re",
+   "title": "Third Point Funds investment prohibition",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "AFFILIATED_FUNDS"
+    ],
+    "subjectDetail": "investments in a Third Point Fund (Third Point Offshore, Third Point Ultra, Third Point Partners and Third Point Partners Qualified)"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 116689,
+    "end": 116935,
+    "exact": "For the avoidance of doubt, the Joint Venture will not make an investment in a Third Point Fund (including, without limitation, unless consented to by the Investment Committee, in Third Point Offshore Limited traded on the London Stock Exchange)."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-01",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@tp-re",
+   "accountScope": "TP Re",
+   "title": "Single investment maximum 15% of portfolio",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SINGLE_INVESTMENT",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "the portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 118549,
+    "end": 118721,
+    "exact": "Other than cash, cash equivalents and United States government obligations, no single investment in the investment portfolio will constitute more than 15% of the portfolio."
+   },
+   "thresholdSpan": {
+    "docId": "TP-01",
+    "start": 118690,
+    "end": 118720,
+    "exact": "more than 15% of the portfolio"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-01",
+   "key": "QUALITATIVE/liquidity-reasonable-expectation-to-meet-liabili@tp-re",
+   "accountScope": "TP Re",
+   "title": "Liquidity reasonable expectation to meet liabilities",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Assets must be invested so that TP Re reasonably expects to meet its liabilities as they fall due."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 118743,
+    "end": 118882,
+    "exact": "Assets will be invested in such fashion that TP Re has a reasonable expectation that it can meet any of its liabilities as they become due."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-01",
+   "key": "LEVERAGE/NET_EXPOSURE/WITHIN_10/MAX@tp-re",
+   "accountScope": "TP Re",
+   "title": "Net exposure limit 1.5 times with 10 of 30 trading day tolerance",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "NET_EXPOSURE",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "1.5",
+     "unit": "MULTIPLE"
+    },
+    "window": {
+     "maxDays": 10,
+     "outOfDays": 30,
+     "dayType": "TRADING"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 118996,
+    "end": 119131,
+    "exact": "The investment portfolio may not employ greater than 1.5 times net exposure for more than 10 trading days in any 30-trading day period."
+   },
+   "thresholdSpan": {
+    "docId": "TP-01",
+    "start": 119036,
+    "end": 119071,
+    "exact": "greater than 1.5 times net exposure"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "TP-01",
+   "key": "QUALITATIVE/pari-passu-with-third-point-funds@tp-re",
+   "accountScope": "TP Re",
+   "title": "Pari passu with Third Point Funds",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Investments for TP Re must be acquired and disposed of pari passu with the investment decisions made for the Third Point Funds, subject to the stated provisions."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 116941,
+    "end": 117193,
+    "exact": "Thereafter, Third Point shall acquire and dispose of investments for the Joint Venture on a pari passu basis (given each fund’s targeted exposure levels) with the investment decisions made for the Third Point Funds, subject to the following provisions."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-01",
+   "key": "QUALITATIVE/initial-build-from-third-point-funds-positions@tp-re",
+   "accountScope": "TP Re",
+   "title": "Initial build from Third Point Funds positions",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "The initial portfolio must be built by acquiring equivalent positions held by the Third Point Funds, to the extent available in the open market."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 116336,
+    "end": 116688,
+    "exact": "Initially, the portfolio for the Joint Venture will be built by acquiring equivalent positions held by the investment funds managed by Third Point LLC (Third Point Offshore, Third Point Ultra, Third Point Partners and Third Point Partners Qualified, collectively, the “Third Point Funds”), to the extent such positions are available in the open market."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-01",
+   "key": "QUALITATIVE/non-parallel-investment-requires-investment-comm@tp-re",
+   "accountScope": "TP Re",
+   "title": "Non-Parallel Investment requires Investment Committee approval",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Investments outside the pari passu requirement (Non-Parallel Investments) may be made only after Investment Committee approval."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 117199,
+    "end": 117664,
+    "exact": "In the event that there is a significant appropriate investment opportunity for the Joint Venture that does not, in the opinion of Third Point LLC, fit the liquidity profile for the hedge funds (any such investment a “Non-Parallel Investment”), Third Point shall have the ability to request that the Investment Committee approve any Non-Parallel Investment, and upon such approval, will have the authority to make such Non-Parallel Investment for the Joint Venture."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-01",
+   "key": "ELIGIBILITY/PROHIBIT/OTHER:new-issues-publicly-offered-securities-subject-t",
+   "accountScope": null,
+   "title": "New Issues before Initial Public Offering prohibition",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "OTHER"
+    ],
+    "subjectDetail": "New Issues (publicly-offered securities subject to FINRA Rules 5130 and 5131) until an Initial Public Offering is consummated"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 34605,
+    "end": 34717,
+    "exact": "the Joint Venture will not acquire New Issues until such time as an Initial Public Offering has been consummated"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-01",
+   "key": "QUALITATIVE/finra-rule-5130-and-5131-new-issues-requirement",
+   "accountScope": null,
+   "title": "FINRA Rule 5130 and 5131 New Issues requirement",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "New Issues may be acquired only as permitted by FINRA Rules 5130 and 5131."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 32723,
+    "end": 33089,
+    "exact": "Pursuant to FINRA Rule 5130 and 5131, the Joint Venture may only acquire certain publicly-offered securities (“New Issues”) if the Capital Accounts of Participants connected with the securities industry (“Restricted Capital Accounts”) are restricted from sharing a beneficial interest in such New Issues in accordance with the provisions of FINRA Rule 5130 and 5131."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-01",
+   "key": "QUALITATIVE/shared-investment-arrangements-only-where-no-rea",
+   "accountScope": null,
+   "title": "Shared investment arrangements only where no reasonable alternative",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Shared-benefit investment arrangements (SPVs, derivative contracts and similar) may be established only where there is no reasonable alternative and with Investment Committee approval."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-01",
+    "start": 70373,
+    "end": 70743,
+    "exact": "then Third Point will establish such arrangements only where there is no reasonable alternative, will seek to ensure that all such arrangements result in a fair and equitable sharing of risk and reward (taking into consideration any financing or other incremental costs) and will obtain Investment Committee approval for such arrangements on behalf of the Joint Venture."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 15,
+   "dayType": "UNSTATED",
+   "anchor": "NOTICE",
+   "statement": "A material breach of the Guidelines by Third Point is a Cause Event only if not cured within 15 days of written notice from TP Re.",
+   "span": {
+    "docId": "TP-01",
+    "start": 6275,
+    "end": 6410,
+    "exact": "(iii) a material breach by Third Point of the Guidelines, which breach is not cured within 15 days of written notice thereof from TP Re"
+   }
+  },
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 15,
+   "dayType": "UNSTATED",
+   "anchor": "NOTICE",
+   "statement": "Third Point is liable under the indemnity for Guidelines breaches not cured within 15 days of receiving notice of the breach from a Participant.",
+   "span": {
+    "docId": "TP-01",
+    "start": 80519,
+    "end": 80747,
+    "exact": "(iii) breaches of the Guidelines by Third Point in connection with its duties under this Agreement which breaches are not cured within 15 days of the date on which Third Point receives a notice of such breach from a Participant;"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Venture capital and private equity investments prohibition",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Venture capital or private equity holdings may be held with prior written consent of the Investment Committee.",
+   "span": {
+    "docId": "TP-01",
+    "start": 118141,
+    "end": 118206,
+    "exact": "Except with the prior written consent of the Investment Committee"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Third party managed funds prohibition",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Investments in third party managed funds or other investment vehicles may be made with Investment Committee consent.",
+   "span": {
+    "docId": "TP-01",
+    "start": 118379,
+    "end": 118513,
+    "exact": "no investments in third party managed funds or other investment vehicles will be made without the consent of the Investment Committee."
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Third Point Funds investment prohibition",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Investment in Third Point Offshore Limited on the London Stock Exchange is permitted with Investment Committee consent.",
+   "span": {
+    "docId": "TP-01",
+    "start": 116817,
+    "end": 116864,
+    "exact": "unless consented to by the Investment Committee"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Non-Parallel Investment requires Investment Committee approval",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Non-Parallel Investments require Investment Committee approval before Third Point may make them.",
+   "span": {
+    "docId": "TP-01",
+    "start": 117444,
+    "end": 117579,
+    "exact": "Third Point shall have the ability to request that the Investment Committee approve any Non-Parallel Investment, and upon such approval"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Shared investment arrangements only where no reasonable alternative",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Shared-benefit investment arrangements require Investment Committee approval on behalf of the Joint Venture.",
+   "span": {
+    "docId": "TP-01",
+    "start": 70648,
+    "end": 70742,
+    "exact": "will obtain Investment Committee approval for such arrangements on behalf of the Joint Venture"
+   }
+  }
+ ],
+ "disqualified": [
+  {
+   "title": "Trade or business avoidance: assets outside trading safe harbor",
+   "kind": "QUALITATIVE",
+   "reason": "QUOTE_NOT_FOUND",
+   "detail": "Third Point shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause TP Re to be treated as engaged in ",
+   "candidate": {
+    "title": "Trade or business avoidance: assets outside trading safe harbor",
+    "kind": "QUALITATIVE",
+    "accountScope": "TP Re",
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "Third Point must use commercially reasonable efforts to avoid investing in assets that do not qualify for the Code Section 864(b)(2) trading safe harbor.",
+    "timing": "UNSTATED",
+    "quote": "Third Point shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause TP Re to be treated as engaged in a U.S. trade or business for U.S. federal income tax purposes, including investing in any asset that (i) does not qualify for the trading safe harbor provided in Section 864(b)(2) of the Code and the Treasury Regulations promulgated thereunder, or (ii) would be considered a United States real property interest for purposes of Section 897 of the Code.",
+    "thresholdQuote": null,
+    "ambiguity": "The second sentence of Section 4.1(e) says the covenant does not bar investment in corporations that invest in such assets; this exception is not separately encoded."
+   }
+  },
+  {
+   "title": "Trade or business avoidance: US real property interests",
+   "kind": "QUALITATIVE",
+   "reason": "QUOTE_NOT_FOUND",
+   "detail": "Third Point shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause TP Re to be treated as engaged in ",
+   "candidate": {
+    "title": "Trade or business avoidance: US real property interests",
+    "kind": "QUALITATIVE",
+    "accountScope": "TP Re",
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "Third Point must use commercially reasonable efforts to avoid investing in United States real property interests under Code Section 897.",
+    "timing": "UNSTATED",
+    "quote": "Third Point shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause TP Re to be treated as engaged in a U.S. trade or business for U.S. federal income tax purposes, including investing in any asset that (i) does not qualify for the trading safe harbor provided in Section 864(b)(2) of the Code and the Treasury Regulations promulgated thereunder, or (ii) would be considered a United States real property interest for purposes of Section 897 of the Code.",
+    "thresholdQuote": null,
+    "ambiguity": "The second sentence of Section 4.1(e) says the covenant does not bar investment in corporations that invest in such assets; this exception is not separately encoded."
+   }
+  }
+ ],
+ "flags": []
+}

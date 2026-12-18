@@ -14,6 +14,8 @@ const normalize = (s: string): string =>
 export function resolveScope(agreement: AgreementInfo, raw: string | null): { scopes: Array<string | null>; flag: string | null } {
   if (raw === null) return { scopes: [null], flag: null };
   const text = ` ${normalize(raw)} `;
+  // A defined term for the whole managed account ("the St. Joe Investment Portfolio") is no sub account.
+  if ((agreement.wholeMandateNames ?? []).some((name) => ` ${normalize(name)} ` === text)) return { scopes: [null], flag: null };
   // Every name of every account, longest first, so that "greenlight reinsurance ireland" is claimed
   // by its account before the shorter "greenlight reinsurance" can claim part of it.
   const names = (agreement.accounts ?? [])

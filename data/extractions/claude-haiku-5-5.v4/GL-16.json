@@ -1,0 +1,69 @@
+{
+ "docId": "GL-16",
+ "model": "claude-haiku-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "4dffcc50c2b094fb11d11c83f6151ee605ce3ef6d26090149f1ab2d9d49e1378",
+ "cached": false,
+ "costUsd": 0.00365523,
+ "durationMs": 17244,
+ "inputTokens": 30844,
+ "outputTokens": 4080,
+ "excerptChars": 2731,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   2731
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Amendment No. 2 to the Second Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP",
+   "datedAsOf": "2024-08-01",
+   "effectiveFrom": "2024-08-01",
+   "effectiveQuote": "effective as of August 1, 2024",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "AMENDS_LISTED",
+   "guidelineEffectQuote": "The definition of “Additional Investment Ratio” in the Partnership Agreement is hereby amended and restated in its entirety as follows:",
+   "priorInstruments": "Second Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP dated January 7, 2021 and effective as of January 1, 2021, as amended on December 15, 2022"
+  },
+  "rules": [
+   {
+    "title": "Investment Cap: 0.70 multiple of GLRE Surplus in Additional Investment Ratio numerator",
+    "kind": "BUCKET",
+    "accountScope": "Partnership",
+    "ambiguity": "The amendment only restates a defined term; the operative test that uses the Additional Investment Ratio is not in this document, and the ratio's denominator is the sum of partner Capital Accounts, so whether this is a direct cap on total holdings is unclear.",
+    "subject": "ALL_INVESTMENTS",
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "n": null,
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "GLRE Surplus",
+    "cmp": "LTE",
+    "value": "0.70",
+    "unit": "MULTIPLE",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "The numerator of the Additional Investment Ratio is 0.70 (the Investment Cap) multiplied by the GLRE Surplus.",
+    "timing": "UNSTATED",
+    "quote": "the numerator is the product of (a) 0.70 (the “Investment Cap”) multiplied by (b) the GLRE Surplus",
+    "thresholdQuote": "0.70 (the “Investment Cap”)"
+   }
+  ],
+  "provisions": []
+ }
+}

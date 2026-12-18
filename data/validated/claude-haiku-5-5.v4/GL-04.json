@@ -1,0 +1,20 @@
+{
+ "docId": "GL-04",
+ "kind": "AMENDMENT",
+ "title": "AMENDMENT NO. 1",
+ "datedAsOf": "2009-02-20",
+ "effectiveFrom": "2009-02-20",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "GL-04",
+  "start": 97,
+  "end": 126,
+  "exact": "dated as of February 20, 2009"
+ },
+ "guidelineEffect": "NO_GUIDELINE_CHANGE",
+ "priorInstruments": "Amends the Agreement dated as of January 1, 2008 among Greenlight Reinsurance, Ltd., Greenlight Capital Re, Ltd. and DME Advisors, LP, by restating the definition of \"Carryforward Account\" in Article I.",
+ "rules": [],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

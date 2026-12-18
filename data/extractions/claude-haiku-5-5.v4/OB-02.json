@@ -1,0 +1,35 @@
+{
+ "docId": "OB-02",
+ "model": "claude-haiku-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "f193e32524a5ba76ce0ab4c5415d1cc87db6d8d621f6868c33ffe4222a70396b",
+ "cached": false,
+ "costUsd": 0.00208287,
+ "durationMs": 7572,
+ "inputTokens": 15385,
+ "outputTokens": 1558,
+ "excerptChars": 7593,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   7593
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "FORM OF AMENDMENT NUMBER ONE TO INVESTMENT MANAGEMENT AGREEMENT",
+   "datedAsOf": null,
+   "effectiveFrom": null,
+   "effectiveQuote": null,
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": "The Agreement shall otherwise be unaffected by this Amendment and its terms shall continue as set forth therein.",
+   "priorInstruments": "Investment Management Agreement dated as of November 14, 2006 between Prospector Partners, LLC and OneBeacon Insurance Group, Ltd. (Schedule A refers to it as amended October 22, 2007); amends its paragraph 9 (Confidential Relationship) and replaces its Schedules A and D."
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

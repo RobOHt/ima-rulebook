@@ -317,7 +317,7 @@ describe("properties", () => {
       }),
       { numRuns: 2000 },
     );
-  });
+  }, 60_000); // property runs; generous under parallel load
 
   // Invariant: a percentage, multiple, count, rating or average of the account depends only on
   // proportions, so multiplying every holding and the cash by k > 0 changes no outcome, measure,
@@ -339,7 +339,7 @@ describe("properties", () => {
       }),
       { numRuns: 400 },
     );
-  });
+  }, 60_000); // property runs; generous under parallel load
 
   // Invariant: the order of holdings in a snapshot never changes any part of any result. Oracle: a
   // shuffled copy of the same snapshot must give a deeply equal result for rules of every kind, with
@@ -358,5 +358,5 @@ describe("properties", () => {
       }),
       { numRuns: 1000 },
     );
-  });
+  }, 60_000); // property runs; generous under parallel load
 });

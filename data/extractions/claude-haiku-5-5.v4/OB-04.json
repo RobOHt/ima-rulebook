@@ -1,0 +1,35 @@
+{
+ "docId": "OB-04",
+ "model": "claude-haiku-5-5",
+ "promptVersion": "v4",
+ "cacheKey": "baee312d038669bd715cf5cbedee858c24e333c4603d69673a661601f9eab77f",
+ "cached": false,
+ "costUsd": 0.00147447,
+ "durationMs": 5650,
+ "inputTokens": 14092,
+ "outputTokens": 1116,
+ "excerptChars": 3317,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   3317
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Prospector Partners, LLC Amendment No. 1 to Investment Management Agreement",
+   "datedAsOf": "2011-12-22",
+   "effectiveFrom": "2011-12-31",
+   "effectiveQuote": "The effective date of this Amendment shall be December 31, 2011.",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": "Schedule A is hereby amended and restated in its entirety and shall read as set forth in Schedule A attached to this Amendment.",
+   "priorInstruments": "Investment Management Agreement between Prospector Partners, LLC and OneBeacon Insurance Group, Ltd. dated as of March 1, 2011, as amended by restating its Schedule A (subsidiaries subject to the agreement) and Schedule D (clients subject to the fee schedule)."
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

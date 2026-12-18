@@ -1,0 +1,214 @@
+{
+ "docId": "GL-06",
+ "kind": "GUIDELINES_SCHEDULE",
+ "title": "EXHIBIT A-1 Greenlight Reinsurance, Ltd. Amended Investment Guidelines",
+ "datedAsOf": null,
+ "effectiveFrom": "2013-07-24",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "GL-06",
+  "start": 109,
+  "end": 169,
+  "exact": "Amended Investment Guidelines with effect from July 24, 2013"
+ },
+ "guidelineEffect": "AMENDS_LISTED",
+ "priorInstruments": "Earlier investment guidelines for Greenlight Re (not named in the exhibit)",
+ "rules": [
+  {
+   "docId": "GL-06",
+   "key": "BUCKET/OTHER:publicly-traded-debt-or-equity-securities-includ/MIN@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "Quality investments minimum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "publicly-traded debt or equity securities (including swaps) of publicly-traded companies (or their subsidiaries) and governments of the OECD, high income countries, cash, cash equivalents and gold",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "assets in the investment portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "80",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-06",
+    "start": 196,
+    "end": 511,
+    "exact": "At least 80% of the assets in the investment portfolio will be held in debt or equity securities (including swaps) of publicly-traded companies (or their subsidiaries) and governments of the Organization of Economic Co-operation and Development (the ''OECD”), high income countries, cash, cash equivalents and gold."
+   },
+   "thresholdSpan": {
+    "docId": "GL-06",
+    "start": 196,
+    "end": 208,
+    "exact": "At least 80%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-06",
+   "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "Private equity securities maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "PRIVATE_OR_RESTRICTED",
+    "subjectDetail": "private equity securities",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "assets in the investment portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-06",
+    "start": 512,
+    "end": 613,
+    "exact": "No more than 10% of the assets in the investment portfolio will be held in private equity securities."
+   },
+   "thresholdSpan": {
+    "docId": "GL-06",
+    "start": 512,
+    "end": 528,
+    "exact": "No more than 10%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-06",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "Single investment concentration limit",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SINGLE_INVESTMENT",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY",
+     "COMMODITIES"
+    ],
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "the portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "20",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-06",
+    "start": 649,
+    "end": 827,
+    "exact": "Other than cash, cash equivalents, United States government obligations and gold, no single investment in the investment portfolio will constitute more than 20% of the portfolio."
+   },
+   "thresholdSpan": {
+    "docId": "GL-06",
+    "start": 796,
+    "end": 826,
+    "exact": "more than 20% of the portfolio"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "GL-06",
+   "key": "QUALITATIVE/liquidity-to-meet-liabilities@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "Liquidity to meet liabilities",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Assets must be invested so that Greenlight Re reasonably expects to meet its liabilities as they become due."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-06",
+    "start": 844,
+    "end": 991,
+    "exact": "Assets will be invested in such fashion that Greenlight Re has a reasonable expectation that it can meet any of its liabilities as they become due."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-06",
+   "key": "LEVERAGE/BORROWINGS/MAX@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "Borrowings limit for extended periods",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "BORROWINGS",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    },
+    "window": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-06",
+    "start": 1416,
+    "end": 1563,
+    "exact": "The investment portfolio may not employ greater than 15% indebtedness for borrowed money, including net margin balances, for extended time periods."
+   },
+   "thresholdSpan": {
+    "docId": "GL-06",
+    "start": 1456,
+    "end": 1485,
+    "exact": "greater than 15% indebtedness"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "GL-06",
+   "key": "LEVERAGE/BORROWINGS/WITHIN_30/MAX@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "Borrowings limit for short periods",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "BORROWINGS",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "30",
+     "unit": "PERCENT"
+    },
+    "window": {
+     "maxDays": 30,
+     "outOfDays": 30,
+     "dayType": "UNSTATED"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-06",
+    "start": 1564,
+    "end": 1689,
+    "exact": "The investment advisor may employ, in the normal course of business, up to 30% indebtedness for periods of less than 30 days."
+   },
+   "thresholdSpan": {
+    "docId": "GL-06",
+    "start": 1633,
+    "end": 1655,
+    "exact": "up to 30% indebtedness"
+   },
+   "flags": []
+  }
+ ],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

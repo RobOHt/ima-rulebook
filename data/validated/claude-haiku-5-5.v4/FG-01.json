@@ -1,0 +1,1495 @@
+{
+ "docId": "FG-01",
+ "kind": "BASE",
+ "title": "Investment Management Agreement",
+ "datedAsOf": "2017-11-30",
+ "effectiveFrom": "2017-11-30",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "FG-01",
+  "start": 171,
+  "end": 200,
+  "exact": "dated as of November 30, 2017"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": null,
+ "rules": [
+  {
+   "docId": "FG-01",
+   "key": "ELIGIBILITY/ALLOW_ONLY@account",
+   "accountScope": "Account",
+   "title": "Iowa statutory investment eligibility",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "ALLOW_ONLY",
+    "subjects": [
+     "OTHER"
+    ],
+    "subjectDetail": "investments permitted by Section 511.8 of the Iowa Insurance Code and related regulations"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 43062,
+    "end": 43153,
+    "exact": "to the extent permitted by Section 511.8 of the Iowa Insurance Code and related regulations"
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "QUALITATIVE/derivatives-used-only-for-hedging@account",
+   "accountScope": "Account",
+   "title": "Derivatives used only for hedging",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Derivatives may be used only in hedging transactions."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 49354,
+    "end": 49402,
+    "exact": "Derivatives may be used in hedging transactions."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "QUALITATIVE/derivative-transactions-under-board-derivative-u@account",
+   "accountScope": "Account",
+   "title": "Derivative transactions under Board derivative use plan",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Derivative transactions must be permitted by the Investment Guidelines and made in accordance with the Company's derivative use plan adopted by its Board of Directors."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 26217,
+    "end": 26375,
+    "exact": "as are permitted pursuant to the Investment Guidelines and in accordance with the Company’s derivative use plan as adopted by the Company’s Board of Directors"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/NAIC_3_TO_6/MAX@account",
+   "accountScope": "Account",
+   "title": "NAIC 3-6 holdings maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "NAIC_3_TO_6",
+    "subjectDetail": null,
+    "denominator": "OTHER",
+    "denominatorDetail": "statutory book value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "20",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 44666,
+    "end": 44685,
+    "exact": "NAIC 3-6 | 0% - 20%"
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 44677,
+    "end": 44685,
+    "exact": "0% - 20%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/NAIC_4_TO_6/MAX@account",
+   "accountScope": "Account",
+   "title": "NAIC 4-6 holdings maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "NAIC_4_TO_6",
+    "subjectDetail": null,
+    "denominator": "OTHER",
+    "denominatorDetail": "statutory book value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 44687,
+    "end": 44706,
+    "exact": "NAIC 4-6 | 0% - 10%"
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 44698,
+    "end": 44706,
+    "exact": "0% - 10%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/NAIC_5_TO_6/MAX@account",
+   "accountScope": "Account",
+   "title": "NAIC 5-6 holdings maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "NAIC_5_TO_6",
+    "subjectDetail": null,
+    "denominator": "OTHER",
+    "denominatorDetail": "statutory book value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "3",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 44708,
+    "end": 44726,
+    "exact": "NAIC 5-6 | 0% - 3%"
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 44719,
+    "end": 44726,
+    "exact": "0% - 3%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/NAIC_6/MAX@account",
+   "accountScope": "Account",
+   "title": "NAIC 6 holdings maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "NAIC_6",
+    "subjectDetail": null,
+    "denominator": "OTHER",
+    "denominatorDetail": "statutory book value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "1",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 44728,
+    "end": 44744,
+    "exact": "NAIC 6 | 0% - 1%"
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 44737,
+    "end": 44744,
+    "exact": "0% - 1%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/OTHER:commercial-mortgage-whole-loans/MAX@account",
+   "accountScope": "Account",
+   "title": "Commercial mortgage whole loans maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "commercial mortgage whole loans",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "45",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 44890,
+    "end": 44925,
+    "exact": "Commercial Mortgage Whole Loans 45%"
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 44890,
+    "end": 44925,
+    "exact": "Commercial Mortgage Whole Loans 45%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "QUALITATIVE/commercial-mortgage-first-lien-ltv@account",
+   "accountScope": "Account",
+   "title": "Commercial mortgage first lien LTV",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Each first lien commercial mortgage whole loan must have a loan-to-value no greater than 90."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 44931,
+    "end": 44972,
+    "exact": "First lien LTV must be no greater than 90"
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "QUALITATIVE/commercial-mortgage-second-lien-cap@account",
+   "accountScope": "Account",
+   "title": "Commercial mortgage second lien cap",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "A second lien amount may not exceed 70 percent of the amount by which the property's fair market value exceeds the first mortgage balance."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 44978,
+    "end": 45111,
+    "exact": "Second lien cannot exceed 70% of the amount by which the FMV of the property exceeds the amount outstanding under the first mortgage."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/REAL_ESTATE/MAX@account",
+   "accountScope": "Account",
+   "title": "Owned real estate maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "REAL_ESTATE",
+    "subjectDetail": "owned real estate",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 45117,
+    "end": 45155,
+    "exact": "No more than 10% in owned real estate."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 45117,
+    "end": 45133,
+    "exact": "No more than 10%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/COMMON_EQUITY/MAX@account",
+   "accountScope": "Account",
+   "title": "Unaffiliated common stock maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "COMMON_EQUITY",
+    "subjectDetail": "unaffiliated common stock",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 45180,
+    "end": 45259,
+    "exact": "No more than 10% of the portfolio may be invested in unaffiliated common stock."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 45180,
+    "end": 45213,
+    "exact": "No more than 10% of the portfolio"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "QUALITATIVE/preferred-stock-and-hybrid-securities-eligibilit@account",
+   "accountScope": "Account",
+   "title": "Preferred stock and hybrid securities eligibility",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Preferred shares and hybrids may be held only if rated NAIC 1-2, or if the issuer passes a five-year fixed-charge coverage test of 1.5 times, or if the stock is investment grade at acquisition as defined by the Commissioner."
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "FG-01",
+    "start": 45298,
+    "end": 45914,
+    "exact": "The Company may invest in preferred shares and hybrid securities of solvent institutions in the U.S. and Canada that are either rated NAIC 1-2 or the net earnings available for fixed charges and preferred dividends of the issuing corporation has been for each of the five fiscal years immediately preceding the date of acquisition, not less than 1.5 times the sum of the annual fixed charges and the contingent interest, if any, and the annual preferred dividend requirements as of the date of acquisition; or at the date of acquisition the preferred stock is investment grade as defined by the Commissioner by rule."
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "CONCENTRATION/ISSUER/MAX@account",
+   "accountScope": "Account",
+   "title": "Preferred stock single unaffiliated issuer maximum",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "PREFERRED_EQUITY",
+    "exempt": [],
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "2",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 45926,
+    "end": 46031,
+    "exact": "No more than 2% of the portfolio may be invested in the preferred stock of an unaffiliated single issuer."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 45926,
+    "end": 45958,
+    "exact": "No more than 2% of the portfolio"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "CONCENTRATION/ISSUER/MAX@account#2",
+   "accountScope": "Account",
+   "title": "Common stock single unaffiliated issuer maximum",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "COMMON_EQUITY",
+    "exempt": [],
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "0.5",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 46055,
+    "end": 46159,
+    "exact": "No more than 0.5% of the portfolio may be invested in the common stock of an unaffiliated single issuer."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 46055,
+    "end": 46089,
+    "exact": "No more than 0.5% of the portfolio"
+   },
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX@account",
+   "accountScope": "Account",
+   "title": "Unlisted common stock maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "PRIVATE_OR_RESTRICTED",
+    "subjectDetail": "common stock not listed on a foreign or U.S. securities exchange",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "4",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 46165,
+    "end": 46290,
+    "exact": "No more than 4% of the portfolio may be invested in common stock that is not listed on a foreign or U.S. securities exchange."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 46165,
+    "end": 46197,
+    "exact": "No more than 4% of the portfolio"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/OTHER:partnership-interests/MAX@account",
+   "accountScope": "Account",
+   "title": "Partnership interests maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "partnership interests",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 46316,
+    "end": 46391,
+    "exact": "No more than 10% of the portfolio may be invested in partnership interests."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 46316,
+    "end": 46349,
+    "exact": "No more than 10% of the portfolio"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/FOREIGN_ISSUERS/MAX@account",
+   "accountScope": "Account",
+   "title": "Foreign issuers aggregate limit",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "FOREIGN_ISSUERS",
+    "subjectDetail": "securities issued by foreign issuers, sovereign, quasi-sovereign or corporate; Canada excluded per the guideline note",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "25",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 46463,
+    "end": 46597,
+    "exact": "Investments in securities issued by foreign issuers (whether sovereign, quasi-sovereign or corporate) may not in aggregate exceed 25%."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 46565,
+    "end": 46596,
+    "exact": "may not in aggregate exceed 25%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "CONCENTRATION/COUNTRY/MAX@account",
+   "accountScope": "Account",
+   "title": "Single AAA-rated foreign jurisdiction maximum",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "COUNTRY",
+    "universe": "FOREIGN_ISSUERS",
+    "exempt": [],
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "5",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 46603,
+    "end": 46743,
+    "exact": "Investments in securities issued from a single foreign jurisdiction (other than the United Kingdom), which are rated AAA, may not exceed 5%."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 46725,
+    "end": 46742,
+    "exact": "may not exceed 5%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "CONCENTRATION/COUNTRY/MAX@account#2",
+   "accountScope": "Account",
+   "title": "Single non-AAA foreign jurisdiction maximum",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "COUNTRY",
+    "universe": "FOREIGN_ISSUERS",
+    "exempt": [],
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "2",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 46749,
+    "end": 46861,
+    "exact": "Investments in securities issued from a single foreign jurisdiction, which are not rated AAA, may not exceed 2%."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 46843,
+    "end": 46860,
+    "exact": "may not exceed 2%"
+   },
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/OTHER:securities-of-the-united-kingdom/MAX@account",
+   "accountScope": "Account",
+   "title": "United Kingdom maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "securities of the United Kingdom",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "4",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 46868,
+    "end": 46934,
+    "exact": "Investments in securities of the United Kingdom may not exceed 4%."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 46916,
+    "end": 46933,
+    "exact": "may not exceed 4%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/NON_BASE_CURRENCY/MAX@account",
+   "accountScope": "Account",
+   "title": "Foreign currency denominated maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "NON_BASE_CURRENCY",
+    "subjectDetail": "investments denominated in foreign currencies",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 46964,
+    "end": 47029,
+    "exact": "Investments denominated in foreign currencies may not exceed 10%."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 47010,
+    "end": 47028,
+    "exact": "may not exceed 10%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "CONCENTRATION/CURRENCY/MAX@account",
+   "accountScope": "Account",
+   "title": "Low sovereign-rated currency maximum",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "CURRENCY",
+    "universe": "NON_BASE_CURRENCY",
+    "exempt": [],
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "3",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 47035,
+    "end": 47167,
+    "exact": "No more than 3% can be denominated in the currency of any foreign jurisdiction that has a sovereign debt rating of less than NAIC 1."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 47035,
+    "end": 47050,
+    "exact": "No more than 3%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "QUALITATIVE/board-limits-on-unhedged-foreign-currency-exposu@account",
+   "accountScope": "Account",
+   "title": "Board limits on unhedged foreign currency exposure",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "The Company manages foreign currency exposure, and its Board will impose appropriate limits on exposure not hedged to the U.S. Dollar."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 49137,
+    "end": 49334,
+    "exact": "The Company will seek to manage its foreign currency exposure, and to the extent such exposure is not hedged to the U.S. Dollar the Company’s Board of Directors will impose appropriate limitations."
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "CONCENTRATION/ISSUER/MAX@account#3",
+   "accountScope": "Account",
+   "title": "Single issuer 3% of admitted assets",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "ADMITTED_ASSETS",
+    "denominatorDetail": "admitted assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "3",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 47904,
+    "end": 48006,
+    "exact": "3% of admitted assets per single issuer (or pool of assets, in the case of ABS), except for RMBS/CMBS."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 47904,
+    "end": 47943,
+    "exact": "3% of admitted assets per single issuer"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED",
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "CONCENTRATION/ISSUER/MAX@account#4",
+   "accountScope": "Account",
+   "title": "RMBS/CMBS per pool maximum",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "STRUCTURED_SECURITIES",
+    "exempt": [],
+    "denominator": "ADMITTED_ASSETS",
+    "denominatorDetail": "admitted assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "5",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 48012,
+    "end": 48072,
+    "exact": "RMBS/CBMS Limit: | 5% of admitted assets per pool of assets."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 48031,
+    "end": 48071,
+    "exact": "5% of admitted assets per pool of assets"
+   },
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@account",
+   "accountScope": "Account",
+   "title": "Mortgage loan single parcel maximum",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SINGLE_INVESTMENT",
+    "universe": "OTHER",
+    "exempt": [],
+    "denominator": "OTHER",
+    "denominatorDetail": "legal reserve",
+    "limit": {
+     "cmp": "LTE",
+     "value": "2",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 48078,
+    "end": 48149,
+    "exact": "Mortgage Loans: | 2% of legal reserve in any single parcel of property."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 48096,
+    "end": 48148,
+    "exact": "2% of legal reserve in any single parcel of property"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "CONCENTRATION/ISSUER/MAX@account#5",
+   "accountScope": "Account",
+   "title": "Miscellaneous investment bucket single issuer maximum",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "OTHER",
+    "exempt": [],
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "3",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 48170,
+    "end": 48212,
+    "exact": "Investment Bucket: | 3% per single issuer."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 48191,
+    "end": 48211,
+    "exact": "3% per single issuer"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED",
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "CONCENTRATION/ISSUER/MAX@account#6",
+   "accountScope": "Account",
+   "title": "NAIC 3 single issuer maximum",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "NAIC_3_TO_6",
+    "exempt": [],
+    "denominator": "ADMITTED_ASSETS",
+    "denominatorDetail": "admitted assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "1",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 48250,
+    "end": 48281,
+    "exact": "NAIC 3: | 1% of admitted assets"
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 48260,
+    "end": 48281,
+    "exact": "1% of admitted assets"
+   },
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "CONCENTRATION/ISSUER/MAX@account#7",
+   "accountScope": "Account",
+   "title": "NAIC 4-6 single issuer maximum",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "NAIC_4_TO_6",
+    "exempt": [],
+    "denominator": "ADMITTED_ASSETS",
+    "denominatorDetail": "admitted assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "0.5",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 48287,
+    "end": 48322,
+    "exact": "NAIC 4-6: | 0.5% of admitted assets"
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 48299,
+    "end": 48322,
+    "exact": "0.5% of admitted assets"
+   },
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "QUALITATIVE/repo-and-securities-lending-purpose@account",
+   "accountScope": "Account",
+   "title": "Repo and securities lending purpose",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Reverse repurchase, securities lending and dollar roll transactions may be used only to bridge short-term funding gaps."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 48405,
+    "end": 48536,
+    "exact": "Reverse repurchase, securities lending and dollar transactions may be utilized for the purpose of bridging short term funding gaps."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "PORTFOLIO_METRIC/MAXIMUM_MATURITY/MAX@account",
+   "accountScope": "Account",
+   "title": "Repo and securities lending maximum term",
+   "spec": {
+    "kind": "PORTFOLIO_METRIC",
+    "metric": "MAXIMUM_MATURITY",
+    "universe": "OTHER",
+    "limit": {
+     "cmp": "LTE",
+     "value": "1",
+     "unit": "YEARS"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 48537,
+    "end": 48610,
+    "exact": "Any transaction must terminate no later than one year from its inception."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 48568,
+    "end": 48609,
+    "exact": "no later than one year from its inception"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/OTHER:assets-subject-to-securities-lending-repurchase-/MAX@account",
+   "accountScope": "Account",
+   "title": "Repo and securities lending share of admitted assets",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "assets subject to securities lending, repurchase or reverse repurchase agreements",
+    "denominator": "ADMITTED_ASSETS",
+    "denominatorDetail": "admitted assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 48611,
+    "end": 48729,
+    "exact": "No more than 10% of admitted assets may be subject to securities lending, repurchase or reverse repurchase agreements."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 48611,
+    "end": 48646,
+    "exact": "No more than 10% of admitted assets"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "QUALITATIVE/dollar-roll-cash-collateral@account",
+   "accountScope": "Account",
+   "title": "Dollar roll cash collateral",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "In a dollar roll, cash received must equal at least 100 percent of the market value of the securities transferred to the counterparty."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 48992,
+    "end": 49116,
+    "exact": "cash received by the Company must equal at least 100% of the market value of the securities transferred to the counterparty."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/DERIVATIVES/MAX@account",
+   "accountScope": "Account",
+   "title": "Purchased options, caps, floors and warrants hedging maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "DERIVATIVES",
+    "subjectDetail": "options, caps, floors and warrants not attached to another financial instrument, purchased and used in hedging",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "7.5",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 49408,
+    "end": 49538,
+    "exact": "Options, caps, floors and warrants not attached to another financial instrument purchased and used in hedging are limited to 7.5%."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 49522,
+    "end": 49537,
+    "exact": "limited to 7.5%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/DERIVATIVES/MAX@account#2",
+   "accountScope": "Account",
+   "title": "Written warrants, options, caps and floors hedging maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "DERIVATIVES",
+    "subjectDetail": "warrants, options, caps and floors written in hedging transactions",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "3",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 49544,
+    "end": 49629,
+    "exact": "Warrants, options, caps and floors written in hedging transactions are limited to 3%."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 49615,
+    "end": 49628,
+    "exact": "limited to 3%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED",
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/DERIVATIVES/MAX@account#3",
+   "accountScope": "Account",
+   "title": "Hedging potential exposure maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "DERIVATIVES",
+    "subjectDetail": "potential exposure of collars, swaps, forwards and futures used in hedging transactions",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "6.5",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 49635,
+    "end": 49743,
+    "exact": "Potential exposure of collars, swaps, forwards and futures used in hedging transactions are limited to 6.5%."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 49727,
+    "end": 49742,
+    "exact": "limited to 6.5%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED",
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/OTHER:real-estate-mezzanine-loans-classified-as-naic-c/MAX@account",
+   "accountScope": "Account",
+   "title": "Real estate mezzanine loans CM3 maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "real estate mezzanine loans classified as NAIC CM3",
+    "denominator": "OTHER",
+    "denominatorDetail": "legal reserve",
+    "limit": {
+     "cmp": "LTE",
+     "value": "2",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 49934,
+    "end": 50024,
+    "exact": "Maximum of 2% of legal reserve for all real estate mezzanine loans classified as NAIC CM3."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 49934,
+    "end": 49964,
+    "exact": "Maximum of 2% of legal reserve"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/OTHER:real-estate-mezzanine-loans-classified-as-naic-c/MAX@account#2",
+   "accountScope": "Account",
+   "title": "Real estate mezzanine loans CM4 maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "real estate mezzanine loans classified as NAIC CM4",
+    "denominator": "OTHER",
+    "denominatorDetail": "legal reserve",
+    "limit": {
+     "cmp": "LTE",
+     "value": "1",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 50030,
+    "end": 50120,
+    "exact": "Maximum of 1% of legal reserve for all real estate mezzanine loans classified as NAIC CM4."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 50030,
+    "end": 50060,
+    "exact": "Maximum of 1% of legal reserve"
+   },
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "QUALITATIVE/equipment-trust-obligations-secured-by-transport@account",
+   "accountScope": "Account",
+   "title": "Equipment trust obligations secured by transportation equipment",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Equipment trust obligations must be secured by transportation equipment used in whole or in part in the U.S. or Canada."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 50161,
+    "end": 50252,
+    "exact": "Must be secured by transportation equipment used in whole or in part in the U.S. or Canada."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "BUCKET/OTHER:equipment-trust-obligations/MAX@account",
+   "accountScope": "Account",
+   "title": "Equipment trust obligations maximum of legal reserve",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "equipment trust obligations",
+    "denominator": "OTHER",
+    "denominatorDetail": "legal reserve",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 50258,
+    "end": 50342,
+    "exact": "Maximum 10% of legal reserve; maximum 2% of legal reserve in any single corporation."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 50258,
+    "end": 50286,
+    "exact": "Maximum 10% of legal reserve"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-01",
+   "key": "CONCENTRATION/ISSUER/MAX@account#8",
+   "accountScope": "Account",
+   "title": "Equipment trust single corporation maximum",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "OTHER",
+    "exempt": [],
+    "denominator": "OTHER",
+    "denominatorDetail": "legal reserve",
+    "limit": {
+     "cmp": "LTE",
+     "value": "2",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-01",
+    "start": 50258,
+    "end": 50342,
+    "exact": "Maximum 10% of legal reserve; maximum 2% of legal reserve in any single corporation."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 50288,
+    "end": 50341,
+    "exact": "maximum 2% of legal reserve in any single corporation"
+   },
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "FG-01",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@account#2",
+   "accountScope": "Account",
+   "title": "Affiliated Fund single investment threshold",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SINGLE_INVESTMENT",
+    "universe": "AFFILIATED_FUNDS",
+    "exempt": [],
+    "denominator": "ADMITTED_ASSETS",
+    "denominatorDetail": "the Company’s admitted assets",
+    "limit": {
+     "cmp": "LT",
+     "value": "3",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "FG-01",
+    "start": 50828,
+    "end": 51076,
+    "exact": "Any investment in an Affiliated Fund equal to or in excess of three percent of the Company’s admitted assets shall require written notice to the Commissioner at least thirty days prior to such investment and the non-disapproval of the Commissioner."
+   },
+   "thresholdSpan": {
+    "docId": "FG-01",
+    "start": 50865,
+    "end": 50936,
+    "exact": "equal to or in excess of three percent of the Company’s admitted assets"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED",
+    "DUPLICATE_KEY"
+   ]
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Affiliated Fund single investment threshold",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Investments in Affiliated Funds at or above 3 percent of admitted assets require the Commissioner's non-disapproval.",
+   "span": {
+    "docId": "FG-01",
+    "start": 51032,
+    "end": 51075,
+    "exact": "and the non-disapproval of the Commissioner"
+   }
+  },
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "Affiliated Fund single investment threshold",
+   "days": 30,
+   "dayType": "UNSTATED",
+   "anchor": "UNSTATED",
+   "statement": "Written notice to the Commissioner must be given at least thirty days before such an investment.",
+   "span": {
+    "docId": "FG-01",
+    "start": 50951,
+    "end": 51031,
+    "exact": "written notice to the Commissioner at least thirty days prior to such investment"
+   }
+  },
+  {
+   "kind": "REPORT",
+   "appliesTo": "Affiliated Fund single investment threshold",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "All investments in Affiliated Funds and Affiliated Strategies must be reported in Form B filings with the Commissioner.",
+   "span": {
+    "docId": "FG-01",
+    "start": 51082,
+    "end": 51225,
+    "exact": "All investments in Affiliated Funds and Affiliated Strategies shall be reported in any Form B or amendment thereto filed with the Commissioner."
+   }
+  },
+  {
+   "kind": "PASSIVE_BREACH_EXCLUSION",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Failure to adhere to the Investment Guidelines caused by market value changes, flows, rebalancing or other non-volitional acts is excluded from the Manager's liability.",
+   "span": {
+    "docId": "FG-01",
+    "start": 16852,
+    "end": 17174,
+    "exact": "the failure by the Investment Manager or any Sub-Manager to adhere to any limitations or restrictions contained in the Investment Guidelines as a result of changes in market value, additions to or withdrawals from the Account, portfolio rebalancing or other non-volitional acts of the Investment Manager or any Sub-Manager"
+   }
+  },
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "The Investment Manager must give the Company prompt written notice of any matter that is or is reasonably likely to result in a breach of the agreement.",
+   "span": {
+    "docId": "FG-01",
+    "start": 19268,
+    "end": 19462,
+    "exact": "The Investment Manager will provide written notice to the Company promptly if the Investment Manager identifies any matter that is or is reasonably likely to result in a breach of this Agreement"
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "All Investment Guidelines limits are measured with respect to statutory book value.",
+   "span": {
+    "docId": "FG-01",
+    "start": 44464,
+    "end": 44535,
+    "exact": "All limits referred to herein are with respect to statutory book value."
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Foreign investments count toward the applicable asset class limits.",
+   "span": {
+    "docId": "FG-01",
+    "start": 47272,
+    "end": 47366,
+    "exact": "Foreign investments must be included within the applicable Asset Class limits set forth above."
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "Foreign currency denominated maximum",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "An investment whose foreign currency risk is hedged is not treated as foreign currency denominated.",
+   "span": {
+    "docId": "FG-01",
+    "start": 47173,
+    "end": 47266,
+    "exact": "Investment is not considered foreign currency denominated if foreign currency risk is hedged."
+   }
+  },
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "Foreign issuers aggregate limit",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "CLOs with a U.S. based co-issuer that hold at least 80 percent U.S. issuer assets are not treated as foreign investments and are outside the foreign limits.",
+   "span": {
+    "docId": "FG-01",
+    "start": 47372,
+    "end": 47745,
+    "exact": "Investments in collateralized loan obligations (“CLOs”) that (a) have a U.S. based co-issuer and (b) provide that at least 80% of such CLO’s assets must be invested in obligations of issuers domiciled or organized in the U.S., will not qualify as a foreign investment for the purposes of these Investment Guidelines and shall not be subject to the limits under this Item 5."
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "Repo and securities lending share of admitted assets",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Collateral posted to the FHLB is excluded from the repurchase and securities lending limit.",
+   "span": {
+    "docId": "FG-01",
+    "start": 48730,
+    "end": 48780,
+    "exact": "Note: This excludes collateral posted to the FHLB."
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Counterparty exposure in hedging transactions is calculated under Chapter 49 of the Iowa Insurance Regulations.",
+   "span": {
+    "docId": "FG-01",
+    "start": 49745,
+    "end": 49883,
+    "exact": "Counterparty exposure limits in hedging transactions are to be calculated in accordance with Chapter 49 of the Iowa Insurance Regulations."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}
