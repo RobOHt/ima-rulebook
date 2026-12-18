@@ -1,0 +1,63 @@
+{
+ "cacheKey": "ac39c46d3a0629b77fbe65f1eed48344a16fb0fde6918c3e4557a2f465f0c645",
+ "model": "claude-sonnet-5-5",
+ "label": "GL-16/claude-sonnet-5-5.v3",
+ "systemSha256": "61dbf8fcd4ea9290b024a0f802b3113d8070bb5d0aa3a439fb0cfb25f77ce383",
+ "promptSha256": "86145d31ddab63c9c4d7af37c845b259576f13a5dd235930c77e7a485c3f8966",
+ "schemaSha256": "3c83be9121f5615935e34e5b234f141e7554850f0ec255683f47f07183983b1d",
+ "createdAt": "2026-12-18T14:09:38.193Z",
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Amendment No. 2 to the Second Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP",
+   "datedAsOf": "2024-08-01",
+   "effectiveFrom": "2024-08-01",
+   "effectiveQuote": "is entered into on this 1st day of August 2024 and effective as of August 1, 2024",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "AMENDS_LISTED",
+   "guidelineEffectQuote": "Except as specifically amended herein, the Agreement shall remain in full force and effect and is hereby ratified and confirmed.",
+   "priorInstruments": "Second Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP dated January 7, 2021, as amended December 15, 2022"
+  },
+  "rules": [
+   {
+    "title": "Investment Cap on portfolio relative to GLRE Surplus",
+    "kind": "BUCKET",
+    "accountScope": "Partnership",
+    "subject": "ALL_INVESTMENTS",
+    "subjects": [],
+    "subjectDetail": "Additional Investment Ratio: Investment Cap of 0.70 multiplied by GLRE Surplus, divided by the sum of the Capital Accounts of Greenlight Re and GRIL",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "GLRE Surplus",
+    "cmp": "LTE",
+    "value": "0.70",
+    "unit": "MULTIPLE",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "UNSTATED",
+    "quote": "means a ratio where (x) the numerator is the product of (a) 0.70 (the “Investment Cap”) multiplied by (b) the GLRE Surplus, and (y) the denominator is the sum of the Capital Account of each of Greenlight Re and GRIL.",
+    "thresholdQuote": "(a) 0.70 (the “Investment Cap”)",
+    "ambiguity": "The text defines a ratio with an Investment Cap of 0.70 times GLRE Surplus; the operative limit on the portfolio is in the Partnership Agreement and is not restated here."
+   }
+  ],
+  "provisions": []
+ },
+ "costUsd": 0.024003399999999998,
+ "durationMs": 9090,
+ "inputTokens": 13654,
+ "outputTokens": 1357
+}

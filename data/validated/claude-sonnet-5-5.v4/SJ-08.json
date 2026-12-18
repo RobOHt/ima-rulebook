@@ -1,0 +1,20 @@
+{
+ "docId": "SJ-08",
+ "kind": "AMENDMENT",
+ "title": "AMENDMENT TO INVESTMENT MANAGEMENT AGREEMENT",
+ "datedAsOf": "2025-07-14",
+ "effectiveFrom": "2025-07-14",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "SJ-08",
+  "start": 4027,
+  "end": 4053,
+  "exact": "Dated as of: July 14, 2025"
+ },
+ "guidelineEffect": "NO_GUIDELINE_CHANGE",
+ "priorInstruments": "Investment Management Agreement between Fairholme and the Client (Section 8(a) liability provision amended)",
+ "rules": [],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

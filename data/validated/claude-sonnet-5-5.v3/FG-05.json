@@ -1,0 +1,283 @@
+{
+ "docId": "FG-05",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Third Amended and Restated Investment Management Agreement",
+ "datedAsOf": "2024-10-01",
+ "effectiveFrom": "2024-10-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "FG-05",
+  "start": 223,
+  "end": 319,
+  "exact": "dated as of October 1, 2024 and effective as of October 1, 2024 (the “Third A&R Effective Date”)"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Second Amended and Restated Investment Management Agreement dated June 1, 2020 (and earlier A&R IMA of Dec 31, 2019 and IMA of Nov 30, 2017)",
+ "rules": [
+  {
+   "docId": "FG-05",
+   "key": "ELIGIBILITY/ALLOW_ONLY",
+   "accountScope": null,
+   "title": "Compliance with Iowa Code 511.8",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "ALLOW_ONLY",
+    "subjects": [
+     "OTHER"
+    ],
+    "subjectDetail": "Investments permitted by Section 511.8 of the Iowa Code"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 41569,
+    "end": 41699,
+    "exact": "The Investment Manager shall ensure that all investments made on behalf of the Company comply with Section 511.8 of the Iowa Code."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-05",
+   "key": "QUALITATIVE/no-purchase-above-market-value",
+   "accountScope": null,
+   "title": "No purchase above market value",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Investments may not be purchased at prices above market value."
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "FG-05",
+    "start": 42282,
+    "end": 42344,
+    "exact": "Investments may not be purchased at prices above market value."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-05",
+   "key": "CONCENTRATION/SECTOR/MAX",
+   "accountScope": null,
+   "title": "Barclays Sector Class 2 limit",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SECTOR",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "ADMITTED_ASSETS",
+    "denominatorDetail": "net admitted assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "50",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 42439,
+    "end": 42513,
+    "exact": "Barclays Sector Class 2 or Level 2 – limited to 50% of net admitted assets"
+   },
+   "thresholdSpan": {
+    "docId": "FG-05",
+    "start": 42476,
+    "end": 42490,
+    "exact": "limited to 50%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "FG-05",
+   "key": "CONCENTRATION/SECTOR/MAX#2",
+   "accountScope": null,
+   "title": "Barclays Sector Class 3 limit",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SECTOR",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "ADMITTED_ASSETS",
+    "denominatorDetail": "net admitted assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 42589,
+    "end": 42663,
+    "exact": "Barclays Sector Class 3 or Level 3 – limited to 15% of net admitted assets"
+   },
+   "thresholdSpan": {
+    "docId": "FG-05",
+    "start": 42626,
+    "end": 42640,
+    "exact": "limited to 15%"
+   },
+   "flags": [
+    "DUPLICATE_KEY"
+   ]
+  },
+  {
+   "docId": "FG-05",
+   "key": "AVERAGE_QUALITY",
+   "accountScope": null,
+   "title": "Portfolio quality A3/A-",
+   "spec": {
+    "kind": "AVERAGE_QUALITY",
+    "minimum": "A-",
+    "method": "UNSTATED",
+    "policy": {
+     "combine": "UNSTATED",
+     "unrated": "UNSTATED"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 42881,
+    "end": 43054,
+    "exact": "The quality of the consolidated portfolio within each legal entity should be at or above A3 or A-, based on rating agency ratings or an equivalent SVO rating if appropriate."
+   },
+   "thresholdSpan": {
+    "docId": "FG-05",
+    "start": 42958,
+    "end": 42978,
+    "exact": "at or above A3 or A-"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "FG-05",
+   "key": "ELIGIBILITY/PROHIBIT/OTHER:securities-lending-repurchase-reverse-repurchase",
+   "accountScope": null,
+   "title": "Prior approval: securities lending, repo, reverse repo, dollar rolls",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "OTHER"
+    ],
+    "subjectDetail": "Securities lending, repurchase, reverse repurchase, and dollar roll transactions"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 43157,
+    "end": 43374,
+    "exact": "the following types of investment shall require prior written approval from the Company: i. Securities lending, repurchase, reverse repurchase, and dollar roll transactions (as contemplated by Iowa Code §511.8 Sec 14)"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-05",
+   "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES",
+   "accountScope": null,
+   "title": "Prior approval: derivative transactions",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "DERIVATIVES"
+    ],
+    "subjectDetail": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 43157,
+    "end": 43447,
+    "exact": "the following types of investment shall require prior written approval from the Company: i. Securities lending, repurchase, reverse repurchase, and dollar roll transactions (as contemplated by Iowa Code §511.8 Sec 14) ii. Derivative transactions (as contemplated by Iowa Code §511.8 Sec 16)"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-05",
+   "key": "ELIGIBILITY/PROHIBIT/OTHER:additional-investments-not-explicitly-authorized",
+   "accountScope": null,
+   "title": "Prior approval: additional investments not authorized under Iowa Code",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "OTHER"
+    ],
+    "subjectDetail": "Additional investments not explicitly authorized under the Iowa Code"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 43157,
+    "end": 43566,
+    "exact": "the following types of investment shall require prior written approval from the Company: i. Securities lending, repurchase, reverse repurchase, and dollar roll transactions (as contemplated by Iowa Code §511.8 Sec 14) ii. Derivative transactions (as contemplated by Iowa Code §511.8 Sec 16) iii. Additional investments not explicitly authorized under the Iowa Code (as contemplated by Iowa Code §511.8 Sec 20)"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "FG-05",
+   "key": "QUALITATIVE/derivatives-under-derivative-use-plan",
+   "accountScope": null,
+   "title": "Derivatives under derivative use plan",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Derivative transactions must be permitted by the Investment Guidelines and accord with the Company's board-adopted derivative use plan."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "FG-05",
+    "start": 25868,
+    "end": 26026,
+    "exact": "as are permitted pursuant to the Investment Guidelines and in accordance with the Company’s derivative use plan as adopted by the Company’s Board of Directors"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Manager must promptly give written notice of any matter likely to result in breach.",
+   "span": {
+    "docId": "FG-05",
+    "start": 18939,
+    "end": 19134,
+    "exact": "The Investment Manager will provide written notice to the Company promptly if the Investment Manager identifies any matter that is or is reasonably likely to result in a breach of this Agreement."
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Guidelines may be amended or supplemented by written agreement of Company and Manager.",
+   "span": {
+    "docId": "FG-05",
+    "start": 3799,
+    "end": 3912,
+    "exact": "as amended or supplemented from time to time by an agreement in writing of the Company and the Investment Manager"
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": [
+  "PROVISION_QUOTE_NOT_FOUND:PASSIVE_BREACH_EXCLUSION"
+ ]
+}

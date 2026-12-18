@@ -37,7 +37,7 @@ async function main(): Promise<void> {
       model: { type: "string", default: "claude-sonnet-5-5" },
       docs: { type: "string" },
       concurrency: { type: "string", default: "4" },
-      prompt: { type: "string", default: "v2" },
+      prompt: { type: "string", default: "v4" },
     },
   });
   const model = values.model;

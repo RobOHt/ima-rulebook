@@ -1,0 +1,683 @@
+{
+ "docId": "GL-17",
+ "kind": "REFILING",
+ "title": "SOLASGLAS INVESTMENTS, LP Second Amended and Restated Exempted Limited Partnership Agreement (refiled)",
+ "datedAsOf": "2021-01-07",
+ "effectiveFrom": "2021-01-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "GL-17",
+  "start": 192,
+  "end": 246,
+  "exact": "Dated January 7, 2021, effective as of January 1, 2021"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Initial Agreement (Aug 17, 2018), A&R Agreement (Sep 1, 2018), Amendment No. 1 and letter agreements of 2019-2020",
+ "rules": [
+  {
+   "docId": "GL-17",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "GRE Composition minimum 80% in public/OECD/cash/gold",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "debt or equity securities (including swaps) of publicly traded companies and OECD high income governments, cash, cash equivalents and gold",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "assets in its Investment Portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "80",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-17",
+    "start": 179148,
+    "end": 179498,
+    "exact": "At least 80% of the assets in its Investment Portfolio (as defined in the Limited Partnership Agreement) will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of the Organization of Economic Co-operation and Development high income countries, cash, cash equivalents and gold."
+   },
+   "thresholdSpan": {
+    "docId": "GL-17",
+    "start": 179148,
+    "end": 179160,
+    "exact": "At least 80%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "GRE Private equity max 10% of surplus",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "PRIVATE_OR_RESTRICTED",
+    "subjectDetail": "private equity securities",
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "Greenlight Re Surplus",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-17",
+    "start": 179499,
+    "end": 179633,
+    "exact": "No more than 10% of Greenlight Re Surplus (as defined in the Limited Partnership Agreement) will be held in private equity securities."
+   },
+   "thresholdSpan": {
+    "docId": "GL-17",
+    "start": 179499,
+    "end": 179515,
+    "exact": "No more than 10%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "GRE Single investment max 10% of surplus",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SINGLE_INVESTMENT",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY",
+     "COMMODITIES"
+    ],
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "Greenlight Re Surplus",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-17",
+    "start": 179666,
+    "end": 179855,
+    "exact": "Other than cash, cash equivalents and United States government obligations and gold, no single investment in its Investment Portfolio will constitute more than 10% of Greenlight Re Surplus."
+   },
+   "thresholdSpan": {
+    "docId": "GL-17",
+    "start": 179816,
+    "end": 179829,
+    "exact": "more than 10%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "GL-17",
+   "key": "LEVERAGE/LONG_EXPOSURE/MAX@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "GRE Leverage cap 110% of Investment Portfolio",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "LONG_EXPOSURE",
+    "denominator": "OTHER",
+    "denominatorDetail": "its Investment Portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "110",
+     "unit": "PERCENT"
+    },
+    "window": null
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "GL-17",
+    "start": 180603,
+    "end": 180735,
+    "exact": "In any event, Greenlight Re’s pro rata share of Assets (excluding cash equivalents) may not exceed 110% of its Investment Portfolio."
+   },
+   "thresholdSpan": {
+    "docId": "GL-17",
+    "start": 180702,
+    "end": 180734,
+    "exact": "110% of its Investment Portfolio"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "QUALITATIVE/gre-no-new-long-investments-when-over-investment@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "GRE No new long investments when over Investment Portfolio",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "No new investments to increase net long exposure may be made when Greenlight Re's pro rata share of Assets (excluding cash equivalents) exceeds its Investment Portfolio."
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "GL-17",
+    "start": 180432,
+    "end": 180602,
+    "exact": "No new investments to increase net long exposure shall be made when Greenlight Re’s pro rata share of Assets (excluding cash equivalents) exceed its Investment Portfolio."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "BUCKET/ALL_INVESTMENTS/MAX@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "GRE Hedge exclusion from leverage capped at 10% gross exposure",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "ALL_INVESTMENTS",
+    "subjectDetail": "secondary hedging investments excluded from leverage calculations",
+    "denominator": "OTHER",
+    "denominatorDetail": "gross exposure",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-17",
+    "start": 181180,
+    "end": 181365,
+    "exact": "Such authority is limited such that no more than 10% of gross exposure may be excluded from leverage calculations and may be netted from the primary investment for concentration limits."
+   },
+   "thresholdSpan": {
+    "docId": "GL-17",
+    "start": 181216,
+    "end": 181250,
+    "exact": "no more than 10% of gross exposure"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "QUALITATIVE/gre-liquidity@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "GRE Liquidity",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Assets must be invested so Greenlight Re reasonably expects to meet its liabilities as they become due."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-17",
+    "start": 179869,
+    "end": 180016,
+    "exact": "Assets will be invested in such fashion that Greenlight Re has a reasonable expectation that it can meet any of its liabilities as they become due."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "QUALITATIVE/gre-no-us-trade-or-business-assets",
+   "accountScope": null,
+   "title": "GRE No US trade or business assets",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "General Partner shall use commercially reasonable efforts to avoid activity causing Greenlight Re or GRIL to be engaged in a U.S. trade or business, including assets not qualifying for the Section 864(b)(2) safe harbor or that are United States real property interests."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-17",
+    "start": 83681,
+    "end": 84085,
+    "exact": "the General Partner shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause Greenlight Re or GRIL to be treated as engaged in a U.S. trade or business for U.S. federal income tax purposes, including investing in any asset that (i) does not qualify for the trading safe harbor provided in Section 864(b)(2) of the Code and the Treasury Regulations"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL Composition minimum 80% in public/OECD/cash/gold",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "debt or equity securities (including swaps) of publicly traded companies and OECD high income governments, cash, cash equivalents and gold",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "assets in its Investment Portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "80",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-17",
+    "start": 179148,
+    "end": 179498,
+    "exact": "At least 80% of the assets in its Investment Portfolio (as defined in the Limited Partnership Agreement) will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of the Organization of Economic Co-operation and Development high income countries, cash, cash equivalents and gold."
+   },
+   "thresholdSpan": {
+    "docId": "GL-17",
+    "start": 179148,
+    "end": 179160,
+    "exact": "At least 80%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL Private equity max 10% of surplus",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "PRIVATE_OR_RESTRICTED",
+    "subjectDetail": "private equity securities",
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "GRIL Surplus",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-17",
+    "start": 181822,
+    "end": 181947,
+    "exact": "No more than 10% of GRIL Surplus (as defined in the Limited Partnership Agreement) will be held in private equity securities."
+   },
+   "thresholdSpan": {
+    "docId": "GL-17",
+    "start": 181822,
+    "end": 181838,
+    "exact": "No more than 10%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL Single investment max 10% of surplus",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SINGLE_INVESTMENT",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "GRIL Surplus",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10.0",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-17",
+    "start": 181980,
+    "end": 182158,
+    "exact": "Other than cash or cash equivalents and United States government obligations, (1) no single investment in its Investment Portfolio will constitute more than 10.0% of GRIL Surplus"
+   },
+   "thresholdSpan": {
+    "docId": "GL-17",
+    "start": 182127,
+    "end": 182142,
+    "exact": "more than 10.0%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "TOP_N/SINGLE_INVESTMENT/10@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL Top 10 investments max 50% of surplus",
+   "spec": {
+    "kind": "TOP_N_CONCENTRATION",
+    "groupBy": "SINGLE_INVESTMENT",
+    "n": 10,
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "GRIL Surplus",
+    "limit": {
+     "cmp": "LTE",
+     "value": "50",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-17",
+    "start": 182160,
+    "end": 182244,
+    "exact": "(2) the 10 largest investments shall not constitute greater than 50% of GRIL Surplus"
+   },
+   "thresholdSpan": {
+    "docId": "GL-17",
+    "start": 182212,
+    "end": 182228,
+    "exact": "greater than 50%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "MIN_DISTINCT/ISSUE@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL Minimum 50 public securities",
+   "spec": {
+    "kind": "MIN_DISTINCT",
+    "groupBy": "ISSUE",
+    "limit": {
+     "cmp": "GTE",
+     "value": "50",
+     "unit": "COUNT"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "GL-17",
+    "start": 182250,
+    "end": 182409,
+    "exact": "(3) its Investment Portfolio shall at all times be comprised of a minimum of 50 debt or equity securities of publicly traded companies (or their subsidiaries)."
+   },
+   "thresholdSpan": {
+    "docId": "GL-17",
+    "start": 182316,
+    "end": 182329,
+    "exact": "minimum of 50"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "QUALITATIVE/gril-liquidity@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL Liquidity",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Assets must be invested so GRIL reasonably expects to meet its liabilities as they become due."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-17",
+    "start": 182423,
+    "end": 182561,
+    "exact": "Assets will be invested in such fashion that GRIL has a reasonable expectation that it can meet any of its liabilities as they become due."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL No sale of credit default swaps",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "DERIVATIVES"
+    ],
+    "subjectDetail": "sale of credit default swaps"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-17",
+    "start": 182953,
+    "end": 183000,
+    "exact": "The sale of credit default swaps is prohibited."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "LEVERAGE/LONG_EXPOSURE/MAX@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL Leverage cap 110% of Investment Portfolio",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "LONG_EXPOSURE",
+    "denominator": "OTHER",
+    "denominatorDetail": "its Investment Portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "110",
+     "unit": "PERCENT"
+    },
+    "window": null
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "GL-17",
+    "start": 183175,
+    "end": 183298,
+    "exact": "In any event, GRIL’s pro rata share of Assets (excluding cash equivalents) may not exceed 110% of its Investment Portfolio."
+   },
+   "thresholdSpan": {
+    "docId": "GL-17",
+    "start": 183265,
+    "end": 183297,
+    "exact": "110% of its Investment Portfolio"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "QUALITATIVE/gril-no-new-long-investments-when-over-investmen@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL No new long investments when over Investment Portfolio",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "No new investments to increase net long exposure may be made when GRIL's pro rata share of Assets (excluding cash equivalents) exceeds its Investment Portfolio."
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "GL-17",
+    "start": 183013,
+    "end": 183174,
+    "exact": "No new investments to increase net long exposure shall be made when GRIL’s pro rata share of Assets (excluding cash equivalents) exceed its Investment Portfolio."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-17",
+   "key": "BUCKET/ALL_INVESTMENTS/MAX@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL Hedge exclusion from leverage capped at 10% gross exposure",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "ALL_INVESTMENTS",
+    "subjectDetail": "secondary hedging investments excluded from leverage calculations",
+    "denominator": "OTHER",
+    "denominatorDetail": "gross exposure",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-17",
+    "start": 181180,
+    "end": 181365,
+    "exact": "Such authority is limited such that no more than 10% of gross exposure may be excluded from leverage calculations and may be netted from the primary investment for concentration limits."
+   },
+   "thresholdSpan": {
+    "docId": "GL-17",
+    "start": 181216,
+    "end": 181250,
+    "exact": "no more than 10% of gross exposure"
+   },
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 15,
+   "dayType": "CALENDAR",
+   "anchor": "DISCOVERY",
+   "statement": "A material breach of the Guidelines is cause only if not cured within fifteen days of the earlier of awareness or written notice.",
+   "span": {
+    "docId": "GL-17",
+    "start": 18630,
+    "end": 19032,
+    "exact": "a material breach by the General Partner or the Investment Advisor of the Greenlight Re Guidelines, if such breach is not cured within fifteen days following the earlier of (i) the date that the General Partner or the Investment Advisor becomes aware of such breach and (ii) the date on which the General Partner or the Investment Advisor receives written notification of such breach from Greenlight Re"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "General Partner may effect transactions violating Guidelines only if approved in writing by Greenlight Re or GRIL.",
+   "span": {
+    "docId": "GL-17",
+    "start": 86789,
+    "end": 87047,
+    "exact": "The General Partner shall not, except as otherwise approved by Greenlight Re or GRIL in writing, effect any investment transactions which would cause the Assets included in a Limited Partner’s Investment Portfolio to violate such Limited Partner’s Guidelines"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "GRE Hedge exclusion from leverage capped at 10% gross exposure",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Excluding secondary hedging investments from leverage requires approval of the client's CFO.",
+   "span": {
+    "docId": "GL-17",
+    "start": 181079,
+    "end": 181178,
+    "exact": "provided that the Investment Advisor receives approval from Greenlight Re’s Chief Financial Officer"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "GRIL Hedge exclusion from leverage capped at 10% gross exposure",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Excluding secondary hedging investments from leverage requires approval of GRIL's CFO.",
+   "span": {
+    "docId": "GL-17",
+    "start": 183843,
+    "end": 183933,
+    "exact": "provided that the Investment Advisor receives approval from GRIL’s Chief Financial Officer"
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Guidelines apply only to Assets included in each Limited Partner's Investment Portfolio.",
+   "span": {
+    "docId": "GL-17",
+    "start": 86561,
+    "end": 86678,
+    "exact": "the Greenlight Re Guidelines do not apply to any Assets that are not included in Greenlight Re’s Investment Portfolio"
+   }
+  }
+ ],
+ "disqualified": [
+  {
+   "title": "GRE Investment Portfolio cap of 0.5x surplus",
+   "kind": "BUCKET",
+   "reason": "NUMBER_NOT_IN_QUOTE",
+   "detail": "value 0.5 not in quoted words",
+   "candidate": {
+    "title": "GRE Investment Portfolio cap of 0.5x surplus",
+    "kind": "BUCKET",
+    "accountScope": "Greenlight Re",
+    "subject": "ALL_INVESTMENTS",
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "Greenlight Re Surplus multiplied by the Investment Cap",
+    "cmp": "LTE",
+    "value": "0.5",
+    "unit": "MULTIPLE",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "CONTINUOUS",
+    "quote": "The Investment Portfolio of each Partner will not exceed the product of (a) such Partner’s surplus (Greenlight Re Surplus or GRIL Surplus, as the case may be) multiplied by (b) the Investment Cap",
+    "thresholdQuote": "“Investment Cap”) multiplied by (b) the GLRE Surplus",
+    "ambiguity": "Investment Cap of 0.50 defined in Additional Investment Ratio, which uses GLRE Surplus."
+   }
+  },
+  {
+   "title": "GRIL Investment Portfolio cap of 0.5x surplus",
+   "kind": "BUCKET",
+   "reason": "NUMBER_NOT_IN_QUOTE",
+   "detail": "value 0.5 not in quoted words",
+   "candidate": {
+    "title": "GRIL Investment Portfolio cap of 0.5x surplus",
+    "kind": "BUCKET",
+    "accountScope": "GRIL",
+    "subject": "ALL_INVESTMENTS",
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "GRIL Surplus multiplied by the Investment Cap",
+    "cmp": "LTE",
+    "value": "0.5",
+    "unit": "MULTIPLE",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "CONTINUOUS",
+    "quote": "The Investment Portfolio of each Partner will not exceed the product of (a) such Partner’s surplus (Greenlight Re Surplus or GRIL Surplus, as the case may be) multiplied by (b) the Investment Cap",
+    "thresholdQuote": "“Investment Cap”) multiplied by (b) the GLRE Surplus",
+    "ambiguity": "Investment Cap of 0.50 defined in Additional Investment Ratio, which uses GLRE Surplus."
+   }
+  }
+ ],
+ "flags": []
+}

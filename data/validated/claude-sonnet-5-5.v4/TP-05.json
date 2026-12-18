@@ -1,0 +1,261 @@
+{
+ "docId": "TP-05",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Third Amended and Restated Exempted Limited Partnership Agreement of Third Point Enhanced LP",
+ "datedAsOf": "2020-08-06",
+ "effectiveFrom": "2020-08-06",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "TP-05",
+  "start": 4155,
+  "end": 4247,
+  "exact": "is executed and delivered as a deed on August 6, 2020 and effective as of the Effective Date"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Second Amended and Restated Agreement (and the earlier Original and First Amended and Restated Agreements)",
+ "rules": [
+  {
+   "docId": "TP-05",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN",
+   "accountScope": null,
+   "title": "Composition of Investments minimum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "debt or equity securities (including swaps) of publicly traded companies and OECD high income governments, asset-backed securities, cash, cash equivalents, gold and other precious metals",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "the investment portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "60",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-05",
+    "start": 169620,
+    "end": 169993,
+    "exact": "Composition of Investments: At least 60% of the investment portfolio shall be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals."
+   },
+   "thresholdSpan": {
+    "docId": "TP-05",
+    "start": 169648,
+    "end": 169660,
+    "exact": "At least 60%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-05",
+   "key": "CONCENTRATION/ISSUER/MAX",
+   "accountScope": null,
+   "title": "Concentration of Investments by issuer",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "the investment portfolio’s Net Assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-05",
+    "start": 169995,
+    "end": 170275,
+    "exact": "Concentration of Investments: Other than cash, cash equivalents and United States government obligations, the Partnership’s total exposure to any one issuer or entity shall constitute no more than 15% (multiplied by the “leverage factor”) of the investment portfolio’s Net Assets."
+   },
+   "thresholdSpan": {
+    "docId": "TP-05",
+    "start": 170179,
+    "end": 170233,
+    "exact": "no more than 15% (multiplied by the “leverage factor”)"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "TP-05",
+   "key": "LEVERAGE/NET_EXPOSURE/WITHIN_10/MAX",
+   "accountScope": null,
+   "title": "Net Exposure Limit",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "NET_EXPOSURE",
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "net asset value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "2",
+     "unit": "MULTIPLE"
+    },
+    "window": {
+     "maxDays": 10,
+     "outOfDays": 30,
+     "dayType": "TRADING"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "TP-05",
+    "start": 170706,
+    "end": 170880,
+    "exact": "Net Exposure Limits: The net position (long positions less short positions) may not exceed 2 times net asset value for more than 10 trading days in any 30-trading day period."
+   },
+   "thresholdSpan": {
+    "docId": "TP-05",
+    "start": 170797,
+    "end": 170820,
+    "exact": "2 times net asset value"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-05",
+   "key": "QUALITATIVE/leverage-factor-floor-tied-to-third-point-ultra-",
+   "accountScope": null,
+   "title": "Leverage factor floor tied to Third Point Ultra Master Fund",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "For liquid securities the leverage factor may not be decreased below the target, and in no event lower than the leverage factor of Third Point Ultra Master Fund L.P., without Investment Committee prior written consent; increasing above targets also needs that consent."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-05",
+    "start": 168636,
+    "end": 169024,
+    "exact": "(i) may increase the leverage factor above such aforementioned targets with the prior written consent of the Investment Committee; and (ii) with respect to liquid securities, may decrease the leverage factor below such aforementioned target but in no event lower than the leverage factor of Third Point Ultra Master Fund L.P. without the prior written consent of the Investment Committee."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-05",
+   "key": "QUALITATIVE/pari-passu-with-offshore-master-fund",
+   "accountScope": null,
+   "title": "Pari passu with Offshore Master Fund",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "The Partnership shall generally acquire and dispose of investments pari passu with the Offshore Master Fund, with additional leverage."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-05",
+    "start": 167977,
+    "end": 168183,
+    "exact": "the Partnership shall generally acquire and dispose of investments on a pari passu basis with the Offshore Master Fund, however with increased exposure to investments through the use of additional leverage."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-05",
+   "key": "QUALITATIVE/non-parallel-investment-approval",
+   "accountScope": null,
+   "title": "Non-Parallel Investment approval",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Investments not fitting the Offshore Master Fund liquidity profile may be made only after Investment Committee approval."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-05",
+    "start": 169283,
+    "end": 169510,
+    "exact": "the General Partner shall have the ability to request that the Investment Committee approve any Non-Parallel Investment, and upon such approval, shall have the authority to make such Non-Parallel Investment for the Partnership."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-05",
+   "key": "QUALITATIVE/avoid-u-s-trade-or-business-and-usrpi",
+   "accountScope": null,
+   "title": "Avoid U.S. trade or business and USRPI",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "General Partner shall use commercially reasonable efforts to avoid activity causing TP Re Bermuda to be engaged in a U.S. trade or business, including assets outside the trading safe harbor or U.S. real property interests."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-05",
+    "start": 96006,
+    "end": 96511,
+    "exact": "the General Partner shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause TP Re Bermuda to be treated as engaged in a U.S. trade or business for U.S. federal income tax purposes, including investing in any asset that (i) does not qualify for the trading safe harbor provided in Section 864(b)(2) of the Code and the Treasury Regulations; or (ii) would be considered a United States real property interest for purposes of Section 897 of the Code."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 7,
+   "dayType": "CALENDAR",
+   "anchor": "DISCOVERY",
+   "statement": "On learning of non-compliance, the General Partner must use commercially reasonable efforts to cure by the first month-end at least 7 days after becoming aware, without breaching the agreement meanwhile.",
+   "span": {
+    "docId": "TP-05",
+    "start": 99026,
+    "end": 99220,
+    "exact": "no later than the first month-end date of a calendar month falling at least 7 days after the date that the General Partner becomes aware that the Partnership is not compliant with the Guidelines"
+   }
+  },
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Company senior management may permit variations from the Guidelines in exigent circumstances upon written request of the Investment Manager.",
+   "span": {
+    "docId": "TP-05",
+    "start": 98192,
+    "end": 98348,
+    "exact": "upon written request of the Investment Manager, the senior management of the Company may, in exigent circumstances, permit any variation from the Guidelines"
+   }
+  },
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": "DISCOVERY",
+   "statement": "General Partner must use commercially reasonable efforts to notify the Company of actual or reasonably likely Guidelines violations.",
+   "span": {
+    "docId": "TP-05",
+    "start": 98350,
+    "end": 98537,
+    "exact": "The General Partner shall use commercially reasonable efforts to notify the Company when it has actual knowledge of a violation or a reasonable likelihood of a violation of the Guidelines"
+   }
+  },
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "Concentration of Investments by issuer",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "If the issuer limit is exceeded, the General Partner must promptly notify the Investment Committee in writing and lower concentration if requested.",
+   "span": {
+    "docId": "TP-05",
+    "start": 170381,
+    "end": 170653,
+    "exact": "the General Partner shall promptly notify the Investment Committee in writing and if the Investment Committee requests that such concentration be lowered, the General Partner shall use commercially reasonable efforts to lower concentration at the earliest practicable time"
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

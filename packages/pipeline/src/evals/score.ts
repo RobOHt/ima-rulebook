@@ -233,7 +233,7 @@ const median = (xs: number[]): number => {
 };
 
 function main(): void {
-  const { values } = parseArgs({ options: { run: { type: "string", default: "claude-sonnet-5-5.v2" }, docs: { type: "string" } } });
+  const { values } = parseArgs({ options: { run: { type: "string", default: "claude-sonnet-5-5.v4" }, docs: { type: "string" } } });
   const model = values.run; // a run id: <model>.<prompt version>
   const only = values.docs === undefined ? null : new Set(values.docs.split(","));
   const ingested = JSON.parse(readFileSync(join(ROOT, "data/documents.json"), "utf8")) as IngestedDocument[];

@@ -1,0 +1,367 @@
+{
+ "docId": "GL-03",
+ "kind": "BASE",
+ "title": "AGREEMENT by and among Greenlight Reinsurance, Ltd., Greenlight Capital Re, Ltd. (for limited purposes) and DME Advisors, LP",
+ "datedAsOf": "2008-01-01",
+ "effectiveFrom": "2008-01-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "GL-03",
+  "start": 2201,
+  "end": 2259,
+  "exact": "THIS AGREEMENT is made as of this 1st day of January, 2008"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Supersedes all prior agreements between the parties relating to the subject matter",
+ "rules": [
+  {
+   "docId": "GL-03",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN",
+   "accountScope": null,
+   "title": "Publicly traded OECD securities and cash minimum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and governments of OECD high income countries, and cash, cash equivalents or US government obligations",
+    "denominator": "OTHER",
+    "denominatorDetail": "assets in the investment portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "80",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-03",
+    "start": 94803,
+    "end": 95120,
+    "exact": "At least 80% of the assets in the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies and governments of OECD (the Organization of Economic Co-operation and Development) high income countries and cash, cash equivalents or United States government obligations."
+   },
+   "thresholdSpan": {
+    "docId": "GL-03",
+    "start": 94803,
+    "end": 94815,
+    "exact": "At least 80%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-03",
+   "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX",
+   "accountScope": null,
+   "title": "Private equity securities cap",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "PRIVATE_OR_RESTRICTED",
+    "subjectDetail": "private equity securities",
+    "denominator": "OTHER",
+    "denominatorDetail": "assets in the investment portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-03",
+    "start": 95121,
+    "end": 95222,
+    "exact": "No more than 10% of the assets in the investment portfolio will be held in private equity securities."
+   },
+   "thresholdSpan": {
+    "docId": "GL-03",
+    "start": 95121,
+    "end": 95137,
+    "exact": "No more than 10%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-03",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/MAX",
+   "accountScope": null,
+   "title": "Single investment concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SINGLE_INVESTMENT",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "OTHER",
+    "denominatorDetail": "the portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "20",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-03",
+    "start": 95258,
+    "end": 95432,
+    "exact": "Other than cash or cash equivalents and United States government obligations, no single investment in the investment portfolio will constitute more than 20% of the portfolio."
+   },
+   "thresholdSpan": {
+    "docId": "GL-03",
+    "start": 95401,
+    "end": 95414,
+    "exact": "more than 20%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-03",
+   "key": "QUALITATIVE/liquidity-requirement",
+   "accountScope": null,
+   "title": "Liquidity requirement",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Assets must be invested so Greenlight Re has a reasonable expectation it can meet its liabilities as they become due."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-03",
+    "start": 95449,
+    "end": 95596,
+    "exact": "Assets will be invested in such fashion that Greenlight Re has a reasonable expectation that it can meet any of its liabilities as they become due."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-03",
+   "key": "LEVERAGE/BORROWINGS/MAX",
+   "accountScope": null,
+   "title": "Borrowings limit for extended periods",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "BORROWINGS",
+    "denominator": "OTHER",
+    "denominatorDetail": "investment portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "5",
+     "unit": "PERCENT"
+    },
+    "window": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-03",
+    "start": 95980,
+    "end": 96126,
+    "exact": "The investment portfolio may not employ greater than 5% indebtedness for borrowed money, including net margin balances, for extended time periods."
+   },
+   "thresholdSpan": {
+    "docId": "GL-03",
+    "start": 96020,
+    "end": 96035,
+    "exact": "greater than 5%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "GL-03",
+   "key": "LEVERAGE/BORROWINGS/WITHIN_30/MAX",
+   "accountScope": null,
+   "title": "Short-term net margin leverage",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "BORROWINGS",
+    "denominator": "UNSTATED",
+    "denominatorDetail": null,
+    "limit": {
+     "cmp": "LTE",
+     "value": "20",
+     "unit": "PERCENT"
+    },
+    "window": {
+     "maxDays": 30,
+     "outOfDays": 30,
+     "dayType": "UNSTATED"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-03",
+    "start": 96127,
+    "end": 96253,
+    "exact": "DME may use, in the normal course of business, an aggregate of up to 20% net margin leverage for periods of less than 30 days."
+   },
+   "thresholdSpan": {
+    "docId": "GL-03",
+    "start": 96190,
+    "end": 96199,
+    "exact": "up to 20%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-03",
+   "key": "QUALITATIVE/avoid-us-trade-or-business-activities",
+   "accountScope": null,
+   "title": "Avoid US trade or business activities",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "DME must use commercially reasonable efforts to avoid activities causing a US trade or business, including assets not qualifying for the Section 864(b)(2) safe harbor."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-03",
+    "start": 45176,
+    "end": 45579,
+    "exact": "DME shall use commercially reasonable efforts to avoid engaging in any activity or taking any action that would cause Greenlight Re to be treated as engaged in a U.S. trade or business for U.S. federal income tax purposes, including investing in any asset that (i) does not qualify for the trading safe harbor provided in Section 864(b)(2) of the Code and the Treasury Regulations promulgated thereunder"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-03",
+   "key": "QUALITATIVE/avoid-us-real-property-interests",
+   "accountScope": null,
+   "title": "Avoid US real property interests",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "DME must use commercially reasonable efforts to avoid investing in assets that would be United States real property interests under Section 897."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-03",
+    "start": 45581,
+    "end": 45687,
+    "exact": "or (ii) would be considered a United States real property interest for purposes of Section 897 of the Code"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-03",
+   "key": "QUALITATIVE/investments-inconsistent-with-guidelines-prohibi",
+   "accountScope": null,
+   "title": "Investments inconsistent with Guidelines prohibited without approval",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "DME may not effect transactions inconsistent with the Guidelines or other written investment restrictions imposed by regulation or the Board, unless Greenlight Re approves in writing."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-03",
+    "start": 45790,
+    "end": 46164,
+    "exact": "DME shall not, except as otherwise approved by Greenlight Re in writing, effect any investment transactions for the accounts of the venture and it Participants which are inconsistent with the Guidelines or other investment restrictions from time to time imposed by regulation or adopted by the Board, or as set forth in any other written statement of investment restrictions"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-03",
+   "key": "QUALITATIVE/no-investment-in-designated-security-if-greenlig",
+   "accountScope": null,
+   "title": "No investment in Designated Security if Greenlight Re is Excluded Participant",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "If DME deems Greenlight Re an Excluded Participant for a Designated Security, no investment in it may be made for any Participant."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-03",
+    "start": 28267,
+    "end": 28488,
+    "exact": "if DME deems that Greenlight Re is an Excluded Participant with respect to any Designated Security, then no investment in such Designated Security shall be made on behalf of any Participant in connection with the venture."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-03",
+   "key": "ELIGIBILITY/PROHIBIT/OTHER:assets-purchased-from-or-sold-to-dme-or-managed-",
+   "accountScope": null,
+   "title": "Purchases from or sales to DME or Managed Accounts need Board consent",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "OTHER"
+    ],
+    "subjectDetail": "Assets purchased from or sold to DME or Managed Accounts DME or an Affiliate advises or beneficially owns, without prior written Board consent"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-03",
+    "start": 52398,
+    "end": 52681,
+    "exact": "DME shall not, without the prior written consent of the Board, purchase pursuant to this Agreement any Asset from, or sell pursuant to this Agreement any Asset to, DME or any Managed Account which DME or an Affiliate is the investment advisor to or is otherwise a beneficial owner of"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 15,
+   "dayType": "CALENDAR",
+   "anchor": "DISCOVERY",
+   "statement": "Breaches of the Guidelines by DME must be cured within 15 days of the earlier of DME becoming aware or receiving written notice, otherwise DME is liable.",
+   "span": {
+    "docId": "GL-03",
+    "start": 56043,
+    "end": 56328,
+    "exact": "for breaches of the Guidelines by DME which are not cured within 15 days of the earlier of (x) the date on which DME becomes aware of such breach, and (y) the date on which DME receives a written notice of such breach from a Participant or an authorized representative of a Participant"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Guidelines are amended by the Board and must be provided in writing to DME.",
+   "span": {
+    "docId": "GL-03",
+    "start": 40941,
+    "end": 41083,
+    "exact": "investment guidelines of Greenlight Re attached hereto as Exhibit A, as amended from time to time by the Board, and provided in writing to DME"
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Investment and trading transactions are accounted for on the trade date.",
+   "span": {
+    "docId": "GL-03",
+    "start": 84523,
+    "end": 84650,
+    "exact": "Except as otherwise reasonably determined by DME, investment and trading transactions shall be accounted for on the trade date."
+   }
+  },
+  {
+   "kind": "REPORT",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "DME must monitor positions and provide monthly portfolio reports.",
+   "span": {
+    "docId": "GL-03",
+    "start": 95701,
+    "end": 95964,
+    "exact": "Greenlight Re will require DME to re-evaluate each position in the investment portfolio and to monitor changes in intrinsic value and trading value and provide monthly reports on the investment portfolio to Greenlight Re as Greenlight Re may reasonably determine."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

@@ -1,0 +1,368 @@
+{
+ "docId": "AT-01",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Amended and Restated Master Sub-Advisory Agreement",
+ "datedAsOf": null,
+ "effectiveFrom": "2014-04-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "AT-01",
+  "start": 190,
+  "end": 219,
+  "exact": "effective as of April 1, 2014"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Master Sub-Advisory Agreement dated as of October 2, 2013 (Original Master Sub-Advisory Agreement)",
+ "rules": [
+  {
+   "docId": "AT-01",
+   "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES",
+   "accountScope": null,
+   "title": "Derivatives require prior written consent",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "DERIVATIVES"
+    ],
+    "subjectDetail": "OTC, exchange-traded and other derivative transactions prohibited absent Investment Manager written consent (unless an Addendum allows)"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "AT-01",
+    "start": 12749,
+    "end": 13079,
+    "exact": "none of the Sub-Advisors shall enter into, whether in the name, and on behalf, of any Company or otherwise, any over-the-counter, exchange-traded and other derivative transactions (including any and all contracts or agreements related thereto) in respect of any Accounts without the prior written consent of the Investment Manager"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "CONCENTRATION/REGION/MAX@aem",
+   "accountScope": "AEM",
+   "title": "AEM region limit",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "REGION",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "SUBSET_OF_ACCOUNT",
+    "denominatorDetail": "Net Asset Value of the assets being managed by AEM on behalf of the Investment Manager (“NAV”)",
+    "limit": {
+     "cmp": "LTE",
+     "value": "50",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71140,
+    "end": 71348,
+    "exact": "Regions: No more than 50% of Net Asset Value of the assets being managed by AEM on behalf of the Investment Manager (“NAV”) in any one region as defined by the JPMorgan Corporate Emerging Market Bond Indices."
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71149,
+    "end": 71165,
+    "exact": "No more than 50%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "CONCENTRATION/COUNTRY/MAX@aem",
+   "accountScope": "AEM",
+   "title": "AEM country limit",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "COUNTRY",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "SUBSET_OF_ACCOUNT",
+    "denominatorDetail": "NAV of assets managed by AEM",
+    "limit": {
+     "cmp": "LTE",
+     "value": "25",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71354,
+    "end": 71408,
+    "exact": "Countries: No more than 25% of NAV in any one country."
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71365,
+    "end": 71381,
+    "exact": "No more than 25%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "CONCENTRATION/SECTOR/MAX@aem",
+   "accountScope": "AEM",
+   "title": "AEM single sector and sovereigns limit",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SECTOR",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "SUBSET_OF_ACCOUNT",
+    "denominatorDetail": "NAV of assets managed by AEM",
+    "limit": {
+     "cmp": "LTE",
+     "value": "25",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71559,
+    "end": 71681,
+    "exact": "Exposure to a single sector (as defined in the JPMorgan Corporate Emerging Market Bond Indices) and sovereigns: 25% of NAV"
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71671,
+    "end": 71681,
+    "exact": "25% of NAV"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "AT-01",
+   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem",
+   "accountScope": "AEM",
+   "title": "AEM financials sector limit",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "SECTOR_FINANCIALS",
+    "subjectDetail": "Financials overall",
+    "denominator": "SUBSET_OF_ACCOUNT",
+    "denominatorDetail": "NAV of assets managed by AEM",
+    "limit": {
+     "cmp": "LTE",
+     "value": "40",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71687,
+    "end": 71783,
+    "exact": "Sector for Financials: 40% of NAV overall, banks: 30% of NAV, and other subsectors: 12.5% of NAV"
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71710,
+    "end": 71728,
+    "exact": "40% of NAV overall"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "BUCKET/OTHER:banks-financials-subsector/MAX@aem",
+   "accountScope": "AEM",
+   "title": "AEM banks subsector limit",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "Banks (financials subsector)",
+    "denominator": "SUBSET_OF_ACCOUNT",
+    "denominatorDetail": "NAV of assets managed by AEM",
+    "limit": {
+     "cmp": "LTE",
+     "value": "30",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71687,
+    "end": 71783,
+    "exact": "Sector for Financials: 40% of NAV overall, banks: 30% of NAV, and other subsectors: 12.5% of NAV"
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71730,
+    "end": 71747,
+    "exact": "banks: 30% of NAV"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "CONCENTRATION/INDUSTRY/MAX@aem",
+   "accountScope": "AEM",
+   "title": "AEM other financials subsector limit",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "INDUSTRY",
+    "universe": "SECTOR_FINANCIALS",
+    "exempt": [],
+    "denominator": "SUBSET_OF_ACCOUNT",
+    "denominatorDetail": "NAV of assets managed by AEM",
+    "limit": {
+     "cmp": "LTE",
+     "value": "12.5",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71687,
+    "end": 71783,
+    "exact": "Sector for Financials: 40% of NAV overall, banks: 30% of NAV, and other subsectors: 12.5% of NAV"
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71753,
+    "end": 71783,
+    "exact": "other subsectors: 12.5% of NAV"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "CONCENTRATION/ISSUER/MAX@aem",
+   "accountScope": "AEM",
+   "title": "AEM issuer concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "SUBSET_OF_ACCOUNT",
+    "denominatorDetail": "NAV of assets managed by AEM",
+    "limit": {
+     "cmp": "LTE",
+     "value": "5",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71789,
+    "end": 71852,
+    "exact": "Issuer Concentration: No more than 5% of NAV in any one issuer."
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71811,
+    "end": 71826,
+    "exact": "No more than 5%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "RATING_FLOOR/FIXED_INCOME@aem",
+   "accountScope": "AEM",
+   "title": "AEM investment grade floor for debt",
+   "spec": {
+    "kind": "RATING_FLOOR",
+    "appliesTo": "FIXED_INCOME",
+    "minimum": "BBB-",
+    "policy": {
+     "combine": "UNSTATED",
+     "unrated": "UNSTATED"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71870,
+    "end": 71981,
+    "exact": "AEM will not invest in debt securities, measured at the time of acquisition, rated lower than Investment Grade."
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71947,
+    "end": 71980,
+    "exact": "rated lower than Investment Grade"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "AEM percentage limits are soft limits measured at time of acquisition based on market value, on an incurrence basis only; AEM may maintain or improve positions afterward.",
+   "span": {
+    "docId": "AT-01",
+    "start": 70638,
+    "end": 70851,
+    "exact": "All percentages set forth below are intended as “soft” limits and shall be measured at the time of acquisition of an asset only, based on market value, and therefore should be measured on an incurrence basis only."
+   }
+  },
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "AEM must seek written consent, to the extent practicable, before transactions not complying with the guidelines; the Investment Manager approves, declines or ratifies.",
+   "span": {
+    "docId": "AT-01",
+    "start": 69494,
+    "end": 69683,
+    "exact": "AEM shall be required to seek the written consent of the Investment Manager, to the extent practicable, prior to executing any transactions that do not comply with the Investment Guidelines"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Guidelines may be amended or waived only by agreement of AEM and the Investment Manager.",
+   "span": {
+    "docId": "AT-01",
+    "start": 69926,
+    "end": 70049,
+    "exact": "The Investment Guidelines set forth herein may be amended or waived only by the agreement of AEM and the Investment Manager"
+   }
+  },
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "AEM need not comply with guidelines during the ramp-up period ending January 31, 2015.",
+   "span": {
+    "docId": "AT-01",
+    "start": 70531,
+    "end": 70637,
+    "exact": "AEM shall not be required to be in compliance with these Investment Guidelines during such ramp-up period."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

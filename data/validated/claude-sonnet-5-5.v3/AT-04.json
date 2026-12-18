@@ -1,0 +1,61 @@
+{
+ "docId": "AT-04",
+ "kind": "AMENDMENT",
+ "title": "Master Sub-Advisory Agreement Addendum Three",
+ "datedAsOf": "2018-06-29",
+ "effectiveFrom": "2018-06-29",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "AT-04",
+  "start": 108,
+  "end": 193,
+  "exact": "This Master Sub-Advisory Agreement Addendum Three is made this 29th day of June, 2018"
+ },
+ "guidelineEffect": "AMENDS_LISTED",
+ "priorInstruments": "Amended and Restated Master Sub-Advisory Agreement effective April 1, 2014 (Schedules 2-1, 2 and 3 amended)",
+ "rules": [
+  {
+   "docId": "AT-04",
+   "key": "QUALITATIVE/hybrid-value-managed-account-guidelines-consiste@hybrid-value-managed-account",
+   "accountScope": "Hybrid Value Managed Account",
+   "title": "Hybrid Value Managed Account guidelines consistent with AA Direct governing documents",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "The investment guidelines for the Hybrid Value Managed Account must be consistent with those in the governing documents of AA Direct."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "AT-04",
+    "start": 16834,
+    "end": 16985,
+    "exact": "The Investment Guidelines related to the Hybrid Value Managed Account shall be consistent with those contained in the governing documents of AA Direct."
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "AT-04",
+   "key": "QUALITATIVE/pro-rata-mirroring-of-hv-fund-investments@hybrid-value-managed-account",
+   "accountScope": "Hybrid Value Managed Account",
+   "title": "Pro rata mirroring of HV Fund investments",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Each investment made by the Accounts in the HV Fund must also be made in the Hybrid Value Managed Account pro rata, based on the capital in the HV Fund and the Hybrid Value Managed Account."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "AT-04",
+    "start": 16999,
+    "end": 17279,
+    "exact": "each investment made by the Accounts in respect of the HV Fund, shall also be made by the Accounts with respect to the Hybrid Value Managed Account on pro rata based on the amount of capital in the HV Fund and the Hybrid Value Managed Account by clients of the Investment Manager."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

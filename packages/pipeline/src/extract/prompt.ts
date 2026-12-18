@@ -2,6 +2,8 @@
 // so changing a word here invalidates exactly the cached answers that depended on it.
 
 import { SYSTEM_PROMPT_V2 } from "./prompt-v2.ts";
+import { SYSTEM_PROMPT_V3 } from "./prompt-v3.ts";
+import { SYSTEM_PROMPT_V4 } from "./prompt-v4.ts";
 
 const SYSTEM_PROMPT_V1 = `You read one instrument from an investment mandate between an investment manager and its client: an investment management or advisory agreement, an amendment, an amended and restated agreement, a side letter, a partnership agreement whose exhibits carry investment guidelines, or a guidelines schedule. You return the document's own facts and every investment restriction it states, in a fixed canonical form, each tied to verbatim quotes from the text. A compliance system will compile your output into rules with effective dates and check them like code, and every quote you give is searched for in the document, so a quote that is not copied exactly disqualifies its rule.
 
@@ -55,7 +57,7 @@ Also return provisions that govern breaches and exceptions: CURE (a period to re
 Be complete: a missed restriction is as costly as a wrong one. Be exact: return only what the text states.`;
 
 
-export const PROMPTS = { v1: SYSTEM_PROMPT_V1, v2: SYSTEM_PROMPT_V2 } as const;
+export const PROMPTS = { v1: SYSTEM_PROMPT_V1, v2: SYSTEM_PROMPT_V2, v3: SYSTEM_PROMPT_V3, v4: SYSTEM_PROMPT_V4 } as const;
 export type PromptVersion = keyof typeof PROMPTS;
 
 export interface PromptInput {
