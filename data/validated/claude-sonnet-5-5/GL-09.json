@@ -1,0 +1,520 @@
+{
+ "docId": "GL-09",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Solasglas Investments, LP Amended and Restated Exempted Limited Partnership Agreement",
+ "datedAsOf": "2018-08-30",
+ "effectiveFrom": "2018-09-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "GL-09",
+  "start": 6052,
+  "end": 6112,
+  "exact": "dated August 30, 2018, and effective as of September 1, 2018"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Restates the prior limited partnership agreement of Solasglas Investments, LP; terminates the Third Amended and Restated Venture Agreement of September 30, 2016 via the Joint Venture Termination Agreement",
+ "rules": [
+  {
+   "docId": "GL-09",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "Greenlight Re composition: minimum public securities, cash, gold",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income governments, cash, cash equivalents and gold",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the assets in its Investment Portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "80",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-09",
+    "start": 177478,
+    "end": 177856,
+    "exact": "Composition of Investments: At least 80% of the assets in its Investment Portfolio (as defined in the Limited Partnership Agreement) will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of the Organization of Economic Co-operation and Development high income countries, cash, cash equivalents and gold."
+   },
+   "thresholdSpan": {
+    "docId": "GL-09",
+    "start": 177506,
+    "end": 177518,
+    "exact": "At least 80%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-09",
+   "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "Greenlight Re private equity maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "PRIVATE_OR_RESTRICTED",
+    "subjectDetail": "private equity securities",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the assets in its Investment Portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-09",
+    "start": 177857,
+    "end": 177958,
+    "exact": "No more than 10% of the assets in its Investment Portfolio will be held in private equity securities."
+   },
+   "thresholdSpan": {
+    "docId": "GL-09",
+    "start": 177857,
+    "end": 177873,
+    "exact": "No more than 10%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-09",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/ALL_INVESTMENTS/MAX@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "Greenlight Re single investment concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SINGLE_INVESTMENT",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY",
+     "OTHER"
+    ],
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the Investment Portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "20",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-09",
+    "start": 177964,
+    "end": 178186,
+    "exact": "Concentration of Investments: Other than cash, cash equivalents and United States government obligations and gold, no single investment in its Investment Portfolio will constitute more than 20% of the Investment Portfolio."
+   },
+   "thresholdSpan": {
+    "docId": "GL-09",
+    "start": 178144,
+    "end": 178157,
+    "exact": "more than 20%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "GL-09",
+   "key": "LEVERAGE/BORROWINGS/MAX@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "Greenlight Re leverage extended periods",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "BORROWINGS",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "Investment Portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    },
+    "window": null
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "GL-09",
+    "start": 178762,
+    "end": 178931,
+    "exact": "Leverage: Greenlight Re’s Investment Portfolio may not employ greater than 15% indebtedness for borrowed money, including net margin balances, for extended time periods."
+   },
+   "thresholdSpan": {
+    "docId": "GL-09",
+    "start": 178824,
+    "end": 178840,
+    "exact": "greater than 15%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-09",
+   "key": "LEVERAGE/BORROWINGS/WITHIN_30/MAX@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "Greenlight Re leverage short periods",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "BORROWINGS",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "Investment Portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "30",
+     "unit": "PERCENT"
+    },
+    "window": {
+     "maxDays": 30,
+     "outOfDays": 30,
+     "dayType": "CALENDAR"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "GL-09",
+    "start": 178932,
+    "end": 179057,
+    "exact": "The Investment Advisor may employ, in the normal course of business, up to 30% indebtedness for periods of less than 30 days."
+   },
+   "thresholdSpan": {
+    "docId": "GL-09",
+    "start": 179001,
+    "end": 179010,
+    "exact": "up to 30%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-09",
+   "key": "QUALITATIVE/greenlight-re-hedge-exclusion-cap@greenlight-re",
+   "accountScope": "Greenlight Re",
+   "title": "Greenlight Re hedge exclusion cap",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Secondary hedging investments may be excluded from leverage only with Greenlight Re CFO approval, and no more than 10% of indebtedness may be so excluded."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-09",
+    "start": 179472,
+    "end": 179615,
+    "exact": "Such authority is limited such that no more than 10% of indebtedness may be excluded from leverage calculations for such secondary investments."
+   },
+   "thresholdSpan": {
+    "docId": "GL-09",
+    "start": 179508,
+    "end": 179524,
+    "exact": "no more than 10%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-09",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL composition: minimum public securities, cash, gold",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income governments, cash, cash equivalents and gold",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the assets in its Investment Portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "80",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-09",
+    "start": 177478,
+    "end": 177856,
+    "exact": "Composition of Investments: At least 80% of the assets in its Investment Portfolio (as defined in the Limited Partnership Agreement) will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of the Organization of Economic Co-operation and Development high income countries, cash, cash equivalents and gold."
+   },
+   "thresholdSpan": {
+    "docId": "GL-09",
+    "start": 177506,
+    "end": 177518,
+    "exact": "At least 80%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-09",
+   "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL private equity maximum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "PRIVATE_OR_RESTRICTED",
+    "subjectDetail": "private equity securities",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the assets in its Investment Portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-09",
+    "start": 177857,
+    "end": 177958,
+    "exact": "No more than 10% of the assets in its Investment Portfolio will be held in private equity securities."
+   },
+   "thresholdSpan": {
+    "docId": "GL-09",
+    "start": 177857,
+    "end": 177873,
+    "exact": "No more than 10%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-09",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/ALL_INVESTMENTS/MAX@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL single investment concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SINGLE_INVESTMENT",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of its Investment Portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "10",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-09",
+    "start": 180182,
+    "end": 180669,
+    "exact": "Concentration of Investments: Other than cash or cash equivalents and United States government obligations, (1) no single investment in its Investment Portfolio will constitute more than 10% of its Investment Portfolio, (2) the 10 largest investments shall not constitute greater than 50% of its total Investment Portfolio, and (3) its Investment Portfolio shall at all times be comprised of a minimum of 50 debt or equity securities of publicly traded companies (or their subsidiaries)."
+   },
+   "thresholdSpan": {
+    "docId": "GL-09",
+    "start": 180359,
+    "end": 180400,
+    "exact": "more than 10% of its Investment Portfolio"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-09",
+   "key": "TOP_N/SINGLE_INVESTMENT/10@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL top 10 concentration",
+   "spec": {
+    "kind": "TOP_N_CONCENTRATION",
+    "groupBy": "SINGLE_INVESTMENT",
+    "n": 10,
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of its total Investment Portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "50",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-09",
+    "start": 180182,
+    "end": 180669,
+    "exact": "Concentration of Investments: Other than cash or cash equivalents and United States government obligations, (1) no single investment in its Investment Portfolio will constitute more than 10% of its Investment Portfolio, (2) the 10 largest investments shall not constitute greater than 50% of its total Investment Portfolio, and (3) its Investment Portfolio shall at all times be comprised of a minimum of 50 debt or equity securities of publicly traded companies (or their subsidiaries)."
+   },
+   "thresholdSpan": {
+    "docId": "GL-09",
+    "start": 180454,
+    "end": 180504,
+    "exact": "greater than 50% of its total Investment Portfolio"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-09",
+   "key": "MIN_DISTINCT/SINGLE_INVESTMENT@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL minimum 50 securities",
+   "spec": {
+    "kind": "MIN_DISTINCT",
+    "groupBy": "SINGLE_INVESTMENT",
+    "limit": {
+     "cmp": "GTE",
+     "value": "50",
+     "unit": "COUNT"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "GL-09",
+    "start": 180182,
+    "end": 180669,
+    "exact": "Concentration of Investments: Other than cash or cash equivalents and United States government obligations, (1) no single investment in its Investment Portfolio will constitute more than 10% of its Investment Portfolio, (2) the 10 largest investments shall not constitute greater than 50% of its total Investment Portfolio, and (3) its Investment Portfolio shall at all times be comprised of a minimum of 50 debt or equity securities of publicly traded companies (or their subsidiaries)."
+   },
+   "thresholdSpan": {
+    "docId": "GL-09",
+    "start": 180574,
+    "end": 180615,
+    "exact": "a minimum of 50 debt or equity securities"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-09",
+   "key": "QUALITATIVE/gril-liquidity@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL liquidity",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Assets must be invested so GRIL has a reasonable expectation of meeting its liabilities as they fall due."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-09",
+    "start": 180675,
+    "end": 180824,
+    "exact": "Liquidity: Assets will be invested in such fashion that GRIL has a reasonable expectation that it can meet any of its liabilities as they become due."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-09",
+   "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL credit default swap sales prohibited",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "DERIVATIVES"
+    ],
+    "subjectDetail": "sale of credit default swaps"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "GL-09",
+    "start": 181200,
+    "end": 181269,
+    "exact": "Credit default swaps: The sale of credit default swaps is prohibited."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "GL-09",
+   "key": "LEVERAGE/BORROWINGS/MAX@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL leverage extended periods",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "BORROWINGS",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "Investment Portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "5",
+     "unit": "PERCENT"
+    },
+    "window": null
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "GL-09",
+    "start": 181275,
+    "end": 181434,
+    "exact": "Leverage: GRIL’s Investment Portfolio may not employ greater than 5% indebtedness for borrowed money, including net margin balances, for extended time periods."
+   },
+   "thresholdSpan": {
+    "docId": "GL-09",
+    "start": 181328,
+    "end": 181343,
+    "exact": "greater than 5%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "GL-09",
+   "key": "LEVERAGE/NET_EXPOSURE/WITHIN_30/MAX@gril",
+   "accountScope": "GRIL",
+   "title": "GRIL leverage short periods",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "NET_EXPOSURE",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "Investment Portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "20",
+     "unit": "PERCENT"
+    },
+    "window": {
+     "maxDays": 30,
+     "outOfDays": 30,
+     "dayType": "CALENDAR"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "GL-09",
+    "start": 181435,
+    "end": 181580,
+    "exact": "The Investment Advisor may use, in the normal course of business, an aggregate of up to 20% net margin leverage for periods of less than 30 days."
+   },
+   "thresholdSpan": {
+    "docId": "GL-09",
+    "start": 181517,
+    "end": 181526,
+    "exact": "up to 20%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "Greenlight Re leverage extended periods",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Excluding secondary hedging investments from leverage calculations requires approval from Greenlight Re's CFO.",
+   "span": {
+    "docId": "GL-09",
+    "start": 179371,
+    "end": 179471,
+    "exact": "provided that the Investment Advisor receives approval from Greenlight Re’s Chief Financial Officer."
+   }
+  },
+  {
+   "kind": "REPORT",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Greenlight Re requires the Investment Advisor to re-evaluate positions and provide monthly portfolio reports.",
+   "span": {
+    "docId": "GL-09",
+    "start": 178474,
+    "end": 178756,
+    "exact": "Greenlight Re will require the Investment Advisor to re-evaluate each position in its Investment Portfolio and to monitor changes in intrinsic value and trading value and provide monthly reports on its Investment Portfolio to Greenlight Re as Greenlight Re may reasonably determine."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

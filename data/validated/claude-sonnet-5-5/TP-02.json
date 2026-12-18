@@ -1,0 +1,192 @@
+{
+ "docId": "TP-02",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Amended and Restated Joint Venture and Investment Management Agreement",
+ "datedAsOf": "2016-06-22",
+ "effectiveFrom": "2016-12-22",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "TP-02",
+  "start": 3669,
+  "end": 3750,
+  "exact": "This Agreement shall be effective as of December 22, 2016 (the “Effective Date”)."
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Joint Venture and Investment Management Agreement dated as of December 22, 2011 (the Original Agreement)",
+ "rules": [
+  {
+   "docId": "TP-02",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN",
+   "accountScope": null,
+   "title": "Minimum publicly traded/liquid composition",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and governments of OECD high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the investment portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "60",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-02",
+    "start": 139948,
+    "end": 140320,
+    "exact": "Composition of Investments: At least 60% of the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co‑operation and Development) high income countries, asset‑backed securities, cash, cash equivalents and gold and other precious metals."
+   },
+   "thresholdSpan": {
+    "docId": "TP-02",
+    "start": 139976,
+    "end": 139988,
+    "exact": "At least 60%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-02",
+   "key": "ELIGIBILITY/PROHIBIT/ILLIQUID_INVESTMENTS+PRIVATE_OR_RESTRICTED",
+   "accountScope": null,
+   "title": "No venture capital or private equity without consent",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "PRIVATE_OR_RESTRICTED",
+     "ILLIQUID_INVESTMENTS"
+    ],
+    "subjectDetail": "Illiquid investments traditionally considered venture capital or private equity, absent prior written consent of the Investment Committee"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-02",
+    "start": 140321,
+    "end": 140545,
+    "exact": "Except with the prior written consent of the Investment Committee, none of the assets in the investment portfolio will be held in illiquid investments traditionally considered “venture capital” or private equity investments."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-02",
+   "key": "ELIGIBILITY/PROHIBIT/INVESTMENT_FUNDS",
+   "accountScope": null,
+   "title": "No third-party managed funds without consent",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "INVESTMENT_FUNDS"
+    ],
+    "subjectDetail": "Third-party managed funds or other investment vehicles, absent Investment Committee consent"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-02",
+    "start": 140546,
+    "end": 140693,
+    "exact": "In addition, no investments in third-party managed funds or other investment vehicles will be made without the consent of the Investment Committee."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-02",
+   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "accountScope": null,
+   "title": "Single issuer concentration 15%",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the portfolio",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-02",
+    "start": 140699,
+    "end": 140912,
+    "exact": "Concentration of Investments: Other than cash, cash equivalents and United States government obligations, no investment in any one issuer in the investment portfolio will constitute more than 15% of the portfolio."
+   },
+   "thresholdSpan": {
+    "docId": "TP-02",
+    "start": 140881,
+    "end": 140911,
+    "exact": "more than 15% of the portfolio"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-02",
+   "key": "QUALITATIVE/liquidity",
+   "accountScope": null,
+   "title": "Liquidity",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Assets must be invested so TP Re reasonably expects it can meet its liabilities as they become due."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-02",
+    "start": 140918,
+    "end": 141068,
+    "exact": "Liquidity: Assets will be invested in such fashion that TP Re has a reasonable expectation that it can meet any of its liabilities as they become due."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "TP-02",
+   "key": "LEVERAGE/NET_EXPOSURE/WITHIN_10/MAX",
+   "accountScope": null,
+   "title": "Net exposure limit",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "NET_EXPOSURE",
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "net asset value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "1.5",
+     "unit": "MULTIPLE"
+    },
+    "window": {
+     "maxDays": 10,
+     "outOfDays": 30,
+     "dayType": "TRADING"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "TP-02",
+    "start": 141161,
+    "end": 141338,
+    "exact": "Net Exposure Limits: The net position (long positions less short positions) may not exceed 1.5 times net asset value for more than ten trading days in any 30-trading day period."
+   },
+   "thresholdSpan": {
+    "docId": "TP-02",
+    "start": 141252,
+    "end": 141277,
+    "exact": "1.5 times net asset value"
+   },
+   "flags": []
+  }
+ ],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

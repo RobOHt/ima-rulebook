@@ -1,0 +1,176 @@
+{
+ "docId": "TP-03",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Amended and Restated Exempted Limited Partnership Agreement of Third Point Enhanced LP",
+ "datedAsOf": "2018-07-31",
+ "effectiveFrom": "2018-08-31",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "TP-03",
+  "start": 4303,
+  "end": 4420,
+  "exact": "is executed and delivered as a deed on July 31, 2018, with effect beginning on August 31, 2018 (the “Effective Date”)"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Restates the exempted limited partnership agreement of Third Point Enhanced LP; also relates to the Amended Bermuda JV Agreement and USA JV agreements being terminated",
+ "rules": [
+  {
+   "docId": "TP-03",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN",
+   "accountScope": null,
+   "title": "Composition of Investments minimum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income country governments, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+    "denominator": "OTHER",
+    "denominatorDetail": "of the investment portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "60",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-03",
+    "start": 180810,
+    "end": 181182,
+    "exact": "Composition of Investments: At least 60% of the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals."
+   },
+   "thresholdSpan": {
+    "docId": "TP-03",
+    "start": 180838,
+    "end": 180850,
+    "exact": "At least 60%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-03",
+   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "accountScope": null,
+   "title": "Single issuer concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "LONG_EXPOSURE",
+    "denominatorDetail": "of the investment portfolio’s total long exposure",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-03",
+    "start": 181184,
+    "end": 181474,
+    "exact": "Concentration of Investments: Other than cash, cash equivalents and United States government obligations, the Partnership’s total exposure to any one issuer or entity will constitute no more than 15% (multiplied by the Exposure Multiplier) of the investment portfolio’s total long exposure."
+   },
+   "thresholdSpan": {
+    "docId": "TP-03",
+    "start": 181367,
+    "end": 181423,
+    "exact": "no more than 15% (multiplied by the Exposure Multiplier)"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "TP-03",
+   "key": "LEVERAGE/NET_EXPOSURE/WITHIN_10/MAX",
+   "accountScope": null,
+   "title": "Net exposure limit",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "NET_EXPOSURE",
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "net asset value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "2",
+     "unit": "MULTIPLE"
+    },
+    "window": {
+     "maxDays": 10,
+     "outOfDays": 30,
+     "dayType": "TRADING"
+    }
+   },
+   "timing": "CONTINUOUS",
+   "span": {
+    "docId": "TP-03",
+    "start": 182098,
+    "end": 182274,
+    "exact": "•Net Exposure Limits: The net position (long positions less short positions) may not exceed 2 times net asset value for more than ten trading days in any 30-trading day period."
+   },
+   "thresholdSpan": {
+    "docId": "TP-03",
+    "start": 182190,
+    "end": 182213,
+    "exact": "2 times net asset value"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-03",
+   "key": "QUALITATIVE/liquidity",
+   "accountScope": null,
+   "title": "Liquidity",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "The portfolio must be invested so TP Re has a reasonable expectation it can meet its liabilities as they become due."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-03",
+    "start": 181825,
+    "end": 182001,
+    "exact": "Liquidity: The portfolio of the Partnership will be invested in such fashion that TP Re has a reasonable expectation that it can meet any of its liabilities as they become due."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "Single issuer concentration",
+   "days": null,
+   "dayType": null,
+   "anchor": "UNSTATED",
+   "statement": "If the 15% issuer limit is exceeded, the General Partner must promptly notify the Board in writing and, if requested, use commercially reasonable efforts to lower concentration at the earliest practicable time.",
+   "span": {
+    "docId": "TP-03",
+    "start": 181475,
+    "end": 181823,
+    "exact": "To the extent that the Partnership exceeds such 15% limitation (as multiplied by the Exposure Multiplier), the General Partner will promptly notify the Board in writing and if the Board requests that such concentration be lowered, the General Partner will use commercially reasonable efforts to lower concentration at the earliest practicable time."
+   }
+  },
+  {
+   "kind": "REPORT",
+   "appliesTo": "Liquidity",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "TP Re will review portfolio liquidity with the General Partner periodically.",
+   "span": {
+    "docId": "TP-03",
+    "start": 182002,
+    "end": 182096,
+    "exact": "TP Re will review with the General Partner the liquidity of the portfolio on a periodic basis."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

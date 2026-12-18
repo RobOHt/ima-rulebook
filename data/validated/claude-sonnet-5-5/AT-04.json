@@ -1,0 +1,88 @@
+{
+ "docId": "AT-04",
+ "kind": "AMENDMENT",
+ "title": "Master Sub-Advisory Agreement Addendum Three",
+ "datedAsOf": "2018-06-29",
+ "effectiveFrom": "2018-06-29",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "AT-04",
+  "start": 108,
+  "end": 193,
+  "exact": "This Master Sub-Advisory Agreement Addendum Three is made this 29th day of June, 2018"
+ },
+ "guidelineEffect": "AMENDS_LISTED",
+ "priorInstruments": "Amended and Restated Master Sub-Advisory Agreement, effective as of April 1, 2014 (as amended)",
+ "rules": [
+  {
+   "docId": "AT-04",
+   "key": "QUALITATIVE/hybrid-value-managed-account-guidelines-consiste@hybrid-value-managed-account",
+   "accountScope": "Hybrid Value Managed Account",
+   "title": "Hybrid Value Managed Account guidelines consistent with AA Direct governing documents",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Investment guidelines for the Hybrid Value Managed Account must be consistent with those in the governing documents of AA Direct."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "AT-04",
+    "start": 16834,
+    "end": 16985,
+    "exact": "The Investment Guidelines related to the Hybrid Value Managed Account shall be consistent with those contained in the governing documents of AA Direct."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "AT-04",
+   "key": "QUALITATIVE/pro-rata-investment-alongside-hv-fund@hybrid-value-managed-account",
+   "accountScope": "Hybrid Value Managed Account",
+   "title": "Pro rata investment alongside HV Fund",
+   "spec": {
+    "kind": "QUALITATIVE",
+    "statement": "Each investment made by the Accounts in respect of the HV Fund must also be made in the Hybrid Value Managed Account pro rata based on capital in each."
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "AT-04",
+    "start": 16999,
+    "end": 17278,
+    "exact": "each investment made by the Accounts in respect of the HV Fund, shall also be made by the Accounts with respect to the Hybrid Value Managed Account on pro rata based on the amount of capital in the HV Fund and the Hybrid Value Managed Account by clients of the Investment Manager"
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "The Investment Manager may revoke the sub-advisor's investment discretion at any time on notice to ACM.",
+   "span": {
+    "docId": "AT-04",
+    "start": 17311,
+    "end": 17403,
+    "exact": "the Investment Manager may revoke such investment discretion at any time upon notice to ACM."
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Schedule 3-1 and Schedule 4 may be amended in writing solely by the Investment Manager and ACM without a formal amendment.",
+   "span": {
+    "docId": "AT-04",
+    "start": 17404,
+    "end": 17645,
+    "exact": "This Schedule 3-1 and the Schedule 4 attached to the Agreement may otherwise be amended, supplemented or modified from time to time as agreed to in writing solely by the Investment Manager and ACM without a formal amendment to the Agreement."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

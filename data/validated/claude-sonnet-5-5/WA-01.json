@@ -1,0 +1,162 @@
+{
+ "docId": "WA-01",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "SECOND AMENDED AND RESTATED INVESTMENT MANAGEMENT AGREEMENT",
+ "datedAsOf": "2018-04-30",
+ "effectiveFrom": "2018-01-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "WA-01",
+  "start": 216,
+  "end": 278,
+  "exact": "dated as of April 30, 2018 and effective as of January 1, 2018"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Investment Management Agreement of March 18, 2014, as amended and restated as of March 24, 2014",
+ "rules": [
+  {
+   "docId": "WA-01",
+   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "accountScope": null,
+   "title": "Single issuer concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS"
+    ],
+    "denominator": "LONG_EXPOSURE",
+    "denominatorDetail": "aggregate value of the long investments of the Company (Long Market Value)",
+    "limit": {
+     "cmp": "LTE",
+     "value": "7.5",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "WA-01",
+    "start": 52516,
+    "end": 52814,
+    "exact": "Other than cash and cash equivalents, investment positions with a single issuer will comprise no more than 7.5% of the aggregate value of the long investments of the Company (valued using the methodologies set forth in Section 11(a) of the Investment Management Agreement, the “Long Market Value”)."
+   },
+   "thresholdSpan": {
+    "docId": "WA-01",
+    "start": 52610,
+    "end": 52627,
+    "exact": "no more than 7.5%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "WA-01",
+   "key": "TOP_N/ISSUER/4",
+   "accountScope": null,
+   "title": "Largest four issuers",
+   "spec": {
+    "kind": "TOP_N_CONCENTRATION",
+    "groupBy": "ISSUER",
+    "n": 4,
+    "denominator": "LONG_EXPOSURE",
+    "denominatorDetail": "Long Market Value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "30",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "WA-01",
+    "start": 52815,
+    "end": 52958,
+    "exact": "For the avoidance of doubt, the largest four investment positions with single issuers will not aggregate to more than 30% of Long Market Value."
+   },
+   "thresholdSpan": {
+    "docId": "WA-01",
+    "start": 52906,
+    "end": 52936,
+    "exact": "not aggregate to more than 30%"
+   },
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 90,
+   "dayType": "UNSTATED",
+   "anchor": "DISCOVERY",
+   "statement": "Material intentional breaches of the guidelines not cured within 90 days of the earlier of the manager becoming aware or receiving notice remove the liability protection.",
+   "span": {
+    "docId": "WA-01",
+    "start": 13419,
+    "end": 13744,
+    "exact": "material intentional breaches of the HPS Investment Guidelines by the Investment Manager, which breaches are not cured within 90 days of the earlier of (A) the date on which the Investment Manager becomes aware of such breach, and (B) the date on which the Investment Manager receives a notice of such breach from the Company"
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Guidelines may be amended only by written agreement of the Investment Manager, AUL and the Company (Board approved).",
+   "span": {
+    "docId": "WA-01",
+    "start": 8893,
+    "end": 9057,
+    "exact": "The HPS Investment Guidelines may only be amended upon the written agreement of the Investment Manager, AUL and the Company (as approved by the Board of Directors)."
+   }
+  },
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "No guideline breach is deemed to occur if actions were agreed by amendment, approved in writing by the CEO or CRO, or taken on Company instructions.",
+   "span": {
+    "docId": "WA-01",
+    "start": 13831,
+    "end": 14334,
+    "exact": "no breach of the HPS Investment Guidelines shall be deemed to have occurred if (i) the Company and AUL have agreed in writing to an amendment to such HPS Investment Guidelines such that the Investment Manager’s actions under the amended HPS Investment Guidelines would not constitute a breach of such guidelines or (ii) such actions were approved by the Company’s Chief Executive Officer or Chief Risk Officer in writing or (iii) such actions were taken pursuant to instructions provided by the Company."
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "Single issuer concentration",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Concentration limits are determined at the time of the applicable investment.",
+   "span": {
+    "docId": "WA-01",
+    "start": 52959,
+    "end": 53032,
+    "exact": "Each such determination is made at the time of the applicable investment."
+   }
+  },
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 15,
+   "dayType": "BUSINESS",
+   "anchor": "UNSTATED",
+   "statement": "If leverage exceeds or is planned to exceed 80% of NAV for longer than fifteen Business Days, manager and Company notify the rating agency with a remediation plan.",
+   "span": {
+    "docId": "WA-01",
+    "start": 53620,
+    "end": 54042,
+    "exact": "If leverage exceeds, or is planned to exceed, 80% of Net Asset Value (i.e., $1.80 of Long Market Value for $1 of Net Asset Value) for any longer than fifteen Business Days, the Investment Manager, together with the Company, will timely notify the rating agency set forth on Exhibit C of such condition and of the Company’s remediation plan with respect thereto to update the agency on the then current investment strategy."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

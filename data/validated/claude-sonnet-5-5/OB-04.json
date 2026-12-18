@@ -1,0 +1,20 @@
+{
+ "docId": "OB-04",
+ "kind": "AMENDMENT",
+ "title": "Amendment No. 1 to Investment Management Agreement (Prospector Partners, LLC)",
+ "datedAsOf": "2011-12-22",
+ "effectiveFrom": "2011-12-31",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "OB-04",
+  "start": 1380,
+  "end": 1444,
+  "exact": "The effective date of this Amendment shall be December 31, 2011."
+ },
+ "guidelineEffect": "NO_GUIDELINE_CHANGE",
+ "priorInstruments": "Investment Management Agreement dated as of March 1, 2011 between Prospector Partners, LLC and OneBeacon Insurance Group, Ltd.",
+ "rules": [],
+ "provisions": [],
+ "disqualified": [],
+ "flags": []
+}

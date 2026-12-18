@@ -1,0 +1,11 @@
+{
+  "name": "@ima/pipeline",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@ima/core": "*",
+    "domhandler": "^6.0.1",
+    "htmlparser2": "^12.0.0",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,34 @@
+{
+ "docId": "SJ-08",
+ "model": "claude-sonnet-5-5",
+ "cacheKey": "61ac32abd756a519876ee979a7204e26db33fe475d93c058c9666bfd727cefe8",
+ "cached": false,
+ "costUsd": 0.0141505,
+ "durationMs": 2590,
+ "inputTokens": 11837,
+ "outputTokens": 306,
+ "excerptChars": 4053,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   4053
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "AMENDMENT TO INVESTMENT MANAGEMENT AGREEMENT",
+   "datedAsOf": "2025-07-14",
+   "effectiveFrom": "2025-07-14",
+   "effectiveQuote": "Dated as of: July 14, 2025",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": null,
+   "priorInstruments": "Investment Management Agreement between Fairholme and the Client (Section 8(a) liability provision revised)"
+  },
+  "rules": [],
+  "provisions": []
+ }
+}

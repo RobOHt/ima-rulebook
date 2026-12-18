@@ -1,0 +1,29 @@
+{
+ "cacheKey": "adfa2a1731e57dc068aa5dd16ccde6a6cb12c0c201c5e46df6d2127a7460d3b8",
+ "model": "claude-sonnet-5-5",
+ "label": "SJ-08/claude-sonnet-5-5",
+ "systemSha256": "3ee0365eea53a924228ee90c5c6513c65a7ce7da89fef913d722a22680e823c7",
+ "promptSha256": "e047adefa9c03d2fba03106b273a98b3afa06207884b7fdc41bd9ee88922cdbd",
+ "schemaSha256": "3c83be9121f5615935e34e5b234f141e7554850f0ec255683f47f07183983b1d",
+ "createdAt": "2026-12-18T03:07:51.759Z",
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "AMENDMENT TO INVESTMENT MANAGEMENT AGREEMENT",
+   "datedAsOf": "2025-07-14",
+   "effectiveFrom": "2025-07-14",
+   "effectiveQuote": "Dated as of: July 14, 2025",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": "Subsection (a) of Section 8 of the Agreement is revised and restated as follows:",
+   "priorInstruments": "Investment Management Agreement between Fairholme and the Client (2013, 2015 and 2019 agreements), amending Section 8(a)"
+  },
+  "rules": [],
+  "provisions": []
+ },
+ "costUsd": 0.0145215,
+ "durationMs": 2631,
+ "inputTokens": 11613,
+ "outputTokens": 345
+}

@@ -1,0 +1,48 @@
+{
+ "cacheKey": "7752ab8f2e30e1a2e9cb9322fc8064b0c7a3ec3380780a37bc71fe79883800fd",
+ "model": "claude-sonnet-5-5",
+ "label": "TP-06/claude-sonnet-5-5",
+ "systemSha256": "e60ad9aca94ac8f380717c5463060527031fbd3d73e229f06279dd115d098c62",
+ "promptSha256": "d62f41d90aa40b2d2ae9c91eb1c7a21c25ac2ce4883503e3edc26da17de62e08",
+ "schemaSha256": "3c83be9121f5615935e34e5b234f141e7554850f0ec255683f47f07183983b1d",
+ "createdAt": "2026-12-18T03:12:58.062Z",
+ "output": {
+  "document": {
+   "kind": "BASE",
+   "title": "Investment Management Agreement",
+   "datedAsOf": "2020-08-06",
+   "effectiveFrom": null,
+   "effectiveQuote": "dated as of August 6, 2020 and effective as of the Effective Date (as defined in the Partnership Agreement (as defined below))",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "subject to the investment guidelines provided by the Company from time to time (as amended or supplemented from time to time by the Company, the “Investment Guidelines”)",
+   "priorInstruments": null
+  },
+  "rules": [],
+  "provisions": [
+   {
+    "kind": "CURE",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": 15,
+    "dayType": "BUSINESS",
+    "anchor": "NOTICE",
+    "statement": "After the Company revises the Investment Guidelines to conform to a change in Applicable Investment Law, the Investment Manager must bring the Non-Sub-Advisory Portfolio into compliance within 15 Business Days of receiving them.",
+    "quote": "the Investment Manager shall take any actions necessary to bring the Non-Sub-Advisory Portfolio in compliance with the revised Investment Guidelines as soon as practicable but in any event no later than 15 Business Days after receiving the revised Investment Guidelines"
+   },
+   {
+    "kind": "APPROVAL",
+    "appliesTo": "ALL_GUIDELINES",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "Purchases or sales between the Non-Sub-Advisory Portfolio and other accounts managed by the Investment Manager or an affiliate need the Company's prior written approval for each transaction.",
+    "quote": "the Non-Sub-Advisory Portfolio may, with the prior written approval of the Company in respect of each transaction, purchase securities from or sell securities to another account"
+   }
+  ]
+ },
+ "costUsd": 0.0761431,
+ "durationMs": 4941,
+ "inputTokens": 25943,
+ "outputTokens": 722
+}

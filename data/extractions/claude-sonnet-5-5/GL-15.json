@@ -1,0 +1,68 @@
+{
+ "docId": "GL-15",
+ "model": "claude-sonnet-5-5",
+ "cacheKey": "add22a1038a2f7d360fa6c5b8e238f41c06451843fcfb39ee837718126167585",
+ "cached": false,
+ "costUsd": 0.0264742,
+ "durationMs": 8980,
+ "inputTokens": 11796,
+ "outputTokens": 1555,
+ "excerptChars": 3087,
+ "whole": true,
+ "ranges": [
+  [
+   0,
+   3087
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Amendment No. 1 to the Second Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP",
+   "datedAsOf": "2022-12-15",
+   "effectiveFrom": "2023-01-01",
+   "effectiveQuote": "is entered into on this 15th day of December 2022 and effective as of January 1, 2023",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "AMENDS_LISTED",
+   "guidelineEffectQuote": "Except as specifically amended herein, the Agreement shall remain in full force and effect and is hereby ratified and confirmed.",
+   "priorInstruments": "Second Amended and Restated Exempted Limited Partnership Agreement of Solasglas Investments, LP dated January 7, 2021, effective January 1, 2021"
+  },
+  "rules": [
+   {
+    "title": "Investment Cap on Additional Investment Ratio (0.60 x GLRE Surplus)",
+    "kind": "BUCKET",
+    "accountScope": null,
+    "subject": "ALL_INVESTMENTS",
+    "subjects": [],
+    "subjectDetail": "Investment Cap used in the Additional Investment Ratio definition: 0.60 multiplied by GLRE Surplus, relative to the sum of the Capital Accounts of Greenlight Re and GRIL",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "CLIENT_SURPLUS",
+    "denominatorDetail": "the GLRE Surplus",
+    "cmp": "LTE",
+    "value": "0.6",
+    "unit": "MULTIPLE",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "The Investment Cap is 0.60 times GLRE Surplus, forming the numerator of the Additional Investment Ratio.",
+    "timing": "UNSTATED",
+    "quote": "“Additional Investment Ratio” means a ratio where (x) the numerator is the product of (a) 0.60 (the “Investment Cap”) multiplied by (b) the GLRE Surplus, and (y) the denominator is the sum of the Capital Account of each of Greenlight Re and GRIL.",
+    "thresholdQuote": "0.60 (the “Investment Cap”)",
+    "ambiguity": "The text defines a ratio with an Investment Cap and does not directly state a maximum, so the comparison and how the ratio is applied are unclear."
+   }
+  ],
+  "provisions": []
+ }
+}

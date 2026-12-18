@@ -1,0 +1,277 @@
+{
+ "docId": "OB-05",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Prospector Partners and OneBeacon Insurance Group, Ltd. Amended and Restated Investment Management Agreement",
+ "datedAsOf": "2015-02-25",
+ "effectiveFrom": "2014-12-31",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "OB-05",
+  "start": 20814,
+  "end": 20886,
+  "exact": "This Agreement shall be retroactively effective as of December 31, 2014."
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Prior investment management agreement between Prospector Partners and OneBeacon (amended and restated)",
+ "rules": [
+  {
+   "docId": "OB-05",
+   "key": "ELIGIBILITY/PROHIBIT/DERIVATIVES+SHORT_POSITIONS",
+   "accountScope": null,
+   "title": "No margin, short sales or derivatives without consent",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "SHORT_POSITIONS",
+     "DERIVATIVES"
+    ],
+    "subjectDetail": "Margin purchases, short sales and derivative transactions prohibited absent written consent of OneBeacon"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "OB-05",
+    "start": 23513,
+    "end": 23702,
+    "exact": "The Adviser may not purchase securities on margin, sell short, or enter into derivative transactions in the Investment Account without the written consent of OneBeacon Insurance Group, Ltd."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  },
+  {
+   "docId": "OB-05",
+   "key": "BUCKET/PRIVATE_OR_RESTRICTED/MAX",
+   "accountScope": null,
+   "title": "Rule 144A securities cap",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "PRIVATE_OR_RESTRICTED",
+    "subjectDetail": "Rule 144A securities judged liquid",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the market value of the Account",
+    "limit": {
+     "cmp": "LTE",
+     "value": "20",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "OB-05",
+    "start": 23708,
+    "end": 23892,
+    "exact": "The Adviser may purchase Rule 144A securities provided such securities are judged by the Adviser to be liquid and do not in the aggregate exceed 20% of the market value of the Account."
+   },
+   "thresholdSpan": {
+    "docId": "OB-05",
+    "start": 23853,
+    "end": 23891,
+    "exact": "20% of the market value of the Account"
+   },
+   "flags": []
+  },
+  {
+   "docId": "OB-05",
+   "key": "BUCKET/OTHER:securities-of-companies-with-market-capitalizati/MIN",
+   "accountScope": null,
+   "title": "Minimum market capitalization",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "Securities of companies with market capitalization of $100 million or greater",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the Investment Account",
+    "limit": {
+     "cmp": "GTE",
+     "value": "95",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "OB-05",
+    "start": 24020,
+    "end": 24157,
+    "exact": "At least 95% of the Investment Account will consist of securities of companies having a market capitalization of $100 million or greater."
+   },
+   "thresholdSpan": {
+    "docId": "OB-05",
+    "start": 24020,
+    "end": 24032,
+    "exact": "At least 95%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "OB-05",
+   "key": "BUCKET/FOREIGN_ISSUERS/MAX",
+   "accountScope": null,
+   "title": "Non-US issuers cap",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "FOREIGN_ISSUERS",
+    "subjectDetail": "Issuers located outside the US, including emerging markets",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the market value of the Investment Account",
+    "limit": {
+     "cmp": "LTE",
+     "value": "40",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "OB-05",
+    "start": 24475,
+    "end": 24652,
+    "exact": "Issuers of securities located in countries other than the United States, including emerging market countries, shall not exceed 40% of the market value of the Investment Account."
+   },
+   "thresholdSpan": {
+    "docId": "OB-05",
+    "start": 24602,
+    "end": 24651,
+    "exact": "40% of the market value of the Investment Account"
+   },
+   "flags": []
+  },
+  {
+   "docId": "OB-05",
+   "key": "CONCENTRATION/SINGLE_INVESTMENT/ALL_INVESTMENTS/MAX",
+   "accountScope": null,
+   "title": "Single security concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "SINGLE_INVESTMENT",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "US_TREASURIES"
+    ],
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the market value of the Investment Account",
+    "limit": {
+     "cmp": "LTE",
+     "value": "25",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": "10"
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "OB-05",
+    "start": 24854,
+    "end": 25025,
+    "exact": "hall be limited to 10% of the market value of the Investment Account at the time of purchase, and 25% of the market value of the Investment Account at any time thereafter."
+   },
+   "thresholdSpan": {
+    "docId": "OB-05",
+    "start": 24952,
+    "end": 25024,
+    "exact": "25% of the market value of the Investment Account at any time thereafter"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "OB-05",
+   "key": "BUCKET/DISTRESSED_DEBT/MAX@entities-not-subject-to-insurance-regulations",
+   "accountScope": "Entities not subject to insurance regulations",
+   "title": "Distressed debt cap",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "DISTRESSED_DEBT",
+    "subjectDetail": null,
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the market value of the Investment Account",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "OB-05",
+    "start": 25351,
+    "end": 25469,
+    "exact": "The maximum total investment in distressed debt shall be limited to 15% of the market value of the Investment Account."
+   },
+   "thresholdSpan": {
+    "docId": "OB-05",
+    "start": 25419,
+    "end": 25468,
+    "exact": "15% of the market value of the Investment Account"
+   },
+   "flags": []
+  },
+  {
+   "docId": "OB-05",
+   "key": "ELIGIBILITY/PROHIBIT/AFFILIATED_FUNDS",
+   "accountScope": null,
+   "title": "No White Mountains/OneBeacon securities",
+   "spec": {
+    "kind": "ELIGIBILITY",
+    "mode": "PROHIBIT",
+    "subjects": [
+     "AFFILIATED_FUNDS"
+    ],
+    "subjectDetail": "Securities of White Mountains Insurance Group, Ltd., OneBeacon Insurance Group, Ltd. or its affiliated companies"
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "OB-05",
+    "start": 25722,
+    "end": 25912,
+    "exact": "Notwithstanding the foregoing, in no event shall the Adviser acquire securities of White Mountains Insurance Group, Ltd., One Beacon Insurance Group, Ltd. or any of its affiliated companies."
+   },
+   "thresholdSpan": null,
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Adviser must notify OneBeacon if aggregate equity holdings of one company exceed 5% of that company's outstanding shares.",
+   "span": {
+    "docId": "OB-05",
+    "start": 25475,
+    "end": 25716,
+    "exact": "If the aggregate investment in the equity securities in the Investment Account of any one company exceeds 5% of that company's outstanding shares of all classes of stock of that issuer, the Adviser will notify OneBeacon Insurance Group, Ltd."
+   }
+  },
+  {
+   "kind": "EXCEPTION_PROCESS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Exceptions to the guidelines must be submitted in writing to OneBeacon.",
+   "span": {
+    "docId": "OB-05",
+    "start": 25926,
+    "end": 26049,
+    "exact": "Any exceptions taken to this Investment Guideline Statement must be submitted in writing to OneBeacon Insurance Group, Ltd."
+   }
+  },
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Percentage limits are measured only against assets under the Adviser's control.",
+   "span": {
+    "docId": "OB-05",
+    "start": 23191,
+    "end": 23396,
+    "exact": "Wherever these guidelines contain a limitation expressed as a percentage of the portfolio assets, that percentage shall be measured solely with reference to the assets that are under the Adviser's control."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

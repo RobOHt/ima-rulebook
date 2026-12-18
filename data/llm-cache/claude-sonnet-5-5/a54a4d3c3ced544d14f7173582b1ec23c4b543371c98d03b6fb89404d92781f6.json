@@ -1,0 +1,29 @@
+{
+ "cacheKey": "a54a4d3c3ced544d14f7173582b1ec23c4b543371c98d03b6fb89404d92781f6",
+ "model": "claude-sonnet-5-5",
+ "label": "OB-02/claude-sonnet-5-5",
+ "systemSha256": "e60ad9aca94ac8f380717c5463060527031fbd3d73e229f06279dd115d098c62",
+ "promptSha256": "92e4189cb780fc6f773a1e4dca8b9731fa5b0705535a4eece913ce74b234bbb8",
+ "schemaSha256": "3c83be9121f5615935e34e5b234f141e7554850f0ec255683f47f07183983b1d",
+ "createdAt": "2026-12-18T03:12:17.695Z",
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "FORM OF AMENDMENT NUMBER ONE TO INVESTMENT MANAGEMENT AGREEMENT",
+   "datedAsOf": null,
+   "effectiveFrom": null,
+   "effectiveQuote": null,
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": "The Agreement shall otherwise be unaffected by this Amendment and its terms shall continue as set forth therein.",
+   "priorInstruments": "Investment Management Agreement dated as of November 14, 2006 between Prospector Partners, LLC and OneBeacon Insurance Group, Ltd (as previously amended October 22, 2007)"
+  },
+  "rules": [],
+  "provisions": []
+ },
+ "costUsd": 0.0202649,
+ "durationMs": 2810,
+ "inputTokens": 13187,
+ "outputTokens": 364
+}

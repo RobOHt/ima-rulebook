@@ -1,0 +1,294 @@
+{
+ "docId": "AT-01",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Amended and Restated Master Sub-Advisory Agreement",
+ "datedAsOf": null,
+ "effectiveFrom": "2014-04-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "AT-01",
+  "start": 190,
+  "end": 242,
+  "exact": "effective as of April 1, 2014 (the “Effective Date”)"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Master Sub-Advisory Agreement dated as of October 2, 2013 (Original Master Sub-Advisory Agreement)",
+ "rules": [
+  {
+   "docId": "AT-01",
+   "key": "CONCENTRATION/REGION/ALL_INVESTMENTS/MAX@aem",
+   "accountScope": "AEM",
+   "title": "Regional concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "REGION",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "Net Asset Value of the assets being managed by AEM on behalf of the Investment Manager (“NAV”)",
+    "limit": {
+     "cmp": "LTE",
+     "value": "50",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71140,
+    "end": 71348,
+    "exact": "Regions: No more than 50% of Net Asset Value of the assets being managed by AEM on behalf of the Investment Manager (“NAV”) in any one region as defined by the JPMorgan Corporate Emerging Market Bond Indices."
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71149,
+    "end": 71165,
+    "exact": "No more than 50%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "CONCENTRATION/COUNTRY/ALL_INVESTMENTS/MAX@aem",
+   "accountScope": "AEM",
+   "title": "Country concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "COUNTRY",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of NAV",
+    "limit": {
+     "cmp": "LTE",
+     "value": "25",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71354,
+    "end": 71408,
+    "exact": "Countries: No more than 25% of NAV in any one country."
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71365,
+    "end": 71381,
+    "exact": "No more than 25%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem",
+   "accountScope": "AEM",
+   "title": "Financials sector overall",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "SECTOR_FINANCIALS",
+    "subjectDetail": "Financials sector overall",
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of NAV",
+    "limit": {
+     "cmp": "LTE",
+     "value": "40",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71687,
+    "end": 71783,
+    "exact": "Sector for Financials: 40% of NAV overall, banks: 30% of NAV, and other subsectors: 12.5% of NAV"
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71710,
+    "end": 71728,
+    "exact": "40% of NAV overall"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "AT-01",
+   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem",
+   "accountScope": "AEM",
+   "title": "Financials - banks",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "SECTOR_FINANCIALS",
+    "subjectDetail": "Banks subsector",
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of NAV",
+    "limit": {
+     "cmp": "LTE",
+     "value": "30",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71687,
+    "end": 71783,
+    "exact": "Sector for Financials: 40% of NAV overall, banks: 30% of NAV, and other subsectors: 12.5% of NAV"
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71730,
+    "end": 71747,
+    "exact": "banks: 30% of NAV"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "AT-01",
+   "key": "BUCKET/SECTOR_FINANCIALS/MAX@aem",
+   "accountScope": "AEM",
+   "title": "Financials - other subsectors",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "SECTOR_FINANCIALS",
+    "subjectDetail": "Other financial subsectors",
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of NAV",
+    "limit": {
+     "cmp": "LTE",
+     "value": "12.5",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71687,
+    "end": 71783,
+    "exact": "Sector for Financials: 40% of NAV overall, banks: 30% of NAV, and other subsectors: 12.5% of NAV"
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71753,
+    "end": 71783,
+    "exact": "other subsectors: 12.5% of NAV"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "AT-01",
+   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX@aem",
+   "accountScope": "AEM",
+   "title": "Issuer concentration",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [],
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of NAV",
+    "limit": {
+     "cmp": "LTE",
+     "value": "5",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71789,
+    "end": 71852,
+    "exact": "Issuer Concentration: No more than 5% of NAV in any one issuer."
+   },
+   "thresholdSpan": {
+    "docId": "AT-01",
+    "start": 71811,
+    "end": 71826,
+    "exact": "No more than 5%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "AT-01",
+   "key": "RATING_FLOOR/FIXED_INCOME@aem",
+   "accountScope": "AEM",
+   "title": "Credit rating floor",
+   "spec": {
+    "kind": "RATING_FLOOR",
+    "appliesTo": "FIXED_INCOME",
+    "minimum": "BBB-",
+    "policy": {
+     "combine": "SECOND_LOWEST",
+     "unrated": "UNSTATED"
+    }
+   },
+   "timing": "AT_PURCHASE",
+   "span": {
+    "docId": "AT-01",
+    "start": 71870,
+    "end": 71981,
+    "exact": "AEM will not invest in debt securities, measured at the time of acquisition, rated lower than Investment Grade."
+   },
+   "thresholdSpan": null,
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "MEASUREMENT_BASIS",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Percentage limits are soft limits measured at time of acquisition only, on market value, and AEM may maintain or improve its position afterward.",
+   "span": {
+    "docId": "AT-01",
+    "start": 70638,
+    "end": 70851,
+    "exact": "All percentages set forth below are intended as “soft” limits and shall be measured at the time of acquisition of an asset only, based on market value, and therefore should be measured on an incurrence basis only."
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "Guidelines may be amended or waived only by agreement of AEM and the Investment Manager.",
+   "span": {
+    "docId": "AT-01",
+    "start": 69926,
+    "end": 70049,
+    "exact": "The Investment Guidelines set forth herein may be amended or waived only by the agreement of AEM and the Investment Manager"
+   }
+  },
+  {
+   "kind": "REPORT",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 25,
+   "dayType": "CALENDAR",
+   "anchor": "OCCURRENCE",
+   "statement": "Each Sub Advisor must deliver a monthly Exception Report within 25 days after month end on securities whose Index status changed through upgrade.",
+   "span": {
+    "docId": "AT-01",
+    "start": 84021,
+    "end": 84374,
+    "exact": "Within 25 days of the end of each calendar month, each Sub Advisor shall provide the Investment Manager with an exception report (“Exception Report”) detailing specific securities owned in the portfolio with relevant characteristics (e.g. par amount, ratings, etc.) that had their Index status affected during the month by upgrade (departing the Index)."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

@@ -1,0 +1,27 @@
+{
+  "name": "ima-rulebook",
+  "private": true,
+  "type": "module",
+  "description": "Investment management agreements compiled into effective dated rules that cite their clause and are tested like code.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p packages/core && tsc -p packages/pipeline"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "fast-check": "^5.0.1",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

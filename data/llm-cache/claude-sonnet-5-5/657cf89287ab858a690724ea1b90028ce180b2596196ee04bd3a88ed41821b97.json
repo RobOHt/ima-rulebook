@@ -1,0 +1,29 @@
+{
+ "cacheKey": "657cf89287ab858a690724ea1b90028ce180b2596196ee04bd3a88ed41821b97",
+ "model": "claude-sonnet-5-5",
+ "label": "GL-04/claude-sonnet-5-5",
+ "systemSha256": "e60ad9aca94ac8f380717c5463060527031fbd3d73e229f06279dd115d098c62",
+ "promptSha256": "91abb53f0a0f291bebbe8cc4087bd5e69abe26226d52b61f3ef996dd74f7f59c",
+ "schemaSha256": "3c83be9121f5615935e34e5b234f141e7554850f0ec255683f47f07183983b1d",
+ "createdAt": "2026-12-18T03:11:25.741Z",
+ "output": {
+  "document": {
+   "kind": "AMENDMENT",
+   "title": "Amendment No. 1",
+   "datedAsOf": "2009-02-20",
+   "effectiveFrom": "2009-02-20",
+   "effectiveQuote": "dated as of February 20, 2009",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "NO_GUIDELINE_CHANGE",
+   "guidelineEffectQuote": "the definition of “Carryforward Account” in Article I shall be amended and restated in its entirety",
+   "priorInstruments": "Agreement dated as of January 1, 2008 among Greenlight Reinsurance, Ltd., Greenlight Capital Re, Ltd. and DME Advisors, LP"
+  },
+  "rules": [],
+  "provisions": []
+ },
+ "costUsd": 0.0142089,
+ "durationMs": 2648,
+ "inputTokens": 11778,
+ "outputTokens": 336
+}

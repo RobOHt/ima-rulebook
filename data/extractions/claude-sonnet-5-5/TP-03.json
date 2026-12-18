@@ -1,0 +1,297 @@
+{
+ "docId": "TP-03",
+ "model": "claude-sonnet-5-5",
+ "cacheKey": "42f3e7e6d338f3c8753748b2ce810d45ba30ad697e19a1082d8fa2ae137eb34d",
+ "cached": false,
+ "costUsd": 0.08394019999999999,
+ "durationMs": 12915,
+ "inputTokens": 23261,
+ "outputTokens": 2601,
+ "excerptChars": 36928,
+ "whole": false,
+ "ranges": [
+  [
+   0,
+   4000
+  ],
+  [
+   4052,
+   4072
+  ],
+  [
+   4143,
+   4603
+  ],
+  [
+   4615,
+   5617
+  ],
+  [
+   5619,
+   5941
+  ],
+  [
+   5943,
+   6574
+  ],
+  [
+   6576,
+   6846
+  ],
+  [
+   10680,
+   10906
+  ],
+  [
+   18468,
+   18543
+  ],
+  [
+   23617,
+   23675
+  ],
+  [
+   24209,
+   24545
+  ],
+  [
+   34882,
+   34966
+  ],
+  [
+   36357,
+   36742
+  ],
+  [
+   40668,
+   41426
+  ],
+  [
+   44533,
+   44719
+  ],
+  [
+   44778,
+   51636
+  ],
+  [
+   55439,
+   58187
+  ],
+  [
+   70368,
+   70681
+  ],
+  [
+   96952,
+   98452
+  ],
+  [
+   101062,
+   106579
+  ],
+  [
+   113603,
+   113813
+  ],
+  [
+   122464,
+   123341
+  ],
+  [
+   141527,
+   146489
+  ],
+  [
+   155237,
+   155608
+  ],
+  [
+   170308,
+   171672
+  ],
+  [
+   171674,
+   172535
+  ],
+  [
+   177614,
+   178029
+  ],
+  [
+   180699,
+   182286
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDED_AND_RESTATED",
+   "title": "Amended and Restated Exempted Limited Partnership Agreement of Third Point Enhanced LP",
+   "datedAsOf": "2018-07-31",
+   "effectiveFrom": "2018-08-31",
+   "effectiveQuote": "is executed and delivered as a deed on July 31, 2018, with effect beginning on August 31, 2018 (the “Effective Date”)",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "THIS AMENDED AND RESTATED EXEMPTED LIMITED PARTNERSHIP AGREEMENT OF THIRD POINT ENHANCED LP",
+   "priorInstruments": "Restates the exempted limited partnership agreement of Third Point Enhanced LP; also relates to the Amended Bermuda JV Agreement and USA JV agreements being terminated"
+  },
+  "rules": [
+   {
+    "title": "Composition of Investments minimum",
+    "kind": "BUCKET",
+    "accountScope": null,
+    "subject": "OTHER",
+    "subjects": [],
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income country governments, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "OTHER",
+    "denominatorDetail": "of the investment portfolio",
+    "cmp": "GTE",
+    "value": "60",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "At least 60% of the investment portfolio must be held in listed/OECD government debt or equity securities, ABS, cash, cash equivalents and gold and precious metals.",
+    "timing": "UNSTATED",
+    "quote": "Composition of Investments: At least 60% of the investment portfolio will be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals.",
+    "thresholdQuote": "At least 60%",
+    "ambiguity": null
+   },
+   {
+    "title": "Single issuer concentration",
+    "kind": "CONCENTRATION",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "n": null,
+    "denominator": "LONG_EXPOSURE",
+    "denominatorDetail": "of the investment portfolio’s total long exposure",
+    "cmp": "LTE",
+    "value": "15",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "Total exposure to any one issuer or entity may be no more than 15% (multiplied by the Exposure Multiplier) of total long exposure; excess requires notice to the Board.",
+    "timing": "UNSTATED",
+    "quote": "Concentration of Investments: Other than cash, cash equivalents and United States government obligations, the Partnership’s total exposure to any one issuer or entity will constitute no more than 15% (multiplied by the Exposure Multiplier) of the investment portfolio’s total long exposure.",
+    "thresholdQuote": "no more than 15% (multiplied by the Exposure Multiplier)",
+    "ambiguity": "The 15% limit is multiplied by an Exposure Multiplier whose value is not given in the excerpt."
+   },
+   {
+    "title": "Net exposure limit",
+    "kind": "LEVERAGE",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "net asset value",
+    "cmp": "LTE",
+    "value": "2",
+    "unit": "MULTIPLE",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": "NET_EXPOSURE",
+    "windowMaxDays": 10,
+    "windowOutOfDays": 30,
+    "windowDayType": "TRADING",
+    "statement": "Net position may not exceed 2 times net asset value for more than ten trading days in any 30-trading day period.",
+    "timing": "CONTINUOUS",
+    "quote": "•Net Exposure Limits: The net position (long positions less short positions) may not exceed 2 times net asset value for more than ten trading days in any 30-trading day period.",
+    "thresholdQuote": "2 times net asset value",
+    "ambiguity": null
+   },
+   {
+    "title": "Liquidity",
+    "kind": "QUALITATIVE",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "The portfolio must be invested so TP Re has a reasonable expectation it can meet its liabilities as they become due.",
+    "timing": "UNSTATED",
+    "quote": "Liquidity: The portfolio of the Partnership will be invested in such fashion that TP Re has a reasonable expectation that it can meet any of its liabilities as they become due.",
+    "thresholdQuote": null,
+    "ambiguity": null
+   }
+  ],
+  "provisions": [
+   {
+    "kind": "NOTIFY",
+    "appliesTo": "Single issuer concentration",
+    "days": null,
+    "dayType": null,
+    "anchor": "UNSTATED",
+    "statement": "If the 15% issuer limit is exceeded, the General Partner must promptly notify the Board in writing and, if requested, use commercially reasonable efforts to lower concentration at the earliest practicable time.",
+    "quote": "To the extent that the Partnership exceeds such 15% limitation (as multiplied by the Exposure Multiplier), the General Partner will promptly notify the Board in writing and if the Board requests that such concentration be lowered, the General Partner will use commercially reasonable efforts to lower concentration at the earliest practicable time."
+   },
+   {
+    "kind": "REPORT",
+    "appliesTo": "Liquidity",
+    "days": null,
+    "dayType": null,
+    "anchor": null,
+    "statement": "TP Re will review portfolio liquidity with the General Partner periodically.",
+    "quote": "TP Re will review with the General Partner the liquidity of the portfolio on a periodic basis."
+   }
+  ]
+ }
+}

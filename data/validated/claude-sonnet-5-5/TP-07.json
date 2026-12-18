@@ -1,0 +1,185 @@
+{
+ "docId": "TP-07",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Fourth Amended and Restated Exempted Limited Partnership Agreement of Third Point Enhanced LP",
+ "datedAsOf": "2022-02-23",
+ "effectiveFrom": "2022-02-23",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "TP-07",
+  "start": 4105,
+  "end": 4161,
+  "exact": "is executed and delivered as a deed on February 23, 2022"
+ },
+ "guidelineEffect": "REPLACES_ALL",
+ "priorInstruments": "Third Amended and Restated Agreement (and earlier original, first and second amended and restated agreements)",
+ "rules": [
+  {
+   "docId": "TP-07",
+   "key": "BUCKET/OTHER:debt-or-equity-securities-including-swaps-of-pub/MIN",
+   "accountScope": null,
+   "title": "Composition of Investments minimum",
+   "spec": {
+    "kind": "BUCKET",
+    "subject": "OTHER",
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies and OECD high income country governments, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the investment portfolio",
+    "limit": {
+     "cmp": "GTE",
+     "value": "60",
+     "unit": "PERCENT"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-07",
+    "start": 172933,
+    "end": 173306,
+    "exact": "Composition of Investments: At least 60% of the investment portfolio shall be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals."
+   },
+   "thresholdSpan": {
+    "docId": "TP-07",
+    "start": 172961,
+    "end": 172973,
+    "exact": "At least 60%"
+   },
+   "flags": []
+  },
+  {
+   "docId": "TP-07",
+   "key": "CONCENTRATION/ISSUER/ALL_INVESTMENTS/MAX",
+   "accountScope": null,
+   "title": "Concentration to any one issuer",
+   "spec": {
+    "kind": "CONCENTRATION",
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of the investment portfolio’s Net Assets",
+    "limit": {
+     "cmp": "LTE",
+     "value": "15",
+     "unit": "PERCENT"
+    },
+    "approvalAbove": null
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-07",
+    "start": 173338,
+    "end": 173588,
+    "exact": "Other than cash, cash equivalents and United States government obligations, the Partnership’s total exposure to any one issuer or entity shall constitute no more than 15% (multiplied by the “leverage factor”) of the investment portfolio’s Net Assets."
+   },
+   "thresholdSpan": {
+    "docId": "TP-07",
+    "start": 173492,
+    "end": 173508,
+    "exact": "no more than 15%"
+   },
+   "flags": [
+    "AMBIGUITY_NOTED"
+   ]
+  },
+  {
+   "docId": "TP-07",
+   "key": "LEVERAGE/NET_EXPOSURE/WITHIN_10/MAX",
+   "accountScope": null,
+   "title": "Net Exposure Limit",
+   "spec": {
+    "kind": "LEVERAGE",
+    "measure": "NET_EXPOSURE",
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "net asset value",
+    "limit": {
+     "cmp": "LTE",
+     "value": "2",
+     "unit": "MULTIPLE"
+    },
+    "window": {
+     "maxDays": 10,
+     "outOfDays": 30,
+     "dayType": "TRADING"
+    }
+   },
+   "timing": "UNSTATED",
+   "span": {
+    "docId": "TP-07",
+    "start": 173999,
+    "end": 174173,
+    "exact": "Net Exposure Limits: The net position (long positions less short positions) may not exceed 2 times net asset value for more than 10 trading days in any 30-trading day period."
+   },
+   "thresholdSpan": {
+    "docId": "TP-07",
+    "start": 174090,
+    "end": 174113,
+    "exact": "2 times net asset value"
+   },
+   "flags": []
+  }
+ ],
+ "provisions": [
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "Concentration to any one issuer",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "If the issuer limit is exceeded, the General Partner must promptly notify the CIO in writing and use commercially reasonable efforts to lower concentration if the CIO requests.",
+   "span": {
+    "docId": "TP-07",
+    "start": 173589,
+    "end": 173975,
+    "exact": "To the extent that the Partnership exceeds such 15% limitation (as multiplied by the “leverage factor”), the General Partner shall promptly notify the Chief Investment Officer in writing and if the Chief Investment Officer requests that such concentration be lowered, the General Partner shall use commercially reasonable efforts to lower concentration at the earliest practicable time."
+   }
+  },
+  {
+   "kind": "APPROVAL",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": null,
+   "statement": "The Chief Investment Officer may, in exigent circumstances, permit variation from the Guidelines upon written request of the Investment Manager.",
+   "span": {
+    "docId": "TP-07",
+    "start": 99824,
+    "end": 99988,
+    "exact": "provided that, upon written request of the Investment Manager, the Chief Investment Officer may, in exigent circumstances, permit any variation from the Guidelines."
+   }
+  },
+  {
+   "kind": "CURE",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 5,
+   "dayType": "BUSINESS",
+   "anchor": "DISCOVERY",
+   "statement": "On a violation, the General Partner must cure within five Business Days if only highly-liquid securities need disposition, otherwise by the first month-end at least 3 Business Days after awareness.",
+   "span": {
+    "docId": "TP-07",
+    "start": 101268,
+    "end": 101398,
+    "exact": "five Business Days after the date that the General Partner becomes aware that the Partnership is not compliant with the Guidelines"
+   }
+  },
+  {
+   "kind": "NOTIFY",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": null,
+   "dayType": null,
+   "anchor": "DISCOVERY",
+   "statement": "The General Partner must notify the Company when it has actual knowledge of a violation or reasonable likelihood of violation, except for violations based on anticipated performance of Securities.",
+   "span": {
+    "docId": "TP-07",
+    "start": 100489,
+    "end": 100798,
+    "exact": "The General Partner shall notify the Company when it has actual knowledge of a violation or a reasonable likelihood of a violation of the Guidelines; provided that such notification shall not be required in connection with potential violations of the Guidelines based on anticipated performance of Securities."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

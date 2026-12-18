@@ -1,0 +1,35 @@
+{
+ "docId": "AT-05",
+ "kind": "AMENDED_AND_RESTATED",
+ "title": "Second Amended and Restated Master Sub-Advisory Agreement",
+ "datedAsOf": null,
+ "effectiveFrom": "2019-10-01",
+ "effectiveTo": null,
+ "effectSpan": {
+  "docId": "AT-05",
+  "start": 219,
+  "end": 273,
+  "exact": "effective as of October 1, 2019 (the “Effective Date”)"
+ },
+ "guidelineEffect": "NO_GUIDELINE_CHANGE",
+ "priorInstruments": "Amended and Restated Master Sub-Advisory Agreement dated as of April 1, 2014 (Prior Agreement)",
+ "rules": [],
+ "provisions": [
+  {
+   "kind": "REPORT",
+   "appliesTo": "ALL_GUIDELINES",
+   "days": 25,
+   "dayType": "CALENDAR",
+   "anchor": "OCCURRENCE",
+   "statement": "Each Sub Advisor must give the Investment Manager a monthly exception report on securities whose Index status changed by upgrade, within 25 days of month end.",
+   "span": {
+    "docId": "AT-05",
+    "start": 61478,
+    "end": 61830,
+    "exact": "Within 25 days of the end of each calendar month, each Sub Advisor shall provide the Investment Manager with an exception report (“Exception Report”) detailing specific securities owned in the portfolio with relevant characteristics (e.g. paramount, ratings, etc.) that had their Index status affected during the month by upgrade (departing the Index)."
+   }
+  }
+ ],
+ "disqualified": [],
+ "flags": []
+}

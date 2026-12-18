@@ -1,0 +1,304 @@
+{
+ "docId": "TP-04",
+ "model": "claude-sonnet-5-5",
+ "cacheKey": "efd974afcc855b5f9858a9d00feac7f6881a081f7ade3ba050fd84294893013a",
+ "cached": false,
+ "costUsd": 0.0839719,
+ "durationMs": 11799,
+ "inputTokens": 23830,
+ "outputTokens": 2371,
+ "excerptChars": 38000,
+ "whole": false,
+ "ranges": [
+  [
+   0,
+   4000
+  ],
+  [
+   4007,
+   4469
+  ],
+  [
+   4481,
+   5483
+  ],
+  [
+   5485,
+   5811
+  ],
+  [
+   5813,
+   6444
+  ],
+  [
+   6446,
+   6709
+  ],
+  [
+   7567,
+   7848
+  ],
+  [
+   8174,
+   8350
+  ],
+  [
+   8352,
+   8624
+  ],
+  [
+   8626,
+   8841
+  ],
+  [
+   8843,
+   9033
+  ],
+  [
+   10820,
+   11053
+  ],
+  [
+   18602,
+   18674
+  ],
+  [
+   21248,
+   21342
+  ],
+  [
+   24350,
+   24711
+  ],
+  [
+   34992,
+   35076
+  ],
+  [
+   36462,
+   36842
+  ],
+  [
+   43818,
+   44049
+  ],
+  [
+   44108,
+   51036
+  ],
+  [
+   54827,
+   57583
+  ],
+  [
+   72224,
+   72537
+  ],
+  [
+   98872,
+   100372
+  ],
+  [
+   103013,
+   108663
+  ],
+  [
+   115683,
+   115907
+  ],
+  [
+   124546,
+   125418
+  ],
+  [
+   143907,
+   148868
+  ],
+  [
+   160094,
+   160472
+  ],
+  [
+   175311,
+   176675
+  ],
+  [
+   176677,
+   177536
+  ],
+  [
+   182632,
+   183047
+  ],
+  [
+   183049,
+   183365
+  ],
+  [
+   185967,
+   187550
+  ]
+ ],
+ "output": {
+  "document": {
+   "kind": "AMENDED_AND_RESTATED",
+   "title": "Second Amended and Restated Exempted Limited Partnership Agreement of Third Point Enhanced LP",
+   "datedAsOf": "2019-02-28",
+   "effectiveFrom": "2019-01-01",
+   "effectiveQuote": "is executed and delivered as a deed on February 28, 2019, effective as of January 1, 2019 (the “Effective Date”)",
+   "effectiveTo": null,
+   "effectiveToQuote": null,
+   "guidelineEffect": "REPLACES_ALL",
+   "guidelineEffectQuote": "the parties hereto hereby agree to amend and restate the First Amended and Restated Agreement, which is replaced and superseded in its entirety by this Agreement",
+   "priorInstruments": "First Amended and Restated Exempted Limited Partnership Agreement of Third Point Enhanced LP (July 31, 2018, effective August 31, 2018)"
+  },
+  "rules": [
+   {
+    "title": "Composition of Investments minimum",
+    "kind": "BUCKET",
+    "accountScope": null,
+    "subject": "OTHER",
+    "subjects": [],
+    "subjectDetail": "Debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals",
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "ACCOUNT_VALUE",
+    "denominatorDetail": "of the investment portfolio",
+    "cmp": "GTE",
+    "value": "60",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "UNSTATED",
+    "quote": "Composition of Investments: At least 60% of the investment portfolio shall be held in debt or equity securities (including swaps) of publicly traded companies (or their subsidiaries) and governments of OECD (the Organization of Economic Co-operation and Development) high income countries, asset-backed securities, cash, cash equivalents and gold and other precious metals.",
+    "thresholdQuote": "At least 60%",
+    "ambiguity": null
+   },
+   {
+    "title": "Concentration of Investments - single issuer",
+    "kind": "CONCENTRATION",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": "ISSUER",
+    "universe": "ALL_INVESTMENTS",
+    "exempt": [
+     "CASH_AND_EQUIVALENTS",
+     "US_GOVERNMENT_AND_AGENCY"
+    ],
+    "n": null,
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "of the investment portfolio’s Net Assets",
+    "cmp": "LTE",
+    "value": "15",
+    "unit": "PERCENT",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": null,
+    "timing": "UNSTATED",
+    "quote": "Concentration of Investments: Other than cash, cash equivalents and United States government obligations, the Partnership’s total exposure to any one issuer or entity shall constitute no more than 15% (multiplied by the Exposure Multiplier) of the investment portfolio’s Net Assets.",
+    "thresholdQuote": "no more than 15% (multiplied by the Exposure Multiplier)",
+    "ambiguity": "The 15% limit is multiplied by an Exposure Multiplier whose value is not given in the text provided."
+   },
+   {
+    "title": "Net Exposure Limit",
+    "kind": "LEVERAGE",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": "NET_ASSETS",
+    "denominatorDetail": "net asset value",
+    "cmp": "LTE",
+    "value": "2",
+    "unit": "MULTIPLE",
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": "NET_EXPOSURE",
+    "windowMaxDays": 10,
+    "windowOutOfDays": 30,
+    "windowDayType": "TRADING",
+    "statement": null,
+    "timing": "CONTINUOUS",
+    "quote": "•Net Exposure Limits: The net position (long positions less short positions) may not exceed 2 times net asset value for more than 10 trading days in any 30-trading day period.",
+    "thresholdQuote": "2 times net asset value",
+    "ambiguity": null
+   },
+   {
+    "title": "Liquidity",
+    "kind": "QUALITATIVE",
+    "accountScope": null,
+    "subject": null,
+    "subjects": [],
+    "subjectDetail": null,
+    "groupBy": null,
+    "universe": null,
+    "exempt": [],
+    "n": null,
+    "denominator": null,
+    "denominatorDetail": null,
+    "cmp": null,
+    "value": null,
+    "unit": null,
+    "approvalAbove": null,
+    "eligibilityMode": null,
+    "ratingMinimum": null,
+    "ratingCombine": null,
+    "ratingUnrated": null,
+    "averageMethod": null,
+    "metric": null,
+    "leverageMeasure": null,
+    "windowMaxDays": null,
+    "windowOutOfDays": null,
+    "windowDayType": null,
+    "statement": "The portfolio must be invested so that TP Re has a reasonable expectation it can meet its liabilities as they become due.",
+    "timing": "UNSTATED",
+    "quote": "Liquidity: The portfolio of the Partnership shall be invested in such fashion that TP Re has a reasonable expectation that it can meet any of its liabilities as they become due.",
+    "thresholdQuote": null,
+    "ambiguity": null
+   }
+  ],
+  "provisions": [
+   {
+    "kind": "NOTIFY",
+    "appliesTo": "Concentration of Investments - single issuer",
+    "days": null,
+    "dayType": null,
+    "anchor": "UNSTATED",
+    "statement": "If the 15% limit is exceeded, the General Partner must promptly notify the Board in writing and, if the Board requests, use commercially reasonable efforts to lower concentration at the earliest practicable time.",
+    "quote": "To the extent that the Partnership exceeds such 15% limitation (as multiplied by the Exposure Multiplier), the General Partner shall promptly notify the Board in writing and if the Board requests that such concentration be lowered, the General Partner shall use commercially reasonable efforts to lower concentration at the earliest practicable time."
+   }
+  ]
+ }
+}
