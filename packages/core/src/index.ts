@@ -42,3 +42,4 @@ export {
   type RuleEvaluation,
 } from "./evaluate/evaluate.ts";
 export { deadline, type Deadline } from "./evaluate/clock.ts";
+export { denominatorLabel, describeSpec, limitLabel, subjectLabel, timingLabel } from "./rulebook/describe.ts";

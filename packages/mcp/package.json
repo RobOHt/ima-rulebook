@@ -1,0 +1,11 @@
+{
+  "name": "@ima/mcp",
+  "private": true,
+  "type": "module",
+  "bin": { "ima-rulebook-mcp": "./src/stdio.ts" },
+  "dependencies": {
+    "@ima/core": "*",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}
