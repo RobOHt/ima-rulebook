@@ -1,0 +1,1 @@
+import{A as e,R as t,S as n,W as r,g as i,v as a}from"./index-BFx-_mY4.js";import{t as o}from"./Markdown-CAu-2Bi_.js";var s=n();function c(){e(`Method`);let n=r(t(`method`));return s.jsx(a,{className:`pt-10`,children:s.jsx(`article`,{className:`max-w-3xl`,children:s.jsx(i,{resource:n,label:`Loading the method`,children:e=>s.jsx(o,{source:e})})})})}export{c as MethodPage};
